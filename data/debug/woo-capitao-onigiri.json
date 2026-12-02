@@ -11,13 +11,8 @@
  },
  "one piece vol 97": {
   "http": 200,
-  "itens": 4,
+  "itens": 3,
   "exemplos": [
-   {
-    "nome": "One Piece Red (Festival de Avulsos #124)",
-    "estoque": true,
-    "compravel": true
-   },
    {
     "nome": "One Piece – Vol.36 (Festival de Avulsos #124)",
     "estoque": true,
@@ -25,6 +20,11 @@
    },
    {
     "nome": "One Piece – Vol.26 (Festival de Avulsos #124)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Imãs One Piece #002 – 9 personagens",
     "estoque": true,
     "compravel": true
    }
@@ -32,13 +32,8 @@
  },
  "one piece vol 98": {
   "http": 200,
-  "itens": 4,
+  "itens": 3,
   "exemplos": [
-   {
-    "nome": "One Piece Red (Festival de Avulsos #124)",
-    "estoque": true,
-    "compravel": true
-   },
    {
     "nome": "One Piece – Vol.36 (Festival de Avulsos #124)",
     "estoque": true,
@@ -46,6 +41,11 @@
    },
    {
     "nome": "One Piece – Vol.26 (Festival de Avulsos #124)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Imãs One Piece #002 – 9 personagens",
     "estoque": true,
     "compravel": true
    }
@@ -53,13 +53,8 @@
  },
  "one piece vol 103": {
   "http": 200,
-  "itens": 4,
+  "itens": 3,
   "exemplos": [
-   {
-    "nome": "One Piece Red (Festival de Avulsos #124)",
-    "estoque": true,
-    "compravel": true
-   },
    {
     "nome": "One Piece – Vol.36 (Festival de Avulsos #124)",
     "estoque": true,
@@ -67,6 +62,11 @@
    },
    {
     "nome": "One Piece – Vol.26 (Festival de Avulsos #124)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Imãs One Piece #002 – 9 personagens",
     "estoque": true,
     "compravel": true
    }
@@ -74,13 +74,8 @@
  },
  "one piece vol 104": {
   "http": 200,
-  "itens": 4,
+  "itens": 3,
   "exemplos": [
-   {
-    "nome": "One Piece Red (Festival de Avulsos #124)",
-    "estoque": true,
-    "compravel": true
-   },
    {
     "nome": "One Piece – Vol.36 (Festival de Avulsos #124)",
     "estoque": true,
@@ -88,6 +83,11 @@
    },
    {
     "nome": "One Piece – Vol.26 (Festival de Avulsos #124)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Imãs One Piece #002 – 9 personagens",
     "estoque": true,
     "compravel": true
    }
@@ -379,17 +379,17 @@
   "itens": 0,
   "exemplos": []
  },
- "sakamoto days": {
+ "sakamoto days 2": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "spawn origens 15": {
+ "spawn origens 17": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "shaman king big": {
+ "shaman king big 3": {
   "http": 200,
   "itens": 1,
   "exemplos": [
@@ -400,17 +400,17 @@
    }
   ]
  },
- "one punch": {
+ "one punch 16": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "dr stone 8": {
+ "dr stone 13": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "we never learn": {
+ "we never learn 4": {
   "http": 200,
   "itens": 2,
   "exemplos": [
@@ -426,7 +426,7 @@
    }
   ]
  },
- "food wars": {
+ "food wars 13": {
   "http": 200,
   "itens": 3,
   "exemplos": [
@@ -447,12 +447,12 @@
    }
   ]
  },
- "spy x family": {
+ "spy x family 4": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "terra formars 21": {
+ "terra formars 22": {
   "http": 200,
   "itens": 2,
   "exemplos": [
@@ -468,17 +468,17 @@
    }
   ]
  },
- "boku no hero": {
+ "boku no hero 17": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "fruits basket colecionador 3": {
+ "fruits basket colecionador 4": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "saga 6": {
+ "saga 7": {
   "http": 200,
   "itens": 2,
   "exemplos": [
@@ -494,12 +494,12 @@
    }
   ]
  },
- "rei spawn": {
+ "rei spawn 3": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "liga da justica internacional luxo": {
+ "liga da justica internacional luxo 4": {
   "http": 200,
   "itens": 0,
   "exemplos": []
