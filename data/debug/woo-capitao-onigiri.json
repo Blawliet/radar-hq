@@ -11,20 +11,20 @@
  },
  "one piece vol 97": {
   "http": 200,
-  "itens": 3,
+  "itens": 6,
   "exemplos": [
    {
-    "nome": "One Piece – Vol.36 (Festival de Avulsos #124)",
+    "nome": "One Piece – Vol.90 (Festival de Avulsos #131)",
     "estoque": true,
     "compravel": true
    },
    {
-    "nome": "One Piece – Vol.26 (Festival de Avulsos #124)",
+    "nome": "One Piece – Vol.86 (Festival de Avulsos #131)",
     "estoque": true,
     "compravel": true
    },
    {
-    "nome": "Imãs One Piece #002 – 9 personagens",
+    "nome": "One Piece – Vol.28 (Festival de Avulsos #131)",
     "estoque": true,
     "compravel": true
    }
@@ -32,20 +32,20 @@
  },
  "one piece vol 98": {
   "http": 200,
-  "itens": 3,
+  "itens": 6,
   "exemplos": [
    {
-    "nome": "One Piece – Vol.36 (Festival de Avulsos #124)",
+    "nome": "One Piece – Vol.90 (Festival de Avulsos #131)",
     "estoque": true,
     "compravel": true
    },
    {
-    "nome": "One Piece – Vol.26 (Festival de Avulsos #124)",
+    "nome": "One Piece – Vol.86 (Festival de Avulsos #131)",
     "estoque": true,
     "compravel": true
    },
    {
-    "nome": "Imãs One Piece #002 – 9 personagens",
+    "nome": "One Piece – Vol.28 (Festival de Avulsos #131)",
     "estoque": true,
     "compravel": true
    }
@@ -53,20 +53,20 @@
  },
  "one piece vol 103": {
   "http": 200,
-  "itens": 3,
+  "itens": 6,
   "exemplos": [
    {
-    "nome": "One Piece – Vol.36 (Festival de Avulsos #124)",
+    "nome": "One Piece – Vol.90 (Festival de Avulsos #131)",
     "estoque": true,
     "compravel": true
    },
    {
-    "nome": "One Piece – Vol.26 (Festival de Avulsos #124)",
+    "nome": "One Piece – Vol.86 (Festival de Avulsos #131)",
     "estoque": true,
     "compravel": true
    },
    {
-    "nome": "Imãs One Piece #002 – 9 personagens",
+    "nome": "One Piece – Vol.28 (Festival de Avulsos #131)",
     "estoque": true,
     "compravel": true
    }
@@ -74,20 +74,20 @@
  },
  "one piece vol 104": {
   "http": 200,
-  "itens": 3,
+  "itens": 6,
   "exemplos": [
    {
-    "nome": "One Piece – Vol.36 (Festival de Avulsos #124)",
+    "nome": "One Piece – Vol.90 (Festival de Avulsos #131)",
     "estoque": true,
     "compravel": true
    },
    {
-    "nome": "One Piece – Vol.26 (Festival de Avulsos #124)",
+    "nome": "One Piece – Vol.86 (Festival de Avulsos #131)",
     "estoque": true,
     "compravel": true
    },
    {
-    "nome": "Imãs One Piece #002 – 9 personagens",
+    "nome": "One Piece – Vol.28 (Festival de Avulsos #131)",
     "estoque": true,
     "compravel": true
    }
@@ -220,7 +220,7 @@
   "itens": 0,
   "exemplos": []
  },
- "thorgal serie classica vol 1": {
+ "thorgal serie classica vol 3": {
   "http": 200,
   "itens": 0,
   "exemplos": []
@@ -252,8 +252,13 @@
  },
  "dandadan kit": {
   "http": 200,
-  "itens": 2,
+  "itens": 3,
   "exemplos": [
+   {
+    "nome": "DandaDan – Vol.9 (Festival de Avulsos #131)",
+    "estoque": true,
+    "compravel": true
+   },
    {
     "nome": "DanDaDan em JPN – Vol.18 (Sem sobre capa) (Festival de Importados #32)",
     "estoque": true,
@@ -268,8 +273,13 @@
  },
  "dandadan box": {
   "http": 200,
-  "itens": 2,
+  "itens": 3,
   "exemplos": [
+   {
+    "nome": "DandaDan – Vol.9 (Festival de Avulsos #131)",
+    "estoque": true,
+    "compravel": true
+   },
    {
     "nome": "DanDaDan em JPN – Vol.18 (Sem sobre capa) (Festival de Importados #32)",
     "estoque": true,
@@ -299,13 +309,25 @@
  },
  "gigant kit": {
   "http": 200,
-  "itens": 0,
-  "exemplos": []
+  "itens": 1,
+  "exemplos": [
+   {
+    "nome": "Gigant – Completo (Lote #367)",
+    "estoque": true,
+    "compravel": true
+   }
+  ]
  },
  "gigant box": {
   "http": 200,
-  "itens": 0,
-  "exemplos": []
+  "itens": 1,
+  "exemplos": [
+   {
+    "nome": "Gigant – Completo (Lote #367)",
+    "estoque": true,
+    "compravel": true
+   }
+  ]
  },
  "tartarugas ninja edicao absoluta": {
   "http": 200,
@@ -342,12 +364,7 @@
   "itens": 0,
   "exemplos": []
  },
- "sociedade do cansaco byung chul han": {
-  "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "frieren": {
+ "frieren 2": {
   "http": 200,
   "itens": 1,
   "exemplos": [
@@ -358,42 +375,85 @@
    }
   ]
  },
- "hunter x hunter": {
+ "hunter x hunter 38": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "spawn": {
+ "spawn 11": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "soul eater perfect": {
+ "soul eater perfect 7": {
+  "http": 200,
+  "itens": 2,
+  "exemplos": [
+   {
+    "nome": "Soul Eater Perfect Edition – Vol.6 (Festival de Avulsos #130)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Soul Eater Perfect Edition – Vol.1 (Festival de Avulsos #130)",
+    "estoque": true,
+    "compravel": true
+   }
+  ]
+ },
+ "black clover 13": {
+  "http": 200,
+  "itens": 3,
+  "exemplos": [
+   {
+    "nome": "Black Clover – Vol.3 (Festival de Avulsos #131)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Black Clover – Vol.1 ao 5 – LACRADO (Lotes #368 + #369)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Black Clover – Vol.1 ao 5 (Lotes #368 + #369)",
+    "estoque": true,
+    "compravel": true
+   }
+  ]
+ },
+ "golden kamui 4": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "black clover": {
+ "jujutsu kaisen 5": {
+  "http": 200,
+  "itens": 3,
+  "exemplos": [
+   {
+    "nome": "Jujutsu Kaisen – Vol.0 ao 6 (Lotes #368 + #369)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Jujutsu Kaisen – Vol.0 ao 21 (Lotes #368 + #369)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Jujutsu Kaisen – Vol.0 ao 7 (Lote #367)",
+    "estoque": true,
+    "compravel": true
+   }
+  ]
+ },
+ "jagaaaaaan 6": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "golden kamui": {
-  "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "jujutsu kaisen 6": {
-  "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "jagaaaaaan": {
-  "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "lost canvas especial": {
+ "lost canvas especial 4": {
   "http": 200,
   "itens": 1,
   "exemplos": [
@@ -404,12 +464,12 @@
    }
   ]
  },
- "ao no exorcist": {
+ "ao no exorcist 17": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "hokuto no ken": {
+ "hokuto no ken 4": {
   "http": 200,
   "itens": 2,
   "exemplos": [
@@ -425,17 +485,17 @@
    }
   ]
  },
- "inuyasha wideban": {
+ "inuyasha wideban 4": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "ancient magus": {
+ "ancient magus 3": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "spawn pistoleiro": {
+ "spawn pistoleiro 2": {
   "http": 200,
   "itens": 0,
   "exemplos": []
@@ -468,20 +528,20 @@
  },
  "box manga": {
   "http": 200,
-  "itens": 10,
+  "itens": 12,
   "exemplos": [
    {
-    "nome": "NO.6 – Mangá – Vol.6 (Festival de Avulsos #129)",
+    "nome": "Mangaká da Favela – Vol.1 (Festival de Avulsos #131)",
     "estoque": true,
     "compravel": true
    },
    {
-    "nome": "NO.6 – Mangá – Vol.5 (Festival de Avulsos #129)",
+    "nome": "Grimms Mangá – Novas Histórias (Festival de Avulsos #131)",
     "estoque": true,
     "compravel": true
    },
    {
-    "nome": "NO.6 – Mangá – Vol.4 (Festival de Avulsos #129)",
+    "nome": "1 Litro de Lágrimas – mangá (Festival de Avulsos #131)",
     "estoque": true,
     "compravel": true
    }
@@ -489,20 +549,20 @@
  },
  "box mangá panini": {
   "http": 200,
-  "itens": 10,
+  "itens": 12,
   "exemplos": [
    {
-    "nome": "NO.6 – Mangá – Vol.6 (Festival de Avulsos #129)",
+    "nome": "Mangaká da Favela – Vol.1 (Festival de Avulsos #131)",
     "estoque": true,
     "compravel": true
    },
    {
-    "nome": "NO.6 – Mangá – Vol.5 (Festival de Avulsos #129)",
+    "nome": "Grimms Mangá – Novas Histórias (Festival de Avulsos #131)",
     "estoque": true,
     "compravel": true
    },
    {
-    "nome": "NO.6 – Mangá – Vol.4 (Festival de Avulsos #129)",
+    "nome": "1 Litro de Lágrimas – mangá (Festival de Avulsos #131)",
     "estoque": true,
     "compravel": true
    }
