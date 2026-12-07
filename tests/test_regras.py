@@ -1222,6 +1222,8 @@ def test_canal_publico_seleciona_e_monta(tmp_path, monkeypatch):
     monkeypatch.setenv("AMAZON_TAG", "nestaestante-20")
     monkeypatch.delenv("NESTA_RASCUNHO_CHAT", raising=False)
     cfg = cp.config()
+    cfg["ativo"] = True                                   # o teste não depende de o canal estar pausado
+    monkeypatch.setattr(cp, "config", lambda: dict(cfg))
     ofertas = [
         Oferta("Amazon Brasil", "Gyo - Junji Ito", "https://www.amazon.com.br/dp/6555940000", 63.72,
                preco_lista=99.9, disponivel=True, extra={"asin": "6555940000"}),

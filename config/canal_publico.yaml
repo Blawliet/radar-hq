@@ -9,7 +9,7 @@
 # Aqui fica só o hash do código. Opcional: Secret NESTA_RASCUNHO_CHAT com o ID direto.
 # Tag de Associado da Amazon: Secret AMAZON_TAG (quando existir).
 # =====================================================================
-ativo: true
+ativo: false             # pausado em 06/12: ofertas não estão sendo postadas no Nesta Estante
 codigo_hash: fc3c9e9c4fe18945ada202ab86dae62a1ee1915c2facfa5d8aa8f344efcb2cf3
 desconto_minimo: 30        # % de desconto para virar post
 # começo devagar: 3 posts por dia, cada um a melhor oferta das últimas 8 horas
