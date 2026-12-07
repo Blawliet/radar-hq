@@ -194,9 +194,9 @@ promocoes:
     editora: Pipoca & Nanquim
     termos: [thorgal]
     qualquer: [serie classica, classica]
-    volumes: "1-4"
+    volumes: "3-4"           # vols. 1 e 2 comprados em novembro
     formato: Capa Dura
-    buscas: [thorgal serie classica, thorgal serie classica vol 1]
+    buscas: [thorgal serie classica, thorgal serie classica vol 3]
     urls:
       - https://www.amazon.com.br/dp/6554481842
 
@@ -307,11 +307,3 @@ promocoes:
     buscas: [jesse james hq, "9788550820733"]
     urls:
       - https://www.amazon.com.br/dp/8550820733
-
-  - id: sociedade-do-cansaco
-    nome: "Sociedade do Cansaço (Byung-Chul Han)"
-    editora: Vozes
-    termos: [sociedade do cansaco]
-    excluir: [kindle, ebook, e book, audiolivro]
-    formato: Livro
-    buscas: [sociedade do cansaco byung chul han]
