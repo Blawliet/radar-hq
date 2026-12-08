@@ -65,7 +65,11 @@ lojas:
     adaptador: auto
     base: https://www.rihappy.com.br
 
+  # desativada em 08/12: desde 04/12 o Akamai da Estante Virtual nega qualquer acesso
+  # vindo de servidores (até a página inicial, mesmo com navegador real). Religar
+  # (ativo: true) e rodar a sonda "ev" para ver se liberou.
   - nome: Estante Virtual
+    ativo: false
     adaptador: html
     base: https://www.estantevirtual.com.br
     busca: "/busca?q={q}"
