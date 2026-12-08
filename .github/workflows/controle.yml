@@ -42,6 +42,12 @@ jobs:
         run: python tools/controle.py "${{ github.event.inputs.series }}"
       - name: Capas
         run: python tools/capas.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: controle
+          path: data/controle
+          if-no-files-found: ignore
       - name: Salvar resultado
         if: always()
         run: |
@@ -49,5 +55,7 @@ jobs:
           git config user.email "radar-bot@users.noreply.github.com"
           git add data/controle
           git diff --cached --quiet || git commit -m "controle: $(date +'%d/%m %H:%M')"
-          git pull --rebase -X theirs -q || true
-          git push || echo "nada para enviar"
+          for i in 1 2 3; do
+            git pull --rebase --autostash -X theirs -q && git push && break
+            sleep 5
+          done
