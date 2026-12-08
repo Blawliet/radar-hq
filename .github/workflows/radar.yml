@@ -23,13 +23,36 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: radar
   cancel-in-progress: false
 
 jobs:
+  # O horário normal vem do relógio (relogio.yml). O schedule acima fica só de reserva:
+  # se o relógio já disparou uma varredura há pouco, a do schedule não roda.
+  checar:
+    runs-on: ubuntu-latest
+    outputs:
+      pular: ${{ steps.c.outputs.pular }}
+    steps:
+      - id: c
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          pular=false
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            desde=$(date -u -d '-100 min' +%Y-%m-%dT%H:%M:%SZ)
+            n=$(gh api "repos/${{ github.repository }}/actions/workflows/radar.yml/runs?event=workflow_dispatch&created=>$desde" -q '.total_count')
+            [ "${n:-0}" -gt 0 ] && pular=true
+          fi
+          echo "pular=$pular" >> "$GITHUB_OUTPUT"
+          echo "pular=$pular"
+
   varrer:
+    needs: checar
+    if: needs.checar.outputs.pular != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:

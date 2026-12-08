@@ -1033,14 +1033,23 @@ def test_woo_tenta_busca_mais_curta():
     assert len(f.pedidos) == 2
 
 
-def test_woo_loja_que_ignora_a_busca_vai_para_html():
+def test_woo_loja_que_ignora_a_busca_usa_busca_do_wordpress():
     from stores.plataformas import WooLoja
     vitrine = [_woo_prod(i, f"Mirai Nikki {i}") for i in range(1, 6)]
-    f = _FetcherFalso({"wc/store": (200, vitrine)})
+    wp = [{"id": 166626, "title": "One-punch Man 11", "url": "https://amorabookstore.com.br/produto/one-punch-man-11-2/"},
+          {"id": 9, "title": "Marcador de página", "url": "https://amorabookstore.com.br/produto/marcador/"}]
+    produto = dict(_woo_prod(166626, "One-punch Man 11"), prices={"price": "1600", "regular_price": "2990",
+                                                                  "currency_minor_unit": 2})
+    f = _FetcherFalso({"wp/v2/search": (200, wp), "wc/store/v1/products/166626": (200, produto),
+                       "wc/store": (200, vitrine)})
     loja = WooLoja(f, {"nome": "Amora Bookstore", "base": "https://amorabookstore.com.br"})
-    for termo in ["frieren", "sakamoto days", "spawn origens"]:
+    for termo in ["frieren", "sakamoto days"]:
         loja.buscar(termo)
-    assert loja.api_ok is False and "ignora" in loja.aviso
+    achados = loja.buscar("one punch man")
+    assert loja.modo_wp and "ignora" in loja.aviso
+    assert [o.titulo for o in achados] == ["One-punch Man 11"]
+    o = loja.validar(achados[0])
+    assert o.disponivel and o.preco == 16.0 and o.preco_lista == 29.9
 
 
 # ---------------- KaBuM! pela API do catálogo
@@ -1215,7 +1224,10 @@ def test_telegram_formatos_de_outros_canais():
     assert len(a) == 1 and a[0].titulo == "Batman por Neal Adams - Edição Absoluta Vol. 1"
     assert a[0].preco == 118.69 and a[0].preco_lista == 249.9 and a[0].url == "https://link.amazon/xyz"
     b = post_para_ofertas(posts[1], "grupo2quadrinhos")
-    assert [o.titulo for o in b] == ["Extremity"] and b[0].preco == 49 and b[0].loja.startswith("Amazon")
+    # post só com o desconto: entra sem preço (a página da Amazon dá o preço na validação)
+    assert [o.titulo for o in b] == ["Vênus Invisível", "Extremity"]
+    assert b[0].preco == 0 and b[0].extra["pct_post"] == 42 and b[0].url == "https://link.amazon/v1"
+    assert b[1].preco == 49 and b[1].loja.startswith("Amazon")
 
 
 # ---------------- canal público Nesta Estante (rascunhos para o WhatsApp)
@@ -1330,3 +1342,18 @@ def test_desconto_minimo_proprio_e_so_com_desconto():
 def test_quarteto_hickman_2_continua_alertando():
     d = avaliar(of("Quarteto Fantástico por Jonathan Hickman Vol. 02 (Omnibus)", preco=60, lista=100), CAT, ref_capa=100)
     assert d.alertar, d.motivo
+
+
+def test_telegram_post_sem_preco_pega_preco_na_amazon():
+    from stores.telegram_canal import TelegramCanalLoja
+    from models import Oferta
+    pagina = """<html><body><span id="productTitle">Friday Integral</span>
+      <div id="availability">Em estoque</div><input id="add-to-cart-button"/>
+      <div class="priceToPay"><span class="a-offscreen">R$ 80,99</span></div></body></html>"""
+    f = _FetcherFalso({"link.amazon": pagina})
+    loja = TelegramCanalLoja(f, {"nome": "Telegram @grupo2quadrinhos", "canal": "grupo2quadrinhos"})
+    o = Oferta("Amazon (via @grupo2quadrinhos)", "Friday Integral", "https://link.amazon/B01", 0,
+               extra={"loja_original": "Amazon", "pct_post": 46, "telegram": "g/1"})
+    o = loja.validar(o)
+    assert o.disponivel and o.preco == 80.99 and o.preco_lista == 149.98
+    assert o.url == "https://link.amazon/B01"

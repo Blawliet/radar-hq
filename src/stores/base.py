@@ -107,6 +107,10 @@ class Fetcher:
                 user_agent=random.choice(USER_AGENTS), locale="pt-BR",
                 viewport={"width": 1366, "height": 900},
             )
+            if "amazon." not in urlparse(url).netloc:
+                # imagens, vídeos e fontes não servem para ler preço e estoque: não baixa
+                ctx.route("**/*", lambda rota: rota.abort()
+                          if rota.request.resource_type in ("image", "media", "font") else rota.continue_())
             page = ctx.new_page()
             resp = page.goto(url, wait_until="domcontentloaded", timeout=30000)
             if esperar_seletor:

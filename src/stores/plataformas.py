@@ -415,7 +415,45 @@ class WooLoja(HtmlLoja):
             f"{base}/wp-json/wc/store/v1/products?search={quote_plus(consulta)}&per_page={self.max_resultados}",
             json=True)
 
+    def _buscar_wp(self, termo):
+        base = self.cfg["base"].rstrip("/")
+        url = f"{base}/wp-json/wp/v2/search?subtype=product&per_page={self.max_resultados}&search="
+        status, dados = self.f.get(url + quote_plus(termo), json=True)
+        if status == 200 and isinstance(dados, list) and not dados:
+            curto = " ".join([x for x in normalizar(termo).split()
+                              if x not in PALAVRAS_VAZIAS and not x.isdigit()][:3])
+            if curto and curto != normalizar(termo):
+                status, dados = self.f.get(url + quote_plus(curto), json=True)
+        if status != 200 or not isinstance(dados, list):
+            log.info("%s: busca do WordPress devolveu HTTP %s", self.nome, status)
+            return []
+        saida = []
+        for p in dados:
+            nome = BeautifulSoup(p.get("title", ""), "lxml").get_text()
+            if p.get("id") and p.get("url") and relevante(nome, termo):
+                saida.append(Oferta(loja=self.nome, titulo=nome, url=limpar_url(p["url"]), preco=0,
+                                    extra={"api": "woo-id", "woo_id": p["id"]}))
+        return saida
+
+    def _validar_por_id(self, o):
+        base = self.cfg["base"].rstrip("/")
+        status, p = self.f.get(f"{base}/wp-json/wc/store/v1/products/{o.extra['woo_id']}", json=True)
+        if status != 200 or not isinstance(p, dict):
+            o.disponivel, o.motivo_estoque = False, f"Woo API por produto: HTTP {status}"
+            return o
+        o.titulo = BeautifulSoup(p.get("name", ""), "lxml").get_text() or o.titulo
+        pr = p.get("prices", {})
+        div = 10 ** int(pr.get("currency_minor_unit", 2))
+        o.preco = int(pr.get("price") or 0) / div
+        lista = int(pr.get("regular_price") or 0) / div
+        o.preco_lista = lista if lista > o.preco else None
+        o.disponivel = bool(p.get("is_in_stock") and p.get("is_purchasable") and o.preco)
+        o.motivo_estoque = "Woo API: em estoque" if o.disponivel else "Woo API: sem estoque"
+        return o
+
     def buscar(self, termo):
+        if getattr(self, "modo_wp", False):
+            return self._buscar_wp(termo)
         if not self.api_ok:
             return super().buscar(termo)
         status, dados = self._api(termo)
@@ -443,10 +481,12 @@ class WooLoja(HtmlLoja):
                 vistas = self._vitrines = {}
             vistas[assinatura] = vistas.get(assinatura, 0) + 1
             if vistas[assinatura] >= 3 and len(vistas) == 1:
-                log.info("%s: Store API ignora o termo buscado, usando busca HTML.", self.nome)
-                self.aviso = "API da loja ignora a busca, usando busca pelo site"
-                self.api_ok = False
-                return super().buscar(termo)
+                # a busca do próprio WordPress (wp/v2/search) continua funcionando nessas
+                # lojas, e a Store API responde por produto: preço e estoque vêm daí
+                log.info("%s: Store API ignora o termo buscado, usando a busca do WordPress.", self.nome)
+                self.aviso = "API da loja ignora a busca, usando a busca do WordPress"
+                self.modo_wp = True
+                return self._buscar_wp(termo)
         saida = []
         for p in dados:
             if not (p.get("is_in_stock") and p.get("is_purchasable")):
@@ -490,6 +530,8 @@ class WooLoja(HtmlLoja):
             pass
 
     def validar(self, o):
+        if o.extra.get("api") == "woo-id":
+            return self._validar_por_id(o)
         if o.extra.get("api") != "woo":
             return super().validar(o)
         r = self._pegar(o.url)

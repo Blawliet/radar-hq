@@ -73,6 +73,8 @@ def ler_posts(html: str) -> list[dict]:
     return posts
 
 
+# posts que só dizem o desconto: "➡️ Friday Integral (-46%) https://link.amazon/..."
+RX_SO_PCT = re.compile(r"\(\s*-\s*(\d{1,2})\s*%\s*\)")
 RX_DE_POR = re.compile(r"de\s*R\$\s*([\d.,]+)\s*(?:por|→|->|➡️?|>)\s*R\$\s*([\d.,]+)", re.I)
 RX_CUPOM = re.compile(r"R\$\s*[\d.,]+\s*off|\d+\s*%\s*off\s+(no|na|em|acima)|acima de|\bcupom|cashback|\bparcel", re.I)
 RX_SEPARADOR = re.compile(r"\s*(?:》|»|➡️?|➜|→|->|\|\s*de\s*R\$|\bde\s*R\$|R\$).*$", re.I)
@@ -114,6 +116,17 @@ def post_para_ofertas(post: dict, canal: str) -> list[Oferta]:
     saida = []
     for i, ln in enumerate(linhas):
         t = ln["texto"]
+        so_pct = RX_SO_PCT.search(t)
+        if "R$" not in t and so_pct and ln["links"]:
+            # sem preço no post: o preço sai da página da loja na validação
+            titulo, loja = _limpar_titulo(re.sub(r"^[^\w(\[]+", "", t[:so_pct.start()]).strip())
+            link = _melhor_link(ln["links"])
+            if len(titulo) >= 3 and link and _parece_titulo(titulo):
+                loja = loja or _loja_do_link(link) or "loja"
+                saida.append(Oferta(loja=f"{loja} (via @{canal})", titulo=titulo[:200], url=link, preco=0,
+                                    extra={"telegram": post["id"], "telegram_quando": post["quando"],
+                                           "loja_original": loja, "pct_post": int(so_pct.group(1))}))
+            continue
         if "R$" not in t or RX_CUPOM.search(t):
             continue
         m2 = RX_DE_POR.search(t)
@@ -191,6 +204,8 @@ class TelegramCanalLoja(Loja):
         return saida
 
     def validar(self, o):
+        if not o.preco:
+            return self._validar_sem_preco(o)
         # o post é a fonte: a oferta foi publicada há pouco; o estoque não dá para conferir
         # sem abrir a loja (Amazon e Shopee bloqueiam acessos da nuvem)
         o.disponivel = True
@@ -201,4 +216,20 @@ class TelegramCanalLoja(Loja):
         except ValueError:
             pass
         o.motivo_estoque = f"postado no canal @{self.canal}{hora}"
+        return o
+
+    def _validar_sem_preco(self, o):
+        """Post que só diz o desconto: abre a página da Amazon para pegar preço e estoque."""
+        if o.extra.get("loja_original") != "Amazon":
+            o.disponivel, o.motivo_estoque = False, "post sem preço (loja sem conferência)"
+            return o
+        from stores.amazon import AmazonLoja
+        link = o.url
+        o = AmazonLoja(self.f, {"nome": o.loja}).validar(o)
+        o.url = link                      # mantém o link do post (afiliado do canal)
+        pct = o.extra.get("pct_post")
+        if o.disponivel and o.preco and not o.preco_lista and pct and 0 < pct < 95:
+            o.preco_lista = round(o.preco / (1 - pct / 100), 2)
+        if o.disponivel:
+            o.motivo_estoque = f"{o.motivo_estoque} (post do @{self.canal})"
         return o

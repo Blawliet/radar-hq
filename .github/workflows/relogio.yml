@@ -1,0 +1,27 @@
+# Relógio do radar: o agendador do GitHub pula horários, então este job espera
+# o próximo horário e dispara o radar (ver tools/relogio.py).
+name: Relógio do radar
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */3 * * *"     # reanimador: só segue se não houver relógio rodando
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  relogio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install httpx
+      - name: Esperar e disparar
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tools/relogio.py

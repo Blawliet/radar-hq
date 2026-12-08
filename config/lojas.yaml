@@ -40,7 +40,7 @@ lojas:
   - nome: Amazon Brasil
     adaptador: amazon
     max_resultados: 8
-    tempo_max_min: 10       # a mais lenta; bloqueia boa parte das páginas
+    tempo_max_min: 15       # a mais lenta; com 10 min cobria só 60% das buscas
     categorias: [livros, games, canal]   # canal = buscas do Nesta Estante
 
   # API oficial de catálogo. Precisa dos Secrets ML_CLIENT_ID e ML_CLIENT_SECRET
@@ -111,8 +111,9 @@ lojas:
     delay: 1.5
     adaptador: woocommerce
     base: https://amorabookstore.com.br
-    # a busca da API é ignorada pela loja (o radar cai na busca do site sozinho), e o
-    # preço do produto vem logo antes de "em estoque" (o resto são vitrines e carrinho)
+    # a busca da Store API é ignorada pela loja e o site recusa acessos da nuvem (403):
+    # o radar usa a busca do WordPress (wp/v2/search) e confere preço e estoque na
+    # Store API produto a produto. As regex abaixo só valem se cair na busca do site.
     preco_regex: 'r\$\s*(\d{1,3}(?:\.\d{3})*,\d{2})\.?\s+(?:em estoque|fora de estoque|esgotado|sem estoque)'
     estoque_ok_regex: '\d,\d{2}\.?\s+em estoque'
 
@@ -148,6 +149,7 @@ lojas:
     seletor_busca: 'a[href*="/produto/"]'
     seletor_espera: 'text=no cartão'
     max_resultados: 8
+    tempo_max_min: 22       # site lento: com 15 min cobria só 60% das buscas
 
   # Loja Integrada; recusa acesso simples (HTTP 403), então abre no navegador.
   # Os produtos ficam na raiz do site: pega só os links dos cartões da busca.
@@ -159,7 +161,7 @@ lojas:
     seletor_busca: "a.nome-produto"
     seletor_produto: "a.nome-produto"
     max_resultados: 8
-    tempo_max_min: 10       # cada busca abre o navegador (~10 s); não segura a varredura
+    tempo_max_min: 20       # cada busca abre o navegador (~10 s); as lojas rodam em paralelo
 
   - nome: Mirane Comics
     delay: 1.5
@@ -178,19 +180,19 @@ lojas:
   - nome: "Telegram @mangasluofertas"
     adaptador: telegram
     canal: mangasluofertas
-    horas: 6
+    horas: 8
     delay: 1
 
   - nome: "Telegram @hqbarata"
     adaptador: telegram
     canal: hqbarata
-    horas: 6
+    horas: 8
     delay: 1
 
   - nome: "Telegram @grupo2quadrinhos"
     adaptador: telegram
     canal: grupo2quadrinhos
-    horas: 6
+    horas: 8
     delay: 1
 
   # Shopee: desativada. A busca exige login e tem antirrobô agressivo; um
