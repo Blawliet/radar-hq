@@ -428,5 +428,22 @@ def main():
             print(alvo, "ok")
 
 
+def tarjar():
+    """O repositório é público: nada de e-mail, CPF ou telefone nos arquivos da sonda."""
+    regras = [(r"[\w.+-]+@[\w-]+\.[\w.]+", "[e-mail]"),
+              (r"\b\d{3}\.?\d{3}\.?\d{3}-?\d{2}\b", "[cpf]"),
+              (r"\(?\b\d{2}\)?\s?9\d{4}-?\d{4}\b", "[telefone]")]
+    for arq in PASTA.glob("*.txt"):
+        s = arq.read_text(encoding="utf-8", errors="replace")
+        novo = s
+        for rx, troca in regras:
+            novo = re.sub(rx, troca, novo)
+        if novo != s:
+            arq.write_text(novo, encoding="utf-8")
+
+
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    finally:
+        tarjar()
