@@ -27,7 +27,7 @@ log = logging.getLogger("controle")
 
 SERIES = {
     "air-gear": {"nome": "Air Gear", "chave": "air gear", "faltam": range(11, 38),
-                 "consultas": ["air gear", "air gear jbc", "air gear manga"],
+                 "consultas": ["air gear", "air gear panini", "air gear manga"],
                  "por_volume": "air gear {n}"},
     "we-never-learn": {"nome": "We Never Learn", "chave": "we never learn", "faltam": range(4, 22),
                        "consultas": ["we never learn"], "por_volume": "we never learn {n}"},
