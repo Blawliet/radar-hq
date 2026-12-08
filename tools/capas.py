@@ -22,7 +22,7 @@ from stores.base import Fetcher  # noqa: E402
 
 PASTA = RAIZ / "data" / "controle"
 CAPAS = PASTA / "capas"
-PREFERENCIA = ["Loja Panini", "Comix Book Shop", "Amazon", "Leitura", "Comic Boom", "Monstra", "Ri Happy",
+PREFERENCIA = ["Loja Panini", "Comix Book Shop", "Amazon", "Comic Boom", "Monstra", "Ri Happy",
                "Livrarias Curitiba", "Taverna do Rei", "Mirane", "Pipoca", "Rika", "Capitão", "Amora"]
 EXTRAS = {
     "orbe": {n: [f"https://panini.com.br/orbe-sobre-os-movimentos-da-terra-0{n}"] for n in range(1, 9)},
@@ -32,7 +32,7 @@ EXTRAS = {
 }
 CAB = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
                      "Chrome/131.0 Safari/537.36", "Accept-Language": "pt-BR,pt;q=0.9"}
-RUIM = re.compile(r"logo|placeholder|sem-imagem|no-image|banner|favicon|sprite", re.I)
+RUIM = re.compile(r"logo|leitura-og|placeholder|sem-imagem|no-image|banner|favicon|sprite", re.I)
 
 
 def imagem_da_pagina(html: str, base: str) -> str | None:
@@ -75,7 +75,7 @@ def main():
                 if len(a["volumes"]) == 1:          # pacotes não servem de capa
                     por_vol.setdefault(a["volumes"][0], []).append(a["url"])
             for n, urls in EXTRAS.get(chave, {}).items():
-                por_vol.setdefault(n, []).extend(urls)
+                por_vol[n] = urls + por_vol.get(n, [])     # página oficial primeiro
             for n in sorted(por_vol):
                 destino = CAPAS / f"{chave}-{n:02d}"
                 if any(CAPAS.glob(destino.name + ".*")):
