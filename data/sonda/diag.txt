@@ -1,0 +1,85 @@
+# diagnóstico em 08/12 10:57
+
+===== MERCADO LIVRE
+## token status 200 escopos 'offline_access read urn:global:admin:info:/read-only urn:global:admin:info:/read-write urn:global:admin:oauth:/read-only urn:global:admin:oauth:/read-write urn:global:admin:users:/read-only urn:global:admin:users:/read-write urn:ml:all:comunication:/read-only urn:ml:all:publish-sync:/read-only urn:ml:mktp:ads:/read-only urn:ml:mktp:comunication:/read-only urn:ml:mktp:invoices:/read-only urn:ml:mktp:metrics:/read-only urn:ml:mktp:offers:/read-only urn:ml:mktp:orders-shipments:/read-only urn:ml:mktp:publish-sync:/read-only write'
+## products-search
+status 200 final https://api.mercadolibre.com/products/search?status=active&site_id=MLB&q=frieren&limit=3
+'{"keywords":"frieren","paging":{"total":181,"limit":3,"offset":0,"last":"MLB76074241"},"results":[{"id":"MLB55226369","catalog_product_id":"MLB55226369","domain_id":"MLB-ACTION_FIGURES","name":"Boneco de ação Bandai Frieren: Beyond Journey\'s End Frieren 29329 Frieren Frieren","settings":{"content":"fixed","listing_strategy":"catalog_required","exclusive":false},"pdp_types":["traditional"],"children_ids":[],"attributes":[{"id":"BRAND","name":"Marca","value_id":"1064281","value_name":"Banpresto","values":[{"id":"1064281","name":"Banpresto"}]},{"id":"MANUFACTURER","name":"Fabricante","value_id":"415859","value_name":"Bandai","values":[{"id":"415859","name":"Bandai"}]},{"id":"LINE","name":"Linha'
+## sites-search
+status 403 final https://api.mercadolibre.com/sites/MLB/search?q=frieren&limit=3
+'{"message":"forbidden","error":"forbidden","status":403,"cause":[]}'
+## items-fixo
+status 403 final https://api.mercadolibre.com/products/MLB54797458/items?limit=5
+'{"blocked_by":"PolicyAgent","status":403,"code":"PA_UNAUTHORIZED_RESULT_FROM_POLICIES","message":"At least one policy returned UNAUTHORIZED."}\n'
+## produto-fixo
+status 200 final https://api.mercadolibre.com/products/MLB54797458
+'{"id":"MLB54797458","catalog_product_id":"MLB54797458","status":"active","pdp_types":["traditional"],"domain_id":"MLB-BOOKS","permalink":"","sanitized_title":"","name":"Questão por Dennis O\'Neil e Denys Cowan Vol. 1 (Ominbus) - O\'Neil, Dennis - Panini - Capa Dura","family_name":"Livro Questão por Dennis O\'Neil e Denys Cowan Vol. 1 (Ominbus) Capa dura, de Dennis O\'Neil e Denys Cowan. Editorial Panini, en português","type":"catalog_product","buy_box_winner":null,"pickers":[{"picker_id":"BOOK_COVER","picker_name":"Capa do livro","products":[{"product_id":"MLB54797458","picker_label":"Dura","picture_id":"","thumbnail":"","tags":["selected"],"changes":[],"permalink":"","product_name":"Questão por'
+## users-me
+(removido)
+## items-busca
+status 403 final https://api.mercadolibre.com/products/MLB55226369/items?limit=5
+'{"blocked_by":"PolicyAgent","status":403,"code":"PA_UNAUTHORIZED_RESULT_FROM_POLICIES","message":"At least one policy returned UNAUTHORIZED."}\n'
+## produto-busca
+status 200 final https://api.mercadolibre.com/products/MLB55226369
+'{"id":"MLB55226369","catalog_product_id":"MLB55226369","status":"active","pdp_types":["traditional"],"domain_id":"MLB-ACTION_FIGURES","permalink":"","sanitized_title":"","name":"Boneco de ação Bandai Frieren: Beyond Journey\'s End Frieren 29329 Frieren Frieren","family_name":"Boneco de ação Bandai Frieren: Beyond Journey\'s End Frieren 29329 Frieren Frieren","type":"catalog_product","buy_box_winner":null,"pickers":[],"pictures":[{"id":"651370-MLA91617342934_092025","url":"https://http2.mlstatic.com/D_NQ_NP_651370-MLA91617342934_092025-F.jpg","suggested_for_picker":null,"max_width":1200,"max_height":1200,"source_metadata":null,"tags":["CAROUSEL"]},{"id":"917584-MLA91617874894_092025","url":"https://http2.mlstatic.com/D_NQ_NP_917584-MLA91617874894_092025-F.jpg","suggested_for_picker":null,"max_width":1200,"max_height":1200,"source_metadata":null,"tags":["CAROUSEL"]},{"id":"759928-MLA91617303442_092025","url":"https://http2.mlstatic.com/D_NQ_NP_759928-MLA91617303442_092025-F.jpg","suggested_for_picker":null,"max_width":1200,"max_height":1200,"source_metadata":null,"tags":["CAROUSEL"]},{"id":"891094-MLA92017286251_092025","url":"https://http2.mlstatic.com/D_NQ_NP_891094-MLA92017286251_092025-F.jpg","suggested_for_picker":null,"max_width":1200,"max_height":1200,"source_metadata":null,"tags":["CAROUSEL"]},{"id":"986557-MLA91617342986_092025","url":"https://http2.mlstatic.com/D_NQ_NP_986557-MLA91617342986_092025-F.jpg","suggested_for_picker":null,"max_width":1200,"max_height":1200,"so'
+## sem-token-items
+status 403 final https://api.mercadolibre.com/products/MLB54797458/items?limit=5
+'{"code":"PA_UNAUTHORIZED_RESULT_FROM_POLICIES","blocked_by":"PolicyAgent","message":"At least one policy returned UNAUTHORIZED.","status":403}\n'
+## sem-token-search
+status 403 final https://api.mercadolibre.com/products/search?status=active&site_id=MLB&q=frieren&limit=3
+'{"message":"At least one policy returned UNAUTHORIZED.","status":403,"code":"PA_UNAUTHORIZED_RESULT_FROM_POLICIES","blocked_by":"PolicyAgent"}\n'
+
+===== AMORA
+## frieren store-v1: status 200 itens ['One Piece 3 em 1 Semi-Novo Volume 21', 'One Piece 3 em 1 Semi-Novo Volume 20', 'One Piece 3 em 1 Semi-Novo Volume 19', 'One Piece 3 em 1 Semi-Novo Volume 18', 'One Piece 3 em 1 Semi-Novo Volume 17']
+## frieren store: status 200 itens ['One Piece 3 em 1 Semi-Novo Volume 21', 'One Piece 3 em 1 Semi-Novo Volume 20', 'One Piece 3 em 1 Semi-Novo Volume 19', 'One Piece 3 em 1 Semi-Novo Volume 18', 'One Piece 3 em 1 Semi-Novo Volume 17']
+## frieren wp-search: status 200 itens ['Frieren 5', 'Frieren 6', 'Frieren 13', 'Frieren 10', 'Frieren 12']
+## frieren wp-product: status 200 itens [{'rendered': 'Frieren 6'}, {'rendered': 'Frieren 5'}, {'rendered': 'Frieren 13'}, {'rendered': 'Frieren 10'}, {'rendered': 'Frieren 12'}]
+## frieren html: status 403 itens ''
+## air gear store-v1: status 200 itens ['One Piece 3 em 1 Semi-Novo Volume 21', 'One Piece 3 em 1 Semi-Novo Volume 20', 'One Piece 3 em 1 Semi-Novo Volume 19', 'One Piece 3 em 1 Semi-Novo Volume 18', 'One Piece 3 em 1 Semi-Novo Volume 17']
+## air gear store: status 200 itens ['One Piece 3 em 1 Semi-Novo Volume 21', 'One Piece 3 em 1 Semi-Novo Volume 20', 'One Piece 3 em 1 Semi-Novo Volume 19', 'One Piece 3 em 1 Semi-Novo Volume 18', 'One Piece 3 em 1 Semi-Novo Volume 17']
+## air gear wp-search: status 200 itens []
+## air gear wp-product: status 200 itens []
+## air gear html: status 403 itens ''
+
+===== CAPITAO ONIGIRI
+## frieren store-v1: status 200 itens ['Frieren em ING &#8211; Vol.6 (Festival de Importados #29)']
+## frieren store: status 200 itens ['Frieren em ING &#8211; Vol.6 (Festival de Importados #29)']
+## frieren wp-search: status 200 itens ['Frieren &#8211; Vol.1 ao 7 (Lote #367)', 'ENVIAR MARCA PÁGINA = FRIEREN QUE NÃO FOI NO OUTRO PEDIDO', 'Frieren em ING &#8211; Vol.6 (Festival de Importados #29)', 'Frieren em ING &#8211; Vol.1 (Festival de Importados #29)', 'MARCADOR FRIEREN DE BRINDE']
+## frieren wp-product: status 200 itens [{'rendered': 'Frieren &#8211; Vol.1 ao 7 (Lote #367)'}, {'rendered': 'ENVIAR MARCA PÁGINA = FRIEREN QUE NÃO FOI NO OUTRO PEDIDO'}, {'rendered': 'Frieren em ING &#8211; Vol.6 (Festival de Importados #29)'}, {'rendered': 'Frieren em ING &#8211; Vol.1 (Festival de Importados #29)'}, {'rendered': 'MARCADOR FRIEREN DE BRINDE'}]
+## frieren html: status 200 itens ''
+
+===== TELEGRAM grupo2quadrinhos
+## t.me/s/grupo2quadrinhos status 200 tamanho 95553 posts 11 datas ['2026-12-05T19:42:26+00:00', '2026-12-05T19:51:28+00:00'] .. ['2026-12-07T21:23:41+00:00', '2026-12-08T00:46:50+00:00']
+-  ‼️ 🗓 [NOVA PRÉ-VENDA PIPOCA] XIII EM EDIÇÃO DEFINITIVA Galera, a Pipoca abriu a pré-venda de XIII, um clássico de ação e espionagem dos quadrinhos franco-belgas. Fala sobre um homem que é resgatado à beira da morte numa praia e acorda sem lembrar quem é. As pistas são um ferimento a bala, uma chave
+-  ‼️ 🫆 Logo no 2quadrinhos uma entrevista EXCLUSIVA com a LENDA Brian Bendis. Que queridão&#33;
+-  ‼️ 🇧🇷 É oficial: o Romitinha é brasileiro.
+-  ‼️ ‼️ ❄️ [12.12] BRUBAKER EM PROMO Galera, começou uma nova promo na Amazon&#33; Destaque pra Friday: série premiada e completa num volumão de 368 páginas&#33; 📺 Vídeo https://youtu.be/8gzxdc4aTDg?si=QKG6hs2lu3v7LSEK ➡️ Friday Integral (-46%) https://link.amazon/B01sVGcCj 
+-  ‼️ ‼️ ⚠️ [12.12] 58% OFF MAUS Galera, eis um clássico dos quadrinhos&#33; Maus&nbsp;é um relato contundente sobre Auschwitz e um acerto de contas de um filho com um pai. Primeira história em quadrinhos a receber o Prêmio Pulitzer. ➡️ Maus (-58%) https://link.amazon/B0cCcMyw6 
+-  ‼️ ‼️ ⚠️ [12.12] FORTE RECOMENDAÇÃO Eis um dos quadrinhos europeus mais lindos já publicados no Brasil. A saga de um pai tentando salvar seu filho de três sombras. ➡️ Três Sombras (-45%) https://link.amazon/B0i2k8E97 
+-  ‼️ ▶️ DEMOLIDOR, MILES MORALES E O FÃ BR | Brian Michael Bendis na #CCXP26 ➡️ ➡️ https://youtu.be/9STC6BXl-D4 ➡️ ➡️ https://youtu.be/9STC6BXl-D4 
+-  ‼️ ‼️ ⚠️ [12.12] 60% OFF BAITA DARK FANTASY Galera, isso aqui é muito bom&#33; Quadrinho francês sobre uma princesa que não quer ser salva e um cavaleiro sem honra. Capa dura, tamanho grande e 152 páginas&#33; ▶️ Vídeo https://youtu.be/2IEaMouhnJc ➡️ Tenebrosa – Volume Único (-60%) https://link.ama
+
+===== TELEGRAM hqbarata
+## t.me/s/hqbarata status 200 tamanho 148096 posts 20 datas ['2026-12-08T01:51:10+00:00', '2026-12-08T02:01:10+00:00'] .. ['2026-12-08T13:41:24+00:00', '2026-12-08T13:51:50+00:00']
+-  * 🚨 🚨 🚨 Batman: Lua Cheia pelo MELHOR PREÇO até hoje&#33;* . 💥 Batman: Lua Cheia 》De R&#036; 91,90 por R&#036; 64,31 (30% OFF): https://link.amazon/B0bCpMS0D . . 📝 Sinopse: Um lobisomem espreita pelas ruas de Gotham, deixando violência e carnificina por onde passa e atraindo a atenção do maior defe
+-  * 🚨 🚨 🚨 DESCONTAÇO DE 52% em Os Ogros-Deuses: Petit E MELHOR PREÇO ATÉ HOJE&#33;* . 💥 Os Ogros-Deuses: Petit 》De R&#036; 139,90 por R&#036; 66,80 (52% OFF): https://amzlink.to/az0LRNYgRTrMH . . * ➡️ HQs e Mangás da Comix Zone na Amazon:* https://amzlink.to/az0QbALNDvL9C 📝 Sinopse: Petit é filho do 
+-  * 🚨 🚨 🚨 54% de DESCONTO&#33;&#33;&#33; O Mestre das Armas pelo MELHOR PREÇO até hoje&#33;* . 💥 O Mestre das Armas 》De R&#036; 125,00 por R&#036; 56,90 (54% OFF): https://amzlink.to/az0nEjbdIWWKQ . . 📝 Sinopse: Uma caçada implacável, um duelo de crenças e espadas. 1537. Nas montanhas geladas do Jura
+-  * 🚨 🚨 🚨 60% de DESCONTO&#33;&#33;&#33; Tenebrosa – Volume Único pelo MELHOR PREÇO até hoje&#33;* . 💥 Tenebrosa – Graphic Novel Volume Único 》De R&#036; 129,90 por R&#036; 51,65 (60% OFF): https://link.amazon/B03WoVPep 📝 Sinopse: Arzhur é um cavaleiro desonrado, condenado a vagar por tavernas e estr
+-  * 🚨 🚨 🚨 EXCELENTE DESCONTO em Asterix Omnibus (Vol. 1) e o MELHOR PREÇO ATÉ HOJE NO VOL 2&#33;&#33;* . ➡️ Asterix Omnibus (Vol. 1) 》De R&#036; 189,90 por R&#036; 90,90 (52% OFF): https://link.amazon/B0bP8a9Qt 💥 Asterix Omnibus (Vol. 2) 》De R&#036; 189,90 por R&#036; 91,68 (51% OFF): https://link.am
+-  * 🚨 🚨 🚨 COM DESCONTAÇO DE 55% E COM MELHOR PREÇO ATÉ HOJE&#33;* . 💥 A Metamorfose de Franz Kafka - Livro Capa Dura - Edição Especial com Cartela de Adesivos: edição especial Stickers 》De R&#036; 49,90 por R&#036; 22,11 (55% OFF): https://link.amazon/B097LXoSX . . 📝 Sinopse: A Metamorfose, de Franz 
+-  * 🚨 🚨 🚨 O Hobbit em quadrinhos – Nova edição expandida e atualizada da graphic novel&nbsp;MELHOR PREÇO ATÉ HOJE&#33;* . 💥 O Hobbit em quadrinhos – Nova edição expandida e atualizada da graphic novel&nbsp;Capa dura 》De R&#036; 99,90 por R&#036; 51,97 (47% OFF): https://amzlink.to/az0cuSW2ocJ0u . . 📝
+-  * 🚨 🚨 🚨 MELHOR PREÇO ATÉ HOJE&#33;* . 💥 Domingos (Graphic novel - Volume único) 》De R&#036; 109,90 por R&#036; 41,80 (61% OFF): https://amzlink.to/az09TGYWdclCe . . * ➡️ HQs e Mangás do Pipoca e Nanquim na Amazon:* https://amzlink.to/az01exxQxa2pf 📝 Sinopse: Muita coisa acontece aos domingos. Famíl
+
+===== COMIC CITY (navegador)
+## /buscar?q=batman status 200 final https://www.comiccitystore.com.br/buscar?q=batman (4.7s) titulo 'batman - Comic City Store'
+5 links: ["--PRODUTO_NOME-- | ", "Batman 01/59 - Capa Variante Panini | https://www.comiccitystore.com.br/batman-0159-capa-variante-panini", "Os Melhores do Mundo - Batman & Super-Homem - Vol. 1 ao 3 | https://www.comiccitystore.com.br/os-melhores-do-mundo-batman-super-homem-vol-1-ao-3", "Batman: Joker War Completo, Capa Dura, Tynion IV, Jomenez (importado e Autografado!) | https://www.comiccitystore.com.br/batman-joker-war-completo-capa-dura-tynion-iv-jomenez-importado-e-autografado", "--PRODUTO_NOME-- | "]
+## /buscar?q=air+gear status 200 final https://www.comiccitystore.com.br/buscar?q=air+gear (3.3s) titulo 'air gear - Comic City Store'
+2 links: ["--PRODUTO_NOME-- | ", "--PRODUTO_NOME-- | "]
+## /buscar?q=homem+aranha+edicao+definitiva status 200 final https://www.comiccitystore.com.br/buscar?q=homem+aranha+edicao+definitiva (3.7s) titulo 'homem aranha edicao definitiva - Comic City Store'
+30 links: ["--PRODUTO_NOME-- | ", "O Fabuloso Homem-aranha Distri #5 | https://www.comiccitystore.com.br/t9fh5p09p-o-fabuloso-homem-aranha-distri-4", "O Fabuloso Homem-aranha Distri #4 | https://www.comiccitystore.com.br/4cknmx637-o-fabuloso-homem-aranha-distri-10", "O Fabuloso Homem-aranha Distri #10 | https://www.comiccitystore.com.br/ie4fcq2dj-o-fabuloso-homem-aranha-distri-7", "O Fabuloso Homem-aranha Distri #7 | https://www.comiccitystore.com.br/w92xl2rp2-o-fabuloso-homem-aranha-distri-6", "O Fabuloso Homem-aranha Distri #6 | https://www.comiccitystore.com.br/ocqq0jr8f-homem-de-ferro-ebal-a-maior-18", "Homem-aranha E Sonja A Guerreira - Minissérie Completa | https://www.comiccitystore.com.br/homem-aranha-e-sonja-a-guerreira-minisserie-completa", "O Homem Aranha Ebal ( 1a Série) #32 | https://www.comiccitystore.com.br/y1l31bbsy-o-homem-aranha-ebal-em-cores-1", "O Homem Aranha Ebal ( 1a Série) #16 | https://www.comiccitystore.com.br/x2ftyalht-o-homem-aranha-ebal-1a-serie-33", "O Homem Aranha Ebal ( 1a Série) #33 | https://www.comiccitystore.com.br/dbl7669zk-o-incrivel-hulk-distri-4"]
+
+===== AMORA (navegador)
+## /?s=frieren&post_type=product status 403 final https://amorabookstore.com.br/?s=frieren&post_type=product (3.2s) titulo 'Um momento…'
+0 links: []
+## /?s=air+gear&post_type=product status 403 final https://amorabookstore.com.br/?s=air+gear&post_type=product (3.1s) titulo 'Um momento…'
+0 links: []
