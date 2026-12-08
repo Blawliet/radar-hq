@@ -1,0 +1,128 @@
+"""Varredura dedicada de séries: procura volume a volume em todas as lojas do radar
+e grava data/controle/<serie>.json com preço, estoque e link de cada achado.
+
+Uso: python tools/controle.py            (todas as séries de SERIES)
+     python tools/controle.py air-gear   (só uma)
+"""
+from __future__ import annotations
+
+import json
+import logging
+import re
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(RAIZ / "src"))
+
+from stores import montar_lojas  # noqa: E402
+from texto import normalizar  # noqa: E402
+
+logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s",
+                    datefmt="%H:%M:%S")
+logging.getLogger("httpx").setLevel(logging.WARNING)
+log = logging.getLogger("controle")
+
+SERIES = {
+    "air-gear": {"nome": "Air Gear", "chave": "air gear", "faltam": range(11, 38),
+                 "consultas": ["air gear", "air gear jbc", "air gear manga"],
+                 "por_volume": "air gear {n}"},
+    "we-never-learn": {"nome": "We Never Learn", "chave": "we never learn", "faltam": range(4, 22),
+                       "consultas": ["we never learn"], "por_volume": "we never learn {n}"},
+    "orbe": {"nome": "Orbe: Sobre os Movimentos da Terra", "chave": "orbe", "faltam": range(4, 9),
+             "consultas": ["orbe sobre os movimentos da terra", "orbe movimentos da terra"],
+             "por_volume": "orbe sobre os movimentos da terra {n}"},
+}
+FORA = ["ingles", "english", "japones", "japanese", "espanol", "importad", " em ing", " em jpn",
+        "kodansha", "viz media", "unlimited", "trick", "poster", "camiseta", "pelucia", "action figure",
+        "chaveiro", "caneca", "funko", "dvd", "blu-ray"]
+LOJAS_FORA = ("Telegram", "Mercado Livre", "KaBuM")
+SAIDA = RAIZ / "data" / "controle"
+LIMITE_LOJA = 14 * 60
+
+
+def volumes(titulo: str) -> list[int]:
+    t = normalizar(titulo)
+    m = re.search(r"(\d{1,2})\s*(?:a|ao|-|~|e)\s*(\d{1,2})\b", t)
+    if m and ("pacote" in t or "colecao" in t or "kit" in t or "box" in t or " ao " in t):
+        a, b = int(m.group(1)), int(m.group(2))
+        if 0 < a < b <= 40:
+            return list(range(a, b + 1))
+    nums = re.findall(r"(?:vol(?:ume)?\.?|n[oº°]?\.?|#|-|–)\s*0*(\d{1,2})\b", t)
+    if not nums:
+        nums = re.findall(r"\b0*(\d{1,2})\b(?!.*\b\d{1,2}\b)", t)
+    return sorted({int(n) for n in nums if 0 < int(n) <= 40})
+
+
+def pertence(titulo: str, serie: dict) -> bool:
+    t = " " + normalizar(titulo) + " "
+    if serie["chave"] not in t:
+        return False
+    if serie["chave"] == "orbe" and "movimento" not in t:
+        return False
+    return not any(f in t for f in FORA)
+
+
+def varrer_loja(loja, serie: dict) -> list[dict]:
+    t0 = time.time()
+    loja.max_resultados = max(getattr(loja, "max_resultados", 12), 30)
+    achados: dict[str, object] = {}
+
+    def buscar(q):
+        try:
+            for o in loja.buscar(q) or []:
+                if pertence(o.titulo, serie):
+                    achados.setdefault(o.url, o)
+        except Exception as e:  # noqa: BLE001
+            log.info("%s: busca %r falhou: %s", loja.nome, q, e)
+
+    for q in serie["consultas"]:
+        buscar(q)
+    vistos = {v for o in achados.values() for v in volumes(o.titulo)}
+    for n in serie["faltam"]:
+        if time.time() - t0 > LIMITE_LOJA:
+            log.info("%s: tempo esgotado nas buscas por volume (parou no %s)", loja.nome, n)
+            break
+        if n not in vistos:
+            buscar(serie["por_volume"].format(n=n))
+            vistos = {v for o in achados.values() for v in volumes(o.titulo)}
+    saida = []
+    for o in achados.values():
+        vols = volumes(o.titulo)
+        if not vols or not set(vols) & set(serie["faltam"]):
+            continue
+        if time.time() - t0 > LIMITE_LOJA + 240:
+            break
+        try:
+            o = loja.validar(o)
+        except Exception as e:  # noqa: BLE001
+            o.disponivel, o.motivo_estoque = False, f"erro na conferência: {e}"
+        saida.append({"loja": loja.nome, "titulo": o.titulo, "volumes": vols, "preco": o.preco or None,
+                      "preco_lista": o.preco_lista, "disponivel": bool(o.disponivel),
+                      "motivo": o.motivo_estoque, "url": o.url})
+    log.info("%s: %d achados, %d em estoque (%.0fs)", loja.nome, len(saida),
+             sum(x["disponivel"] for x in saida), time.time() - t0)
+    return saida
+
+
+def main():
+    pedidas = sys.argv[1].split(",") if len(sys.argv) > 1 and sys.argv[1] else list(SERIES)
+    SAIDA.mkdir(parents=True, exist_ok=True)
+    for chave in pedidas:
+        serie = SERIES[chave]
+        lojas = [lj for lj in montar_lojas(RAIZ / "config" / "lojas.yaml")
+                 if not lj.nome.startswith(LOJAS_FORA)]
+        with ThreadPoolExecutor(max_workers=len(lojas)) as ex:
+            res = [x for parte in ex.map(lambda lj: varrer_loja(lj, serie), lojas) for x in parte]
+        res.sort(key=lambda x: (x["volumes"][0], not x["disponivel"], x["preco"] or 9999))
+        (SAIDA / f"{chave}.json").write_text(json.dumps(
+            {"serie": serie["nome"], "quando": time.strftime("%Y-%m-%d %H:%M"),
+             "lojas": [lj.nome for lj in lojas], "achados": res}, ensure_ascii=False, indent=1),
+            encoding="utf-8")
+        log.info("== %s: %d achados gravados", serie["nome"], len(res))
+
+
+if __name__ == "__main__":
+    main()
