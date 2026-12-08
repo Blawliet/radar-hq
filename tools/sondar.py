@@ -277,6 +277,47 @@ def diag_tg(c, canal):
             f"datas {datas[:2]} .. {datas[-2:]}\n" + "\n".join(f"- {x}" for x in limpos[-8:]) + "\n")
 
 
+def diag2():
+    out = [f"# diag2 em {time.strftime('%d/%m %H:%M')}\n"]
+    with httpx.Client(headers=CAB, follow_redirects=True, timeout=40) as c:
+        cid, sec = os.getenv("ML_CLIENT_ID", ""), os.getenv("ML_CLIENT_SECRET", "")
+        t = c.post("https://api.mercadolibre.com/oauth/token", data={
+            "grant_type": "client_credentials", "client_id": cid, "client_secret": sec}).json()
+        h = {"Authorization": f"Bearer {t.get('access_token')}", "Accept": "application/json"}
+        api = "https://api.mercadolibre.com"
+        r = c.get(api + "/products/search?status=active&site_id=MLB&domain_id=MLB-BOOKS&q=quarteto+fantastico+hickman&limit=5", headers=h)
+        out.append(f"## search books status {r.status_code}\n")
+        ids = [x["id"] for x in (r.json().get("results") or [])] if r.status_code == 200 else []
+        for pid in ids[:4]:
+            p = c.get(f"{api}/products/{pid}", headers=h).json()
+            out.append(f"- {pid} {p.get('name','')[:80]!r} status {p.get('status')} buy_box {json.dumps(p.get('buy_box_winner'))[:600]}\n")
+            bb = p.get("buy_box_winner") or {}
+            if bb.get("item_id"):
+                for cam in (f"/items/{bb['item_id']}", f"/items?ids={bb['item_id']}&attributes=price,original_price,available_quantity,status"):
+                    rr = c.get(api + cam, headers=h)
+                    out.append(f"  {cam} -> {rr.status_code} {rr.text[:400]!r}\n")
+        for cam in ["/products/MLB54797458/items?limit=5&status=active", "/sites/MLB/search?product_id=MLB54797458",
+                    "/highlights/MLB/category/MLB1196"]:
+            rr = c.get(api + cam, headers=h)
+            out.append(f"## {cam} -> {rr.status_code} {rr.text[:300]!r}\n")
+        # Amora: busca do WordPress + Store API por id
+        base = "https://amorabookstore.com.br"
+        for termo in ("frieren", "one punch man"):
+            rr = c.get(f"{base}/wp-json/wp/v2/search?search={termo}&subtype=product&per_page=10")
+            res = rr.json() if rr.status_code == 200 else []
+            ids = [str(x["id"]) for x in res]
+            out.append(f"## amora wp-search {termo}: {[(x['id'], x['title'], x['url']) for x in res][:5]}\n")
+            if ids:
+                r2 = c.get(f"{base}/wp-json/wc/store/v1/products?include={','.join(ids)}&per_page=10")
+                d = r2.json() if r2.status_code == 200 else []
+                out.append(f"  include -> {r2.status_code} " + json.dumps([(x.get('id'), x.get('name'), x.get('prices', {}).get('price'),
+                           x.get('is_in_stock'), x.get('permalink')) for x in d], ensure_ascii=False)[:1500] + "\n")
+                r3 = c.get(f"{base}/wp-json/wc/store/v1/products/{ids[0]}")
+                out.append(f"  por id -> {r3.status_code} {r3.text[:300]!r}\n")
+    (PASTA / "diag2.txt").write_text("".join(out), encoding="utf-8")
+    print("diag2 ok")
+
+
 def diagnostico():
     partes = [f"# diagnóstico em {time.strftime('%d/%m %H:%M')}\n"]
     with httpx.Client(headers=CAB, follow_redirects=True, timeout=40) as c:
@@ -307,6 +348,8 @@ def main():
     PASTA.mkdir(parents=True, exist_ok=True)
     if "diag" in pedidos:
         diagnostico()
+    if "diag2" in pedidos:
+        diag2()
     if "nesta" in pedidos:
         sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
         import canal_publico as cp
