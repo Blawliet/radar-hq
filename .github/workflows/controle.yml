@@ -8,6 +8,9 @@ on:
       series:
         description: "séries separadas por vírgula (vazio = todas)"
         default: ""
+      etapa:
+        description: "tudo, ou só capas"
+        default: "tudo"
 
 permissions:
   contents: write
@@ -35,7 +38,10 @@ jobs:
           key: pw-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
       - run: python -m playwright install --with-deps chromium
       - name: Varrer
+        if: github.event.inputs.etapa != 'capas'
         run: python tools/controle.py "${{ github.event.inputs.series }}"
+      - name: Capas
+        run: python tools/capas.py
       - name: Salvar resultado
         if: always()
         run: |

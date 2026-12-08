@@ -1,0 +1,99 @@
+"""Baixa a capa de cada volume das séries do controle (data/controle/<serie>.json).
+
+Para cada volume, abre as páginas de produto achadas na varredura (Panini primeiro,
+depois as outras lojas), lê a imagem principal (og:image) e grava
+data/controle/capas/<serie>-<volume>.<ext>. Volumes sem página na varredura usam
+as páginas extras de EXTRAS.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+from urllib.parse import urljoin
+
+import httpx
+from bs4 import BeautifulSoup
+
+RAIZ = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(RAIZ / "src"))
+from stores.base import Fetcher  # noqa: E402
+
+PASTA = RAIZ / "data" / "controle"
+CAPAS = PASTA / "capas"
+PREFERENCIA = ["Loja Panini", "Comix Book Shop", "Amazon", "Leitura", "Comic Boom", "Monstra", "Ri Happy",
+               "Livrarias Curitiba", "Taverna do Rei", "Mirane", "Pipoca", "Rika", "Capitão", "Amora"]
+EXTRAS = {
+    "orbe": {n: [f"https://panini.com.br/orbe-sobre-os-movimentos-da-terra-0{n}"] for n in range(1, 9)},
+    "we-never-learn": {n: [f"https://panini.com.br/we-never-learn-vol-{n}"] for n in range(1, 22)},
+    "air-gear": {n: [f"https://www.comix.com.br/air-gear-n-{n:02d}.html", f"https://www.comix.com.br/air-gear-n-{n}.html"]
+                 for n in range(1, 38)},
+}
+CAB = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                     "Chrome/131.0 Safari/537.36", "Accept-Language": "pt-BR,pt;q=0.9"}
+RUIM = re.compile(r"logo|placeholder|sem-imagem|no-image|banner|favicon|sprite", re.I)
+
+
+def imagem_da_pagina(html: str, base: str) -> str | None:
+    s = BeautifulSoup(html, "lxml")
+    for sel, attr in [('meta[property="og:image"]', "content"), ('meta[name="twitter:image"]', "content"),
+                      ("#landingImage", "data-old-hires"), ("#landingImage", "src"),
+                      ('link[rel="image_src"]', "href"), (".product-image-photo", "src"),
+                      (".woocommerce-product-gallery__image img", "src")]:
+        el = s.select_one(sel)
+        if el and el.get(attr) and not RUIM.search(el.get(attr)):
+            return urljoin(base, el.get(attr))
+    return None
+
+
+def baixar(cliente: httpx.Client, url: str, destino: Path) -> bool:
+    try:
+        r = cliente.get(url)
+    except httpx.HTTPError:
+        return False
+    tipo = r.headers.get("content-type", "")
+    if r.status_code != 200 or not tipo.startswith("image/") or len(r.content) < 4000:
+        return False
+    ext = {"image/png": "png", "image/webp": "webp"}.get(tipo.split(";")[0], "jpg")
+    destino.with_suffix("." + ext).write_bytes(r.content)
+    return True
+
+
+def main():
+    CAPAS.mkdir(parents=True, exist_ok=True)
+    f = Fetcher(delay=1.0)
+    relatorio = {}
+    with httpx.Client(headers=CAB, follow_redirects=True, timeout=30) as cliente:
+        for arq in sorted(PASTA.glob("*.json")):
+            chave = arq.stem
+            dados = json.loads(arq.read_text(encoding="utf-8"))
+            por_vol: dict[int, list[str]] = {}
+            achados = sorted(dados["achados"], key=lambda x: next(
+                (i for i, p in enumerate(PREFERENCIA) if x["loja"].startswith(p)), 99))
+            for a in achados:
+                if len(a["volumes"]) == 1:          # pacotes não servem de capa
+                    por_vol.setdefault(a["volumes"][0], []).append(a["url"])
+            for n, urls in EXTRAS.get(chave, {}).items():
+                por_vol.setdefault(n, []).extend(urls)
+            for n in sorted(por_vol):
+                destino = CAPAS / f"{chave}-{n:02d}"
+                if any(CAPAS.glob(destino.name + ".*")):
+                    relatorio[destino.name] = "já tinha"
+                    continue
+                ok = None
+                for url in por_vol[n][:5]:
+                    r = f.get(url)
+                    if r.status != 200 or not r.html:
+                        r = f.get_render(url)
+                    img = imagem_da_pagina(r.html or "", r.url_final or url) if r.status == 200 else None
+                    if img and baixar(cliente, img, destino):
+                        ok = url
+                        break
+                relatorio[destino.name] = ok or "sem capa"
+                print(destino.name, "->", ok or "sem capa", flush=True)
+    (PASTA / "capas.json").write_text(json.dumps(relatorio, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
