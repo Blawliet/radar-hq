@@ -1,0 +1,89 @@
+# sonda ev em 08/12 12:08
+
+## home [http]
+url: https://www.estantevirtual.com.br/
+final: https://www.estantevirtual.com.br/
+status: 403
+cabecalhos: {"content-type": "text/html"}
+tamanho: 383
+titulo: Access Denied
+plataforma (dicas): []
+trechos: []
+texto:  Access Denied Access Denied You don't have permission to access "http&#58;&#47;&#47;www&#46;estantevirtual&#46;com&#46;br&#47;" on this server. Reference&#32;&#35;18&#46;290c3417&#46;1796742517&#46;8c57dcfb https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;290c3417&#46;1796742517&#46;8c57dcfb 
+
+## busca [http]
+url: https://www.estantevirtual.com.br/busca?q=air+gear
+final: https://www.estantevirtual.com.br/busca?q=air+gear
+status: 403
+cabecalhos: {"content-type": "text/html"}
+tamanho: 393
+titulo: Access Denied
+plataforma (dicas): []
+trechos: []
+texto:  Access Denied Access Denied You don't have permission to access "http&#58;&#47;&#47;www&#46;estantevirtual&#46;com&#46;br&#47;busca&#63;" on this server. Reference&#32;&#35;18&#46;290c3417&#46;1796742518&#46;8c57ed03 https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;290c3417&#46;1796742518&#46;8c57ed03 
+
+## api-busca [http]
+url: https://www.estantevirtual.com.br/busca/api?q=air+gear
+final: https://www.estantevirtual.com.br/busca/api?q=air+gear
+status: 403
+cabecalhos: {"content-type": "text/html"}
+tamanho: 401
+titulo: Access Denied
+plataforma (dicas): []
+trechos: []
+texto:  Access Denied Access Denied You don't have permission to access "http&#58;&#47;&#47;www&#46;estantevirtual&#46;com&#46;br&#47;busca&#47;api&#63;" on this server. Reference&#32;&#35;18&#46;290c3417&#46;1796742519&#46;8c57fe4a https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;290c3417&#46;1796742519&#46;8c57fe4a 
+
+## pesquisa [http]
+url: https://www.estantevirtual.com.br/pesquisa?q=air+gear
+final: https://www.estantevirtual.com.br/pesquisa?q=air+gear
+status: 403
+cabecalhos: {"content-type": "text/html"}
+tamanho: 396
+titulo: Access Denied
+plataforma (dicas): []
+trechos: []
+texto:  Access Denied Access Denied You don't have permission to access "http&#58;&#47;&#47;www&#46;estantevirtual&#46;com&#46;br&#47;pesquisa&#63;" on this server. Reference&#32;&#35;18&#46;290c3417&#46;1796742520&#46;8c580f38 https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;290c3417&#46;1796742520&#46;8c580f38 
+
+## livro [http]
+url: https://www.estantevirtual.com.br/livros/oh-great/air-gear-11
+final: https://www.estantevirtual.com.br/livros/oh-great/air-gear-11
+status: 403
+cabecalhos: {"content-type": "text/html"}
+tamanho: 430
+titulo: Access Denied
+plataforma (dicas): []
+trechos: []
+texto:  Access Denied Access Denied You don't have permission to access "http&#58;&#47;&#47;www&#46;estantevirtual&#46;com&#46;br&#47;livros&#47;oh&#45;great&#47;air&#45;gear&#45;11" on this server. Reference&#32;&#35;18&#46;290c3417&#46;1796742521&#46;8c582122 https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;290c3417&#46;1796742521&#46;8c582122 
+
+## home [navegador]
+url: https://www.estantevirtual.com.br/
+final: https://www.estantevirtual.com.br/
+status: 403
+cabecalhos: {"content-type": "text/html"}
+tamanho: 303
+titulo: Access Denied
+plataforma (dicas): []
+trechos: []
+texto:  Access Denied Access Denied You don't have permission to access "http://www.estantevirtual.com.br/" on this server. Reference #18.290c3417.1796742523.8c58361a https://errors.edgesuite.net/18.290c3417.1796742523.8c58361a 
+
+## busca [navegador]
+url: https://www.estantevirtual.com.br/busca?q=air+gear
+final: https://www.estantevirtual.com.br/busca?q=air+gear
+status: 403
+cabecalhos: {"content-type": "text/html"}
+tamanho: 309
+titulo: Access Denied
+plataforma (dicas): []
+trechos: []
+texto:  Access Denied Access Denied You don't have permission to access "http://www.estantevirtual.com.br/busca?" on this server. Reference #18.290c3417.1796742527.8c587458 https://errors.edgesuite.net/18.290c3417.1796742527.8c587458 
+
+## api-busca [navegador]
+url: https://www.estantevirtual.com.br/busca/api?q=air+gear
+final: https://www.estantevirtual.com.br/busca/api?q=air+gear
+status: 403
+cabecalhos: {"content-type": "text/html"}
+tamanho: 313
+titulo: Access Denied
+plataforma (dicas): []
+trechos: []
+texto:  Access Denied Access Denied You don't have permission to access "http://www.estantevirtual.com.br/busca/api?" on this server. Reference #18.350c3417.1796742527.9e1625b1 https://errors.edgesuite.net/18.350c3417.1796742527.9e1625b1 

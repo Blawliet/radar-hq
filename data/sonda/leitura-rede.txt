@@ -10,11 +10,11 @@ POST 204 https://www.google-analytics.com/g/collect?v=2&tid=G-LVVF0YT07Q&gtm=45j
     ''
 POST 204 https://www.google-analytics.com/g/collect?v=2&tid=G-LVVF0YT07Q&gtm=45je6as1v883748892za208zd883748892xf1&_p=1793328115141&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&ecid=267906807&_eu=AAAAAGAC&cid=582303368.1793328115&ec_mode=a&frm=0&pscdl=denied&rcb=10&sr=1366x900&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B8.0.0.0%7CChromium%3B156.0.8078.4%7CHeadlessChrome%3B156.0.8078.4&uam=&uamb=0&uap=Windows
     ''
-POST 200 https://pagead2.googlesyndication.com/ccm/collect?rcb=10&frm=0&apvc=1&tid=AW-10796871970&en=page_view&dl=https%3A%2F%2Fleitura.com.br%2Fcatalogo%3Fq%3Dfrieren&scrsrc=www.googletagmanager.com&rnd=686761722.1793328115&navt=n&npa=1&_tu=CA&gtm=45je6as1v883748892za208zd883748892xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616985~115938466~115938468~118897920~118897930~120213116~120385423
+POST 200 https://pagead2.googlesyndication.com/ccm/collect?rcb=10&frm=0&apvc=1&tid=AW-[cpf]&en=page_view&dl=https%3A%2F%2Fleitura.com.br%2Fcatalogo%3Fq%3Dfrieren&scrsrc=www.googletagmanager.com&rnd=686761722.1793328115&navt=n&npa=1&_tu=CA&gtm=45je6as1v883748892za208zd883748892xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616985~115938466~115938468~118897920~118897930~120213116~120385423
     ''
 POST 200 https://leitura.com.br/cdn-cgi/challenge-platform/h/g/jsd/oneshot/c787ce48cf6b/0.3544013364764935:1793326152:TnddcQXv5vaWu9jbR9w1cFH7eeuxy1n5GX7YOddEoyo/a527104efadf3354
     ''
-POST 200 https://pagead2.googlesyndication.com/ccm/collect?rcb=6&frm=0&apvc=0&tid=AW-18461057886&en=page_view&dl=https%3A%2F%2Fleitura.com.br%2Fcatalogo%3Fq%3Dfrieren&scrsrc=www.googletagmanager.com&rnd=686761722.1793328115&navt=n&npa=1&_tu=CA&gtm=45be6as1v9267685413za208zb883748892zd883748892xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938469~118897920~118897930~120213116~12038542
+POST 200 https://pagead2.googlesyndication.com/ccm/collect?rcb=6&frm=0&apvc=0&tid=AW-[cpf]&en=page_view&dl=https%3A%2F%2Fleitura.com.br%2Fcatalogo%3Fq%3Dfrieren&scrsrc=www.googletagmanager.com&rnd=686761722.1793328115&navt=n&npa=1&_tu=CA&gtm=45be6as1v9267685413za208zb883748892zd883748892xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938469~118897920~118897930~120213116~12038542
     ''
 GET 200 https://leitura.com.br/version.json?_=1793328115321
     '{"version":"96ceb159838a.mvucsmn8","timestamp":1793327383176}'
