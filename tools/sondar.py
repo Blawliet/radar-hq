@@ -197,8 +197,8 @@ def diag_ml(c):
     for nome, cam in [("products-search", "/products/search?status=active&site_id=MLB&q=frieren&limit=3"),
                       ("sites-search", "/sites/MLB/search?q=frieren&limit=3"),
                       ("items-fixo", "/products/MLB54797458/items?limit=5"),
-                      ("produto-fixo", "/products/MLB54797458"),
-                      ("users-me", "/users/me")]:
+                      ("produto-fixo", "/products/MLB54797458")
+                      ]:
         try:
             r = c.get(api + cam, headers=h)
             out.append(_linha(nome, r))
