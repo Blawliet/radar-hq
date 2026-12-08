@@ -37,6 +37,9 @@ SERIES = {
     "terra-das-gemas": {"nome": "Terra das Gemas", "chave": "terra das gemas", "faltam": range(1, 14),
                         "consultas": ["terra das gemas", "houseki no kuni", "terra das gemas newpop"],
                         "por_volume": "terra das gemas {n}"},
+    "food-wars": {"nome": "Food Wars", "chave": "food wars", "faltam": range(1, 37),
+                  "consultas": ["food wars", "food wars shokugeki no soma", "food wars panini"],
+                  "por_volume": "food wars {n}"},
 }
 FORA = ["ingles", "english", "japones", "japanese", "espanol", "importad", " em ing", " em jpn",
         "kodansha", "viz media", "unlimited", "trick", "poster", "camiseta", "pelucia", "action figure",
