@@ -37,6 +37,8 @@ class Fetcher:
     def __init__(self, delay: float | None = None):
         self.delay = float(delay if delay is not None else os.getenv("DELAY_SEGUNDOS", "4"))
         self._ultimo: dict[str, float] = {}
+        self.timeout_pagina_ms = 30000      # sites lentos (Mundos Infinitos) pedem mais
+        self.espera_seletor_ms = 8000
         self._lock = threading.Lock()
         self.http = httpx.Client(
             follow_redirects=True,
@@ -112,10 +114,10 @@ class Fetcher:
                 ctx.route("**/*", lambda rota: rota.abort()
                           if rota.request.resource_type in ("image", "media", "font") else rota.continue_())
             page = ctx.new_page()
-            resp = page.goto(url, wait_until="domcontentloaded", timeout=30000)
+            resp = page.goto(url, wait_until="domcontentloaded", timeout=self.timeout_pagina_ms)
             if esperar_seletor:
                 try:
-                    page.wait_for_selector(esperar_seletor, timeout=8000)
+                    page.wait_for_selector(esperar_seletor, timeout=self.espera_seletor_ms)
                 except Exception:
                     pass
             page.wait_for_timeout(1500)

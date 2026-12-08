@@ -87,7 +87,7 @@ def varrer_loja(loja, serie: dict) -> list[dict]:
     for q in serie["consultas"]:
         buscar(q)
     vistos = {v for o in achados.values() for v in volumes(o.titulo)}
-    for n in serie["faltam"]:
+    for n in ([] if getattr(loja, "so_series", False) else serie["faltam"]):
         if time.time() - t0 > LIMITE_LOJA:
             log.info("%s: tempo esgotado nas buscas por volume (parou no %s)", loja.nome, n)
             break
@@ -113,6 +113,21 @@ def varrer_loja(loja, serie: dict) -> list[dict]:
     return saida
 
 
+def mundos_infinitos():
+    """Fora do radar (a busca leva 30 s ou mais), mas cabe numa varredura dedicada:
+    só as buscas pelo nome da série, com o navegador esperando os produtos aparecerem."""
+    from stores.base import Fetcher
+    from stores.plataformas import HtmlLoja
+    f = Fetcher(delay=2)
+    f.timeout_pagina_ms, f.espera_seletor_ms = 60000, 50000
+    loja = HtmlLoja(f, {"nome": "Mundos Infinitos", "base": "https://mundosinfinitos.com.br",
+                        "busca": "/geek/solucoes/busca.aspx?t={q}", "padrao_produto": "/geek/produto/",
+                        "playwright": True, "seletor_busca": "a[href*='/geek/produto/']",
+                        "max_resultados": 40})
+    loja.so_series = True
+    return loja
+
+
 def main():
     pedidas = sys.argv[1].split(",") if len(sys.argv) > 1 and sys.argv[1] else list(SERIES)
     SAIDA.mkdir(parents=True, exist_ok=True)
@@ -120,6 +135,7 @@ def main():
         serie = SERIES[chave]
         lojas = [lj for lj in montar_lojas(RAIZ / "config" / "lojas.yaml")
                  if not lj.nome.startswith(LOJAS_FORA)]
+        lojas.append(mundos_infinitos())
         with ThreadPoolExecutor(max_workers=len(lojas)) as ex:
             res = [x for parte in ex.map(lambda lj: varrer_loja(lj, serie), lojas) for x in parte]
         res.sort(key=lambda x: (x["volumes"][0], not x["disponivel"], x["preco"] or 9999))
