@@ -1,0 +1,2053 @@
+{
+ "serie": "Food Wars",
+ "quando": "2026-12-08 16:12",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics"
+ ],
+ "achados": [
+  {
+   "loja": "Ri Happy",
+   "titulo": "Food Wars Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 15.26,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
+   "url": "https://www.rihappy.com.br/food-wars-vol--1-1003207667/p"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Food Wars 1",
+   "volumes": [
+    1
+   ],
+   "preco": 25.4,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/food-wars-1-lv449831/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 30.33,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-1-tsukuda-yuto-9788542620191"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Food Wars Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 33.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/food-wars-vol-1-amaez001r"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-01"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Food Wars Do Sanji - Baseado Em One Piece De Eiichiro Oda 1",
+   "volumes": [
+    1
+   ],
+   "preco": 47.6,
+   "preco_lista": 52.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/food-wars-do-sanji---baseado-em-one-piece-de-eiichiro-oda-1-lv556607/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars do sanji - baseado em one piece de eiichiro oda 01",
+   "volumes": [
+    1
+   ],
+   "preco": 48.14,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-do-sanji-baseado-em-one-piece-de-eiichiro-oda-01-yuto-tsukuda-9786525947211"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Food Wars Do Sanji - Baseado Em ONE PIECE De Eiichiro Oda 01",
+   "volumes": [
+    1
+   ],
+   "preco": 52.9,
+   "preco_lista": 52.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/food-wars-do-sanji-baseado-em-one-piece-de-eiichiro-oda-01"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars do sanji - baseado em one piece de eiichiro oda 01",
+   "volumes": [
+    1
+   ],
+   "preco": 52.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525947219"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food Wars! Shokugeki no Soma - Vols. 1 ao 5: 1-5",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "preco": 179.55,
+   "preco_lista": 225.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HFTKTRLW"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/8542620194"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Food Wars Vol. 2",
+   "volumes": [
+    2
+   ],
+   "preco": 15.26,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
+   "url": "https://www.rihappy.com.br/food-wars-vol--2-1003207670/p"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Food Wars 2",
+   "volumes": [
+    2
+   ],
+   "preco": 23.7,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/food-wars-2-lv452008/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 2",
+   "volumes": [
+    2
+   ],
+   "preco": 28.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542620453"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 2",
+   "volumes": [
+    2
+   ],
+   "preco": 30.51,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-02.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 2",
+   "volumes": [
+    2
+   ],
+   "preco": 32.31,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-2-tsukuda-yuto-9788542620450"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Food Wars Vol. 2",
+   "volumes": [
+    2
+   ],
+   "preco": 33.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/food-wars-vol-2-amaez002r"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food Wars: The Global Battle for Mouths, Minds and Markets by Tim Lang (2015-11-02)",
+   "volumes": [
+    2
+   ],
+   "preco": 6236.0,
+   "preco_lista": 582.02,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B01JXR9N4O"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Food Wars Vol. 3",
+   "volumes": [
+    3
+   ],
+   "preco": 15.26,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
+   "url": "https://www.rihappy.com.br/food-wars-vol--3-1003207663/p"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Food Wars 3",
+   "volumes": [
+    3
+   ],
+   "preco": 25.4,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/food-wars-3-lv452660/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 3",
+   "volumes": [
+    3
+   ],
+   "preco": 25.46,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542622561"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 3",
+   "volumes": [
+    3
+   ],
+   "preco": 27.61,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-3-tsukuda-yuto-9788542622560"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 3",
+   "volumes": [
+    3
+   ],
+   "preco": 30.51,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-03.html"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Food Wars Vol. 3",
+   "volumes": [
+    3
+   ],
+   "preco": 33.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/food-wars-vol-3-amaez003r"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Food Wars 4",
+   "volumes": [
+    4
+   ],
+   "preco": 16.6,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/food-wars-4-lv453691/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 4",
+   "volumes": [
+    4
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542623460"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 4",
+   "volumes": [
+    4
+   ],
+   "preco": 27.61,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-4-yuto-tsukuda-9788542623468"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 4",
+   "volumes": [
+    4
+   ],
+   "preco": 30.51,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-04.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.04",
+   "volumes": [
+    4
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-04"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Food Wars 5",
+   "volumes": [
+    5
+   ],
+   "preco": 14.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/food-wars-5-lv454723/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 20.0,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542624106"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 30.33,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-5-yuto-tsukuda-9788542624106"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 5",
+   "volumes": [
+    5
+   ],
+   "preco": 30.51,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-05.html"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Food Wars! – Vol.6 (Festival de Avulsos #125)",
+   "volumes": [
+    6
+   ],
+   "preco": 14.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/food-wars-vol-6-festival-de-avulsos-125/"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Food Wars 6",
+   "volumes": [
+    6
+   ],
+   "preco": 15.3,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/food-wars-6-lv456044/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 27.61,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-6-yuto-tsukuda-9788542624939"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 28.67,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542624939"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 6",
+   "volumes": [
+    6
+   ],
+   "preco": 30.51,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-06.html"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Kit Food Wars  Edições do 6 ao 10",
+   "volumes": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "preco": 179.91,
+   "preco_lista": 199.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/box-food-wars-ed-do-6-ao-10.html"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Food Wars 7",
+   "volumes": [
+    7
+   ],
+   "preco": 14.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/food-wars-7-lv459813/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 27.61,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-7-yuto-tsukuda-9788542625882"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 28.25,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542625889"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 7",
+   "volumes": [
+    7
+   ],
+   "preco": 30.51,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-07.html"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Garota Mágica Dandelion #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "volumes": [
+    7
+   ],
+   "preco": 44.6,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/food-wars-07/"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Food Wars 8",
+   "volumes": [
+    8
+   ],
+   "preco": 14.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/food-wars-8-lv458822/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-8-yuto-tsukuda-9788542626537"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 25.46,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542626532"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 8",
+   "volumes": [
+    8
+   ],
+   "preco": 30.51,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-08.html"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Initial D #24 FINAL (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    8
+   ],
+   "preco": 75.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/food-wars-08/"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Food Wars 9",
+   "volumes": [
+    9
+   ],
+   "preco": 14.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/food-wars-9-lv460378/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 22.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542627768"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 27.61,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-9-yuto-tsukuda-9788542627763"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 9",
+   "volumes": [
+    9
+   ],
+   "preco": 30.51,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-09.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.09",
+   "volumes": [
+    9
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-09"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 13.74,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542629302"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Food Wars! – Vol.10 (Festival de Avulsos #125)",
+   "volumes": [
+    10
+   ],
+   "preco": 14.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/food-wars-vol-10-festival-de-avulsos-125/"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Food Wars 10",
+   "volumes": [
+    10
+   ],
+   "preco": 14.6,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/food-wars-10-lv461745/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 27.61,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-10-yuto-tsukuda-9788542629309"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 10",
+   "volumes": [
+    10
+   ],
+   "preco": 30.51,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-10.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.10",
+   "volumes": [
+    10
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-10"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Food Wars! Vols. 6-10",
+   "volumes": [
+    10
+   ],
+   "preco": 91.74,
+   "preco_lista": 96.57,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555123982"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-11-tsukuda-yuto-9788542628746"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 11",
+   "volumes": [
+    11
+   ],
+   "preco": 26.91,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-11.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 27.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542628748"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.11",
+   "volumes": [
+    11
+   ],
+   "preco": 27.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-11"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/8542629892"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/food-wars-vol-12-tsukuda-yuto-9788542629897"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food Wars Vol 13",
+   "volumes": [
+    13
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-13-yuto-tsukuda-9786555120172"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food Wars! Vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555120177"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-14-tsukuda-yuto-9786555121285"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 14",
+   "volumes": [
+    14
+   ],
+   "preco": 134.91,
+   "preco_lista": 149.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-14.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555121289"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food Wars! Vol. 15",
+   "volumes": [
+    15
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-15-yuto-tsukuda-9786555122046"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food Wars! Vol. 15",
+   "volumes": [
+    15
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555122048"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food Wars! Vol. 16",
+   "volumes": [
+    16
+   ],
+   "preco": 15.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-16-yuto-tsukuda-9786555122787"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food Wars! Vol. 16",
+   "volumes": [
+    16
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555122781"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food Wars! Vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-17-yuto-tsukuda-9786555122978"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food Wars! Vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/6555122978"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food Wars - Volume 18",
+   "volumes": [
+    18
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-volume-18-tsukuda-yuto-9786555123630"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 18",
+   "volumes": [
+    18
+   ],
+   "preco": 99.9,
+   "preco_lista": 199.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-18.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food Wars! Vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/655512363X"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 19",
+   "volumes": [
+    19
+   ],
+   "preco": 99.9,
+   "preco_lista": 199.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-19.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food Wars! Vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/6555125195"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! Cofanetto (Vol. 19-24)",
+   "volumes": [
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma italiano)",
+   "url": "https://www.amazon.com.br/dp/B0DQM39WPW"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food Wars Vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/food-wars-vol-19-tsukuda-yuto-saeki-shun-9786555125191"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food Wars - Volume 20",
+   "volumes": [
+    20
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-volume-20-yuto-tsukuda-9786555125726"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 20",
+   "volumes": [
+    20
+   ],
+   "preco": 99.9,
+   "preco_lista": 199.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-20.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food Wars! Vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555125721"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-21-tsukuda-yuto-9786555129069"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 21",
+   "volumes": [
+    21
+   ],
+   "preco": 26.91,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-21.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555129069"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.21",
+   "volumes": [
+    21
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-21"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": 19.0,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555128240"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-22-tsukuda-yuto-9786555128246"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 22",
+   "volumes": [
+    22
+   ],
+   "preco": 26.91,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-22.html"
+  },
+  {
+   "loja": "Monstra",
+   "titulo": "FOOD WARS! - 22",
+   "volumes": [
+    22
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://lojamonstra.com.br/produto/food-wars-22/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.22",
+   "volumes": [
+    22
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-22"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 23",
+   "volumes": [
+    23
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-23-tsukuda-yuto-9786555127324"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 23",
+   "volumes": [
+    23
+   ],
+   "preco": 26.91,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-23.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 23",
+   "volumes": [
+    23
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555127325"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.23",
+   "volumes": [
+    23
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-23"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Food Wars – Completo (faltando o 23) (Lotes #368 + #369)",
+   "volumes": [
+    23
+   ],
+   "preco": 792.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/food-wars-completo-faltando-o-23-lotes-368-369/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 24",
+   "volumes": [
+    24
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-24-tsukuda-yuto-9786559600120"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 24",
+   "volumes": [
+    24
+   ],
+   "preco": 26.91,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-24.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 24",
+   "volumes": [
+    24
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559600122"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.24",
+   "volumes": [
+    24
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-24"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 25",
+   "volumes": [
+    25
+   ],
+   "preco": 19.0,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559601196"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 25",
+   "volumes": [
+    25
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-25-tsukuda-yuto-9786559601196"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 25",
+   "volumes": [
+    25
+   ],
+   "preco": 26.91,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-25.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.25",
+   "volumes": [
+    25
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-25"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 26",
+   "volumes": [
+    26
+   ],
+   "preco": 15.58,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559601501"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Food Wars 26",
+   "volumes": [
+    26
+   ],
+   "preco": 22.4,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/food-wars-26-lv474214/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 26",
+   "volumes": [
+    26
+   ],
+   "preco": 26.58,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-26-tsukuda-yuto-9786559601509"
+  },
+  {
+   "loja": "Monstra",
+   "titulo": "FOOD WARS! - 26",
+   "volumes": [
+    26
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://lojamonstra.com.br/produto/food-wars-26/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.26",
+   "volumes": [
+    26
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-26"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars - 27",
+   "volumes": [
+    27
+   ],
+   "preco": 14.9,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-732.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 27",
+   "volumes": [
+    27
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-27-tsukuda-yuto-9786559822652"
+  },
+  {
+   "loja": "Monstra",
+   "titulo": "FOOD WARS! - 27",
+   "volumes": [
+    27
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://lojamonstra.com.br/produto/food-wars-27/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.27",
+   "volumes": [
+    27
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-27"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 27",
+   "volumes": [
+    27
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6559822656"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars nº 28",
+   "volumes": [
+    28
+   ],
+   "preco": 14.9,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-733.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 28",
+   "volumes": [
+    28
+   ],
+   "preco": 19.0,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559821374"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 28",
+   "volumes": [
+    28
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-28-tsukuda-yuto-9786559821372"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.28",
+   "volumes": [
+    28
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-28"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars nº 29",
+   "volumes": [
+    29
+   ],
+   "preco": 14.9,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-734.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 29",
+   "volumes": [
+    29
+   ],
+   "preco": 19.0,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559820289"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 29",
+   "volumes": [
+    29
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-29-tsukuda-yuto-9786559820283"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.29",
+   "volumes": [
+    29
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-29"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Food Wars! Vol. 29 A 34",
+   "volumes": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+   ],
+   "preco": 170.23,
+   "preco_lista": 179.19,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM94TNDW"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 30",
+   "volumes": [
+    30
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-30-tsukuda-yuto-9786559609468"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars nº 30",
+   "volumes": [
+    30
+   ],
+   "preco": 19.9,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-735.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 30",
+   "volumes": [
+    30
+   ],
+   "preco": 25.93,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559609464"
+  },
+  {
+   "loja": "Monstra",
+   "titulo": "FOOD WARS! • VOL.30",
+   "volumes": [
+    30
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo + JSON-LD instock",
+   "url": "https://lojamonstra.com.br/produto/food-wars-vol-30/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.30",
+   "volumes": [
+    30
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-30"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars nº 31",
+   "volumes": [
+    31
+   ],
+   "preco": 14.9,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-736.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 31",
+   "volumes": [
+    31
+   ],
+   "preco": 14.95,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-31-tsukuda-yuto-9786559608126"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 31",
+   "volumes": [
+    31
+   ],
+   "preco": 19.0,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559608123"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Food Wars 31",
+   "volumes": [
+    31
+   ],
+   "preco": 22.4,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/food-wars-31-lv478852/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.31",
+   "volumes": [
+    31
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-31"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! Cofanetto (Vol. 31-36)",
+   "volumes": [
+    31
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma italiano)",
+   "url": "https://www.amazon.com.br/dp/B0FD57J9V4"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars nº 32",
+   "volumes": [
+    32
+   ],
+   "preco": 14.9,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-737.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 32",
+   "volumes": [
+    32
+   ],
+   "preco": 19.0,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559607097"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 32",
+   "volumes": [
+    32
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-32-tsukuda-yuto-9786559607099"
+  },
+  {
+   "loja": "Monstra",
+   "titulo": "FOOD WARS! • VOL.32",
+   "volumes": [
+    32
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://lojamonstra.com.br/produto/food-wars-vol-32/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.32",
+   "volumes": [
+    32
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-32"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Food Wars! Vol. 32, 33, 34, 36",
+   "volumes": [
+    32
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9Q73B8"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 33",
+   "volumes": [
+    33
+   ],
+   "preco": 15.0,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559606163"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Food Wars 33",
+   "volumes": [
+    33
+   ],
+   "preco": 17.6,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/food-wars-33-lv482122/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars nº 33",
+   "volumes": [
+    33
+   ],
+   "preco": 17.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-738.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 33",
+   "volumes": [
+    33
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-33-tsukuda-yuto-9786559606160"
+  },
+  {
+   "loja": "Monstra",
+   "titulo": "FOOD WARS! - 33",
+   "volumes": [
+    33
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://lojamonstra.com.br/produto/food-wars-33/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.33",
+   "volumes": [
+    33
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-33"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Food Wars 34",
+   "volumes": [
+    34
+   ],
+   "preco": 15.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/food-wars-34-lv483144/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars nº 34",
+   "volumes": [
+    34
+   ],
+   "preco": 17.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-739.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 34",
+   "volumes": [
+    34
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-34-tsukuda-yuto-9786559605453"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 34",
+   "volumes": [
+    34
+   ],
+   "preco": 20.38,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559605450"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.34",
+   "volumes": [
+    34
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-34"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Food Wars! Vol. 34 + Food Wars - 36",
+   "volumes": [
+    34
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9XWMTB"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 35",
+   "volumes": [
+    35
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-35-tsukuda-yuto-9786559604784"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars nº 35",
+   "volumes": [
+    35
+   ],
+   "preco": 29.9,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-740.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 35",
+   "volumes": [
+    35
+   ],
+   "preco": 38.15,
+   "preco_lista": 40.16,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559604780"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars - 36",
+   "volumes": [
+    36
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-36-tsukuda-yuto-9786559603237"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Food Wars nº 36",
+   "volumes": [
+    36
+   ],
+   "preco": 30.51,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/food-wars-n-741.html"
+  },
+  {
+   "loja": "Monstra",
+   "titulo": "FOOD WARS • VOL.36",
+   "volumes": [
+    36
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://lojamonstra.com.br/produto/food-wars-vol-36/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Food Wars - Vol.36",
+   "volumes": [
+    36
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/food-wars-vol-36"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Coleçao Food Wars Com 36 Volumes ",
+   "volumes": [
+    36
+   ],
+   "preco": 999.99,
+   "preco_lista": 1299.99,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/colecao-food-wars-com-36-volumes.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars - 36",
+   "volumes": [
+    36
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6559603237"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars!. Soma delle sfide culinarie (Vol. 36)",
+   "volumes": [
+    36
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma italiano)",
+   "url": "https://www.amazon.com.br/dp/B0FD4GBS4S"
+  }
+ ]
+}
