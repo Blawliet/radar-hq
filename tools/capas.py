@@ -65,7 +65,7 @@ def main():
     f = Fetcher(delay=1.0)
     relatorio = {}
     with httpx.Client(headers=CAB, follow_redirects=True, timeout=30) as cliente:
-        for arq in sorted(PASTA.glob("*.json")):
+        for arq in sorted(p for p in PASTA.glob("*.json") if p.stem != "capas"):
             chave = arq.stem
             dados = json.loads(arq.read_text(encoding="utf-8"))
             por_vol: dict[int, list[str]] = {}
@@ -92,6 +92,12 @@ def main():
                         break
                 relatorio[destino.name] = ok or "sem capa"
                 print(destino.name, "->", ok or "sem capa", flush=True)
+    antigo = {}
+    try:
+        antigo = json.loads((PASTA / "capas.json").read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        pass
+    relatorio = {**antigo, **{k: v for k, v in relatorio.items() if v != "já tinha"}}
     (PASTA / "capas.json").write_text(json.dumps(relatorio, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
