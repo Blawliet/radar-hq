@@ -34,6 +34,9 @@ SERIES = {
     "orbe": {"nome": "Orbe: Sobre os Movimentos da Terra", "chave": "orbe", "faltam": range(4, 9),
              "consultas": ["orbe sobre os movimentos da terra", "orbe movimentos da terra"],
              "por_volume": "orbe sobre os movimentos da terra {n}"},
+    "terra-das-gemas": {"nome": "Terra das Gemas", "chave": "terra das gemas", "faltam": range(1, 14),
+                        "consultas": ["terra das gemas", "houseki no kuni", "terra das gemas newpop"],
+                        "por_volume": "terra das gemas {n}"},
 }
 FORA = ["ingles", "english", "japones", "japanese", "espanol", "importad", " em ing", " em jpn",
         "kodansha", "viz media", "unlimited", "trick", "poster", "camiseta", "pelucia", "action figure",
