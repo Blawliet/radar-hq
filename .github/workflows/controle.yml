@@ -11,6 +11,9 @@ on:
       etapa:
         description: "tudo, ou só capas"
         default: "tudo"
+      lojas:
+        description: "só estas lojas (vazio = todas)"
+        default: ""
 
 permissions:
   contents: write
@@ -39,6 +42,8 @@ jobs:
       - run: python -m playwright install --with-deps chromium
       - name: Varrer
         if: github.event.inputs.etapa != 'capas'
+        env:
+          CONTROLE_LOJAS: ${{ github.event.inputs.lojas }}
         run: python tools/controle.py "${{ github.event.inputs.series }}"
       - name: Capas
         run: python tools/capas.py

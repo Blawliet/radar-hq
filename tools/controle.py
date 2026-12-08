@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 import re
 import sys
 import time
@@ -136,8 +137,16 @@ def main():
         lojas = [lj for lj in montar_lojas(RAIZ / "config" / "lojas.yaml")
                  if not lj.nome.startswith(LOJAS_FORA)]
         lojas.append(mundos_infinitos())
+        so = [x.strip() for x in os.getenv("CONTROLE_LOJAS", "").split(",") if x.strip()]
+        if so:
+            lojas = [lj for lj in lojas if lj.nome in so]
         with ThreadPoolExecutor(max_workers=len(lojas)) as ex:
             res = [x for parte in ex.map(lambda lj: varrer_loja(lj, serie), lojas) for x in parte]
+        arq = SAIDA / f"{chave}.json"
+        if so and arq.exists():
+            # só algumas lojas: mantém o que as outras acharam na varredura anterior
+            antigos = json.loads(arq.read_text(encoding="utf-8"))["achados"]
+            res = [a for a in antigos if a["loja"] not in so] + res
         res.sort(key=lambda x: (x["volumes"][0], not x["disponivel"], x["preco"] or 9999))
         (SAIDA / f"{chave}.json").write_text(json.dumps(
             {"serie": serie["nome"], "quando": time.strftime("%Y-%m-%d %H:%M"),
