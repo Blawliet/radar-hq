@@ -364,117 +364,155 @@
   "itens": 0,
   "exemplos": []
  },
- "frieren 2": {
+ "sakamoto days 2": {
+  "http": 200,
+  "itens": 6,
+  "exemplos": [
+   {
+    "nome": "Sakamoto Days – Vol.8 (Festival de Avulsos #131)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Sakamoto Days – Vol.8 (Festival de Avulsos #130)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Sakamoto Days – Vol.7 (Festival de Avulsos #130)",
+    "estoque": true,
+    "compravel": true
+   }
+  ]
+ },
+ "spawn origens 12": {
+  "http": 200,
+  "itens": 0,
+  "exemplos": []
+ },
+ "shaman king big 3": {
   "http": 200,
   "itens": 1,
   "exemplos": [
    {
-    "nome": "Frieren em ING – Vol.6 (Festival de Importados #29)",
+    "nome": "Shaman King Big – Vol.1 (Festival de Avulsos #129)",
     "estoque": true,
     "compravel": true
    }
   ]
  },
- "hunter x hunter 38": {
-  "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "spawn 11": {
-  "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "soul eater perfect 7": {
-  "http": 200,
-  "itens": 2,
-  "exemplos": [
-   {
-    "nome": "Soul Eater Perfect Edition – Vol.6 (Festival de Avulsos #130)",
-    "estoque": true,
-    "compravel": true
-   },
-   {
-    "nome": "Soul Eater Perfect Edition – Vol.1 (Festival de Avulsos #130)",
-    "estoque": true,
-    "compravel": true
-   }
-  ]
- },
- "black clover 13": {
+ "dr stone": {
   "http": 200,
   "itens": 1,
   "exemplos": [
    {
-    "nome": "Black Clover – Vol.1 ao 5 – LACRADO (Lotes #368 + #369)",
+    "nome": "Dr Stone – Vol.1 (Festival de Avulsos #131)",
     "estoque": true,
     "compravel": true
    }
   ]
  },
- "golden kamui 4": {
-  "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "jujutsu kaisen 5": {
+ "we never learn 4": {
   "http": 200,
   "itens": 2,
   "exemplos": [
    {
-    "nome": "Jujutsu Kaisen – Vol.0 ao 6 (Lotes #368 + #369)",
+    "nome": "We Never Learn – Vol.5 (Festival de Avulsos #125)",
     "estoque": true,
     "compravel": true
    },
    {
-    "nome": "Jujutsu Kaisen – Vol.0 ao 7 (Lote #367)",
+    "nome": "We Never Learn – Vol.11 (Festival de Avulsos #125)",
     "estoque": true,
     "compravel": true
    }
   ]
  },
- "jagaaaaaan 6": {
+ "food wars 13": {
   "http": 200,
-  "itens": 0,
-  "exemplos": []
+  "itens": 4,
+  "exemplos": [
+   {
+    "nome": "Food Wars – Completo (faltando o 23) (Lotes #368 + #369)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Food Wars! – Vol.6 (Festival de Avulsos #125)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Food Wars! – Vol.10 (Festival de Avulsos #125)",
+    "estoque": true,
+    "compravel": true
+   }
+  ]
  },
- "lost canvas especial 4": {
+ "spy x family 4": {
   "http": 200,
-  "itens": 0,
-  "exemplos": []
+  "itens": 1,
+  "exemplos": [
+   {
+    "nome": "Spy x Family – Vol.1 ao 14 (Lotes #368 + #369) (Lotes #368 + #369)",
+    "estoque": true,
+    "compravel": true
+   }
+  ]
  },
- "ao no exorcist 17": {
-  "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "hokuto no ken 4": {
+ "terra formars": {
   "http": 200,
   "itens": 2,
   "exemplos": [
    {
-    "nome": "Hokuto no Ken em ITA – Vol.10 (Festival de Importados #33)",
+    "nome": "Terra Formars – Vol.1 (Festival de Avulsos #129)",
     "estoque": true,
     "compravel": true
    },
    {
-    "nome": "Hokuto no Ken – Vol.1 ao 6 (Lote #365)",
+    "nome": "Terra Formars em ING – Vol.21 (Festival de Importados #29)",
     "estoque": true,
     "compravel": true
    }
   ]
  },
- "inuyasha wideban 4": {
+ "boku no hero 17": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "ancient magus 3": {
+ "fruits basket colecionador 2": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "spawn pistoleiro 2": {
+ "saga 4": {
+  "http": 200,
+  "itens": 2,
+  "exemplos": [
+   {
+    "nome": "Vinland Saga – Vol.21 (Festival de Avulsos #127)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Vinland Saga – Vol.27 (Festival de Avulsos #125)",
+    "estoque": true,
+    "compravel": true
+   }
+  ]
+ },
+ "rei spawn 3": {
+  "http": 200,
+  "itens": 0,
+  "exemplos": []
+ },
+ "liga da justica internacional luxo 4": {
+  "http": 200,
+  "itens": 0,
+  "exemplos": []
+ },
+ "air gear 11": {
   "http": 200,
   "itens": 0,
   "exemplos": []
