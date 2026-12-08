@@ -38,6 +38,14 @@ bloqueios:
     qualquer: [box, caixa, colecao]
     excluir_regex: 'parte\s*2|caixa\s*2|19\s*(a|ao|-|ate)\s*37'
     volumes: box
+  - id: quarteto-millar
+    nome: Quarteto Fantástico por Mark Millar (Omnibus)
+    termos: [quarteto fantastico, millar]
+    volumes: todos
+  - id: quarteto-hickman-1
+    nome: Quarteto Fantástico por Jonathan Hickman vol. 1
+    termos: [quarteto fantastico, hickman]
+    volumes: "1"
 
 # ---------------------------------------------------------------------
 # RAROS (alerta em QUALQUER valor, com estoque real)

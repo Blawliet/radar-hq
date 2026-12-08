@@ -67,6 +67,8 @@ def test_raros_fora_da_lista(titulo):
     "Kimetsu no Yaiba Box", "Zero Hora - Grandes Eventos DC", "Invencível Vol. 1",
     "Invencível Vol. 2", "Invencível Vol. 7", "Box Invencível Panini HQ", "Spawn Vol. 3", "Spawn Origens Vol. 11", "Spawn Origens Vol. 4",
     "Box Gantz Caixa 1 (Vols. 1 ao 18)",
+    "Quarteto fantástico por mark millar (omnibus)",
+    "Quarteto Fantástico por Jonathan Hickman Vol. 01 (Omnibus)",
 ])
 def test_bloqueios(titulo):
     d = avaliar(of(titulo, preco=10, lista=100), CAT, ref_capa=100)
@@ -1323,3 +1325,8 @@ def test_desconto_minimo_proprio_e_so_com_desconto():
     o2 = Oferta("x", "Hoka Hey!", "u", 109.0, preco_lista=219.9)                # 50,4%
     assert _decidir_promo(o2, CAT, e, normalizar(o2.titulo), None, None, "B").alertar
     assert main._aceita_escasso(CAT, "hoka-hey") is False
+
+
+def test_quarteto_hickman_2_continua_alertando():
+    d = avaliar(of("Quarteto Fantástico por Jonathan Hickman Vol. 02 (Omnibus)", preco=60, lista=100), CAT, ref_capa=100)
+    assert d.alertar, d.motivo
