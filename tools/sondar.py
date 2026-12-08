@@ -177,9 +177,136 @@ REDE = {
 }
 
 
+def _linha(nome, r, corpo_max=700):
+    if isinstance(r, Exception):
+        return f"## {nome}\nERRO {type(r).__name__}: {str(r)[:300]}\n"
+    return f"## {nome}\nstatus {r.status_code} final {r.url}\n{r.text[:corpo_max]!r}\n"
+
+
+def diag_ml(c):
+    out = []
+    cid, sec = os.getenv("ML_CLIENT_ID", ""), os.getenv("ML_CLIENT_SECRET", "")
+    if not (cid and sec):
+        return "sem credenciais ML\n"
+    t = c.post("https://api.mercadolibre.com/oauth/token", data={
+        "grant_type": "client_credentials", "client_id": cid, "client_secret": sec})
+    out.append(f"## token status {t.status_code} escopos {t.json().get('scope')!r}\n")
+    h = {"Authorization": f"Bearer {t.json().get('access_token')}", "Accept": "application/json"}
+    api = "https://api.mercadolibre.com"
+    pid = None
+    for nome, cam in [("products-search", "/products/search?status=active&site_id=MLB&q=frieren&limit=3"),
+                      ("sites-search", "/sites/MLB/search?q=frieren&limit=3"),
+                      ("items-fixo", "/products/MLB54797458/items?limit=5"),
+                      ("produto-fixo", "/products/MLB54797458"),
+                      ("users-me", "/users/me")]:
+        try:
+            r = c.get(api + cam, headers=h)
+            out.append(_linha(nome, r))
+            if nome == "products-search" and r.status_code == 200:
+                res = r.json().get("results") or []
+                pid = res[0]["id"] if res else None
+        except Exception as e:
+            out.append(_linha(nome, e))
+    if pid:
+        for nome, cam in [("items-busca", f"/products/{pid}/items?limit=5"), ("produto-busca", f"/products/{pid}")]:
+            try:
+                out.append(_linha(nome, c.get(api + cam, headers=h), 1500))
+            except Exception as e:
+                out.append(_linha(nome, e))
+    # sem token (alguns recursos públicos voltaram a responder sem autenticação)
+    for nome, cam in [("sem-token-items", "/products/MLB54797458/items?limit=5"),
+                      ("sem-token-search", "/products/search?status=active&site_id=MLB&q=frieren&limit=3")]:
+        try:
+            out.append(_linha(nome, c.get(api + cam, headers={"Accept": "application/json"})))
+        except Exception as e:
+            out.append(_linha(nome, e))
+    return "".join(out)
+
+
+def diag_woo(c, base, termos=("frieren", "air gear")):
+    out = []
+    for t in termos:
+        for nome, url in [("store-v1", f"{base}/wp-json/wc/store/v1/products?search={t}&per_page=5"),
+                          ("store", f"{base}/wp-json/wc/store/products?search={t}&per_page=5"),
+                          ("wp-search", f"{base}/wp-json/wp/v2/search?search={t}&subtype=product&per_page=5"),
+                          ("wp-product", f"{base}/wp-json/wp/v2/product?search={t}&per_page=5"),
+                          ("html", f"{base}/?s={t}&post_type=product")]:
+            try:
+                r = c.get(url)
+                nomes = ""
+                if "json" in r.headers.get("content-type", ""):
+                    try:
+                        d = r.json()
+                        nomes = [x.get("name") or x.get("title") for x in d][:5] if isinstance(d, list) else str(d)[:200]
+                    except Exception:
+                        pass
+                out.append(f"## {t} {nome}: status {r.status_code} itens {nomes!r}\n")
+            except Exception as e:
+                out.append(_linha(f"{t} {nome}", e))
+            time.sleep(1)
+    return "".join(out)
+
+
+def diag_nav(base, buscas, seletor):
+    from playwright.sync_api import sync_playwright
+    out = []
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        ctx = b.new_context(user_agent=UA, locale="pt-BR")
+        pg = ctx.new_page()
+        for u in buscas:
+            try:
+                t0 = time.time()
+                r = pg.goto(base + u, timeout=40000, wait_until="domcontentloaded")
+                pg.wait_for_timeout(3000)
+                links = pg.eval_on_selector_all(seletor, "els => els.map(e => (e.textContent||'').trim() + ' | ' + e.href)")
+                out.append(f"## {u} status {r.status if r else 0} final {pg.url} ({time.time()-t0:.1f}s) "
+                           f"titulo {pg.title()!r}\n{len(links)} links: {json.dumps(links[:10], ensure_ascii=False)}\n")
+            except Exception as e:
+                out.append(f"## {u} ERRO {str(e)[:300]}\n")
+        b.close()
+    return "".join(out)
+
+
+def diag_tg(c, canal):
+    r = c.get(f"https://t.me/s/{canal}")
+    posts = re.findall(r'<div class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', r.text, re.S)
+    datas = re.findall(r'<time datetime="([^"]+)"', r.text)
+    limpos = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", p))[:300] for p in posts]
+    return (f"## t.me/s/{canal} status {r.status_code} tamanho {len(r.text)} posts {len(posts)} "
+            f"datas {datas[:2]} .. {datas[-2:]}\n" + "\n".join(f"- {x}" for x in limpos[-8:]) + "\n")
+
+
+def diagnostico():
+    partes = [f"# diagnóstico em {time.strftime('%d/%m %H:%M')}\n"]
+    with httpx.Client(headers=CAB, follow_redirects=True, timeout=40) as c:
+        for titulo, fn in [("MERCADO LIVRE", lambda: diag_ml(c)),
+                           ("AMORA", lambda: diag_woo(c, "https://amorabookstore.com.br")),
+                           ("CAPITAO ONIGIRI", lambda: diag_woo(c, "https://www.capitaoonigiri.com.br", ("frieren",))),
+                           ("TELEGRAM grupo2quadrinhos", lambda: diag_tg(c, "grupo2quadrinhos")),
+                           ("TELEGRAM hqbarata", lambda: diag_tg(c, "hqbarata"))]:
+            try:
+                partes.append(f"\n===== {titulo}\n" + fn())
+            except Exception as e:
+                partes.append(f"\n===== {titulo}\nERRO {type(e).__name__}: {str(e)[:300]}\n")
+    for titulo, base, buscas, sel in [
+        ("COMIC CITY (navegador)", "https://www.comiccitystore.com.br",
+         ["/buscar?q=batman", "/buscar?q=air+gear", "/buscar?q=homem+aranha+edicao+definitiva"], "a.nome-produto"),
+        ("AMORA (navegador)", "https://amorabookstore.com.br",
+         ["/?s=frieren&post_type=product", "/?s=air+gear&post_type=product"], "a[href*='/produto/'], a.woocommerce-LoopProduct-link")]:
+        try:
+            partes.append(f"\n===== {titulo}\n" + diag_nav(base, buscas, sel))
+        except Exception as e:
+            partes.append(f"\n===== {titulo}\nERRO {type(e).__name__}: {str(e)[:300]}\n")
+    (PASTA / "diag.txt").write_text("".join(partes), encoding="utf-8")
+    print("diag ok")
+
+
 def main():
     pedidos = set(sys.argv[1].split(",")) if len(sys.argv) > 1 and sys.argv[1] else set(ALVOS)
     PASTA.mkdir(parents=True, exist_ok=True)
+    if "diag" in pedidos:
+        diagnostico()
     if "nesta" in pedidos:
         sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
         import canal_publico as cp
