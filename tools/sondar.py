@@ -65,6 +65,13 @@ ALVOS: dict[str, list[tuple[str, str]]] = {
         ("dp-ok", "https://www.amazon.com.br/dp/6525935903"),
         ("aod", "https://www.amazon.com.br/gp/aod/ajax/ref=auto_load_aod?asin=652591311X&pc=dp"),
     ],
+    "ev": [
+        ("home", "https://www.estantevirtual.com.br/"),
+        ("busca", "https://www.estantevirtual.com.br/busca?q=air+gear"),
+        ("api-busca", "https://www.estantevirtual.com.br/busca/api?q=air+gear"),
+        ("pesquisa", "https://www.estantevirtual.com.br/pesquisa?q=air+gear"),
+        ("livro", "https://www.estantevirtual.com.br/livros/oh-great/air-gear-11"),
+    ],
     "magalu": [
         ("busca", "https://www.magazineluiza.com.br/busca/frieren/"),
     ],
@@ -174,6 +181,7 @@ REDE = {
     "mundos-rede": ["https://www.mundosinfinitos.com.br/"],
     "leitura-produto": ["https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-01-kanehito-yamada-9786525903712"],
     "kabum-json": [],
+    "ev-rede": ["https://www.estantevirtual.com.br/busca?q=air+gear", "https://www.estantevirtual.com.br/"],
 }
 
 
