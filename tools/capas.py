@@ -29,6 +29,9 @@ EXTRAS = {
     "we-never-learn": {n: [f"https://panini.com.br/we-never-learn-vol-{n}"] for n in range(1, 22)},
     "air-gear": {n: [f"https://www.comix.com.br/air-gear-n-{n:02d}.html", f"https://www.comix.com.br/air-gear-n-{n}.html"]
                  for n in range(1, 38)},
+    "spawn-origens": {n: [f"https://panini.com.br/spawn-origens-vol-{n}", f"https://panini.com.br/spawn-origens-vol-{n:02d}"]
+                      for n in range(1, 32)},
+    "spawn": {n: [f"https://panini.com.br/spawn-vol-{n}", f"https://panini.com.br/spawn-vol-{n:02d}"] for n in range(1, 14)},
     "noragami": {1: ["https://mundosinfinitos.com.br/geek/produto/mangas-Noragami-Ed-1.aspx",
                      "https://miranecomics.com.br/produtos/noragami-01/"],
                  25: ["https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Vol-25-129914.aspx"],
