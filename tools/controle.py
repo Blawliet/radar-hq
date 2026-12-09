@@ -142,6 +142,73 @@ def varrer_loja(loja, serie: dict) -> list[dict]:
     return saida
 
 
+def itens_pessoa(nome: str) -> list:
+    """Entradas (promoções e raros) do radar de uma pessoa, como itens de controle."""
+    import yaml
+    from rules import Entrada
+    d = yaml.safe_load((RAIZ / "config" / "pessoas" / f"{nome}.yaml").read_text(encoding="utf-8"))
+    itens = []
+    for grupo in ("raros", "promocoes"):
+        for bloco in d.get(grupo) or []:
+            e = Entrada.de_dict(bloco)
+            if e.ativo:
+                itens.append(e)
+    return itens
+
+
+def varrer_itens(loja, itens) -> list[dict]:
+    """Uma loja, vários itens: busca pelas consultas de cada item e confere estoque."""
+    from texto import extrair_volume
+    t0 = time.time()
+    loja.max_resultados = max(getattr(loja, "max_resultados", 12), 20)
+    saida = []
+    for e in itens:
+        if time.time() - t0 > LIMITE_LOJA:
+            log.info("%s: tempo esgotado (parou em %s)", loja.nome, e.id)
+            break
+        achados = {}
+        for q in e.buscas or [e.nome]:
+            try:
+                for o in loja.buscar(q) or []:
+                    t = " " + normalizar(o.titulo) + " "
+                    if not e.casa(t) or any(f in t for f in FORA + BRINQUEDO):
+                        continue
+                    vol = extrair_volume(t.strip())
+                    if not e.volumes.todos and not e.volumes.aceita(vol):
+                        continue
+                    achados.setdefault(o.url, (o, vol))
+            except Exception as ex:  # noqa: BLE001
+                log.info("%s: busca %r falhou: %s", loja.nome, q, ex)
+        for o, vol in achados.values():
+            try:
+                o = loja.validar(o)
+            except Exception as ex:  # noqa: BLE001
+                o.disponivel, o.motivo_estoque = False, f"erro na conferência: {ex}"
+            saida.append({"item": e.id, "loja": loja.nome, "titulo": o.titulo, "volume": vol,
+                          "preco": o.preco or None, "preco_lista": o.preco_lista,
+                          "disponivel": bool(o.disponivel), "motivo": o.motivo_estoque, "url": o.url})
+    log.info("%s: %d achados, %d em estoque (%.0fs)", loja.nome, len(saida),
+             sum(x["disponivel"] for x in saida), time.time() - t0)
+    return saida
+
+
+def main_pessoa(nome: str):
+    itens = itens_pessoa(nome)
+    lojas = [lj for lj in montar_lojas(RAIZ / "config" / "lojas.yaml") if not lj.nome.startswith(LOJAS_FORA)]
+    mi = mundos_infinitos()
+    lojas.append(mi)
+    with ThreadPoolExecutor(max_workers=len(lojas)) as ex:
+        res = [x for parte in ex.map(lambda lj: varrer_itens(lj, itens), lojas) for x in parte]
+    res.sort(key=lambda x: (x["item"], not x["disponivel"], x["preco"] or 9999))
+    SAIDA.mkdir(parents=True, exist_ok=True)
+    (SAIDA / f"pessoa-{nome}.json").write_text(json.dumps(
+        {"pessoa": nome, "quando": time.strftime("%Y-%m-%d %H:%M"), "lojas": [lj.nome for lj in lojas],
+         "itens": [{"id": e.id, "nome": e.nome, "volumes": e.volumes_txt, "buscas": e.buscas,
+                    "editora": e.editora} for e in itens],
+         "achados": res}, ensure_ascii=False, indent=1), encoding="utf-8")
+    log.info("== %s: %d itens, %d achados gravados", nome, len(itens), len(res))
+
+
 def mundos_infinitos():
     """Fora do radar (a busca leva 30 s ou mais), mas cabe numa varredura dedicada:
     só as buscas pelo nome da série, com o navegador esperando os produtos aparecerem."""
@@ -159,6 +226,9 @@ def mundos_infinitos():
 
 def main():
     pedidas = sys.argv[1].split(",") if len(sys.argv) > 1 and sys.argv[1] else list(SERIES)
+    for p in [p for p in pedidas if p.startswith("pessoa:")]:
+        main_pessoa(p.split(":", 1)[1])
+    pedidas = [p for p in pedidas if not p.startswith("pessoa:")]
     SAIDA.mkdir(parents=True, exist_ok=True)
     for chave in pedidas:
         serie = SERIES[chave]

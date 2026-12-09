@@ -76,21 +76,28 @@ def main():
         for arq in sorted(p for p in PASTA.glob("*.json") if p.stem != "capas"):
             chave = arq.stem
             dados = json.loads(arq.read_text(encoding="utf-8"))
-            por_vol: dict[int, list[str]] = {}
             achados = sorted(dados["achados"], key=lambda x: next(
                 (i for i, p in enumerate(PREFERENCIA) if x["loja"].startswith(p)), 99))
-            for a in achados:
-                if len(a["volumes"]) == 1:          # pacotes não servem de capa
-                    por_vol.setdefault(a["volumes"][0], []).append(a["url"])
-            for n, urls in EXTRAS.get(chave, {}).items():
-                por_vol[n] = urls + por_vol.get(n, [])     # página oficial primeiro
-            for n in sorted(por_vol):
-                destino = CAPAS / f"{chave}-{n:02d}"
+            alvos: dict[str, list[str]] = {}
+            if "itens" in dados:                    # controle de uma pessoa: capa por item (e volume)
+                for a in achados:
+                    nome = f"{chave}-{a['item']}" + (f"-{a['volume']:02d}" if a.get("volume") else "")
+                    alvos.setdefault(nome, []).append(a["url"])
+            else:
+                por_vol: dict[int, list[str]] = {}
+                for a in achados:
+                    if len(a["volumes"]) == 1:          # pacotes não servem de capa
+                        por_vol.setdefault(a["volumes"][0], []).append(a["url"])
+                for n, urls in EXTRAS.get(chave, {}).items():
+                    por_vol[n] = urls + por_vol.get(n, [])     # página oficial primeiro
+                alvos = {f"{chave}-{n:02d}": por_vol[n] for n in sorted(por_vol)}
+            for nome, urls in alvos.items():
+                destino = CAPAS / nome
                 if any(CAPAS.glob(destino.name + ".*")):
                     relatorio[destino.name] = "já tinha"
                     continue
                 ok = None
-                for url in por_vol[n][:5]:
+                for url in urls[:5]:
                     r = f.get(url)
                     if r.status != 200 or not r.html:
                         r = f.get_render(url)
