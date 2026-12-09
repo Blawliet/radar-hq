@@ -29,6 +29,11 @@ EXTRAS = {
     "we-never-learn": {n: [f"https://panini.com.br/we-never-learn-vol-{n}"] for n in range(1, 22)},
     "air-gear": {n: [f"https://www.comix.com.br/air-gear-n-{n:02d}.html", f"https://www.comix.com.br/air-gear-n-{n}.html"]
                  for n in range(1, 38)},
+    "noragami": {1: ["https://mundosinfinitos.com.br/geek/produto/mangas-Noragami-Ed-1.aspx",
+                     "https://miranecomics.com.br/produtos/noragami-01/"],
+                 25: ["https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Vol-25-129914.aspx"],
+                 27: ["https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Vol-27-138757.aspx",
+                      "https://miranecomics.com.br/produtos/noragami-27/"]},
 }
 CAB = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
                      "Chrome/131.0 Safari/537.36", "Accept-Language": "pt-BR,pt;q=0.9"}
