@@ -45,8 +45,14 @@ SERIES = {
                   "consultas": ["blue lock", "kit blue lock", "box blue lock", "colecao blue lock",
                                 "blue lock pack", "blue lock panini"],
                   "por_volume": "blue lock {n}"},
+    "noragami": {"nome": "Noragami", "chave": "noragami", "faltam": range(1, 28),
+                 "consultas": ["noragami", "noragami panini"], "por_volume": "noragami {n}"},
+    "minha-adoravel-cosplayer": {"nome": "Minha Adorável Cosplayer", "chave": "adoravel cosplayer",
+                                 "faltam": range(1, 17),
+                                 "consultas": ["minha adoravel cosplayer", "sono bisque doll"],
+                                 "por_volume": "minha adoravel cosplayer {n}"},
 }
-FORA = ["episode nagi", "nagi", "livro de colorir", "colorir", "ingles", "english", "japones", "japanese", "espanol", "importad", " em ing", " em jpn",
+FORA = ["artbook", "episode nagi", "nagi", "livro de colorir", "colorir", "ingles", "english", "japones", "japanese", "espanol", "importad", " em ing", " em jpn",
         "kodansha", "viz media", "unlimited", "trick", "poster", "camiseta", "pelucia", "action figure",
         "chaveiro", "caneca", "funko", "dvd", "blu-ray"]
 LOJAS_FORA = ("Telegram", "Mercado Livre", "KaBuM")
