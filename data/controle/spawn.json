@@ -1,0 +1,472 @@
+{
+ "serie": "Spawn (mensal)",
+ "quando": "2026-12-09 00:59",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Combo Spawn Vol. 01 ao Vol.11",
+   "volumes": [
+    1,
+    11
+   ],
+   "preco": 479.9,
+   "preco_lista": 599.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/spawn-vol-8.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn #29 (Spawn, 1)",
+   "volumes": [
+    1,
+    29
+   ],
+   "preco": 574.4,
+   "preco_lista": 53.61,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B000KD30PE"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Spawn Vol. 11 + Spawn Vol. 09 + Spawn Vol. 10",
+   "volumes": [
+    9,
+    10,
+    11
+   ],
+   "preco": 99.68,
+   "preco_lista": 104.93,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9G5QCW"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Spawn Vol. 11 + Spawn Vol. 10 + Spawn Vol. 09",
+   "volumes": [
+    9,
+    10,
+    11
+   ],
+   "preco": 124.6,
+   "preco_lista": 131.16,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9813BD"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Spawn 11",
+   "volumes": [
+    11
+   ],
+   "preco": 26.2,
+   "preco_lista": 34.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/spawn-11-lv544833/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Spawn Vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 31.41,
+   "preco_lista": 34.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/spawn-vol-11.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Spawn Vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 33.14,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-vol-11-todd-mcfarlane-9786555167412"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn Vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 33.68,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555167416"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Spawn Vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 34.9,
+   "preco_lista": 34.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/spawn-vol-11"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn Vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 34.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-Vol-11-156851.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn (1992 series) #11",
+   "volumes": [
+    11
+   ],
+   "preco": 574.4,
+   "preco_lista": 53.61,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0060MO2P6"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 27.7,
+   "preco_lista": 36.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525953472"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Spawn 12",
+   "volumes": [
+    12
+   ],
+   "preco": 27.7,
+   "preco_lista": 36.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/spawn-12-lv547254/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Spawn Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 33.21,
+   "preco_lista": 36.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/spawn-vol-12.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Spawn Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 34.32,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-vol-12-todd-mcfarlane-9786525953472"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Spawn Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 36.9,
+   "preco_lista": 36.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/spawn-vol-12"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Spawn - Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 36.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/spawn-vol-12"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 36.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-Vol-12-157262.aspx"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Spawn 13",
+   "volumes": [
+    13
+   ],
+   "preco": 43.1,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/spawn-13-lv556319/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Spawn vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 43.98,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-vol-13-todd-mcfarlane-9786525952475"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 45.5,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525952476"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Spawn Vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 47.9,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/spawn-vol-13"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Spawn #13: Desafio a Deus",
+   "volumes": [
+    13
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/spawn-13-desafio-a-deus"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn Vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-Vol-13-161850.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Spawn Vol. 14 + Spawn Vol. 13 + Spawn Vol. 15",
+   "volumes": [
+    13,
+    14,
+    15
+   ],
+   "preco": 129.05,
+   "preco_lista": 135.84,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9VR7CF"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Spawn Vol. 16 + Spawn Vol. 15 + Spawn Vol. 14",
+   "volumes": [
+    14,
+    15,
+    16
+   ],
+   "preco": 133.49,
+   "preco_lista": 140.52,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9FG51H"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Spawn Vol. 16 + Spawn Vol. 17 + Spawn Vol. 18",
+   "volumes": [
+    16,
+    17,
+    18
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9JFDRM"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Spawn Vol. 19 + Spawn Vol. 18 + Spawn Vol. 17",
+   "volumes": [
+    17,
+    18,
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM965Q6P"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "SPAWN N° 17",
+   "volumes": [
+    17
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma desconhecido)",
+   "url": "https://www.amazon.com.br/dp/B003A5NJP0"
+  },
+  {
+   "loja": "Monstra",
+   "titulo": "SPAWN VOLUME 18",
+   "volumes": [
+    18
+   ],
+   "preco": 25.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://lojamonstra.com.br/produto/spawn-volume-18/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn #18 : Reflections Part Three (Image Comics)",
+   "volumes": [
+    18
+   ],
+   "preco": 692.0,
+   "preco_lista": 64.58,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B000VI4K7K"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn n°18 - spawn 35 et 36",
+   "volumes": [
+    18,
+    35
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma desconhecido)",
+   "url": "https://www.amazon.com.br/dp/B003A5LF4W"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn n°21 - spawn 41 et 42",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B003A5K0NO"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn (1992) #21",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0060MO7C4"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn - Volume 25",
+   "volumes": [
+    25
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/B0DY98XJ36"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn - Volume 30",
+   "volumes": [
+    30
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/B0DY9G2S5L"
+  }
+ ]
+}
