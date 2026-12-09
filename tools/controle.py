@@ -41,8 +41,12 @@ SERIES = {
     "food-wars": {"nome": "Food Wars", "chave": "food wars", "faltam": range(1, 37),
                   "consultas": ["food wars", "food wars shokugeki no soma", "food wars panini"],
                   "por_volume": "food wars {n}"},
+    "blue-lock": {"nome": "Blue Lock", "chave": "blue lock", "faltam": range(1, 38),
+                  "consultas": ["blue lock", "kit blue lock", "box blue lock", "colecao blue lock",
+                                "blue lock pack", "blue lock panini"],
+                  "por_volume": "blue lock {n}"},
 }
-FORA = ["ingles", "english", "japones", "japanese", "espanol", "importad", " em ing", " em jpn",
+FORA = ["episode nagi", "nagi", "livro de colorir", "colorir", "ingles", "english", "japones", "japanese", "espanol", "importad", " em ing", " em jpn",
         "kodansha", "viz media", "unlimited", "trick", "poster", "camiseta", "pelucia", "action figure",
         "chaveiro", "caneca", "funko", "dvd", "blu-ray"]
 LOJAS_FORA = ("Telegram", "Mercado Livre", "KaBuM")
@@ -52,8 +56,11 @@ LIMITE_LOJA = 14 * 60
 
 def volumes(titulo: str) -> list[int]:
     t = normalizar(titulo)
+    pacote = any(p in t for p in ("pacote", "colecao", "kit", "box", " ao ", "lote"))
     m = re.search(r"(\d{1,2})\s*(?:a|ao|-|~|e)\s*(\d{1,2})\b", t)
-    if m and ("pacote" in t or "colecao" in t or "kit" in t or "box" in t or " ao " in t):
+    if not m and pacote:
+        m = re.search(r"\b(\d{1,2}) (\d{1,2})\b", t)     # "26-30" vira "26 30" na normalização
+    if m and pacote:
         a, b = int(m.group(1)), int(m.group(2))
         if 0 < a < b <= 40:
             return list(range(a, b + 1))
