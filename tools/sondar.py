@@ -415,6 +415,24 @@ def main():
         if alvo in pedidos and urls:
             (PASTA / f"{alvo}.txt").write_text("".join(rede(u) for u in urls), encoding="utf-8")
             print(alvo, "ok")
+    if "panini-gql" in pedidos:
+        from urllib.parse import quote
+        linhas = []
+        for termo in ("noragami", "adoravel cosplayer", "sono bisque doll"):
+            q = ('{products(search:"%s",pageSize:60){total_count items{name url_key stock_status '
+                 'price_range{minimum_price{final_price{value}}}}}}' % termo)
+            r = httpx.get("https://panini.com.br/graphql?query=" + quote(q), headers=CAB, timeout=30)
+            linhas.append(f"## {termo}: HTTP {r.status_code}")
+            try:
+                d = r.json()["data"]["products"]
+                linhas.append(f"total {d['total_count']}")
+                for it in d["items"]:
+                    pr = it["price_range"]["minimum_price"]["final_price"]["value"]
+                    linhas.append(f"{it['stock_status']}\t{pr}\t{it['name']}\t{it['url_key']}")
+            except Exception as e:
+                linhas.append(f"erro {e}: {r.text[:300]}")
+        (PASTA / "panini-gql.txt").write_text("\n".join(linhas) + "\n", encoding="utf-8")
+        print("panini-gql ok")
     if "kabum-json" in pedidos:
         r = httpx.get(ALVOS["kabum"][0][1], headers=CAB, timeout=20)
         d = r.json()["data"]
