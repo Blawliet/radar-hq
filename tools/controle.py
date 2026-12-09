@@ -26,6 +26,8 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name
 logging.getLogger("httpx").setLevel(logging.WARNING)
 log = logging.getLogger("controle")
 
+BRINQUEDO = ["action figure", "boneco", "figura", "figure", "funko", "estatua", "mcfarlane toys", "camiseta",
+             "poster", "dvd", "blu ray", "jogo", "game", "chaveiro", "caneca"]
 SERIES = {
     "air-gear": {"nome": "Air Gear", "chave": "air gear", "faltam": range(11, 38),
                  "consultas": ["air gear", "air gear panini", "air gear manga"],
@@ -51,6 +53,17 @@ SERIES = {
                                  "faltam": range(1, 17),
                                  "consultas": ["minha adoravel cosplayer", "sono bisque doll"],
                                  "por_volume": "minha adoravel cosplayer {n}"},
+    "spawn-origens": {"nome": "Spawn Origens", "chave": "spawn origens",
+                      "faltam": [12, 15] + list(range(17, 36)),
+                      "consultas": ["spawn origens", "spawn origens panini"],
+                      "por_volume": "spawn origens {n}",
+                      "evitar": BRINQUEDO},
+    "spawn": {"nome": "Spawn (mensal)", "chave": "spawn", "faltam": range(11, 31),
+              "consultas": ["spawn panini", "spawn vol"], "por_volume": "spawn vol {n}",
+              "evitar": BRINQUEDO + ["origens", "omnibus", "rei spawn", "king spawn", "cogliostro", "sam e twitch",
+                                     "sam and twitch", "twitch", "medieval", "compendio", "batman", "pistoleiro",
+                                     "gunslinger", "apresenta", "condenados", "scorched", "universo", "curse",
+                                     "maldicao", "she spawn", "monolith", "anjo", "angela", "violator", "malebolgia"]},
 }
 FORA = ["artbook", "episode nagi", "nagi", "livro de colorir", "colorir", "ingles", "english", "japones", "japanese", "espanol", "importad", " em ing", " em jpn",
         "kodansha", "viz media", "unlimited", "trick", "poster", "camiseta", "pelucia", "action figure",
@@ -81,6 +94,8 @@ def pertence(titulo: str, serie: dict) -> bool:
     if serie["chave"] not in t:
         return False
     if serie["chave"] == "orbe" and "movimento" not in t:
+        return False
+    if any(f in t for f in serie.get("evitar", [])):
         return False
     return not any(f in t for f in FORA)
 
