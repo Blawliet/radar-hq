@@ -1,5 +1,5 @@
 # Varredura geral diária dos painéis de controle (Bruno e Thiago).
-# Cada série roda num job separado, três por vez; no fim baixa as capas novas e
+# Cada série roda num job separado, cinco por vez; no fim baixa as capas novas e
 # remonta os CSVs dos painéis em data/painel/. Quem sobe os CSVs para os painéis é
 # a rotina agendada do Claude, algumas horas depois.
 name: Controle diário
@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 60
     strategy:
       fail-fast: false
-      max-parallel: 3
+      max-parallel: 5
       matrix:
         serie: [air-gear, we-never-learn, orbe, terra-das-gemas, food-wars, blue-lock, noragami,
                 minha-adoravel-cosplayer, spawn-origens, spawn, jujutsu-kaisen, black-clover, dr-stone,
