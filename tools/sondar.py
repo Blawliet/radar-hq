@@ -76,6 +76,11 @@ ALVOS: dict[str, list[tuple[str, str]]] = {
         ("busca", "https://www.enjoei.com.br/s?q=air+gear&sr=same_country"),
         ("busca2", "https://www.enjoei.com.br/s?q=spawn+origens"),
     ],
+    "mythos": [
+        ("home", "https://www.lojamythos.com.br/"),
+        ("busca", "https://www.lojamythos.com.br/busca?q=hellboy"),
+        ("busca2", "https://www.lojamythos.com.br/search?q=hellboy"),
+    ],
     "olx": [
         ("busca", "https://www.olx.com.br/brasil?q=air+gear"),
         ("busca2", "https://www.olx.com.br/brasil?q=spawn+origens"),
