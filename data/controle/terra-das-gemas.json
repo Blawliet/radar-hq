@@ -1,8 +1,8 @@
 {
  "serie": "Terra das Gemas",
- "quando": "2026-12-08 16:22",
+ "quando": "2026-12-09 22:20",
  "lojas": [
-  "Mundos Infinitos"
+  "Amora Bookstore"
  ],
  "achados": [
   {
@@ -162,18 +162,6 @@
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-02-127200.aspx"
   },
   {
-   "loja": "Amora Bookstore",
-   "titulo": "Terra das Gemas 2",
-   "volumes": [
-    2
-   ],
-   "preco": 32.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Woo API: sem estoque",
-   "url": "https://amorabookstore.com.br/produto/terra-das-gemas-2/"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Terra das Gemas - Vol.02",
    "volumes": [
@@ -184,6 +172,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/terra-das-gemas-vol-02"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Terra das Gemas 2",
+   "volumes": [
+    2
+   ],
+   "preco": 32.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/terra-das-gemas-2/"
   },
   {
    "loja": "Leitura",
@@ -210,18 +210,6 @@
    "url": "https://www.amazon.com.br/dp/6586799503"
   },
   {
-   "loja": "Amora Bookstore",
-   "titulo": "Terra das gemas 3",
-   "volumes": [
-    3
-   ],
-   "preco": 32.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo API: em estoque",
-   "url": "https://amorabookstore.com.br/produto/terra-das-gemas-3/"
-  },
-  {
    "loja": "Mundos Infinitos",
    "titulo": "Mangá | Terra das Gemas (Houseki no Kuni) - 03",
    "volumes": [
@@ -232,6 +220,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-03-127201.aspx"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Terra das gemas 3",
+   "volumes": [
+    3
+   ],
+   "preco": 32.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/terra-das-gemas-3/"
   },
   {
    "loja": "Rika Comic Shop",
@@ -551,18 +551,6 @@
    "url": "https://www.amazon.com.br/dp/8583624453"
   },
   {
-   "loja": "Amora Bookstore",
-   "titulo": "Terra das Gemas 8",
-   "volumes": [
-    8
-   ],
-   "preco": 32.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo API: em estoque",
-   "url": "https://amorabookstore.com.br/produto/terra-das-gemas-8/"
-  },
-  {
    "loja": "Mundos Infinitos",
    "titulo": "Mangá | Terra das Gemas (Houseki no Kuni) - 08",
    "volumes": [
@@ -573,6 +561,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-Volume-08-137041.aspx"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Terra das Gemas 8",
+   "volumes": [
+    8
+   ],
+   "preco": 32.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/terra-das-gemas-8/"
   },
   {
    "loja": "Amazon Brasil",
@@ -626,18 +626,6 @@
    "url": "https://www.comix.com.br/terra-das-gemas-volume-09.html"
   },
   {
-   "loja": "Amora Bookstore",
-   "titulo": "Terra das Gemas 9",
-   "volumes": [
-    9
-   ],
-   "preco": 32.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo API: em estoque",
-   "url": "https://amorabookstore.com.br/produto/terra-das-gemas-9/"
-  },
-  {
    "loja": "Mundos Infinitos",
    "titulo": "Mangá | Terra das Gemas (Houseki no Kuni) - 09",
    "volumes": [
@@ -648,6 +636,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-Volume-09-137891.aspx"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Terra das Gemas 9",
+   "volumes": [
+    9
+   ],
+   "preco": 32.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/terra-das-gemas-9/"
   },
   {
    "loja": "Leitura",
@@ -686,18 +686,6 @@
    "url": "https://comicboom.com.br/terra-das-gemas-houseki-no-kuni-10"
   },
   {
-   "loja": "Amora Bookstore",
-   "titulo": "Terra das Gemas 10",
-   "volumes": [
-    10
-   ],
-   "preco": 32.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo API: em estoque",
-   "url": "https://amorabookstore.com.br/produto/terra-das-gemas-10/"
-  },
-  {
    "loja": "Mundos Infinitos",
    "titulo": "Mangá | Terra das Gemas (Houseki no Kuni): Volume 10",
    "volumes": [
@@ -708,6 +696,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-Volume-10-142372.aspx"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Terra das Gemas 10",
+   "volumes": [
+    10
+   ],
+   "preco": 32.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/terra-das-gemas-10/"
   },
   {
    "loja": "Amazon Brasil",
@@ -746,18 +746,6 @@
    "url": "https://leitura.com.br/produto/terra-das-gemas-houseki-no-kuni-volume-11-haruko-ichikawa-9788583624424"
   },
   {
-   "loja": "Amora Bookstore",
-   "titulo": "Terra das Gemas 11",
-   "volumes": [
-    11
-   ],
-   "preco": 39.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo API: em estoque",
-   "url": "https://amorabookstore.com.br/produto/terra-das-gemas-11/"
-  },
-  {
    "loja": "Mundos Infinitos",
    "titulo": "Mangá | Terra das Gemas (Houseki no Kuni) - 11",
    "volumes": [
@@ -768,6 +756,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-Volume-11-152881.aspx"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Terra das Gemas 11",
+   "volumes": [
+    11
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/terra-das-gemas-11/"
   },
   {
    "loja": "Amazon Brasil",
