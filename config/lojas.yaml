@@ -144,6 +144,15 @@ lojas:
   # site montado por JavaScript e protegido pelo Cloudflare: cada página abre num
   # navegador novo. A busca é /catalogo?q= e a página do produto tem JSON-LD com preço
   # e estoque
+  # Loja da editora Mythos (Tray). Costuma ter promoção dos próprios títulos
+  # (Tex, Dylan Dog, Hellboy, Conan, Juiz Dredd...). A Shopee deles barra o robô.
+  - nome: Loja Mythos
+    adaptador: html
+    base: https://www.lojamythos.com.br
+    busca: "/loja/busca.php?loja=okurs8s9&palavra_busca={q}"
+    seletor_produto: "a.info-product"
+    max_resultados: 12
+
   - nome: Leitura
     adaptador: html
     base: https://leitura.com.br
