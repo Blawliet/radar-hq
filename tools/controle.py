@@ -72,6 +72,11 @@ SERIES = {
                                 "por_volume": "espetacular homem aranha edicao definitiva {n}",
                                 "evitar": ["colecao definitiva", "salvat", "omnibus", "marvel saga", "biblioteca historica",
                                            "miranha", "miles morales", "superior", "noir", "pelucia", "funko"]},
+    "diarios-apotecaria": {"nome": "Diários de uma Apotecária", "chave": "apotecaria", "faltam": range(1, 21),
+                           "consultas": ["diarios de uma apotecaria manga", "diarios de uma apotecaria"],
+                           "por_volume": "diarios de uma apotecaria {n}",
+                           "evitar": ["light novel", "novel", "editora alt", "romance", "kit literatura", "artbook",
+                                      "colorir", "poster", "caneca", "pelucia", "chaveiro"]},
     "janela-triangular": {"nome": "A Noite Além da Janela Triangular", "chave": "janela triangular",
                           "faltam": range(6, 11), "consultas": ["noite alem da janela triangular", "janela triangular"],
                           "por_volume": "janela triangular {n}"},
@@ -132,6 +137,7 @@ TITULOS = {   # nome como a editora escreve, com pontuação, para a 2ª e 3ª t
     "jujutsu-kaisen": ["Jujutsu Kaisen: Batalha de Feiticeiros", "Jujutsu Kaisen"], "black-clover": ["Black Clover"],
     "dr-stone": ["Dr. Stone", "Dr Stone"], "janela-triangular": ["A Noite Além da Janela Triangular"],
     "spawn-origens": ["Spawn: Origens", "Spawn Origens"], "spawn": ["Spawn"],
+    "diarios-apotecaria": ["Diários de uma Apotecária", "Kusuriya no Hitorigoto"],
     "homem-aranha-definitiva": ["O Espetacular Homem-Aranha: Edição Definitiva", "Homem-Aranha Edição Definitiva"],
 }
 
