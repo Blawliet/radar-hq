@@ -54,6 +54,21 @@ SERIES = {
                                  "faltam": range(1, 17),
                                  "consultas": ["minha adoravel cosplayer", "sono bisque doll"],
                                  "por_volume": "minha adoravel cosplayer {n}"},
+    "jujutsu-kaisen": {"nome": "Jujutsu Kaisen", "chave": "jujutsu kaisen",
+                       "faltam": [5, 6, 7, 9, 10, 11, 12, 13] + list(range(15, 31)),
+                       "consultas": ["jujutsu kaisen", "jujutsu kaisen panini"], "por_volume": "jujutsu kaisen {n}",
+                       "evitar": ["modulo", "fanbook", "guia oficial", "romance", "light novel", "colorir", "artbook",
+                                  "cards", "card game"]},
+    "black-clover": {"nome": "Black Clover", "chave": "black clover", "faltam": range(13, 39),
+                     "consultas": ["black clover", "black clover panini"], "por_volume": "black clover {n}",
+                     "evitar": ["quartet knights", "romance", "light novel", "guia", "artbook", "colorir",
+                                "grimorio perfeito"]},
+    "dr-stone": {"nome": "Dr. Stone", "chave": "dr stone", "faltam": [8] + list(range(13, 28)),
+                 "consultas": ["dr stone", "dr stone panini"], "por_volume": "dr stone {n}",
+                 "evitar": ["reboot", "byakuya", "science future", "4d"]},
+    "janela-triangular": {"nome": "A Noite Além da Janela Triangular", "chave": "janela triangular",
+                          "faltam": range(6, 11), "consultas": ["noite alem da janela triangular", "janela triangular"],
+                          "por_volume": "janela triangular {n}"},
     "spawn-origens": {"nome": "Spawn Origens", "chave": "spawn origens",
                       "faltam": [12, 15] + list(range(17, 36)),
                       "consultas": ["spawn origens", "spawn origens panini"],
@@ -87,7 +102,7 @@ def volumes(titulo: str) -> list[int]:
     nums = re.findall(r"(?:vol(?:ume)?\.?|n[oº°]?\.?|#|-|–)\s*0*(\d{1,2})\b", t)
     if not nums:
         nums = re.findall(r"\b0*(\d{1,2})\b(?!.*\b\d{1,2}\b)", t)
-    return sorted({int(n) for n in nums if 0 < int(n) <= 40})
+    return sorted({int(n) for n in nums if 0 <= int(n) <= 40})
 
 
 def pertence(titulo: str, serie: dict) -> bool:
