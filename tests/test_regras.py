@@ -474,6 +474,17 @@ def test_esgotado_em_produtos_relacionados_nao_conta():
     assert validar_html("https://l.com/produto/x/", "https://l.com/produto/x/", 200, html, False, sinal_externo=True).disponivel
 
 
+def test_indisponivel_em_carrossel_de_relacionados_nao_conta():
+    # Loja Mythos (Tray): os relacionados ficam num carrossel "list-product swiper-wrapper"
+    html = """<html><body><h1>DYLAN DOG OMNIBUS VOL. 04</h1>
+    <script type="application/ld+json">{"@type":"Product","offers":{"price":"149.9","availability":"http://schema.org/InStock"}}</script>
+    <div class="product-price">R$ 149,90</div><button>Comprar</button>
+    <div class="list-product swiper-wrapper"><div class="item swiper-slide"><div class="product nb"><a class="info-product">
+    <div class="box-price"><div class="product-price"><p>Indisponível</p></div></div></a></div></div></div>
+    </body></html>"""
+    assert validar_html("https://l.com/x", "https://l.com/x", 200, html, False).disponivel
+
+
 @pytest.mark.parametrize("titulo,alerta", [
     ("Tartarugas Ninja Edição Absoluta Vol. 3", True),
     ("Power Rangers e Tartarugas Ninja Vol. 2", False),

@@ -161,7 +161,7 @@ def _botao_habilitado(soup) -> bool | None:
 
 
 VITRINE = re.compile(r"related|upsell|up-sells|cross-sell|crosssell|vitrine|carousel|carrossel|"
-                     r"recommend|recomend|similar|shelf|you-may|veja-tambem|quem-viu|products-grid|product-list", re.I)
+                     r"recommend|recomend|similar|shelf|you-may|veja-tambem|quem-viu|products-grid|product-list|list-product|swiper", re.I)
 
 
 def _em_vitrine(el) -> bool:
