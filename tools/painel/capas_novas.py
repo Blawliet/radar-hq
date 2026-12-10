@@ -21,6 +21,10 @@ CAPAS = RAIZ / "data" / "controle" / "capas"
 SAIDA = RAIZ / "data" / "painel" / "capas_novas"
 
 
+# capas baixadas que vieram erradas (conferidas à mão): nunca subir
+ERRADAS = {"black-clover-16", "black-clover-27", "black-clover-34"}
+
+
 def preparar(origem: Path, destino: Path) -> None:
     im = Image.open(origem).convert("RGB")
     fundo = Image.new("RGB", im.size, im.getpixel((0, 0)))
@@ -45,7 +49,7 @@ def main() -> None:
     mapa = json.load(open(AQUI / "capas_bruno.json"))
     for r in csv.DictReader(open(RAIZ / "data" / "painel" / "bruno" / "volumes.csv", encoding="utf-8")):
         k = r["chave"]
-        if k in mapa:
+        if k in mapa or k in ERRADAS:
             continue
         f = achar(k)
         if f:

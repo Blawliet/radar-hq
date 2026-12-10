@@ -91,8 +91,10 @@ def varrer(pagina, chave: str, serie: dict) -> list[dict]:
                 pagina.goto(url, timeout=45000, wait_until="domcontentloaded")
                 seletor = "div.c-product-card" if site == "Enjoei" else "section.olx-adcard"
                 try:
-                    pagina.wait_for_selector(seletor, timeout=15000)
-                except Exception:  # noqa: BLE001  (busca sem resultado)
+                    pagina.wait_for_selector(seletor, timeout=20000, state="attached")
+                except Exception:  # noqa: BLE001  (busca sem resultado ou página diferente)
+                    log.info("%s %r: nenhum cartão (título da página: %r, %d bytes)", site, q,
+                             pagina.title()[:80], len(pagina.content()))
                     continue
                 pagina.mouse.wheel(0, 4000)
                 pagina.wait_for_timeout(1500)
