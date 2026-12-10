@@ -66,6 +66,12 @@ SERIES = {
     "dr-stone": {"nome": "Dr. Stone", "chave": "dr stone", "faltam": [8] + list(range(13, 28)),
                  "consultas": ["dr stone", "dr stone panini"], "por_volume": "dr stone {n}",
                  "evitar": ["reboot", "byakuya", "science future", "4d"]},
+    "homem-aranha-definitiva": {"nome": "O Espetacular Homem-Aranha: Edição Definitiva", "chave": "homem aranha",
+                                "exige": ["definitiv"], "faltam": range(2, 23),
+                                "consultas": ["espetacular homem aranha edicao definitiva", "homem aranha edicao definitiva"],
+                                "por_volume": "espetacular homem aranha edicao definitiva {n}",
+                                "evitar": ["colecao definitiva", "salvat", "omnibus", "marvel saga", "biblioteca historica",
+                                           "miranha", "miles morales", "superior", "noir", "pelucia", "funko"]},
     "janela-triangular": {"nome": "A Noite Além da Janela Triangular", "chave": "janela triangular",
                           "faltam": range(6, 11), "consultas": ["noite alem da janela triangular", "janela triangular"],
                           "por_volume": "janela triangular {n}"},
@@ -109,6 +115,8 @@ def pertence(titulo: str, serie: dict) -> bool:
     t = " " + normalizar(titulo) + " "
     if not any(c in t for c in serie.get("chaves", [serie["chave"]])):
         return False
+    if not all(c in t for c in serie.get("exige", [])):
+        return False
     if serie["chave"] == "orbe" and "movimento" not in t:
         return False
     if any(f in t for f in serie.get("evitar", [])):
@@ -124,6 +132,7 @@ TITULOS = {   # nome como a editora escreve, com pontuação, para a 2ª e 3ª t
     "jujutsu-kaisen": ["Jujutsu Kaisen: Batalha de Feiticeiros", "Jujutsu Kaisen"], "black-clover": ["Black Clover"],
     "dr-stone": ["Dr. Stone", "Dr Stone"], "janela-triangular": ["A Noite Além da Janela Triangular"],
     "spawn-origens": ["Spawn: Origens", "Spawn Origens"], "spawn": ["Spawn"],
+    "homem-aranha-definitiva": ["O Espetacular Homem-Aranha: Edição Definitiva", "Homem-Aranha Edição Definitiva"],
 }
 
 

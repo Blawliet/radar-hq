@@ -32,7 +32,7 @@ jobs:
       matrix:
         serie: [air-gear, we-never-learn, orbe, terra-das-gemas, food-wars, blue-lock, noragami,
                 minha-adoravel-cosplayer, spawn-origens, spawn, jujutsu-kaisen, black-clover, dr-stone,
-                janela-triangular, "pessoa:thiago"]
+                janela-triangular, homem-aranha-definitiva, "pessoa:thiago"]
     env:
       TZ: America/Sao_Paulo
     steps:
