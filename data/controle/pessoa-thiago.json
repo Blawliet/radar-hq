@@ -1,6 +1,6 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-10 14:09",
+ "quando": "2026-12-10 14:43",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -511,6 +511,17 @@
   },
   {
    "item": "coringa-o-mundo",
+   "loja": "Monstra",
+   "titulo": "CORINGA: O MUNDO",
+   "volume": null,
+   "preco": 89.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "JSON-LD diz outofstock",
+   "url": "https://lojamonstra.com.br/produto/coringa-o-mundo/"
+  },
+  {
+   "item": "coringa-o-mundo",
    "loja": "Mundos Infinitos",
    "titulo": "DC | Coringa: O Mundo",
    "volume": null,
@@ -577,6 +588,17 @@
   },
   {
    "item": "dylan-dog-omnibus",
+   "loja": "Loja Mythos",
+   "titulo": "DYLAN DOG OMNIBUS VOL. 04",
+   "volume": 4,
+   "preco": 149.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-04-novembro2025"
+  },
+  {
+   "item": "dylan-dog-omnibus",
    "loja": "Mundos Infinitos",
    "titulo": "Comics | Dylan Dog omnibus vol. 4",
    "volume": 4,
@@ -585,6 +607,17 @@
    "disponivel": true,
    "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Dylan-Dog-omnibus-vol-4-156551.aspx"
+  },
+  {
+   "item": "dylan-dog-omnibus",
+   "loja": "Loja Mythos",
+   "titulo": "DYLAN DOG OMNIBUS VOL. 05",
+   "volume": 5,
+   "preco": 159.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-05-fevereiro2026"
   },
   {
    "item": "dylan-dog-omnibus",
@@ -621,25 +654,14 @@
   },
   {
    "item": "dylan-dog-omnibus",
-   "loja": "Loja Mythos",
-   "titulo": "DYLAN DOG OMNIBUS VOL. 04",
-   "volume": 4,
-   "preco": 149.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-04-novembro2025"
-  },
-  {
-   "item": "dylan-dog-omnibus",
-   "loja": "Loja Mythos",
-   "titulo": "DYLAN DOG OMNIBUS VOL. 05",
+   "loja": "Monstra",
+   "titulo": "DYLAN DOG OMNIBUS VOL. 5: MORGANA",
    "volume": 5,
    "preco": 159.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-05-fevereiro2026"
+   "motivo": "JSON-LD diz outofstock",
+   "url": "https://lojamonstra.com.br/produto/dylan-dog-omnibus-vol-5-morgana/"
   },
   {
    "item": "dylan-dog-omnibus",
@@ -709,6 +731,17 @@
   },
   {
    "item": "fantasma-fase-dc",
+   "loja": "Loja Mythos",
+   "titulo": "O FANTASMA ? A FASE DC",
+   "volume": null,
+   "preco": 259.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-o-fantasma-a-fase-dc-junho2026"
+  },
+  {
+   "item": "fantasma-fase-dc",
    "loja": "Mundos Infinitos",
    "titulo": "Comics | O Fantasma - A Fase Dc comics Completa",
    "volume": null,
@@ -717,17 +750,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Comics-O-Fantasma-A-Fase-Dc-comics-Completa-161787.aspx"
-  },
-  {
-   "item": "fantasma-fase-dc",
-   "loja": "Loja Mythos",
-   "titulo": "O FANTASMA ? A FASE DC",
-   "volume": null,
-   "preco": 259.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-o-fantasma-a-fase-dc-junho2026"
   },
   {
    "item": "fantasma-fase-dc",
@@ -918,6 +940,17 @@
   },
   {
    "item": "lv-outro-lanterna",
+   "loja": "Leitura",
+   "titulo": "O Melhor Da DC - Lanterna Verde: O Outro Lanterna Verde da Terra",
+   "volume": null,
+   "preco": 219.38,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/o-melhor-da-dc-lanterna-verde-o-outro-lanterna-verde-da-terra-sid-greene-9786525946535"
+  },
+  {
+   "item": "lv-outro-lanterna",
    "loja": "Loja Panini",
    "titulo": "O Melhor Da DC - Lanterna Verde: O Outro Lanterna Verde Da Terra",
    "volume": null,
@@ -951,14 +984,14 @@
   },
   {
    "item": "lv-outro-lanterna",
-   "loja": "Leitura",
-   "titulo": "O Melhor Da DC - Lanterna Verde: O Outro Lanterna Verde da Terra",
+   "loja": "Monstra",
+   "titulo": "O MELHOR DA DC - LANTERNA VERDE: O OUTRO LANTERNA VERDE DA TERRA",
    "volume": null,
-   "preco": null,
+   "preco": 229.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/o-melhor-da-dc-lanterna-verde-o-outro-lanterna-verde-da-terra-sid-greene-9786525946535"
+   "motivo": "JSON-LD diz outofstock",
+   "url": "https://lojamonstra.com.br/produto/o-melhor-da-dc-lanterna-verde-o-outro-lanterna-verde-da-terra/"
   },
   {
    "item": "nossos-melhores-amigos-friends",
@@ -1696,6 +1729,17 @@
    "disponivel": true,
    "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Livro-Tartarugas-Ninja-O-Ultimo-Ronin-II-Re-evolucao-163214.aspx"
+  },
+  {
+   "item": "tmnt-ultimo-ronin",
+   "loja": "Monstra",
+   "titulo": "TARTARUGAS NINJA: O ÚLTIMO RONIN",
+   "volume": null,
+   "preco": 119.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "JSON-LD diz outofstock",
+   "url": "https://lojamonstra.com.br/produto/tartarugas-ninja-o-ultimo-ronin/"
   },
   {
    "item": "tmnt-ultimo-ronin",
