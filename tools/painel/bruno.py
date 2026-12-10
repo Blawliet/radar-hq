@@ -191,6 +191,25 @@ for k, v, tit, p, slug in [
     ("noragami", 23, "Noragami Vol. 23", 34.90, "noragami-vol-23-amawb023r")]:
     rows.append(dict(serie=k, volume=v, volumes=str(v), tipo="avulso", loja="Loja Panini", titulo=tit, preco=p,
                      preco_lista="", situacao="Esgotado", novo_usado="Novo", fonte=PAN, url="https://panini.com.br/" + slug))
+# Anúncios do Enjoei e da OLX lidos todo dia por tools/anuncios.py: substituem os anotados à mão
+AUTO = RAIZ / "data" / "controle" / "anuncios"
+for k in SERIES:
+    arq = AUTO / f"{k}.json"
+    if not arq.exists(): continue
+    d = json.load(open(arq, encoding="utf-8"))
+    q = d.get("quando", "")
+    fonte = f"Anúncio lido em {q[8:10]}/{q[5:7]} (conferir com quem vende)" if len(q) >= 10 else "Anúncio (conferir)"
+    rows = [r for r in rows if not (r["serie"] == k and r["loja"] in ("OLX", "Enjoei"))]
+    ini = INICIO.get(k, 1); tot = SERIES[k][1]
+    for a in d["achados"]:
+        vols = [v for v in a["volumes"] if ini <= v <= tot]
+        if a["volumes"] and not vols: continue
+        vt = a["volumes_txt"] if not a["volumes"] else faixa(vols)
+        uf = f" ({a['uf']})" if a.get("uf") else ""
+        rows.append(dict(serie=k, volume=vols[0] if len(vols) == 1 else "", volumes=vt,
+                         tipo="avulso" if len(vols) == 1 else "pacote", loja=a["loja"], titulo=a["titulo"] + uf,
+                         preco=a["preco"] or "", preco_lista="", situacao="Conferir no site",
+                         novo_usado="Novo" if a["novo"] else "Usado", fonte=fonte, url=a["url"]))
 for i, r in enumerate(rows): r["id"] = i + 1
 campos = ["id","serie","volume","volumes","tipo","loja","titulo","preco","preco_lista","situacao","novo_usado","fonte","url"]
 with open(OUT / "ofertas.csv","w",newline="",encoding="utf-8") as f:
