@@ -1,23 +1,26 @@
 {
  "serie": "Spawn (mensal)",
- "quando": "2026-12-09 22:25",
+ "quando": "2026-12-10 11:52",
  "lojas": [
-  "Livrarias Curitiba"
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Comix Book Shop",
-   "titulo": "Combo Spawn Vol. 01 ao Vol.11",
-   "volumes": [
-    1,
-    11
-   ],
-   "preco": 479.9,
-   "preco_lista": 599.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/spawn-vol-8.html"
-  },
   {
    "loja": "Amazon Brasil",
    "titulo": "Spawn #29 (Spawn, 1)",
@@ -46,20 +49,6 @@
    "url": "https://www.amazon.com.br/dp/B0HM9G5QCW"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Spawn Vol. 11 + Spawn Vol. 10 + Spawn Vol. 09",
-   "volumes": [
-    9,
-    10,
-    11
-   ],
-   "preco": 124.6,
-   "preco_lista": 131.16,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9813BD"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Spawn 11",
    "volumes": [
@@ -70,18 +59,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/spawn-11-lv544833/p"
-  },
-  {
-   "loja": "Comix Book Shop",
-   "titulo": "Spawn Vol. 11",
-   "volumes": [
-    11
-   ],
-   "preco": 31.41,
-   "preco_lista": 34.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/spawn-vol-11.html"
   },
   {
    "loja": "Leitura",
@@ -145,6 +122,19 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Spawn n°11 - spawn n°21 et 22",
+   "volumes": [
+    11,
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B003X12HDQ"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Spawn Vol. 12",
    "volumes": [
     12
@@ -166,18 +156,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/spawn-12-lv547254/p"
-  },
-  {
-   "loja": "Comix Book Shop",
-   "titulo": "Spawn Vol. 12",
-   "volumes": [
-    12
-   ],
-   "preco": 33.21,
-   "preco_lista": 36.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/spawn-vol-12.html"
   },
   {
    "loja": "Leitura",
@@ -226,6 +204,19 @@
    "disponivel": true,
    "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-Vol-12-157262.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn n°12 - spawn 23 et 24",
+   "volumes": [
+    12,
+    23
+   ],
+   "preco": 354.95,
+   "preco_lista": 33.12,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B003A5JQHU"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -343,6 +334,30 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Spawn No. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 587.87,
+   "preco_lista": 618.81,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B002USZEH4"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn Origins Vol 17 TP by McFarlane, Todd, Holguin, Brian (2013) Paperback",
+   "volumes": [
+    17
+   ],
+   "preco": 1586.0,
+   "preco_lista": 148.02,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B00YDJ6QMA"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Coleção Spawn Vol. 19 + Spawn Vol. 18 + Spawn Vol. 17",
    "volumes": [
     17,
@@ -375,8 +390,8 @@
    ],
    "preco": 25.0,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo API: em estoque (página: aviso na página: 'esgotado')",
+   "disponivel": false,
+   "motivo": "aviso na página: 'esgotado'",
    "url": "https://lojamonstra.com.br/produto/spawn-volume-18/"
   },
   {
@@ -393,16 +408,39 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Spawn n°18 - spawn 35 et 36",
+   "titulo": "Spawn: Origins Volume 18 (Spawn Origins Collection) by Todd McFarlane Brian Holguin(2013-05-28)",
    "volumes": [
-    18,
-    35
+    18
    ],
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma desconhecido)",
-   "url": "https://www.amazon.com.br/dp/B003A5LF4W"
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B00NPOYCDO"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn (1992 series) #20",
+   "volumes": [
+    20
+   ],
+   "preco": 701.0,
+   "preco_lista": 65.42,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B0060MO6NY"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn No. 20",
+   "volumes": [
+    20
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B002USU4JC"
   },
   {
    "loja": "Amazon Brasil",
@@ -430,6 +468,80 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Spawn (1992 series) #22",
+   "volumes": [
+    22
+   ],
+   "preco": 221.71,
+   "preco_lista": 20.69,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0060MO85A"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn No. 22",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B002USU4T2"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn n° 22",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B003TXA5X2"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "SPAWN N° 22",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B00EWSPCJ0"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Spawn # 23",
+   "volumes": [
+    23
+   ],
+   "preco": 35.0,
+   "preco_lista": 35.0,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/spawn---2330096849/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Spawn Vol. 24 + Spawn Vol. 25 + Spawn Vol. 23",
+   "volumes": [
+    23,
+    24,
+    25
+   ],
+   "preco": 152.18,
+   "preco_lista": 160.19,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9N9QCM"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Spawn - Volume 25",
    "volumes": [
     25
@@ -439,6 +551,138 @@
    "disponivel": false,
    "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/B0DY98XJ36"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn #25",
+   "volumes": [
+    25
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B002YB9U68"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn World: 26",
+   "volumes": [
+    26
+   ],
+   "preco": 125.92,
+   "preco_lista": 31.48,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B0HRJHQF5S"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn - Volume 26",
+   "volumes": [
+    26
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/B0DY8V9SRW"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn n°26 - spawn 50 (2° partie) et 51",
+   "volumes": [
+    26
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B003A5JS1O"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn No. 26",
+   "volumes": [
+    26
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B002UT78KY"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn - Volume 27",
+   "volumes": [
+    27
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/B0DY9K9RP3"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn n°27 - spawn 52 et 53",
+   "volumes": [
+    27
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B003A5GOE8"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn No. 27",
+   "volumes": [
+    27
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B002UT18S2"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn No. 28",
+   "volumes": [
+    28
+   ],
+   "preco": 699.96,
+   "preco_lista": 736.8,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B002UT78RW"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn #28",
+   "volumes": [
+    28
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/B083V2LZ7T"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "SPAWN N° 28",
+   "volumes": [
+    28
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma desconhecido)",
+   "url": "https://www.amazon.com.br/dp/B003A5GOHA"
   },
   {
    "loja": "Amazon Brasil",
