@@ -199,7 +199,8 @@ for k in SERIES:
     d = json.load(open(arq, encoding="utf-8"))
     q = d.get("quando", "")
     fonte = f"Anúncio lido em {q[8:10]}/{q[5:7]} (conferir com quem vende)" if len(q) >= 10 else "Anúncio (conferir)"
-    rows = [r for r in rows if not (r["serie"] == k and r["loja"] in ("OLX", "Enjoei"))]
+    lidas = {a["loja"] for a in d["achados"]} | {"Enjoei"}   # OLX costuma barrar o GitHub: aí ficam os anotados à mão
+    rows = [r for r in rows if not (r["serie"] == k and r["loja"] in lidas)]
     ini = INICIO.get(k, 1); tot = SERIES[k][1]
     for a in d["achados"]:
         vols = [v for v in a["volumes"] if ini <= v <= tot]

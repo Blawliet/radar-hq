@@ -82,10 +82,15 @@ def consultas(chave: str, serie: dict) -> list[str]:
     return saida[:2]
 
 
+BLOQUEADOS: set[str] = set()   # site que mostrou desafio do Cloudflare: não insiste até a próxima execução
+
+
 def varrer(pagina, chave: str, serie: dict) -> list[dict]:
     achados: dict[str, dict] = {}
     for site, modelo in BUSCA.items():
         for q in consultas(chave, serie):
+            if site in BLOQUEADOS:
+                break
             url = modelo.format(q=quote_plus(q))
             try:
                 pagina.goto(url, timeout=45000, wait_until="domcontentloaded")
@@ -93,6 +98,8 @@ def varrer(pagina, chave: str, serie: dict) -> list[dict]:
                 try:
                     pagina.wait_for_selector(seletor, timeout=20000, state="attached")
                 except Exception:  # noqa: BLE001  (busca sem resultado ou página diferente)
+                    if "cloudflare" in pagina.title().lower() or "attention required" in pagina.title().lower():
+                        BLOQUEADOS.add(site)
                     log.info("%s %r: nenhum cartão (título da página: %r, %d bytes)", site, q,
                              pagina.title()[:80], len(pagina.content()))
                     continue
