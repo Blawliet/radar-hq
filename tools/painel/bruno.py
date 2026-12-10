@@ -7,8 +7,8 @@ import json, csv, os
 from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parents[1]
-R = str(RAIZ / "data" / "controle") + "/"
-OUT = RAIZ / "data" / "painel" / "bruno"
+R = os.environ.get("PAINEL_DADOS", str(RAIZ / "data" / "controle")).rstrip("/") + "/"
+OUT = Path(os.environ.get("PAINEL_SAIDA", RAIZ / "data" / "painel" / "bruno"))
 OUT.mkdir(parents=True, exist_ok=True)
 # Volumes que tenho e total de cada série: tools/painel/colecao_bruno.json.
 # A rotina diária copia a coluna "Volumes que tenho" da planilha Coleção para lá ("planilha" = nome na coluna A).
@@ -25,10 +25,13 @@ NOVAS = {"noragami", "minha-adoravel-cosplayer", "spawn-origens", "spawn", "juju
 
 WEB = "Busca na internet (conferir no site)"
 rows = []
+QUANDO = ""
 def faixa(v): return str(v[0]) if len(v) == 1 else f"{v[0]} a {v[-1]}" if v == list(range(v[0], v[-1]+1)) else ", ".join(map(str, v))
 for k, (nome, tot, tenho) in SERIES.items():
+    if not os.path.exists(R + k + ".json"): continue          # série nova, ainda sem varredura
     d = json.load(open(R + k + ".json"))
     q = d.get("quando", "")
+    QUANDO = max(QUANDO, q)
     VARRE = f"Radar, {q[8:10]}/{q[5:7]} às {q[11:13]}h{q[14:16]}" if len(q) >= 16 else "Radar"
     for a in d["achados"]:
         vols = a["volumes"]
@@ -192,7 +195,7 @@ for k, v, tit, p, slug in [
     rows.append(dict(serie=k, volume=v, volumes=str(v), tipo="avulso", loja="Loja Panini", titulo=tit, preco=p,
                      preco_lista="", situacao="Esgotado", novo_usado="Novo", fonte=PAN, url="https://panini.com.br/" + slug))
 # Anúncios do Enjoei e da OLX lidos todo dia por tools/anuncios.py: substituem os anotados à mão
-AUTO = RAIZ / "data" / "controle" / "anuncios"
+AUTO = Path(R) / "anuncios"
 for k in SERIES:
     arq = AUTO / f"{k}.json"
     if not arq.exists(): continue
@@ -219,11 +222,18 @@ print(len(rows), "ofertas")
 
 import json as _j
 capa = _j.load(open(AQUI / "capas_bruno.json"))
+import historico
+HOJE = QUANDO[:10]
+hist = historico.carregar()
+if HOJE and not os.environ.get("PAINEL_SEM_HISTORICO"):
+    historico.registrar(hist, HOJE, historico.minimos(rows))
+    historico.ARQ.write_text(json.dumps(hist, ensure_ascii=False, sort_keys=True, separators=(",", ":")), encoding="utf-8")
 vrows = []
 for k, (nome, tot, tenho) in SERIES.items():
     for v in range(INICIO.get(k, 1), tot + 1):
         ch = f"{k}-{v:02d}"
-        vrows.append(dict(chave=ch, serie=k, nome_serie=nome, volume=v, tenho="sim" if v in tenho else "não", capa=capa.get(ch, "")))
+        vrows.append(dict(chave=ch, serie=k, nome_serie=nome, volume=v, tenho="sim" if v in tenho else "não", capa=capa.get(ch, ""),
+                          **historico.resumo(hist, ch, HOJE or "9999")))
 with open(OUT / "volumes.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=list(vrows[0])); w.writeheader(); w.writerows(vrows)
 print(len(vrows), "volumes,", sum(1 for r in vrows if not r["capa"]), "sem capa")
