@@ -1,6 +1,6 @@
 {
  "serie": "Black Clover",
- "quando": "2026-12-10 00:14",
+ "quando": "2026-12-10 12:08",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -21,6 +21,31 @@
   "Mundos Infinitos"
  ],
  "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Black Clover Series 10-Book Collection Set II (Vol.11 to Vol.20) - A Saga of Power, Friendship, and Magic",
+   "volumes": [
+    11,
+    20
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B0F2FRZSM6"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Black Clover Vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 19.0,
+   "preco_lista": 22.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555121947"
+  },
   {
    "loja": "Taverna do Rei",
    "titulo": "Black Clover - Vol.13",
@@ -44,18 +69,6 @@
    "disponivel": false,
    "motivo": "aviso na página: 'indisponivel'",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Black-Clover-13-117123.aspx"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Black Clover Vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6555121947"
   },
   {
    "loja": "Comix Book Shop",
@@ -488,6 +501,19 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6559608166"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Black Clover Series 10-Book Collection Set III (Vol.21 to Vol.30) - The Battle for the Clover Kingdom Continues",
+   "volumes": [
+    21,
+    30
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B0F2G58FXG"
   },
   {
    "loja": "Leitura",
@@ -1259,11 +1285,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Claymore remix #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Ranma ½ Wideban #01 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     35
    ],
-   "preco": 94.9,
+   "preco": 85.4,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
