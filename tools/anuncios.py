@@ -56,6 +56,7 @@ def vols_anuncio(titulo: str) -> list[int]:
     """Volumes citados no título: faixa ('1 ao 15', '12-16') ou números soltos ('14, 18 e 25')."""
     t = titulo.lower()
     t = re.sub(r"\b(19|20)\d{2}\b", " ", t)               # anos não são volumes
+    t = re.sub(r"\b\d{1,2}\s*(?:mang[aá]s?|hqs?|livros?|edi[cç][oõ]es|itens|unidades|exemplares|volumes)\b", " ", t)  # "kit 3 mangás"
     m = re.search(r"(?<![\d$])(?<!\d[.,])0*(\d{1,2})\s*(?:a|ao|à|-|–|até|ate)\s*0*(\d{1,2})(?!\d|[.,]\d)", t)
     if m and 0 <= int(m.group(1)) < int(m.group(2)) <= 40:
         return list(range(int(m.group(1)), int(m.group(2)) + 1))
