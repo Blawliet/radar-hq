@@ -1,0 +1,93 @@
+# Varredura geral diária dos painéis de controle (Bruno e Thiago).
+# Cada série roda num job separado, três por vez; no fim baixa as capas novas e
+# remonta os CSVs dos painéis em data/painel/. Quem sobe os CSVs para os painéis é
+# a rotina agendada do Claude, algumas horas depois.
+name: Controle diário
+
+on:
+  schedule:
+    - cron: "17 6 * * *"   # 03:17 em Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: controle-diario
+  cancel-in-progress: false
+
+jobs:
+  series:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        serie: [air-gear, we-never-learn, orbe, terra-das-gemas, food-wars, blue-lock, noragami,
+                minha-adoravel-cosplayer, spawn-origens, spawn, jujutsu-kaisen, black-clover, dr-stone,
+                janela-triangular, "pessoa:thiago"]
+    env:
+      TZ: America/Sao_Paulo
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+      - run: python -m playwright install --with-deps chromium
+      - name: Varrer
+        run: python tools/controle.py "${{ matrix.serie }}"
+      - name: Salvar resultado
+        if: always()
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add data/controle
+          git diff --cached --quiet || git commit -m "controle diário: ${{ matrix.serie }} $(date +'%d/%m %H:%M')"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash -X theirs -q && git push && break
+            sleep $((RANDOM % 20 + 5))
+          done
+
+  paineis:
+    needs: series
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: America/Sao_Paulo
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt pillow
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+      - run: python -m playwright install --with-deps chromium
+      - name: Capas
+        run: python tools/capas.py
+      - name: Montar CSVs dos painéis
+        run: |
+          python tools/painel/bruno.py
+          python tools/painel/thiago.py
+          python tools/painel/capas_novas.py
+      - name: Salvar
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add data/controle data/painel
+          git diff --cached --quiet || git commit -m "painéis: $(date +'%d/%m %H:%M')"
+          for i in 1 2 3; do
+            git pull --rebase --autostash -X theirs -q && git push && break
+            sleep 5
+          done

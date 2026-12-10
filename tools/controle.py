@@ -116,6 +116,31 @@ def pertence(titulo: str, serie: dict) -> bool:
     return not any(f in t for f in FORA)
 
 
+TITULOS = {   # nome como a editora escreve, com pontuação, para a 2ª e 3ª tentativa de busca
+    "air-gear": ["Air Gear"], "we-never-learn": ["We Never Learn"],
+    "orbe": ["Orbe: Sobre os Movimentos da Terra", "Orbe"], "terra-das-gemas": ["Terra das Gemas", "Houseki no Kuni"],
+    "food-wars": ["Food Wars! Shokugeki no Soma", "Food Wars"], "blue-lock": ["Blue Lock"],
+    "noragami": ["Noragami"], "minha-adoravel-cosplayer": ["Sono Bisque Doll: Minha Adorável Cosplayer", "Sono Bisque Doll"],
+    "jujutsu-kaisen": ["Jujutsu Kaisen: Batalha de Feiticeiros", "Jujutsu Kaisen"], "black-clover": ["Black Clover"],
+    "dr-stone": ["Dr. Stone", "Dr Stone"], "janela-triangular": ["A Noite Além da Janela Triangular"],
+    "spawn-origens": ["Spawn: Origens", "Spawn Origens"], "spawn": ["Spawn"],
+}
+
+
+def variantes(serie: dict, n: int) -> list[str]:
+    """Três ou mais jeitos de escrever o volume: o padrão, o nome oficial e com 'Vol.'."""
+    qs = [serie["por_volume"].format(n=n)]
+    for t in TITULOS.get(serie.get("id", ""), [serie["nome"]]):
+        qs += [f"{t} {n}", f"{t} Vol. {n}", f"{t} {n:02d}"]
+    vistas, saida = set(), []
+    for q in qs:
+        k = q.lower()
+        if k not in vistas:
+            vistas.add(k)
+            saida.append(q)
+    return saida[:5]
+
+
 def varrer_loja(loja, serie: dict) -> list[dict]:
     t0 = time.time()
     loja.max_resultados = max(getattr(loja, "max_resultados", 12), 30)
@@ -136,8 +161,10 @@ def varrer_loja(loja, serie: dict) -> list[dict]:
         if time.time() - t0 > LIMITE_LOJA:
             log.info("%s: tempo esgotado nas buscas por volume (parou no %s)", loja.nome, n)
             break
-        if n not in vistos:
-            buscar(serie["por_volume"].format(n=n))
+        for q in variantes(serie, n):            # tenta outras grafias até achar o volume
+            if n in vistos or time.time() - t0 > LIMITE_LOJA:
+                break
+            buscar(q)
             vistos = {v for o in achados.values() for v in volumes(o.titulo)}
     saida = []
     for o in achados.values():
@@ -247,7 +274,7 @@ def main():
     pedidas = [p for p in pedidas if not p.startswith("pessoa:")]
     SAIDA.mkdir(parents=True, exist_ok=True)
     for chave in pedidas:
-        serie = SERIES[chave]
+        serie = dict(SERIES[chave], id=chave)
         lojas = [lj for lj in montar_lojas(RAIZ / "config" / "lojas.yaml")
                  if not lj.nome.startswith(LOJAS_FORA)]
         lojas.append(mundos_infinitos())

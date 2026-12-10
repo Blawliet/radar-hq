@@ -151,7 +151,7 @@ lojas:
     padrao_produto: "^/produto/"
     playwright: true
     seletor_busca: 'a[href*="/produto/"]'
-    seletor_espera: 'text=no cartão'
+    seletor_espera: 'text=/no pix|à vista|no cartão|avise-me|indisponível/i'
     max_resultados: 8
     tempo_max_min: 22       # site lento: com 15 min cobria só 60% das buscas
 

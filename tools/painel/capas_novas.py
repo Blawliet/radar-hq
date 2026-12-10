@@ -1,0 +1,68 @@
+"""Prepara as capas que ainda não estão nos painéis.
+
+Para cada volume (Bruno) ou livro (Thiago) sem capa no mapa, procura a imagem baixada em
+data/controle/capas/, corta a borda lisa, reduz para 240 px de largura e grava em
+data/painel/capas_novas/<painel>/<chave>.jpg. Depois de subir essas imagens para o painel,
+registre o /_blob/<id> de cada uma no mapa (capas_bruno.json ou capas_thiago.json).
+
+    python tools/painel/capas_novas.py
+"""
+import csv
+import json
+import re
+import shutil
+from pathlib import Path
+
+from PIL import Image, ImageChops
+
+AQUI = Path(__file__).resolve().parent
+RAIZ = AQUI.parents[1]
+CAPAS = RAIZ / "data" / "controle" / "capas"
+SAIDA = RAIZ / "data" / "painel" / "capas_novas"
+
+
+def preparar(origem: Path, destino: Path) -> None:
+    im = Image.open(origem).convert("RGB")
+    fundo = Image.new("RGB", im.size, im.getpixel((0, 0)))
+    caixa = ImageChops.difference(im, fundo).convert("L").point(lambda p: 255 if p > 18 else 0).getbbox()
+    if caixa and (caixa[2] - caixa[0]) * (caixa[3] - caixa[1]) > 0.3 * im.size[0] * im.size[1]:
+        im = im.crop(caixa)
+    im = im.resize((240, round(im.size[1] * 240 / im.size[0])), Image.LANCZOS)
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    im.save(destino, quality=82)
+
+
+def achar(*nomes: str) -> Path | None:
+    for n in nomes:
+        for f in sorted(CAPAS.glob(n + ".*")):
+            return f
+    return None
+
+
+def main() -> None:
+    shutil.rmtree(SAIDA, ignore_errors=True)
+    total = 0
+    mapa = json.load(open(AQUI / "capas_bruno.json"))
+    for r in csv.DictReader(open(RAIZ / "data" / "painel" / "bruno" / "volumes.csv", encoding="utf-8")):
+        k = r["chave"]
+        if k in mapa:
+            continue
+        f = achar(k)
+        if f:
+            preparar(f, SAIDA / "bruno" / f"{k}.jpg")
+            total += 1
+    mapa = json.load(open(AQUI / "capas_thiago.json"))
+    for r in csv.DictReader(open(RAIZ / "data" / "painel" / "thiago" / "itens.csv", encoding="utf-8")):
+        k = r["chave"]
+        if k in mapa:
+            continue
+        m = re.match(r"(.*)-(\d+)$", k)
+        f = achar(f"pessoa-thiago-{k}", *( [f"pessoa-thiago-{m.group(1)}-{int(m.group(2)):02d}"] if m else []))
+        if f:
+            preparar(f, SAIDA / "thiago" / f"{k}.jpg")
+            total += 1
+    print(f"{total} capas novas em {SAIDA}")
+
+
+if __name__ == "__main__":
+    main()
