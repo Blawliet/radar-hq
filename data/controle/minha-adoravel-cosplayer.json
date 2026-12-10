@@ -1,10 +1,38 @@
 {
  "serie": "Minha Adorável Cosplayer",
- "quando": "2026-12-09 22:22",
+ "quando": "2026-12-09 22:32",
  "lojas": [
-  "Livrarias Curitiba"
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
  ],
  "achados": [
+  {
+   "loja": "Leitura",
+   "titulo": "Sono bisque doll 01",
+   "volumes": [
+    1
+   ],
+   "preco": 41.48,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/sono-bisque-doll-01-fukuda-shinichi-9786525914374"
+  },
   {
    "loja": "Taverna do Rei",
    "titulo": "Sono Bisque Doll - Minha Adorável Cosplayer - Vol.01",
@@ -28,6 +56,18 @@
    "disponivel": false,
    "motivo": "aviso na página: 'indisponivel'",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Sono-Bisque-Doll-01-130765.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Sono bisque doll 01",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/652591437X"
   },
   {
    "loja": "Comix Book Shop",
@@ -67,15 +107,39 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Claymore remix #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Bug Ego #01 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     2
    ],
-   "preco": 94.9,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/sono-bisque-doll-minha-adoravel-cosplayer-02/"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Pack Real vols. 1 a 14",
+   "volumes": [
+    2
+   ],
+   "preco": 458.6,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/pack-sono-bisque-doll-vols-1-e-2-1dhkz/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Sono Bisque Doll 02- Idioma ‏: ‎Português",
+   "volumes": [
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525911621"
   },
   {
    "loja": "Taverna do Rei",
@@ -175,11 +239,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Jojo's Bizarre Adventure Parte 8 Jojolion #02 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Initial D #24 FINAL (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     4
    ],
-   "preco": 44.6,
+   "preco": 75.0,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -196,6 +260,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525907438"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Sono bisque doll: minha adorável cosplayer 05",
+   "volumes": [
+    5
+   ],
+   "preco": 35.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-05-fukuda-shinichi-9786525905044"
   },
   {
    "loja": "Taverna do Rei",
@@ -232,18 +308,6 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525905044"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Sono bisque doll: minha adorável cosplayer 05",
-   "volumes": [
-    5
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-05-fukuda-shinichi-9786525905044"
   },
   {
    "loja": "Taverna do Rei",
@@ -378,6 +442,30 @@
    "url": "https://www.rihappy.com.br/sono-bisque-doll--minha-adoravel-cosplayer-08---edicao-especial-1003172457/p"
   },
   {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Sono Bisque Doll 8",
+   "volumes": [
+    8
+   ],
+   "preco": 22.5,
+   "preco_lista": 40.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/sono-bisque-doll-8-lv512651/p"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Sono Bisque Doll 8 - Edição Especial",
+   "volumes": [
+    8
+   ],
+   "preco": 27.4,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/sono-bisque-doll-8---edicao-especial-lv512650/p"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Sono bisque doll: minha adorável cosplayer 08",
    "volumes": [
@@ -498,6 +586,18 @@
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-08"
   },
   {
+   "loja": "Mirane Comics",
+   "titulo": "Homunculus #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "volumes": [
+    8
+   ],
+   "preco": 47.4,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/sono-bisque-doll-minha-adoravel-cosplayer-08-edicao-especial-pre-venda-abril-2024/"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer 08 - Edição Especial",
    "volumes": [
@@ -508,18 +608,6 @@
    "disponivel": false,
    "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/sono-bisque-doll-minha-adoravel-cosplayer-08-edicao-especial"
-  },
-  {
-   "loja": "Mirane Comics",
-   "titulo": "Claymore remix #03 (PRÉ-VENDA) JANEIRO 2027",
-   "volumes": [
-    8
-   ],
-   "preco": 94.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/sono-bisque-doll-minha-adoravel-cosplayer-08-edicao-especial-pre-venda-abril-2024/"
   },
   {
    "loja": "Leitura",
@@ -556,6 +644,19 @@
    "disponivel": true,
    "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Sono-Bisque-Doll-Minha-Adoravel-Cosplayer-09-136641.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit 2 Mangás Sono Bisque Doll - Volumes 9 e 10",
+   "volumes": [
+    9,
+    10
+   ],
+   "preco": 56.9,
+   "preco_lista": 59.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HTLXWYNR"
   },
   {
    "loja": "Taverna do Rei",
@@ -714,6 +815,18 @@
    "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-12-shinichi-fukuda-9786525914770"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Sono Bisque Doll: minha adorável cosplayer 13",
+   "volumes": [
+    13
+   ],
+   "preco": 38.14,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-13-shinichi-fukuda-9786525929651"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Sono Bisque Doll - Minha Adorável Cosplayer - Vol.13",
    "volumes": [
@@ -750,16 +863,16 @@
    "url": "https://www.amazon.com.br/dp/6525929652"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Sono Bisque Doll: minha adorável cosplayer 13",
+   "loja": "Livrarias Curitiba",
+   "titulo": "Sono Bisque Doll 14",
    "volumes": [
-    13
+    14
    ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-13-shinichi-fukuda-9786525929651"
+   "preco": 35.9,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/sono-bisque-doll-14-lv531774/p"
   },
   {
    "loja": "Amazon Brasil",
@@ -832,6 +945,18 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525954118"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Sono Bisque Doll 15",
+   "volumes": [
+    15
+   ],
+   "preco": 35.9,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/sono-bisque-doll-15-lv547262/p"
   },
   {
    "loja": "Leitura",
