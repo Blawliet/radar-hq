@@ -364,143 +364,165 @@
   "itens": 0,
   "exemplos": []
  },
- "frieren": {
+ "sakamoto days": {
   "http": 200,
-  "itens": 1,
+  "itens": 6,
   "exemplos": [
    {
-    "nome": "Frieren em ING – Vol.6 (Festival de Importados #29)",
+    "nome": "Sakamoto Days – Vol.8 (Festival de Avulsos #131)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Sakamoto Days – Vol.8 (Festival de Avulsos #130)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Sakamoto Days – Vol.7 (Festival de Avulsos #130)",
     "estoque": true,
     "compravel": true
    }
   ]
  },
- "hunter x hunter": {
+ "spawn origens": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "spawn": {
+ "shaman king big": {
+  "http": 200,
+  "itens": 1,
+  "exemplos": [
+   {
+    "nome": "Shaman King Big – Vol.1 (Festival de Avulsos #129)",
+    "estoque": true,
+    "compravel": true
+   }
+  ]
+ },
+ "dr stone 13": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "soul eater perfect": {
+ "we never learn": {
+  "http": 200,
+  "itens": 0,
+  "exemplos": []
+ },
+ "food wars": {
   "http": 200,
   "itens": 2,
   "exemplos": [
    {
-    "nome": "Soul Eater Perfect Edition – Vol.6 (Festival de Avulsos #130)",
+    "nome": "Food Wars – Completo (faltando o 23) (Lotes #368 + #369)",
     "estoque": true,
     "compravel": true
    },
    {
-    "nome": "Soul Eater Perfect Edition – Vol.1 (Festival de Avulsos #130)",
+    "nome": "Food Wars! em ING – Vol.1 ao 4 (Festival de Importados #29)",
     "estoque": true,
     "compravel": true
    }
   ]
  },
- "black clover": {
+ "spy x family": {
   "http": 200,
   "itens": 1,
   "exemplos": [
    {
-    "nome": "Black Clover – Vol.1 ao 5 – LACRADO (Lotes #368 + #369)",
+    "nome": "Spy x Family – Vol.1 ao 14 (Lotes #368 + #369) (Lotes #368 + #369)",
     "estoque": true,
     "compravel": true
    }
   ]
  },
- "golden kamui": {
-  "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "jujutsu kaisen": {
-  "http": 200,
-  "itens": 1,
-  "exemplos": [
-   {
-    "nome": "Jujutsu Kaisen – Vol.0 ao 7 (Lote #367)",
-    "estoque": true,
-    "compravel": true
-   }
-  ]
- },
- "jagaaaaaan": {
-  "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "lost canvas especial": {
-  "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "ao no exorcist": {
-  "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "hokuto no ken": {
+ "terra formars 22": {
   "http": 200,
   "itens": 2,
   "exemplos": [
    {
-    "nome": "Hokuto no Ken em ITA – Vol.10 (Festival de Importados #33)",
+    "nome": "Terra Formars – Vol.1 (Festival de Avulsos #129)",
     "estoque": true,
     "compravel": true
    },
    {
-    "nome": "Hokuto no Ken – Vol.1 ao 6 (Lote #365)",
+    "nome": "Terra Formars em ING – Vol.21 (Festival de Importados #29)",
     "estoque": true,
     "compravel": true
    }
   ]
  },
- "inuyasha wideban": {
+ "boku no hero": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "ancient magus": {
+ "fruits basket colecionador": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "spawn pistoleiro": {
+ "saga": {
   "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "orbe": {
-  "http": 200,
-  "itens": 3,
+  "itens": 1,
   "exemplos": [
    {
-    "nome": "Orbe Sobre os Movimentos da Terra em JPN – Vol.4 (Festival de Importados #33)",
-    "estoque": true,
-    "compravel": true
-   },
-   {
-    "nome": "Orbe Sobre os Movimentos da Terra em JPN – Vol.3 (Festival de Importados #33)",
-    "estoque": true,
-    "compravel": true
-   },
-   {
-    "nome": "Orbe sobre os movimentos da terra em JPN – Vol.2 (Festival de Importados #30)",
+    "nome": "Vinland Saga – Vol.21 (Festival de Avulsos #127)",
     "estoque": true,
     "compravel": true
    }
   ]
  },
- "blue lock": {
+ "rei spawn": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "adoravel cosplayer": {
+ "liga da justica internacional luxo": {
+  "http": 200,
+  "itens": 0,
+  "exemplos": []
+ },
+ "air gear": {
+  "http": 200,
+  "itens": 0,
+  "exemplos": []
+ },
+ "terra das gemas": {
+  "http": 200,
+  "itens": 1,
+  "exemplos": [
+   {
+    "nome": "Terra das Gemas – Vol.1 (Festival de Avulsos #130)",
+    "estoque": true,
+    "compravel": true
+   }
+  ]
+ },
+ "noragami": {
+  "http": 200,
+  "itens": 4,
+  "exemplos": [
+   {
+    "nome": "Noragami – Vol.13 (Festival de Avulsos #131)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Noragami – Vol.12 (Festival de Avulsos #131)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Noragami – Vol.11 (Festival de Avulsos #131)",
+    "estoque": true,
+    "compravel": true
+   }
+  ]
+ },
+ "janela triangular": {
   "http": 200,
   "itens": 0,
   "exemplos": []
