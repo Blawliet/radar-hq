@@ -1,6 +1,6 @@
 {
  "serie": "Dr. Stone",
- "quando": "2026-12-10 00:17",
+ "quando": "2026-12-10 12:07",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -105,6 +105,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/dr-stone-vol-8-amaeg008r"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. Stone - Tome 08: Hot Line (French Edition)",
+   "volumes": [
+    8
+   ],
+   "preco": 24.82,
+   "preco_lista": 31.02,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B07YCT39V7"
   },
   {
    "loja": "Mundos Infinitos",
@@ -736,7 +748,7 @@
    "volumes": [
     19
    ],
-   "preco": 42.23,
+   "preco": 42.28,
    "preco_lista": 47.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -789,18 +801,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-19-116145.aspx"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Dr. Stone - Tome 19: Un million de maïssiens ! (French Edition)",
-   "volumes": [
-    19
-   ],
-   "preco": 24.82,
-   "preco_lista": 31.02,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma frances)",
-   "url": "https://www.amazon.com.br/dp/B09MKPLBW8"
   },
   {
    "loja": "Comic Boom",
