@@ -116,7 +116,8 @@ def varrer(pagina, chave: str, serie: dict) -> list[dict]:
                 if not tit or not link or link in achados:
                     continue
                 low = tit.lower()
-                if not pertence(tit, serie) or any(f in low for f in NAO_LIVRO + FORA):
+                # anúncio de usado raramente traz o nome oficial completo: "exige" fica só para as lojas
+                if not pertence(tit, {**serie, "exige": []}) or any(f in low for f in NAO_LIVRO + FORA):
                     continue
                 vols = vols_anuncio(tit)
                 completa = bool(re.search(r"complet", low))

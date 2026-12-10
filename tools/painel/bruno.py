@@ -23,6 +23,12 @@ SERIES = {k: (c["nome"], c["total"], _faixa(c["tenho"])) for k, c in COLECAO.ite
 INICIO = {k: c["inicio"] for k, c in COLECAO.items()}
 NOVAS = {"noragami", "minha-adoravel-cosplayer", "spawn-origens", "spawn", "jujutsu-kaisen", "black-clover", "dr-stone", "janela-triangular"}
 
+# palavras que o título precisa ter (depois de normalizado), por série
+EXIGE = {"diarios-apotecaria": ["hitorigoto diarios"]}
+import sys as _sys
+_sys.path.insert(0, str(RAIZ / "src"))
+from texto import normalizar
+
 WEB = "Busca na internet (conferir no site)"
 rows = []
 QUANDO = ""
@@ -38,7 +44,8 @@ for k, (nome, tot, tenho) in SERIES.items():
         if not set(vols) - tenho: continue
         if k in NOVAS and "estrangeira" in (a["motivo"] or ""): continue
         if k in NOVAS and not any(t in a["titulo"].lower() for t in ("noragami", "cosplayer", "bisque", "spawn", "jujutsu", "black clover", "stone", "janela")): continue
-        if "series)" in a["titulo"].lower(): continue                                   # gibi americano avulso
+        if "series)" in a["titulo"].lower(): continue
+        if k in EXIGE and not all(e in " " + normalizar(a["titulo"]) + " " for e in EXIGE[k]): continue                                   # gibi americano avulso
         if k == "spawn" and "combo" in a["titulo"].lower() and vols == [1, 11]: vols = list(range(1, 12))
         if k == "spawn" and (max(vols) > 13 or " et " in a["titulo"].lower()): continue   # Spawn antigo (Abril) e francês
         if "sanji" in a["titulo"].lower() or "collection set" in a["titulo"].lower(): continue

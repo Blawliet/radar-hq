@@ -72,10 +72,13 @@ SERIES = {
                                 "por_volume": "espetacular homem aranha edicao definitiva {n}",
                                 "evitar": ["colecao definitiva", "salvat", "omnibus", "marvel saga", "biblioteca historica",
                                            "miranha", "miles morales", "superior", "noir", "pelucia", "funko"]},
-    "diarios-apotecaria": {"nome": "Diários de uma Apotecária", "chave": "apotecaria", "faltam": range(1, 21),
+    # o mangá da Panini sai como "Kusuriya No Hitorigoto - Diários De Uma Apotecária NN";
+    # a light novel da Alt é "Diários de uma apotecária N (Kusuriya no Hitorigoto)" ou "... Livro N"
+    "diarios-apotecaria": {"nome": "Diários de uma Apotecária", "chave": "apotecaria", "exige": ["hitorigoto diarios"],
+                           "faltam": range(1, 21),
                            "consultas": ["diarios de uma apotecaria manga", "diarios de uma apotecaria"],
                            "por_volume": "diarios de uma apotecaria {n}",
-                           "evitar": ["light novel", "novel", "editora alt", "romance", "kit literatura", "artbook",
+                           "evitar": ["light novel", "novel", "editora alt", "romance", "kit literatura", "artbook", "livro", "combo", "brinde",
                                       "colorir", "poster", "caneca", "pelucia", "chaveiro"]},
     "janela-triangular": {"nome": "A Noite Além da Janela Triangular", "chave": "janela triangular",
                           "faltam": range(6, 11), "consultas": ["noite alem da janela triangular", "janela triangular"],
