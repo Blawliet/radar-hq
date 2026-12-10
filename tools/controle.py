@@ -50,6 +50,7 @@ SERIES = {
     "noragami": {"nome": "Noragami", "chave": "noragami", "faltam": range(1, 28),
                  "consultas": ["noragami", "noragami panini"], "por_volume": "noragami {n}"},
     "minha-adoravel-cosplayer": {"nome": "Minha Adorável Cosplayer", "chave": "adoravel cosplayer",
+                                 "chaves": ["adoravel cosplayer", "sono bisque doll"],
                                  "faltam": range(1, 17),
                                  "consultas": ["minha adoravel cosplayer", "sono bisque doll"],
                                  "por_volume": "minha adoravel cosplayer {n}"},
@@ -91,7 +92,7 @@ def volumes(titulo: str) -> list[int]:
 
 def pertence(titulo: str, serie: dict) -> bool:
     t = " " + normalizar(titulo) + " "
-    if serie["chave"] not in t:
+    if not any(c in t for c in serie.get("chaves", [serie["chave"]])):
         return False
     if serie["chave"] == "orbe" and "movimento" not in t:
         return False
