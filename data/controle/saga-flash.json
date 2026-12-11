@@ -1,0 +1,1418 @@
+{
+ "serie": "A Saga do Flash",
+ "quando": "2026-12-11 08:31",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "A Saga do Flash - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/a-saga-do-flash-vol-01"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga do Flash Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-01-131648.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do flash 01",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525912024"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do flash 01",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-01-larocque-greg-9786525912028"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Saga do Flash # 02",
+   "volumes": [
+    2
+   ],
+   "preco": 45.0,
+   "preco_lista": 45.0,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/saga-do-flash--02-15009479/p"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash Vol.02",
+   "volumes": [
+    2
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-02-133440.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do flash 02",
+   "volumes": [
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525910161"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do flash 02",
+   "volumes": [
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-02-larocque-greg-9786525910161"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do flash 03",
+   "volumes": [
+    3
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-03-larocque-greg-9786525907789"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "A Saga Do Flash 03",
+   "volumes": [
+    3
+   ],
+   "preco": 134.91,
+   "preco_lista": 149.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/a-saga-do-flash-03.html"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash Vol.03",
+   "volumes": [
+    3
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-03-134025.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do flash 03",
+   "volumes": [
+    3
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525907780"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga do Flash Vol.04",
+   "volumes": [
+    4
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-04-135149.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do flash 04",
+   "volumes": [
+    4
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525905419"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do flash 04",
+   "volumes": [
+    4
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-04-larocque-greg-9786525905419"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do flash 05",
+   "volumes": [
+    5
+   ],
+   "preco": 26.51,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-05-travis-charest-9786525922966"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "A Saga Do Flash 5",
+   "volumes": [
+    5
+   ],
+   "preco": 37.4,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-5-lv509216/p"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Saga do Flash # 05",
+   "volumes": [
+    5
+   ],
+   "preco": 45.0,
+   "preco_lista": 45.0,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/saga-do-flash--05-15009482/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "A Saga do Flash - Vol.05",
+   "volumes": [
+    5
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/a-saga-do-flash-vol-05"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga do Flash Vol.05",
+   "volumes": [
+    5
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-A-Saga-do-Flash-05-135631.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do flash 05",
+   "volumes": [
+    5
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/6525922968"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash 06",
+   "volumes": [
+    6
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-06-136092.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do flash 06",
+   "volumes": [
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525920485"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do flash 06",
+   "volumes": [
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-06-kitson-barry-9786525920481"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash 07",
+   "volumes": [
+    7
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-07-136712.aspx"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "A Saga do Flash - Vol.07",
+   "volumes": [
+    7
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/a-saga-do-flash-vol-07"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do flash 07",
+   "volumes": [
+    7
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525918324"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do flash 07",
+   "volumes": [
+    7
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-07-mike-wieringo-9786525918327"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash 08",
+   "volumes": [
+    8
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-08-137676.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do flash 08",
+   "volumes": [
+    8
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525916534"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do flash 08",
+   "volumes": [
+    8
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-08-mike-wieringo-9786525916538"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do flash 09",
+   "volumes": [
+    9
+   ],
+   "preco": 28.4,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525934508"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "A Saga Do Flash 9",
+   "volumes": [
+    9
+   ],
+   "preco": 29.9,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-9-lv518780/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do flash 09",
+   "volumes": [
+    9
+   ],
+   "preco": 36.84,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-09-jimenez-oscar-9786525934501"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash 09",
+   "volumes": [
+    9
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-09-138602.aspx"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "A Saga Do Flash 09",
+   "volumes": [
+    9
+   ],
+   "preco": 39.9,
+   "preco_lista": 39.9,
+   "disponivel": false,
+   "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
+   "url": "https://panini.com.br/a-saga-do-flash-09"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "A Saga do Flash - Vol.09",
+   "volumes": [
+    9
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/a-saga-do-flash-vol-09"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "A Saga Do Flash 10",
+   "volumes": [
+    10
+   ],
+   "preco": 29.9,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-10-lv522840/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do flash 10",
+   "volumes": [
+    10
+   ],
+   "preco": 34.98,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-10-ron-lim-9786525930855"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "A Saga Do Flash 10",
+   "volumes": [
+    10
+   ],
+   "preco": 35.91,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/a-saga-do-flash-10.html"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "A Saga do Flash #10",
+   "volumes": [
+    10
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/a-saga-do-flash-10"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash 10",
+   "volumes": [
+    10
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-10-139258.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do flash 10",
+   "volumes": [
+    10
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525930855"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "A Saga Do Flash 11",
+   "volumes": [
+    11
+   ],
+   "preco": 27.9,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-11-lv525433/p"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "A Saga do Flash #11",
+   "volumes": [
+    11
+   ],
+   "preco": 33.91,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/a-saga-do-flash-11"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A Saga do Flash 11",
+   "volumes": [
+    11
+   ],
+   "preco": 34.98,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-11-jimenez-oscar-9786525928821"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A Saga do Flash 11",
+   "volumes": [
+    11
+   ],
+   "preco": 38.31,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525928826"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash 11",
+   "volumes": [
+    11
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-11-140536.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A Saga do Flash 12",
+   "volumes": [
+    12
+   ],
+   "preco": 32.68,
+   "preco_lista": 45.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525925932"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "A Saga Do Flash 12",
+   "volumes": [
+    12
+   ],
+   "preco": 34.4,
+   "preco_lista": 45.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-12-lv527572/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A Saga do Flash 12",
+   "volumes": [
+    12
+   ],
+   "preco": 39.63,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-12-johnston-anthony-9786525925936"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "A Saga do Flash - Vol.12",
+   "volumes": [
+    12
+   ],
+   "preco": 45.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/a-saga-do-flash-vol-12"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash 12",
+   "volumes": [
+    12
+   ],
+   "preco": 45.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-12-142273.aspx"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "A Saga Do Flash 12",
+   "volumes": [
+    12
+   ],
+   "preco": 45.9,
+   "preco_lista": 45.9,
+   "disponivel": false,
+   "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
+   "url": "https://panini.com.br/a-saga-do-flash-12"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A Saga do Flash, Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0FSJDRN9D"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "A Saga do Flash - Vol.13",
+   "volumes": [
+    13
+   ],
+   "preco": 45.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/a-saga-do-flash-vol-13"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash 13",
+   "volumes": [
+    13
+   ],
+   "preco": 45.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-13-142932.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do Flash 13",
+   "volumes": [
+    13
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/652593530X"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do Flash 13",
+   "volumes": [
+    13
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-13-jim-cheung-9786525935300"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash 14",
+   "volumes": [
+    14
+   ],
+   "preco": 45.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-14-143899.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A Saga do Flash 14",
+   "volumes": [
+    14
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525937655"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A Saga do Flash 14",
+   "volumes": [
+    14
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-14-paul-ryan-9786525937656"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do Flash 15 (Volume 15)",
+   "volumes": [
+    15
+   ],
+   "preco": 34.4,
+   "preco_lista": 45.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525939267"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "A Saga Do Flash 15",
+   "volumes": [
+    15
+   ],
+   "preco": 34.4,
+   "preco_lista": 45.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-15-lv536770/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do Flash 15",
+   "volumes": [
+    15
+   ],
+   "preco": 39.63,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-15-ron-lim-9786525939261"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "A Saga Do Flash 15",
+   "volumes": [
+    15
+   ],
+   "preco": 41.31,
+   "preco_lista": 45.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/a-saga-do-flash-15.html"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "A Saga do Flash #15",
+   "volumes": [
+    15
+   ],
+   "preco": 41.31,
+   "preco_lista": 45.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/a-saga-do-flash-15"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "A Saga Do Flash 15",
+   "volumes": [
+    15
+   ],
+   "preco": 45.9,
+   "preco_lista": 45.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/a-saga-do-flash-15"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "A Saga do Flash - Vol.15",
+   "volumes": [
+    15
+   ],
+   "preco": 45.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/a-saga-do-flash-vol-15"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash 15",
+   "volumes": [
+    15
+   ],
+   "preco": 45.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-15-147808.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A Saga do Flash 16",
+   "volumes": [
+    16
+   ],
+   "preco": 29.83,
+   "preco_lista": 45.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525941237"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "A Saga Do Flash 16",
+   "volumes": [
+    16
+   ],
+   "preco": 34.4,
+   "preco_lista": 45.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-16-lv540178/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A Saga do Flash 16",
+   "volumes": [
+    16
+   ],
+   "preco": 39.63,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-16-ryan-paul-9786525941233"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "A Saga Do Flash 16",
+   "volumes": [
+    16
+   ],
+   "preco": 41.31,
+   "preco_lista": 45.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/a-saga-do-flash-16.html"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "A Saga Do Flash 16",
+   "volumes": [
+    16
+   ],
+   "preco": 45.9,
+   "preco_lista": 45.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/a-saga-do-flash-16"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "A Saga do Flash #16",
+   "volumes": [
+    16
+   ],
+   "preco": 45.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/a-saga-do-flash-16"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "A Saga Do Flash - Vol.16",
+   "volumes": [
+    16
+   ],
+   "preco": 45.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/a-saga-do-flash-vol-16"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash 16",
+   "volumes": [
+    16
+   ],
+   "preco": 45.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-16-152617.aspx"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "A Saga Do Flash 17",
+   "volumes": [
+    17
+   ],
+   "preco": 46.71,
+   "preco_lista": 51.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/a-saga-do-flash-17.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A Saga do Flash 17",
+   "volumes": [
+    17
+   ],
+   "preco": 47.31,
+   "preco_lista": 51.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525941865"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A Saga do Flash 17",
+   "volumes": [
+    17
+   ],
+   "preco": 47.31,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-17-jeff-marz-9786525941868"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "A Saga Do Flash 17",
+   "volumes": [
+    17
+   ],
+   "preco": 51.9,
+   "preco_lista": 51.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/a-saga-do-flash-17"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "A Saga Do Flash #17",
+   "volumes": [
+    17
+   ],
+   "preco": 51.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/a-saga-do-flash-17"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash 17",
+   "volumes": [
+    17
+   ],
+   "preco": 51.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-17-153985.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A Saga do Flash 18",
+   "volumes": [
+    18
+   ],
+   "preco": 39.8,
+   "preco_lista": 59.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555166460"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "A Saga Do Flash 18",
+   "volumes": [
+    18
+   ],
+   "preco": 44.9,
+   "preco_lista": 59.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-18-lv544826/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A Saga do Flash 18",
+   "volumes": [
+    18
+   ],
+   "preco": 54.72,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-18-pop-mhan-9786555166460"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "A Saga Do Flash 18",
+   "volumes": [
+    18
+   ],
+   "preco": 59.9,
+   "preco_lista": 59.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/a-saga-do-flash-18"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "A Saga Do Flash #18",
+   "volumes": [
+    18
+   ],
+   "preco": 59.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/a-saga-do-flash-18"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash 18",
+   "volumes": [
+    18
+   ],
+   "preco": 59.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-18-156837.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do flash 19",
+   "volumes": [
+    19
+   ],
+   "preco": 34.1,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525952026"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "A Saga Do Flash 19",
+   "volumes": [
+    19
+   ],
+   "preco": 35.9,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-19-lv549508/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do flash 19",
+   "volumes": [
+    19
+   ],
+   "preco": 42.38,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-19-paul-pelletier-9786525952024"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "A Saga Do Flash 19",
+   "volumes": [
+    19
+   ],
+   "preco": 47.9,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/a-saga-do-flash-19"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash 19",
+   "volumes": [
+    19
+   ],
+   "preco": 59.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-19-158159.aspx"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "A Saga Do Flash 20",
+   "volumes": [
+    20
+   ],
+   "preco": 41.2,
+   "preco_lista": 54.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-20-lv552557/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do Flash 20",
+   "volumes": [
+    20
+   ],
+   "preco": 49.81,
+   "preco_lista": 52.43,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/652595147X"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do Flash 20",
+   "volumes": [
+    20
+   ],
+   "preco": 50.55,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-20-jose-marzan-jr-9786525951478"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "A Saga Do Flash 20",
+   "volumes": [
+    20
+   ],
+   "preco": 54.9,
+   "preco_lista": 54.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/a-saga-do-flash-20"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "A Saga Do Flash #20",
+   "volumes": [
+    20
+   ],
+   "preco": 54.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/a-saga-do-flash-20"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash 20",
+   "volumes": [
+    20
+   ],
+   "preco": 54.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-20-160729.aspx"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "A Saga Do Flash 21",
+   "volumes": [
+    21
+   ],
+   "preco": 47.9,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
+   "url": "https://panini.com.br/a-saga-do-flash-21"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A Saga do Flash 21",
+   "volumes": [
+    21
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525946611"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "A Saga Do Flash 21",
+   "volumes": [
+    21
+   ],
+   "preco": 47.9,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-21-lv555526/p"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash 21",
+   "volumes": [
+    21
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-21-161559.aspx"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A Saga do Flash 21",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-21-doug-braithwaite-9786525946610"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "A Saga Do Flash 22",
+   "volumes": [
+    22
+   ],
+   "preco": 47.9,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
+   "url": "https://panini.com.br/a-saga-do-flash-22"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do flash 22",
+   "volumes": [
+    22
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525945313"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "A Saga Do Flash 22",
+   "volumes": [
+    22
+   ],
+   "preco": 47.9,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-22-lv558297/p"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash 22",
+   "volumes": [
+    22
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-22-162635.aspx"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do flash 22",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-22-ron-lim-9786525945316"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "A Saga Do Flash 23",
+   "volumes": [
+    23
+   ],
+   "preco": 47.9,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
+   "url": "https://panini.com.br/a-saga-do-flash-23"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do flash 23",
+   "volumes": [
+    23
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6562528038"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "A Saga Do Flash 23",
+   "volumes": [
+    23
+   ],
+   "preco": 47.9,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-23-lv560916/p"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash 23",
+   "volumes": [
+    23
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-23-163670.aspx"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do flash 23",
+   "volumes": [
+    23
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-23-mcgreal-pat-9786562528039"
+  }
+ ]
+}
