@@ -1,6 +1,6 @@
 {
  "serie": "Air Gear",
- "quando": "2026-12-10 11:21",
+ "quando": "2026-12-11 20:48",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -15,6 +15,7 @@
   "Amora Bookstore",
   "Taverna do Rei",
   "Livrarias Curitiba",
+  "Loja Mythos",
   "Leitura",
   "Comic City Store",
   "Mirane Comics",
@@ -44,18 +45,6 @@
    "disponivel": false,
    "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/B0FCTYFPFX"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Air Gear - Volume 11",
-   "volumes": [
-    11
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B07CP53J1T"
   },
   {
    "loja": "Rika Comic Shop",
@@ -387,8 +376,8 @@
    "volumes": [
     21
    ],
-   "preco": 75.9,
-   "preco_lista": 79.9,
+   "preco": 56.05,
+   "preco_lista": 59.0,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B08L291DBF"
@@ -615,10 +604,10 @@
    "volumes": [
     28
    ],
-   "preco": 66.4,
-   "preco_lista": 69.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B08L29VNNL"
   },
   {
@@ -718,18 +707,6 @@
    "url": "https://www.amazon.com.br/dp/B08CKCTBS2"
   },
   {
-   "loja": "Rika Comic Shop",
-   "titulo": "Air Gear # 35",
-   "volumes": [
-    35
-   ],
-   "preco": 36.5,
-   "preco_lista": 36.5,
-   "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
-   "url": "https://www.rika.com.br/air-gear--3514004610/p"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Air Gear - Volume 35",
    "volumes": [
@@ -754,18 +731,6 @@
    "url": "https://www.comix.com.br/air-gear-n-36.html"
   },
   {
-   "loja": "Rika Comic Shop",
-   "titulo": "Air Gear # 36",
-   "volumes": [
-    36
-   ],
-   "preco": 36.5,
-   "preco_lista": 36.5,
-   "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
-   "url": "https://www.rika.com.br/air-gear--3614004611/p"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Air Gear Volume 36",
    "volumes": [
@@ -776,18 +741,6 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B08CKJRS3B"
-  },
-  {
-   "loja": "Rika Comic Shop",
-   "titulo": "Air Gear # 37",
-   "volumes": [
-    37
-   ],
-   "preco": 36.5,
-   "preco_lista": 36.5,
-   "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
-   "url": "https://www.rika.com.br/air-gear--37-14006264/p"
   },
   {
    "loja": "Amazon Brasil",
