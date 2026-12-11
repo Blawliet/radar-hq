@@ -80,6 +80,12 @@ SERIES = {
                            "por_volume": "diarios de uma apotecaria {n}",
                            "evitar": ["light novel", "novel", "editora alt", "romance", "kit literatura", "artbook", "livro", "combo", "brinde",
                                       "colorir", "poster", "caneca", "pelucia", "chaveiro"]},
+    "saga-flash": {"nome": "A Saga do Flash", "chave": "saga do flash", "faltam": range(1, 31),
+                   "consultas": ["a saga do flash"], "por_volume": "a saga do flash {n}",
+                   "evitar": ["flashpoint", "absolute", "mulher maravilha", "funko", "lego", "boneco", "camiseta"]},
+    "saga-lanterna-verde": {"nome": "A Saga do Lanterna Verde", "chave": "saga do lanterna verde", "faltam": range(1, 31),
+                            "consultas": ["a saga do lanterna verde"], "por_volume": "a saga do lanterna verde {n}",
+                            "evitar": ["tropa", "absolute", "funko", "lego", "boneco", "camiseta", "anel"]},
     "janela-triangular": {"nome": "A Noite Além da Janela Triangular", "chave": "janela triangular",
                           "faltam": range(6, 11), "consultas": ["noite alem da janela triangular", "janela triangular"],
                           "por_volume": "janela triangular {n}"},
@@ -141,6 +147,7 @@ TITULOS = {   # nome como a editora escreve, com pontuação, para a 2ª e 3ª t
     "dr-stone": ["Dr. Stone", "Dr Stone"], "janela-triangular": ["A Noite Além da Janela Triangular"],
     "spawn-origens": ["Spawn: Origens", "Spawn Origens"], "spawn": ["Spawn"],
     "diarios-apotecaria": ["Diários de uma Apotecária", "Kusuriya no Hitorigoto"],
+    "saga-flash": ["A Saga do Flash"], "saga-lanterna-verde": ["A Saga do Lanterna Verde"],
     "homem-aranha-definitiva": ["O Espetacular Homem-Aranha: Edição Definitiva", "Homem-Aranha Edição Definitiva"],
 }
 
