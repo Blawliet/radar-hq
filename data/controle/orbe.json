@@ -1,6 +1,6 @@
 {
  "serie": "Orbe: Sobre os Movimentos da Terra",
- "quando": "2026-12-10 11:16",
+ "quando": "2026-12-11 20:43",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -15,12 +15,28 @@
   "Amora Bookstore",
   "Taverna do Rei",
   "Livrarias Curitiba",
+  "Loja Mythos",
   "Leitura",
   "Comic City Store",
   "Mirane Comics",
   "Mundos Infinitos"
  ],
  "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Orbe: Sobre os Movimentos da Terra Vol. 1 a 4",
+   "volumes": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "preco": 146.76,
+   "preco_lista": 154.48,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HLYC1C1R"
+  },
   {
    "loja": "Amazon Brasil",
    "titulo": "Coleção Orbe: Sobre os Movimentos da Terra Vol. 1 a 4",
@@ -38,18 +54,39 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Kit Orbe: Sobre os Movimentos da Terra Vol. 1 a 4",
+   "titulo": "Coleção Orbe: Sobre Os Movimentos Da Terra Vol. 1 A 6",
    "volumes": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ],
-   "preco": 146.76,
-   "preco_lista": 154.48,
+   "preco": 217.76,
+   "preco_lista": 229.22,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HLYC1C1R"
+   "url": "https://www.amazon.com.br/dp/B0HM9SJ7XP"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Coleção Orbe: Sobre Os Movimentos Da Terra 01 ao 08",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "preco": 287.91,
+   "preco_lista": 319.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/orbe-sobre-os-movimentos-da-terra-8.html"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -62,18 +99,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/orbe--sobre-os-movimentos-da-terra-4-lv518838/p"
-  },
-  {
-   "loja": "Ri Happy",
-   "titulo": "Orbe: Sobre Os Movimentos Da Terra 04",
-   "volumes": [
-    4
-   ],
-   "preco": 19.95,
-   "preco_lista": 39.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
-   "url": "https://www.rihappy.com.br/orbe--sobre-os-movimentos-da-terra-04-1003206997/p"
   },
   {
    "loja": "Comic Boom",
@@ -212,6 +237,18 @@
    "url": "https://www.rika.com.br/orbe-sobre-os-movimentos-da-terra-5-14012050/p"
   },
   {
+   "loja": "Comix Book Shop",
+   "titulo": "Orbe: Sobre Os Movimentos Da Terra 05",
+   "volumes": [
+    5
+   ],
+   "preco": 35.91,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/orbe-sobre-os-movimentos-da-terra-5.html"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Orbe: sobre os movimentos da terra 05",
    "volumes": [
@@ -260,28 +297,28 @@
    "url": "https://www.rika.com.br/orbe-sobre-os-movimentos-da-terra-6-14012051/p"
   },
   {
+   "loja": "Comix Book Shop",
+   "titulo": "Orbe: Sobre Os Movimentos Da Terra 06",
+   "volumes": [
+    6
+   ],
+   "preco": 35.91,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/orbe-sobre-os-movimentos-da-terra-6.html"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Orbe: sobre os movimentos da terra 06",
    "volumes": [
     6
    ],
-   "preco": 39.9,
-   "preco_lista": null,
+   "preco": 38.1,
+   "preco_lista": 40.11,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525930251"
-  },
-  {
-   "loja": "Monstra",
-   "titulo": "ORBE: SOBRE OS MOVIMENTOS DA TERRA 06",
-   "volumes": [
-    6
-   ],
-   "preco": 39.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo API: em estoque (página: aviso na página: 'esgotado')",
-   "url": "https://lojamonstra.com.br/produto/orbe-sobre-os-movimentos-da-terra-06/"
   },
   {
    "loja": "Mundos Infinitos",
@@ -320,6 +357,18 @@
    "url": "https://www.rika.com.br/orbe-sobre-os-movimentos-da-terra-7-14012052/p"
   },
   {
+   "loja": "Comix Book Shop",
+   "titulo": "Orbe: Sobre Os Movimentos Da Terra 07",
+   "volumes": [
+    7
+   ],
+   "preco": 35.91,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/orbe-sobre-os-movimentos-da-terra-7.html"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Orbe: sobre os movimentos da Terra 07",
    "volumes": [
@@ -354,18 +403,6 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525929911"
-  },
-  {
-   "loja": "Ri Happy",
-   "titulo": "Orbe: Sobre Os Movimentos Da Terra 08",
-   "volumes": [
-    8
-   ],
-   "preco": 21.95,
-   "preco_lista": 39.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
-   "url": "https://www.rihappy.com.br/orbe--sobre-os-movimentos-da-terra-08-1003207001/p"
   },
   {
    "loja": "Livrarias Curitiba",
