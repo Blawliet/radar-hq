@@ -121,8 +121,13 @@
  },
  "a saga do lanterna verde": {
   "http": 200,
-  "itens": 9,
+  "itens": 10,
   "exemplos": [
+   {
+    "nome": "A SAGA DO LANTERNA VERDE 12",
+    "estoque": true,
+    "compravel": true
+   },
    {
     "nome": "A SAGA DO LANTERNA VERDE 07",
     "estoque": false,
@@ -130,11 +135,6 @@
    },
    {
     "nome": "A SAGA DO LANTERNA VERDE 10",
-    "estoque": false,
-    "compravel": true
-   },
-   {
-    "nome": "A SAGA DO LANTERNA VERDE 08",
     "estoque": false,
     "compravel": true
    }
@@ -425,17 +425,17 @@
   "itens": 12,
   "exemplos": [
    {
+    "nome": "A SAGA DO LANTERNA VERDE 12",
+    "estoque": true,
+    "compravel": true
+   },
+   {
     "nome": "LANTERNA VERDE: A ORIGEM DE KYLE RAYNER (COMPENDIUM)",
     "estoque": true,
     "compravel": true
    },
    {
     "nome": "ABSOLUTE LANTERNA VERDE 03",
-    "estoque": true,
-    "compravel": true
-   },
-   {
-    "nome": "DC DE PRATA: LANTERNA VERDE",
     "estoque": true,
     "compravel": true
    }
@@ -581,240 +581,289 @@
   "itens": 0,
   "exemplos": []
  },
- "sakamoto days 2": {
+ "frieren": {
   "http": 200,
-  "itens": 2,
+  "itens": 8,
   "exemplos": [
    {
-    "nome": "SAKAMOTO DAYS • 01",
+    "nome": "FRIEREN E A JORNADA PARA O ALÉM VOL. 13",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "FRIEREN E A JORNADA PARA O ALÉM – NOVEL 01",
     "estoque": false,
     "compravel": true
    },
    {
-    "nome": "SAKAMOTO DAYS • VOL.04",
-    "estoque": true,
-    "compravel": true
-   }
-  ]
- },
- "spawn origens 17": {
-  "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "shaman king big 3": {
-  "http": 200,
-  "itens": 2,
-  "exemplos": [
-   {
-    "nome": "SHAMAN KING BIG • VOL.05",
-    "estoque": true,
-    "compravel": true
-   },
-   {
-    "nome": "SHAMAN KING BIG • VOL.04",
-    "estoque": true,
-    "compravel": true
-   }
-  ]
- },
- "dr stone": {
-  "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "we never learn 9": {
-  "http": 200,
-  "itens": 10,
-  "exemplos": [
-   {
-    "nome": "WE NEVER LEARN • 5",
-    "estoque": true,
-    "compravel": true
-   },
-   {
-    "nome": "WE NEVER LEARN • 4",
-    "estoque": true,
-    "compravel": true
-   },
-   {
-    "nome": "WE NEVER LEARN • VOL.19",
-    "estoque": true,
-    "compravel": true
-   }
-  ]
- },
- "food wars 15": {
-  "http": 200,
-  "itens": 10,
-  "exemplos": [
-   {
-    "nome": "FOOD WARS DO SANJI – BASEADO EM ONE PIECE DE EIICHIRO ODA 01",
-    "estoque": false,
-    "compravel": true
-   },
-   {
-    "nome": "FOOD WARS! – 2",
-    "estoque": false,
-    "compravel": true
-   },
-   {
-    "nome": "FOOD WARS! – 4",
+    "nome": "FRIEREN E A JORNADA PARA O ALÉM VOL. 6",
     "estoque": false,
     "compravel": true
    }
   ]
  },
- "spy x family 4": {
+ "hunter x hunter": {
   "http": 200,
   "itens": 12,
   "exemplos": [
    {
-    "nome": "SPY X FAMILY VOL. 17",
-    "estoque": true,
-    "compravel": true
-   },
-   {
-    "nome": "SPY X FAMILY VOL. 16",
+    "nome": "HUNTER X HUNTER – VOL. 03",
     "estoque": false,
     "compravel": true
    },
    {
-    "nome": "SPY X FAMILY VOL. 8",
-    "estoque": false,
-    "compravel": true
-   }
-  ]
- },
- "terra formars": {
-  "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "boku no hero 17": {
-  "http": 200,
-  "itens": 7,
-  "exemplos": [
-   {
-    "nome": "MY HERO ACADEMIA – BOKU NO HERO – VOL. 3",
+    "nome": "HUNTER X HUNTER – VOL. 02",
     "estoque": false,
     "compravel": true
    },
    {
-    "nome": "MY HERO ACADEMIA: BOKU NO HERO – VOLUME 2",
-    "estoque": true,
-    "compravel": true
-   },
-   {
-    "nome": "MY HERO ACADEMIA – BOKU NO HERO – VOL. 42",
+    "nome": "HUNTER X HUNTER • VOL. 37",
     "estoque": false,
     "compravel": true
    }
   ]
  },
- "fruits basket colecionador 4": {
-  "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "saga 7": {
+ "spawn": {
   "http": 200,
   "itens": 12,
   "exemplos": [
    {
-    "nome": "A SAGA DO HOMEM-ARANHA 18 (42)",
+    "nome": "SPAWN APRESENTA: OS CONDENADOS VOL. 4",
     "estoque": true,
     "compravel": true
    },
    {
-    "nome": "HOMEM-ARANHA: A SAGA DO CLONE – BEN REILLY VOL. 6",
+    "nome": "SPAWN APRESENTA: SAM & TWITCH VOL.3",
     "estoque": true,
     "compravel": true
    },
-   {
-    "nome": "A SAGA DO WOLVERINE 12",
-    "estoque": false,
-    "compravel": true
-   }
-  ]
- },
- "rei spawn 3": {
-  "http": 200,
-  "itens": 4,
-  "exemplos": [
    {
     "nome": "REI SPAWN VOL.4",
     "estoque": true,
     "compravel": true
-   },
-   {
-    "nome": "REI SPAWN VOLUME 3",
-    "estoque": false,
-    "compravel": true
-   },
-   {
-    "nome": "REI SPAWN VOL. 1",
-    "estoque": false,
-    "compravel": true
    }
   ]
  },
- "liga da justica internacional luxo 4": {
-  "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "air gear 13": {
-  "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "terra das gemas 5": {
-  "http": 200,
-  "itens": 0,
-  "exemplos": []
- },
- "noragami 25": {
+ "soul eater perfect": {
   "http": 200,
   "itens": 1,
   "exemplos": [
    {
-    "nome": "NORAGAMI • VOL. 02",
+    "nome": "SOUL EATER PERFECT EDITION VOL. 12",
+    "estoque": true,
+    "compravel": true
+   }
+  ]
+ },
+ "black clover": {
+  "http": 200,
+  "itens": 7,
+  "exemplos": [
+   {
+    "nome": "BLACK CLOVER • VOL. 22",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "BLACK CLOVER • 14",
+    "estoque": false,
+    "compravel": true
+   },
+   {
+    "nome": "BLACK CLOVER • 15",
     "estoque": false,
     "compravel": true
    }
   ]
  },
- "janela triangular 8": {
+ "golden kamui": {
   "http": 200,
   "itens": 0,
   "exemplos": []
  },
- "apotecaria 1": {
+ "jujutsu kaisen": {
+  "http": 200,
+  "itens": 10,
+  "exemplos": [
+   {
+    "nome": "JUJUTSU KAISEN MÓDULO 01",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "JUJUTSU KAISEN – GUIA COMPLETO DA 1ª TEMPORADA DO ANIMÊ",
+    "estoque": false,
+    "compravel": true
+   },
+   {
+    "nome": "JUJUTSU KAISEN: BATALHA DE FEITICEIROS • VOL. 00",
+    "estoque": false,
+    "compravel": true
+   }
+  ]
+ },
+ "jagaaaaaan": {
+  "http": 200,
+  "itens": 0,
+  "exemplos": []
+ },
+ "lost canvas especial": {
   "http": 200,
   "itens": 4,
   "exemplos": [
    {
-    "nome": "KUSURIYA NO HITORIGOTO – DIÁRIOS DE UMA APOTECÁRIA 16",
+    "nome": "CAVALEIROS DO ZODÍACO – THE LOST CANVAS ESPECIAL • VOL.25",
     "estoque": false,
     "compravel": true
    },
    {
-    "nome": "KUSURIYA NO HITORIGOTO – DIÁRIO DE UMA APOTECÁRIA 15",
+    "nome": "CAVALEIROS DO ZODÍACO – THE LOST CANVAS ESPECIAL • VOL.24",
     "estoque": false,
     "compravel": true
    },
    {
-    "nome": "KUSURIYA NO HITORIGOTO – DIÁRIOS DE UMA APOTECÁRIA 11",
+    "nome": "CAVALEIROS DO ZODÍACO – LOST CANVAS ESPECIAL • VOL.23",
     "estoque": false,
     "compravel": true
    }
   ]
  },
- "saga do lanterna verde 3": {
+ "ao no exorcist": {
   "http": 200,
   "itens": 0,
   "exemplos": []
+ },
+ "hokuto no ken": {
+  "http": 200,
+  "itens": 12,
+  "exemplos": [
+   {
+    "nome": "HOKUTO NO KEN – THE FIST OF THE NORTH STAR • VOL.18",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "HOKUTO NO KEN • VOL.17",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "HOKUTO NO KEN • VOL.16",
+    "estoque": true,
+    "compravel": true
+   }
+  ]
+ },
+ "inuyasha wideban": {
+  "http": 200,
+  "itens": 2,
+  "exemplos": [
+   {
+    "nome": "INUYASHA WIDEBAN • VOL 7",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "INUYASHA WIDEBAN • VOL.02",
+    "estoque": false,
+    "compravel": true
+   }
+  ]
+ },
+ "ancient magus": {
+  "http": 200,
+  "itens": 0,
+  "exemplos": []
+ },
+ "spawn pistoleiro": {
+  "http": 200,
+  "itens": 1,
+  "exemplos": [
+   {
+    "nome": "SPAWN PISTOLEIRO VOL. 1",
+    "estoque": false,
+    "compravel": true
+   }
+  ]
+ },
+ "orbe": {
+  "http": 200,
+  "itens": 6,
+  "exemplos": [
+   {
+    "nome": "ORBE: SOBRE OS MOVIMENTOS DA TERRA 08",
+    "estoque": false,
+    "compravel": true
+   },
+   {
+    "nome": "ORBE: SOBRE OS MOVIMENTOS DA TERRA 07",
+    "estoque": false,
+    "compravel": true
+   },
+   {
+    "nome": "ORBE: SOBRE OS MOVIMENTOS DA TERRA 06",
+    "estoque": true,
+    "compravel": true
+   }
+  ]
+ },
+ "blue lock": {
+  "http": 200,
+  "itens": 10,
+  "exemplos": [
+   {
+    "nome": "BLUE LOCK – LIVRO DE COLORIR",
+    "estoque": false,
+    "compravel": true
+   },
+   {
+    "nome": "BLUE LOCK • VOL.10",
+    "estoque": false,
+    "compravel": true
+   },
+   {
+    "nome": "BLUE LOCK • VOL.08",
+    "estoque": false,
+    "compravel": true
+   }
+  ]
+ },
+ "adoravel cosplayer": {
+  "http": 200,
+  "itens": 1,
+  "exemplos": [
+   {
+    "nome": "MINHA ADORÁVEL COSPLAYER – 2",
+    "estoque": false,
+    "compravel": true
+   }
+  ]
+ },
+ "homem aranha definitiva": {
+  "http": 200,
+  "itens": 0,
+  "exemplos": []
+ },
+ "saga do flash": {
+  "http": 200,
+  "itens": 10,
+  "exemplos": [
+   {
+    "nome": "A SAGA DO FLASH 19",
+    "estoque": false,
+    "compravel": true
+   },
+   {
+    "nome": "A SAGA DO FLASH 18",
+    "estoque": false,
+    "compravel": true
+   },
+   {
+    "nome": "A SAGA DO FLASH 15",
+    "estoque": false,
+    "compravel": true
+   }
+  ]
  },
  "omnibus marvel": {
   "http": 200,
