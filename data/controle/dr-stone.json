@@ -1,6 +1,6 @@
 {
  "serie": "Dr. Stone",
- "quando": "2026-12-11 21:14",
+ "quando": "2026-12-12 19:55",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -130,18 +130,6 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma frances)",
    "url": "https://www.amazon.com.br/dp/B07YCT39V7"
-  },
-  {
-   "loja": "Livrarias Curitiba",
-   "titulo": "Dr Stone 13",
-   "volumes": [
-    13
-   ],
-   "preco": 35.9,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
-   "url": "https://www.livrariascuritiba.com.br/dr-stone-13-lv465508/p"
   },
   {
    "loja": "Comix Book Shop",
@@ -943,21 +931,9 @@
    ],
    "preco": 47.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-21-116165.aspx"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Dr. stone vol. 22",
-   "volumes": [
-    22
-   ],
-   "preco": 23.22,
-   "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/dr-stone-vol-22-riichiro-inagaki-9786559604814"
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-21-116165.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -994,6 +970,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/dr--stone-22-lv484732/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dr. stone vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": 39.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/dr-stone-vol-22-riichiro-inagaki-9786559604814"
   },
   {
    "loja": "Loja Panini",
@@ -1265,7 +1253,7 @@
    "volumes": [
     25
    ],
-   "preco": 43.02,
+   "preco": 40.72,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -1429,11 +1417,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Bug Ego #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Yu Yu Hakusho - Edição Definitiva #01 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     27
    ],
-   "preco": 45.5,
+   "preco": 85.4,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
