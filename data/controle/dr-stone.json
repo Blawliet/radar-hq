@@ -1,6 +1,6 @@
 {
  "serie": "Dr. Stone",
- "quando": "2026-12-10 12:07",
+ "quando": "2026-12-11 21:14",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -15,6 +15,7 @@
   "Amora Bookstore",
   "Taverna do Rei",
   "Livrarias Curitiba",
+  "Loja Mythos",
   "Leitura",
   "Comic City Store",
   "Mirane Comics",
@@ -107,6 +108,18 @@
    "url": "https://panini.com.br/dr-stone-vol-8-amaeg008r"
   },
   {
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Dr. Stone - 08",
+   "volumes": [
+    8
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-8-116982.aspx"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Dr. Stone - Tome 08: Hot Line (French Edition)",
    "volumes": [
@@ -117,42 +130,6 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma frances)",
    "url": "https://www.amazon.com.br/dp/B07YCT39V7"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Dr. Stone - 08",
-   "volumes": [
-    8
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-8-116982.aspx"
-  },
-  {
-   "loja": "Rika Comic Shop",
-   "titulo": "Dr. Stone # 13",
-   "volumes": [
-    13
-   ],
-   "preco": 19.8,
-   "preco_lista": 19.8,
-   "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
-   "url": "https://www.rika.com.br/dr--stone--13-14007609/p"
-  },
-  {
-   "loja": "Ri Happy",
-   "titulo": "Dr. Stone Vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": 28.74,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
-   "url": "https://www.rihappy.com.br/dr--stone-vol--13-1003266727/p"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -237,18 +214,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-13-116112.aspx"
-  },
-  {
-   "loja": "Ri Happy",
-   "titulo": "Dr. Stone Vol. 14",
-   "volumes": [
-    14
-   ],
-   "preco": 28.74,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
-   "url": "https://www.rihappy.com.br/dr--stone-vol--14-1003266724/p"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -347,18 +312,6 @@
    "url": "https://www.rika.com.br/dr--stone--15-14007611/p"
   },
   {
-   "loja": "Ri Happy",
-   "titulo": "Dr. Stone Vol. 15",
-   "volumes": [
-    15
-   ],
-   "preco": 28.74,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
-   "url": "https://www.rihappy.com.br/dr--stone-vol--15-1003266730/p"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Dr. stone vol. 15",
    "volumes": [
@@ -455,18 +408,6 @@
    "url": "https://www.rika.com.br/dr--stone--16-14008146/p"
   },
   {
-   "loja": "Livrarias Curitiba",
-   "titulo": "Dr Stone 16",
-   "volumes": [
-    16
-   ],
-   "preco": 35.9,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
-   "url": "https://www.livrariascuritiba.com.br/dr-stone-16-lv473370/p"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Dr. stone vol. 16",
    "volumes": [
@@ -484,7 +425,7 @@
    "volumes": [
     16
    ],
-   "preco": 42.58,
+   "preco": 42.28,
    "preco_lista": 47.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -551,16 +492,16 @@
    "url": "https://www.rika.com.br/dr--stone--17-14008147/p"
   },
   {
-   "loja": "Livrarias Curitiba",
-   "titulo": "Dr. Stone 17",
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. stone vol. 17",
    "volumes": [
     17
    ],
-   "preco": 35.9,
+   "preco": 29.9,
    "preco_lista": 47.9,
    "disponivel": true,
-   "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
-   "url": "https://www.livrariascuritiba.com.br/dr--stone-17-lv473927/p"
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559600858"
   },
   {
    "loja": "Leitura",
@@ -585,18 +526,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/dr-stone-edic-o-17.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Dr. stone vol. 17",
-   "volumes": [
-    17
-   ],
-   "preco": 45.5,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559600858"
   },
   {
    "loja": "Loja Panini",
@@ -748,7 +677,7 @@
    "volumes": [
     19
    ],
-   "preco": 42.28,
+   "preco": 42.23,
    "preco_lista": 47.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1014,8 +943,8 @@
    ],
    "preco": 47.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-21-116165.aspx"
   },
   {
@@ -1089,18 +1018,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/dr-stone-22/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Dr. Stone - Tome 22: Our stone world (French Edition)",
-   "volumes": [
-    22
-   ],
-   "preco": 24.82,
-   "preco_lista": 31.02,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma frances)",
-   "url": "https://www.amazon.com.br/dp/B0BJ534SJC"
   },
   {
    "loja": "Mundos Infinitos",
@@ -1439,18 +1356,6 @@
    "url": "https://leitura.com.br/produto/dr-stone-vol-26-riichiro-inagaki-9786559827787"
   },
   {
-   "loja": "Ri Happy",
-   "titulo": "Dr. Stone Vol. 27",
-   "volumes": [
-    27
-   ],
-   "preco": 21.95,
-   "preco_lista": 39.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
-   "url": "https://www.rihappy.com.br/dr--stone-vol--27-1003207578/p"
-  },
-  {
    "loja": "Comic Boom",
    "titulo": "Dr. Stone #27",
    "volumes": [
@@ -1524,11 +1429,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Bug Ego #01 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     27
    ],
-   "preco": 46.5,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
