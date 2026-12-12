@@ -1,6 +1,6 @@
 {
  "serie": "A Saga do Flash",
- "quando": "2026-12-11 08:31",
+ "quando": "2026-12-11 21:21",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -522,8 +522,8 @@
    ],
    "preco": 39.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-10-139258.aspx"
   },
   {
@@ -594,8 +594,8 @@
    ],
    "preco": 39.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-11-140536.aspx"
   },
   {
@@ -1108,7 +1108,7 @@
    "volumes": [
     19
    ],
-   "preco": 34.1,
+   "preco": 35.9,
    "preco_lista": 47.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1209,18 +1209,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/a-saga-do-flash-20"
-  },
-  {
-   "loja": "Comic Boom",
-   "titulo": "A Saga Do Flash #20",
-   "volumes": [
-    20
-   ],
-   "preco": 54.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://comicboom.com.br/a-saga-do-flash-20"
   },
   {
    "loja": "Mundos Infinitos",
