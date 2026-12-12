@@ -1,6 +1,6 @@
 {
  "serie": "A Saga do Flash",
- "quando": "2026-12-11 21:21",
+ "quando": "2026-12-12 20:00",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -223,7 +223,7 @@
    "preco": 37.4,
    "preco_lista": 49.9,
    "disponivel": true,
-   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-5-lv509216/p"
   },
   {
@@ -400,7 +400,7 @@
    "volumes": [
     9
    ],
-   "preco": 28.4,
+   "preco": 29.9,
    "preco_lista": 39.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -587,6 +587,18 @@
    "url": "https://www.amazon.com.br/dp/6525928826"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "A Saga do Flash - Vol.11",
+   "volumes": [
+    11
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/a-saga-do-flash-vol-11"
+  },
+  {
    "loja": "Mundos Infinitos",
    "titulo": "DC | A Saga Do Flash 11",
    "volumes": [
@@ -594,8 +606,8 @@
    ],
    "preco": 39.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
    "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-11-140536.aspx"
   },
   {
@@ -868,7 +880,7 @@
    "volumes": [
     16
    ],
-   "preco": 29.83,
+   "preco": 34.4,
    "preco_lista": 45.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
