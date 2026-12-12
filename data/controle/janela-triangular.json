@@ -1,6 +1,6 @@
 {
  "serie": "A Noite Além da Janela Triangular",
- "quando": "2026-12-10 12:13",
+ "quando": "2026-12-11 21:08",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -15,6 +15,7 @@
   "Amora Bookstore",
   "Taverna do Rei",
   "Livrarias Curitiba",
+  "Loja Mythos",
   "Leitura",
   "Comic City Store",
   "Mirane Comics",
@@ -37,23 +38,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9GK9S6"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit A Noite Além da Janela Triangular Vol. 2 a 7",
-   "volumes": [
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-   ],
-   "preco": 185.4,
-   "preco_lista": 195.16,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HLYK8VJP"
   },
   {
    "loja": "Amazon Brasil",
@@ -175,7 +159,7 @@
    "volumes": [
     7
    ],
-   "preco": 31.01,
+   "preco": 31.09,
    "preco_lista": 36.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
