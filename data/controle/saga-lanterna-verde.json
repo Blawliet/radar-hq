@@ -1,6 +1,6 @@
 {
  "serie": "A Saga do Lanterna Verde",
- "quando": "2026-12-11 21:25",
+ "quando": "2026-12-12 20:05",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -112,7 +112,7 @@
    "volumes": [
     3
    ],
-   "preco": 43.18,
+   "preco": 39.92,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -136,8 +136,8 @@
    "volumes": [
     3
    ],
-   "preco": 51.9,
-   "preco_lista": 25.95,
+   "preco": 49.3,
+   "preco_lista": 51.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525936411"
@@ -460,8 +460,8 @@
    "volumes": [
     10
    ],
-   "preco": 49.5,
-   "preco_lista": 52.11,
+   "preco": 49.28,
+   "preco_lista": 51.89,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525951291"
@@ -515,18 +515,6 @@
    "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-11-geoff-johns-9786525945637"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "A saga do lanterna verde 11",
-   "volumes": [
-    11
-   ],
-   "preco": 47.65,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525945631"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "A Saga Do Lanterna Verde 11",
    "volumes": [
@@ -537,6 +525,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/a-saga-do-lanterna-verde-11"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do lanterna verde 11",
+   "volumes": [
+    11
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525945631"
   },
   {
    "loja": "Comic Boom",
