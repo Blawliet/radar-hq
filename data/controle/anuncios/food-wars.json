@@ -1,6 +1,6 @@
 {
  "serie": "Food Wars",
- "quando": "2026-12-10 12:38",
+ "quando": "2026-12-11 21:27",
  "achados": [
   {
    "loja": "Enjoei",
@@ -140,6 +140,27 @@
   },
   {
    "loja": "Enjoei",
+   "titulo": "coleção mangás food wars volumes 1 a 10",
+   "preco": 222.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "volumes_txt": "1 a 10",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/colecao-mangas-food-wars-volumes-1-a-10-156604994"
+  },
+  {
+   "loja": "Enjoei",
    "titulo": "mangá shokugeki no soma (food wars!) volume 2 - recondicionado",
    "preco": 9.0,
    "volumes": [
@@ -225,20 +246,6 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/manga-food-wars-shokugeki-no-soma-volume-3-140367440"
-  },
-  {
-   "loja": "Enjoei",
-   "titulo": "kit 3 mangás food wars volumes 18 19 20",
-   "preco": 69.0,
-   "volumes": [
-    18,
-    19,
-    20
-   ],
-   "volumes_txt": "18 a 20",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/kit-3-mangas-food-wars-volumes-18-19-20-155362441"
   },
   {
    "loja": "Enjoei",
@@ -449,15 +456,17 @@
   },
   {
    "loja": "Enjoei",
-   "titulo": "mangá food wars volume 18",
-   "preco": 39.0,
+   "titulo": "kit 3 mangás food wars volumes 18 19 20",
+   "preco": 69.0,
    "volumes": [
-    18
+    18,
+    19,
+    20
    ],
-   "volumes_txt": "18",
+   "volumes_txt": "18 a 20",
    "novo": false,
    "uf": "",
-   "url": "https://www.enjoei.com.br/p/manga-food-wars-volume-18-156384753"
+   "url": "https://www.enjoei.com.br/p/kit-3-mangas-food-wars-volumes-18-19-20-155362441"
   },
   {
    "loja": "Enjoei",
@@ -584,16 +593,6 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/manga-food-wars-volumes-35-e-36-155362709"
-  },
-  {
-   "loja": "Enjoei",
-   "titulo": "manga food wars! shokugeki no soma coleção completa",
-   "preco": 731.0,
-   "volumes": [],
-   "volumes_txt": "coleção completa",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/manga-food-wars-shokugeki-no-soma-colecao-completa-149516503"
   }
  ]
 }
