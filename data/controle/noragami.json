@@ -1,6 +1,6 @@
 {
  "serie": "Noragami",
- "quando": "2026-12-11 20:58",
+ "quando": "2026-12-12 19:37",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -59,39 +59,16 @@
    "url": "https://leitura.com.br/produto/noragami-vol-1-adachitoka-9788542604344"
   },
   {
-   "loja": "Capitão Onigiri",
-   "titulo": "Noragami – Vol 1 ao 24 (Lotes #368 + #369)",
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.01",
    "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22,
-    23,
-    24
+    1
    ],
-   "preco": 376.0,
+   "preco": 34.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo is_in_stock | botão de compra ativo",
-   "url": "https://www.capitaoonigiri.com.br/produto/noragami-vol-1-ao-24-lotes-368-369/"
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-01"
   },
   {
    "loja": "Mundos Infinitos",
@@ -107,11 +84,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "O cão que guarda as estrelas #volume unico",
+   "titulo": "Chainsaw Man #01",
    "volumes": [
     1
    ],
-   "preco": 49.9,
+   "preco": 46.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -214,6 +191,18 @@
    "url": "https://leitura.com.br/produto/noragami-vol-3-adachitoka-9788542605198"
   },
   {
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Noragami - 03",
+   "volumes": [
+    3
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Edicao-3.aspx"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami (Reimpressão) # 03",
    "volumes": [
@@ -236,18 +225,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/noragami-vol-03"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 03",
-   "volumes": [
-    3
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Edicao-3.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -382,18 +359,6 @@
    "url": "https://www.rika.com.br/noragami--05--reimpressao--14009000/p"
   },
   {
-   "loja": "Livrarias Curitiba",
-   "titulo": "Noragami 5",
-   "volumes": [
-    5
-   ],
-   "preco": 22.1,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
-   "url": "https://www.livrariascuritiba.com.br/noragami-5-lv413236/p"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Noragami vol. 5",
    "volumes": [
@@ -404,6 +369,18 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542606000"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.05",
+   "volumes": [
+    5
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-05"
   },
   {
    "loja": "Leitura",
@@ -440,18 +417,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/livro-manga---noragami---volume-05---panini-1003072840/p"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.05",
-   "volumes": [
-    5
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-05"
   },
   {
    "loja": "Rika Comic Shop",
@@ -550,6 +515,18 @@
    "url": "https://www.amazon.com.br/dp/8542606876"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.07",
+   "volumes": [
+    7
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-07"
+  },
+  {
    "loja": "Mundos Infinitos",
    "titulo": "Mangá | Noragami - 07",
    "volumes": [
@@ -572,18 +549,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--07--reimpressao--14009002/p"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.07",
-   "volumes": [
-    7
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-07"
   },
   {
    "loja": "Leitura",
@@ -622,18 +587,6 @@
    "url": "https://www.amazon.com.br/dp/8542608186"
   },
   {
-   "loja": "Rika Comic Shop",
-   "titulo": "Noragami (Reimpressão) # 08",
-   "volumes": [
-    8
-   ],
-   "preco": 40.2,
-   "preco_lista": 40.2,
-   "disponivel": true,
-   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
-   "url": "https://www.rika.com.br/noragami--08--reimpressao--14009003/p"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Noragami - Vol.08",
    "volumes": [
@@ -641,8 +594,8 @@
    ],
    "preco": 29.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/noragami-vol-08"
   },
   {
@@ -653,9 +606,21 @@
    ],
    "preco": 29.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Edicao-8.aspx"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Noragami (Reimpressão) # 08",
+   "volumes": [
+    8
+   ],
+   "preco": 40.2,
+   "preco_lista": 40.2,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/noragami--08--reimpressao--14009003/p"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -706,18 +671,6 @@
    "url": "https://www.amazon.com.br/dp/8542608690"
   },
   {
-   "loja": "Rika Comic Shop",
-   "titulo": "Noragami (Reimpressão) # 09",
-   "volumes": [
-    9
-   ],
-   "preco": 40.2,
-   "preco_lista": 40.2,
-   "disponivel": true,
-   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
-   "url": "https://www.rika.com.br/noragami--09--reimpressao--14009004/p"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Noragami - Vol.09",
    "volumes": [
@@ -725,8 +678,8 @@
    ],
    "preco": 29.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/noragami-vol-09"
   },
   {
@@ -737,9 +690,21 @@
    ],
    "preco": 29.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Edicao-9.aspx"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Noragami (Reimpressão) # 09",
+   "volumes": [
+    9
+   ],
+   "preco": 40.2,
+   "preco_lista": 40.2,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/noragami--09--reimpressao--14009004/p"
   },
   {
    "loja": "Rika Comic Shop",
@@ -790,6 +755,18 @@
    "url": "https://leitura.com.br/produto/noragami-vol-10-adachitoka-9788542609424"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.10",
+   "volumes": [
+    10
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-10"
+  },
+  {
    "loja": "Mundos Infinitos",
    "titulo": "Mangá | Noragami - 10",
    "volumes": [
@@ -812,18 +789,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--10--reimpressao--14009005/p"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.10",
-   "volumes": [
-    10
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-10"
   },
   {
    "loja": "Capitão Onigiri",
@@ -903,11 +868,23 @@
    "volumes": [
     11
    ],
-   "preco": 28.85,
+   "preco": 28.9,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542610407"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.11",
+   "volumes": [
+    11
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-11"
   },
   {
    "loja": "Mundos Infinitos",
@@ -932,18 +909,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--11--reimpressao--14009006/p"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.11",
-   "volumes": [
-    11
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-11"
   },
   {
    "loja": "Ri Happy",
@@ -1023,11 +988,23 @@
    "volumes": [
     12
    ],
-   "preco": 28.85,
-   "preco_lista": null,
+   "preco": 28.0,
+   "preco_lista": 29.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542611314"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.12",
+   "volumes": [
+    12
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-12"
   },
   {
    "loja": "Rika Comic Shop",
@@ -1040,18 +1017,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--12--reimpressao--14009007/p"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.12",
-   "volumes": [
-    12
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-12"
   },
   {
    "loja": "Mundos Infinitos",
@@ -1162,6 +1127,18 @@
    "url": "https://www.amazon.com.br/dp/8542611845"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.13",
+   "volumes": [
+    13
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-13"
+  },
+  {
    "loja": "Mundos Infinitos",
    "titulo": "Mangá | Noragami - 13",
    "volumes": [
@@ -1184,18 +1161,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--13--reimpressao--14009008/p"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.13",
-   "volumes": [
-    13
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-13"
   },
   {
    "loja": "Leitura",
@@ -1244,6 +1209,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--14--reimpressao--14009009/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.14",
+   "volumes": [
+    14
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-14"
   },
   {
    "loja": "Mundos Infinitos",
@@ -1438,6 +1415,18 @@
    "url": "https://www.amazon.com.br/dp/8542619412"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.17",
+   "volumes": [
+    17
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-17"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami # 17",
    "volumes": [
@@ -1448,18 +1437,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--17-14007055/p"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.17",
-   "volumes": [
-    17
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-17"
   },
   {
    "loja": "Mundos Infinitos",
@@ -1582,6 +1559,18 @@
    "url": "https://leitura.com.br/produto/noragami-vol-20-adachitoka-9788542624892"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.20",
+   "volumes": [
+    20
+   ],
+   "preco": 34.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-20"
+  },
+  {
    "loja": "Mundos Infinitos",
    "titulo": "Mangá | Noragami - 20",
    "volumes": [
@@ -1695,7 +1684,7 @@
    "volumes": [
     22
    ],
-   "preco": 36.47,
+   "preco": 34.9,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1709,8 +1698,8 @@
    ],
    "preco": 34.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-22-117156.aspx"
   },
   {
@@ -1733,8 +1722,8 @@
    ],
    "preco": 34.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-23-117215.aspx"
   },
   {
@@ -1798,6 +1787,18 @@
    "url": "https://leitura.com.br/produto/noragami-vol-25-adachitoka-9786559827589"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.25",
+   "volumes": [
+    25
+   ],
+   "preco": 32.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-25"
+  },
+  {
    "loja": "Mundos Infinitos",
    "titulo": "Mangá | Noragami - 25",
    "volumes": [
@@ -1847,11 +1848,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Garota Mágica Dandelion #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Capitão Tsubasa #06 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     26
    ],
-   "preco": 44.6,
+   "preco": 59.8,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1895,11 +1896,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Claymore remix #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Jojo's Bizarre Adventure Parte 8 Jojolion #02 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     27
    ],
-   "preco": 94.9,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
