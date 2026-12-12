@@ -1,6 +1,6 @@
 {
  "serie": "A Saga do Lanterna Verde",
- "quando": "2026-12-11 08:43",
+ "quando": "2026-12-11 21:25",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -30,21 +30,9 @@
    ],
    "preco": 47.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Lanterna-Verde-141484.aspx"
-  },
-  {
-   "loja": "Monstra",
-   "titulo": "A SAGA DO LANTERNA VERDE VOLUME 01",
-   "volumes": [
-    1
-   ],
-   "preco": 45.9,
-   "preco_lista": null,
    "disponivel": false,
-   "motivo": "JSON-LD diz outofstock",
-   "url": "https://lojamonstra.com.br/produto/a-saga-do-lanterna-verde-1/"
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Lanterna-Verde-141484.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -81,18 +69,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-02-gibbons-dave-9786525924977"
-  },
-  {
-   "loja": "Monstra",
-   "titulo": "A SAGA DO LANTERNA VERDE 02",
-   "volumes": [
-    2
-   ],
-   "preco": 45.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "JSON-LD diz outofstock",
-   "url": "https://lojamonstra.com.br/produto/a-saga-do-lanterna-verde-02/"
   },
   {
    "loja": "Loja Panini",
@@ -160,23 +136,11 @@
    "volumes": [
     3
    ],
-   "preco": 49.3,
-   "preco_lista": 51.9,
+   "preco": 51.9,
+   "preco_lista": 25.95,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525936411"
-  },
-  {
-   "loja": "Monstra",
-   "titulo": "A SAGA DO LANTERNA VERDE 03",
-   "volumes": [
-    3
-   ],
-   "preco": 45.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "JSON-LD diz outofstock",
-   "url": "https://lojamonstra.com.br/produto/a-saga-do-lanterna-verde-03/"
   },
   {
    "loja": "Loja Panini",
@@ -189,18 +153,6 @@
    "disponivel": false,
    "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/a-saga-do-lanterna-verde-03"
-  },
-  {
-   "loja": "Monstra",
-   "titulo": "A SAGA DO LANTERNA VERDE 04",
-   "volumes": [
-    4
-   ],
-   "preco": 45.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "JSON-LD diz outofstock",
-   "url": "https://lojamonstra.com.br/produto/a-saga-do-lanterna-verde-04/"
   },
   {
    "loja": "Mundos Infinitos",
@@ -237,18 +189,6 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-04-simone-bianchi-9786525938349"
-  },
-  {
-   "loja": "Monstra",
-   "titulo": "A SAGA DO LANTERNA VERDE 05",
-   "volumes": [
-    5
-   ],
-   "preco": 45.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "JSON-LD diz outofstock",
-   "url": "https://lojamonstra.com.br/produto/a-saga-do-lanterna-verde-05/"
   },
   {
    "loja": "Mundos Infinitos",
@@ -335,18 +275,6 @@
    "url": "https://panini.com.br/a-saga-do-lanterna-verde-06"
   },
   {
-   "loja": "Monstra",
-   "titulo": "A SAGA DO LANTERNA VERDE 06",
-   "volumes": [
-    6
-   ],
-   "preco": 45.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "JSON-LD diz outofstock",
-   "url": "https://lojamonstra.com.br/produto/a-saga-do-lanterna-verde-06/"
-  },
-  {
    "loja": "Mundos Infinitos",
    "titulo": "DC | A Saga Do Lanterna Verde 06",
    "volumes": [
@@ -357,30 +285,6 @@
    "disponivel": false,
    "motivo": "aviso na página: 'indisponivel'",
    "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Lanterna-Verde-06-153172.aspx"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "A Saga do Lanterna Verde 07",
-   "volumes": [
-    7
-   ],
-   "preco": 42.31,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-07-dave-gibbons-9786555169676"
-  },
-  {
-   "loja": "Monstra",
-   "titulo": "A SAGA DO LANTERNA VERDE 07",
-   "volumes": [
-    7
-   ],
-   "preco": 45.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "JSON-LD diz outofstock",
-   "url": "https://lojamonstra.com.br/produto/a-saga-do-lanterna-verde-07/"
   },
   {
    "loja": "Mundos Infinitos",
@@ -407,16 +311,16 @@
    "url": "https://www.amazon.com.br/dp/6555169672"
   },
   {
-   "loja": "Monstra",
-   "titulo": "A SAGA DO LANTERNA VERDE 08",
+   "loja": "Leitura",
+   "titulo": "A Saga do Lanterna Verde 07",
    "volumes": [
-    8
+    7
    ],
-   "preco": 47.9,
+   "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "JSON-LD diz outofstock",
-   "url": "https://lojamonstra.com.br/produto/a-saga-do-lanterna-verde-08/"
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-07-dave-gibbons-9786555169676"
   },
   {
    "loja": "Mundos Infinitos",
@@ -575,18 +479,6 @@
    "url": "https://panini.com.br/assinatura-a-saga-do-lanterna-verde-6-meses-10-desc-sub5594"
   },
   {
-   "loja": "Monstra",
-   "titulo": "A SAGA DO LANTERNA VERDE 10",
-   "volumes": [
-    10
-   ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "JSON-LD diz outofstock",
-   "url": "https://lojamonstra.com.br/produto/a-saga-do-lanterna-verde-10/"
-  },
-  {
    "loja": "Mundos Infinitos",
    "titulo": "DC | A Saga Do Lanterna Verde 10",
    "volumes": [
@@ -623,6 +515,18 @@
    "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-11-geoff-johns-9786525945637"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do lanterna verde 11",
+   "volumes": [
+    11
+   ],
+   "preco": 47.65,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525945631"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "A Saga Do Lanterna Verde 11",
    "volumes": [
@@ -633,18 +537,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/a-saga-do-lanterna-verde-11"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "A saga do lanterna verde 11",
-   "volumes": [
-    11
-   ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525945631"
   },
   {
    "loja": "Comic Boom",
@@ -669,6 +561,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Lanterna-Verde-11-162047.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do lanterna verde 12",
+   "volumes": [
+    12
+   ],
+   "preco": 36.79,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6562528224"
   },
   {
    "loja": "Leitura",
@@ -717,18 +621,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Lanterna-Verde-12-163167.aspx"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "A saga do lanterna verde 12",
-   "volumes": [
-    12
-   ],
-   "preco": 49.3,
-   "preco_lista": 51.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6562528224"
   },
   {
    "loja": "Loja Panini",
