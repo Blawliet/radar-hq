@@ -1,6 +1,6 @@
 {
  "serie": "Spawn (mensal)",
- "quando": "2026-12-11 21:04",
+ "quando": "2026-12-12 19:43",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -282,18 +282,6 @@
    "url": "https://leitura.com.br/produto/spawn-vol-13-todd-mcfarlane-9786525952475"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": 47.33,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525952476"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Spawn Vol. 13",
    "volumes": [
@@ -304,6 +292,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/spawn-vol-13"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525952476"
   },
   {
    "loja": "Comic Boom",
@@ -345,6 +345,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Spawn (1992 series) #13",
+   "volumes": [
+    13
+   ],
+   "preco": 355.26,
+   "preco_lista": 33.15,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B0060MO396"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Coleção Spawn Vol. 16 + Spawn Vol. 15 + Spawn Vol. 14",
    "volumes": [
     14,
@@ -356,20 +368,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9FG51H"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Spawn Vol. 16 + Spawn Vol. 17 + Spawn Vol. 18",
-   "volumes": [
-    16,
-    17,
-    18
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9JFDRM"
   },
   {
    "loja": "Amazon Brasil",
@@ -544,6 +542,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "SPAWN N° 22",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B00EWSPCJ0"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Spawn No. 22",
    "volumes": [
     22
@@ -568,18 +578,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Spawn No. 23",
-   "volumes": [
-    23
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B002USU4YM"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Coleção Spawn Vol. 24 + Spawn Vol. 25 + Spawn Vol. 23",
    "volumes": [
     23,
@@ -591,6 +589,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9N9QCM"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn #24 : The Hunt Part Four",
+   "volumes": [
+    24
+   ],
+   "preco": 709.0,
+   "preco_lista": 66.17,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B000VNW0KO"
   },
   {
    "loja": "Amazon Brasil",
@@ -618,18 +628,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Spawn - Volume 26",
-   "volumes": [
-    26
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem preço",
-   "url": "https://www.amazon.com.br/dp/B0DY8V9SRW"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Spawn n°26 - spawn 50 (2° partie) et 51",
    "volumes": [
     26
@@ -639,6 +637,18 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma frances)",
    "url": "https://www.amazon.com.br/dp/B003A5JS1O"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn - Volume 26",
+   "volumes": [
+    26
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/B0DY8V9SRW"
   },
   {
    "loja": "Amazon Brasil",
