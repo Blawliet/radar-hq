@@ -1,6 +1,6 @@
 {
  "serie": "Spawn Origens",
- "quando": "2026-12-10 11:51",
+ "quando": "2026-12-11 21:04",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -15,6 +15,7 @@
   "Amora Bookstore",
   "Taverna do Rei",
   "Livrarias Curitiba",
+  "Loja Mythos",
   "Leitura",
   "Comic City Store",
   "Mirane Comics",
@@ -68,23 +69,35 @@
    "volumes": [
     12
    ],
-   "preco": 42.78,
-   "preco_lista": null,
+   "preco": 50.25,
+   "preco_lista": 52.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525924820"
   },
   {
-   "loja": "Ri Happy",
-   "titulo": "Spawn: Origens Vol. 15",
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn: Origens Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-Origens-Vol-12-144526.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn: origens vol. 15",
    "volumes": [
     15
    ],
-   "preco": 27.45,
+   "preco": 35.53,
    "preco_lista": 49.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
-   "url": "https://www.rihappy.com.br/spawn--origens-vol--15-1003229977/p"
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525936772"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -123,18 +136,6 @@
    "url": "https://leitura.com.br/produto/spawn-origens-vol-15-mcfarlane-todd-9786525936772"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn: origens vol. 15",
-   "volumes": [
-    15
-   ],
-   "preco": 47.4,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525936772"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Spawn: Origens Vol. 15",
    "volumes": [
@@ -159,16 +160,16 @@
    "url": "https://tavernadorei.com.br/products/spawn-origens-vol-15"
   },
   {
-   "loja": "Ri Happy",
-   "titulo": "Spawn: Origens Vol. 17",
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn: Origens Vol. 15",
    "volumes": [
-    17
+    15
    ],
-   "preco": 27.45,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
-   "url": "https://www.rihappy.com.br/spawn--origens-vol--17-1003256858/p"
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Livro-Spawn-origens-vol-15-152282.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -241,6 +242,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/spawn-origens-17"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn: Origens Vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-Origens-Vol-17-153564.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -327,6 +340,18 @@
    "url": "https://tavernadorei.com.br/products/spawn-origens-vol-18"
   },
   {
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn: Origens Vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-Origens-Vol-18-156305.aspx"
+  },
+  {
    "loja": "Mirane Comics",
    "titulo": "Spawn Origens #01",
    "volumes": [
@@ -387,16 +412,16 @@
    "url": "https://panini.com.br/spawn-origens-vol-19"
   },
   {
-   "loja": "Ri Happy",
-   "titulo": "Spawn: Origens Vol. 20",
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn: Origens Vol. 19",
    "volumes": [
-    20
+    19
    ],
-   "preco": 32.44,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
-   "url": "https://www.rihappy.com.br/spawn--origens-vol--20-1003314273/p"
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-Origens-Vol-19-156833.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -433,6 +458,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/spawn-origens-vol-20-paco-medina-9786525953069"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn: Origens Vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-Origens-Vol-20-157249.aspx"
   },
   {
    "loja": "Loja Panini",
@@ -507,6 +544,18 @@
    "url": "https://tavernadorei.com.br/products/spawn-origens-vol-21"
   },
   {
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn: Origens Vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 54.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-Origens-Vol-21-157637.aspx"
+  },
+  {
    "loja": "Mirane Comics",
    "titulo": "Spawn Origens #01",
    "volumes": [
@@ -517,6 +566,22 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/spawn-origens-21/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Spawn: origens Vol. 21 a 25",
+   "volumes": [
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9DH5K6"
   },
   {
    "loja": "Amazon Brasil",
@@ -565,6 +630,18 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525948703"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn: Origens Vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-Origens-Vol-22-158373.aspx"
   },
   {
    "loja": "Loja Panini",
@@ -621,7 +698,7 @@
    "volumes": [
     23
    ],
-   "preco": 59.5,
+   "preco": 59.72,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -652,6 +729,30 @@
    "url": "https://comicboom.com.br/spawn-origens-23"
   },
   {
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn: Origens Vol. 23",
+   "volumes": [
+    23
+   ],
+   "preco": 65.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-Origens-Vol-23-159429.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn: Origens Vol. 24",
+   "volumes": [
+    24
+   ],
+   "preco": 35.53,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525947626"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Spawn: Origens 24",
    "volumes": [
@@ -662,18 +763,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/spawn--origens-24-lv553463/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn: Origens Vol. 24",
-   "volumes": [
-    24
-   ],
-   "preco": 47.4,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525947626"
   },
   {
    "loja": "Comic Boom",
@@ -698,6 +787,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/spawn-origens-vol-24-hine-david-9786525947624"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn: Origens Vol. 24",
+   "volumes": [
+    24
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-Origens-Vol-24-160898.aspx"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -760,6 +861,18 @@
    "url": "https://comicboom.com.br/spawn-origens-25"
   },
   {
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn: Origens Vol. 25",
+   "volumes": [
+    25
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-Origens-Vol-25-161321.aspx"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Spawn Origens 26",
    "volumes": [
@@ -789,11 +902,23 @@
    "volumes": [
     26
    ],
-   "preco": 47.4,
+   "preco": 47.3,
    "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525945151"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn: Origens Vol. 26",
+   "volumes": [
+    26
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-Origens-Vol-26-161872.aspx"
   },
   {
    "loja": "Loja Panini",
@@ -803,8 +928,8 @@
    ],
    "preco": 49.9,
    "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/spawn-origens-vol-26"
   },
   {
@@ -849,23 +974,23 @@
    "volumes": [
     27
    ],
-   "preco": 65.34,
+   "preco": 65.9,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525945038"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Spawn: Origens Vol. 27",
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn: Origens Vol. 27",
    "volumes": [
     27
    ],
    "preco": 65.9,
-   "preco_lista": 65.9,
+   "preco_lista": null,
    "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/spawn-origens-vol-27"
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-origens-vol-27-162412.aspx"
   },
   {
    "loja": "Mirane Comics",
@@ -880,6 +1005,18 @@
    "url": "https://miranecomics.com.br/produtos/spawn-origens-27/"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn: origens vol. 28",
+   "volumes": [
+    28
+   ],
+   "preco": 49.81,
+   "preco_lista": 52.43,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6562527538"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Spawn: origens vol. 28",
    "volumes": [
@@ -890,30 +1027,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/spawn-origens-vol-28-todd-mcfarlane-9786562527537"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn: origens vol. 28",
-   "volumes": [
-    28
-   ],
-   "preco": 52.15,
-   "preco_lista": 54.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6562527538"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Spawn: Origens Vol. 28",
-   "volumes": [
-    28
-   ],
-   "preco": 54.9,
-   "preco_lista": 54.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/spawn-origens-vol-28"
   },
   {
    "loja": "Comic Boom",
@@ -940,6 +1053,30 @@
    "url": "https://www.livrariascuritiba.com.br/spawn--origens-28-lv558845/p"
   },
   {
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn: Origens Vol. 28",
+   "volumes": [
+    28
+   ],
+   "preco": 54.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-Origens-Vol-28-163003.aspx"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Spawn: Origens Vol. 28",
+   "volumes": [
+    28
+   ],
+   "preco": 54.9,
+   "preco_lista": 54.9,
+   "disponivel": false,
+   "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
+   "url": "https://panini.com.br/spawn-origens-vol-28"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Spawn: Origens Vol. 29",
    "volumes": [
@@ -958,7 +1095,7 @@
     29
    ],
    "preco": 49.9,
-   "preco_lista": 0.22,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6562526256"
@@ -974,6 +1111,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/spawn--origens-29-lv560477/p"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn: Origens Vol. 29",
+   "volumes": [
+    29
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-origens-vol-29-163522.aspx"
   },
   {
    "loja": "Loja Panini",
@@ -1010,6 +1159,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/spawn-origens-30-lv561794/p"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn: Origens Vol. 30",
+   "volumes": [
+    30
+   ],
+   "preco": 54.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-Origens-Vol-30-164204.aspx"
   },
   {
    "loja": "Loja Panini",
@@ -1058,6 +1219,18 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/656252475X"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Comics | Spawn: Origens Vol. 31",
+   "volumes": [
+    31
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Spawn-origens-vol-31-164353.aspx"
   },
   {
    "loja": "Leitura",
