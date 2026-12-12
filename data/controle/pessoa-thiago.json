@@ -1,6 +1,6 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-10 14:43",
+ "quando": "2026-12-11 21:24",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -291,28 +291,6 @@
   },
   {
    "item": "batman-neal-adams-absoluta",
-   "loja": "Ri Happy",
-   "titulo": "Batman Por Neal Adams - Edição Absoluta Vol. 2",
-   "volume": 2,
-   "preco": 149.94,
-   "preco_lista": 249.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
-   "url": "https://www.rihappy.com.br/batman-por-neal-adams---edicao-absoluta-vol--2-1003266432/p"
-  },
-  {
-   "item": "batman-neal-adams-absoluta",
-   "loja": "Leitura",
-   "titulo": "Batman por Neal Adams - Edição Absoluta Vol. 2",
-   "volume": 2,
-   "preco": 221.47,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/batman-por-neal-adams-edicao-absoluta-vol-2-mike-friedrich-9786525941387"
-  },
-  {
-   "item": "batman-neal-adams-absoluta",
    "loja": "Taverna do Rei",
    "titulo": "Batman Por Neal Adams - Edição Absoluta - Vol.02",
    "volume": 2,
@@ -379,17 +357,6 @@
   },
   {
    "item": "batman-padroes-sombrios",
-   "loja": "Loja Panini",
-   "titulo": "Batman: Padrões Sombrios Vol. 02",
-   "volume": 2,
-   "preco": 47.9,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/batman-padroes-sombrios-vol-02"
-  },
-  {
-   "item": "batman-padroes-sombrios",
    "loja": "Mundos Infinitos",
    "titulo": "DC | Batman: Padrões Sombrios Vol. 02",
    "volume": 2,
@@ -420,17 +387,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/coringa--o-mundo-1-lv519730/p"
-  },
-  {
-   "item": "coringa-o-mundo",
-   "loja": "Ri Happy",
-   "titulo": "Coringa: O Mundo",
-   "volume": null,
-   "preco": 44.95,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
-   "url": "https://www.rihappy.com.br/coringa--o-mundo-1003202712/p"
   },
   {
    "item": "coringa-o-mundo",
@@ -508,17 +464,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/coringa-o-mundo"
-  },
-  {
-   "item": "coringa-o-mundo",
-   "loja": "Monstra",
-   "titulo": "CORINGA: O MUNDO",
-   "volume": null,
-   "preco": 89.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "JSON-LD diz outofstock",
-   "url": "https://lojamonstra.com.br/produto/coringa-o-mundo/"
   },
   {
    "item": "coringa-o-mundo",
@@ -654,17 +599,6 @@
   },
   {
    "item": "dylan-dog-omnibus",
-   "loja": "Monstra",
-   "titulo": "DYLAN DOG OMNIBUS VOL. 5: MORGANA",
-   "volume": 5,
-   "preco": 159.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "JSON-LD diz outofstock",
-   "url": "https://lojamonstra.com.br/produto/dylan-dog-omnibus-vol-5-morgana/"
-  },
-  {
-   "item": "dylan-dog-omnibus",
    "loja": "Leitura",
    "titulo": "Dylan Dog omnibus vol. 4",
    "volume": 4,
@@ -679,7 +613,7 @@
    "loja": "Amazon Brasil",
    "titulo": "O Eternauta - Segunda Parte (Edição definitiva)",
    "volume": null,
-   "preco": 139.75,
+   "preco": 124.37,
    "preco_lista": 159.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -706,6 +640,17 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/o-eternauta-segunda-parte-edic-o-definitiva.html"
+  },
+  {
+   "item": "eternauta-segunda-parte",
+   "loja": "Pipoca & Nanquim",
+   "titulo": "O Eternauta: Segunda Parte ",
+   "volume": null,
+   "preco": 159.9,
+   "preco_lista": 159.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://pipocaenanquim.com.br/o-eternauta-segunda-parte.html"
   },
   {
    "item": "eternauta-segunda-parte",
@@ -852,17 +797,6 @@
   },
   {
    "item": "lv-dia-mais-claro",
-   "loja": "Ri Happy",
-   "titulo": "Grandes Eventos DC: Lanterna Verde: O Dia Mais Claro 02",
-   "volume": 2,
-   "preco": 107.34,
-   "preco_lista": 178.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
-   "url": "https://www.rihappy.com.br/grandes-eventos-dc--lanterna-verde--o-dia-mais-claro-02-1003266674/p"
-  },
-  {
-   "item": "lv-dia-mais-claro",
    "loja": "Amazon Brasil",
    "titulo": "Grandes Eventos DC: Lanterna Verde: O Dia Mais Claro 02",
    "volume": 2,
@@ -904,17 +838,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/grandes-eventos-dc-lanterna-verde-o-dia-mais-claro-02"
-  },
-  {
-   "item": "lv-dia-mais-claro",
-   "loja": "Ri Happy",
-   "titulo": "Grandes Eventos Dc: Lanterna Verde: O Dia Mais Claro 02",
-   "volume": 2,
-   "preco": 178.9,
-   "preco_lista": 178.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 100 | API da loja confirma estoque (botão ativado via JS)",
-   "url": "https://www.rihappy.com.br/grandes-eventos-dc--lanterna-verde--o-dia-mais-claro-02-1003271130/p"
   },
   {
    "item": "lv-dia-mais-claro",
@@ -983,17 +906,6 @@
    "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-O-Melhor-Da-DC-Lanterna-Verde-O-Outro-Lanterna-Verde-Da-Terra-161536.aspx"
   },
   {
-   "item": "lv-outro-lanterna",
-   "loja": "Monstra",
-   "titulo": "O MELHOR DA DC - LANTERNA VERDE: O OUTRO LANTERNA VERDE DA TERRA",
-   "volume": null,
-   "preco": 229.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "JSON-LD diz outofstock",
-   "url": "https://lojamonstra.com.br/produto/o-melhor-da-dc-lanterna-verde-o-outro-lanterna-verde-da-terra/"
-  },
-  {
    "item": "nossos-melhores-amigos-friends",
    "loja": "Comix Zone",
    "titulo": "Nossos Melhores Amigos – A Verdadeira História de Friends",
@@ -1017,21 +929,10 @@
   },
   {
    "item": "parcerias-perseguicao",
-   "loja": "Ri Happy",
-   "titulo": "O Melhor Da DC - Parcerias: Perseguição Até O Fim Dos Tempos!",
-   "volume": null,
-   "preco": 146.93,
-   "preco_lista": 209.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
-   "url": "https://www.rihappy.com.br/o-melhor-da-dc---parcerias--perseguicao-ate-o-fim-dos-tempos--1003303834/p"
-  },
-  {
-   "item": "parcerias-perseguicao",
    "loja": "Amazon Brasil",
    "titulo": "O melhor da DC - Parcerias: perseguição até o fim dos tempos!",
    "volume": null,
-   "preco": 165.35,
+   "preco": 166.97,
    "preco_lista": 209.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1083,21 +984,10 @@
   },
   {
    "item": "sja-geoff-johns",
-   "loja": "Ri Happy",
-   "titulo": "Sociedade Da Justiça Da América Por Geoff Johns Vol. 3 (Omnibus)",
-   "volume": 3,
-   "preco": 194.95,
-   "preco_lista": 389.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
-   "url": "https://www.rihappy.com.br/sociedade-da-justica-da-america-por-geoff-johns-vol--3--omnibus--1002988280/p"
-  },
-  {
-   "item": "sja-geoff-johns",
    "loja": "Amazon Brasil",
    "titulo": "Sociedade da justiça da América por geoff johns vol. 3 (omnibus)",
    "volume": 3,
-   "preco": 196.51,
+   "preco": 146.21,
    "preco_lista": 389.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1182,21 +1072,10 @@
   },
   {
    "item": "supergirl-o-mundo",
-   "loja": "Ri Happy",
-   "titulo": "Supergirl: O Mundo",
-   "volume": null,
-   "preco": 74.13,
-   "preco_lista": 105.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
-   "url": "https://www.rihappy.com.br/supergirl--o-mundo-1003303842/p"
-  },
-  {
-   "item": "supergirl-o-mundo",
    "loja": "Amazon Brasil",
    "titulo": "Supergirl: o mundo",
    "volume": null,
-   "preco": 76.35,
+   "preco": 77.9,
    "preco_lista": 105.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1262,7 +1141,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Superman: Mundos Em Guerra Vol. 2",
    "volume": 2,
-   "preco": 103.36,
+   "preco": 105.62,
    "preco_lista": 139.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1322,17 +1201,6 @@
    "disponivel": false,
    "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/superman-mundos-em-guerra-vol-2"
-  },
-  {
-   "item": "superman-o-mundo",
-   "loja": "Ri Happy",
-   "titulo": "Superman: O Mundo",
-   "volume": null,
-   "preco": 59.9,
-   "preco_lista": 108.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
-   "url": "https://www.rihappy.com.br/superman--o-mundo-1003183784/p"
   },
   {
    "item": "superman-o-mundo",
@@ -1399,17 +1267,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/superman-o-mundo"
-  },
-  {
-   "item": "superman-quatro-estacoes-bolso",
-   "loja": "Ri Happy",
-   "titulo": "Superman: As Quatro Estações (DC De Bolso)",
-   "volume": null,
-   "preco": 34.14,
-   "preco_lista": 56.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
-   "url": "https://www.rihappy.com.br/superman--as-quatro-estacoes--dc-de-bolso--1003274953/p"
   },
   {
    "item": "superman-quatro-estacoes-bolso",
@@ -1490,10 +1347,21 @@
   },
   {
    "item": "tmnt-anos-perdidos",
-   "loja": "Mirane Comics",
-   "titulo": "Absolute Vilania #01",
+   "loja": "Comic Boom",
+   "titulo": "Tartarugas Ninja - O Último Ronin: Anos Perdidos",
    "volume": null,
-   "preco": 17.9,
+   "preco": 119.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/tartarugas-ninja-o-ultimo-ronin-anos-perdidos"
+  },
+  {
+   "item": "tmnt-anos-perdidos",
+   "loja": "Mirane Comics",
+   "titulo": "Absolute Batman #01 capa variante",
+   "volume": null,
+   "preco": 19.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1509,6 +1377,17 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6554481060"
+  },
+  {
+   "item": "tmnt-anos-perdidos",
+   "loja": "Amazon Brasil",
+   "titulo": "Tartarugas Ninja: O Último Ronin– Anos Perdidos",
+   "volume": null,
+   "preco": 24.46,
+   "preco_lista": 69.9,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0DJDFX8G1"
   },
   {
    "item": "tmnt-classico",
@@ -1531,17 +1410,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6586672724"
-  },
-  {
-   "item": "tmnt-classico",
-   "loja": "Leitura",
-   "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 6 (Reimpressão)",
-   "volume": 6,
-   "preco": 134.13,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/tartarugas-ninja-colecao-classica-vol-6-reimpressao-kevin-eastman-9786586672725"
   },
   {
    "item": "tmnt-classico",
@@ -1688,28 +1556,6 @@
   },
   {
    "item": "tmnt-ultimo-ronin",
-   "loja": "Leitura",
-   "titulo": "Tartarugas Ninja: O Último Ronin | Reimpressão",
-   "volume": null,
-   "preco": 112.88,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/tartarugas-ninja-o-ultimo-ronin-reimpressao-peter-laird-9786554480475"
-  },
-  {
-   "item": "tmnt-ultimo-ronin",
-   "loja": "Leitura",
-   "titulo": "Tartarugas Ninja: O Último Ronin II - Re-evolução",
-   "volume": null,
-   "preco": 112.88,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/tartarugas-ninja-o-ultimo-ronin-ii-re-evolucao-kevin-eastman-9786554485029"
-  },
-  {
-   "item": "tmnt-ultimo-ronin",
    "loja": "Mundos Infinitos",
    "titulo": "Comics | Tartarugas Ninja: O Último Ronin",
    "volume": null,
@@ -1729,17 +1575,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Livro-Tartarugas-Ninja-O-Ultimo-Ronin-II-Re-evolucao-163214.aspx"
-  },
-  {
-   "item": "tmnt-ultimo-ronin",
-   "loja": "Monstra",
-   "titulo": "TARTARUGAS NINJA: O ÚLTIMO RONIN",
-   "volume": null,
-   "preco": 119.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "JSON-LD diz outofstock",
-   "url": "https://lojamonstra.com.br/produto/tartarugas-ninja-o-ultimo-ronin/"
   },
   {
    "item": "tmnt-ultimo-ronin",
