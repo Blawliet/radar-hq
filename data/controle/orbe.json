@@ -1,6 +1,6 @@
 {
  "serie": "Orbe: Sobre os Movimentos da Terra",
- "quando": "2026-12-11 20:43",
+ "quando": "2026-12-12 19:23",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -137,18 +137,6 @@
    "url": "https://leitura.com.br/produto/orbe-sobre-os-movimentos-da-terra-04-uoto-uoto-9786525934358"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Orbe: Sobre Os Movimentos Da Terra 04",
-   "volumes": [
-    4
-   ],
-   "preco": 39.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Orbe-Sobre-Os-Movimentos-Da-Terra-04-138651.aspx"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Kit Orbe: Sobre os Movimentos da Terra Vol. 4, 6, 7, 8",
    "volumes": [
@@ -187,6 +175,18 @@
    "disponivel": false,
    "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/orbe-sobre-os-movimentos-da-terra-04"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Orbe: Sobre Os Movimentos Da Terra 04",
+   "volumes": [
+    4
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Orbe-Sobre-Os-Movimentos-Da-Terra-04-138651.aspx"
   },
   {
    "loja": "Amazon Brasil",
