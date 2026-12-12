@@ -1,6 +1,6 @@
 {
  "serie": "O Espetacular Homem-Aranha: Edição Definitiva",
- "quando": "2026-12-10 13:58",
+ "quando": "2026-12-11 21:18",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -15,6 +15,7 @@
   "Amora Bookstore",
   "Taverna do Rei",
   "Livrarias Curitiba",
+  "Loja Mythos",
   "Leitura",
   "Comic City Store",
   "Mirane Comics",
@@ -27,7 +28,7 @@
    "volumes": [
     2
    ],
-   "preco": 107.91,
+   "preco": 119.9,
    "preco_lista": 119.9,
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
@@ -399,7 +400,7 @@
    "volumes": [
     8
    ],
-   "preco": 225.15,
+   "preco": 226.86,
    "preco_lista": 254.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -411,7 +412,7 @@
    "volumes": [
     8
    ],
-   "preco": 240.22,
+   "preco": 236.82,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -536,18 +537,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/o-espetacular-homem-aranha-edicao-definitiva-vol-09.html"
-  },
-  {
-   "loja": "Monstra",
-   "titulo": "O ESPETACULAR HOMEM-ARANHA - EDIÇÃO DEFINITIVA • VOL. 09",
-   "volumes": [
-    9
-   ],
-   "preco": 209.5,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "JSON-LD diz outofstock",
-   "url": "https://lojamonstra.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol-09/"
   },
   {
    "loja": "Amazon Brasil",
@@ -706,18 +695,6 @@
    "url": "https://tavernadorei.com.br/products/o-espetacular-homem-aranha-edicao-definitiva-vol-13"
   },
   {
-   "loja": "Monstra",
-   "titulo": "O ESPETACULAR HOMEM-ARANHA - EDIÇÃO DEFINITIVA • VOL. 13",
-   "volumes": [
-    13
-   ],
-   "preco": 215.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'esgotado'",
-   "url": "https://lojamonstra.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol-13/"
-  },
-  {
    "loja": "Mundos Infinitos",
    "titulo": "Marvel | O Espetacular Homem-Aranha Edição Definitiva Vol. 13",
    "volumes": [
@@ -740,18 +717,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525915589"
-  },
-  {
-   "loja": "Monstra",
-   "titulo": "O ESPETACULAR HOMEM-ARANHA • VOL. 14 - EDIÇÃO DEFINITIVA",
-   "volumes": [
-    14
-   ],
-   "preco": 205.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'esgotado'",
-   "url": "https://lojamonstra.com.br/produto/o-espetacular-homem-aranha-vol-14-edicao-definitiva/"
   },
   {
    "loja": "Mundos Infinitos",
@@ -778,6 +743,18 @@
    "url": "https://leitura.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol-14-bill-mantlo-9786525915586"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "O espetacular Homem-Aranha edição definitiva vol. 15",
+   "volumes": [
+    15
+   ],
+   "preco": 161.4,
+   "preco_lista": 221.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525927749"
+  },
+  {
    "loja": "Mundos Infinitos",
    "titulo": "Marvel | O Espetacular Homem-Aranha Edição Definitiva Vol. 15",
    "volumes": [
@@ -788,30 +765,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Marvel-O-Espetacular-Homem-Aranha-Edicao-Definitiva-Vol-15-142281.aspx"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "O espetacular Homem-Aranha edição definitiva vol. 15",
-   "volumes": [
-    15
-   ],
-   "preco": 231.7,
-   "preco_lista": 243.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525927749"
-  },
-  {
-   "loja": "Monstra",
-   "titulo": "O ESPETACULAR HOMEM-ARANHA EDIÇÃO DEFINITIVA VOL. 15",
-   "volumes": [
-    15
-   ],
-   "preco": 221.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "JSON-LD diz outofstock",
-   "url": "https://lojamonstra.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol-15/"
   },
   {
    "loja": "Leitura",
@@ -870,8 +823,20 @@
    "preco": 170.9,
    "preco_lista": 227.9,
    "disponivel": true,
-   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/o-espetacular-homem-aranha-edicao-definitiva-17-lv553966/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O Espetacular Homem-Aranha Edição Definitiva Vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 176.63,
+   "preco_lista": 186.89,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525953596"
   },
   {
    "loja": "Comic Boom",
@@ -910,18 +875,6 @@
    "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Marvel-O-Espetacular-Homem-Aranha-Edicao-Definitiva-Vol-17-161121.aspx"
   },
   {
-   "loja": "Monstra",
-   "titulo": "O ESPETACULAR HOMEM-ARANHA EDIÇÃO DEFINITIVA VOL. 17",
-   "volumes": [
-    17
-   ],
-   "preco": 221.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "JSON-LD diz outofstock",
-   "url": "https://lojamonstra.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol-17/"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "O Espetacular Homem-Aranha Edição Definitiva Vol. 17",
    "volumes": [
@@ -935,23 +888,11 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "O Espetacular Homem-Aranha Edição Definitiva Vol. 17",
-   "volumes": [
-    17
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6525953596"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "O espetacular homem-aranha edição definitiva vol. 18",
    "volumes": [
     18
    ],
-   "preco": 205.1,
+   "preco": 199.81,
    "preco_lista": 227.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
