@@ -1,6 +1,6 @@
 {
  "serie": "We Never Learn",
- "quando": "2026-12-11 20:46",
+ "quando": "2026-12-12 19:25",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -866,8 +866,8 @@
    ],
    "preco": 29.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-We-Never-Learn-11-111227.aspx"
   },
   {
@@ -1132,8 +1132,8 @@
    ],
    "preco": 33.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-We-Never-Learn-14-117426.aspx"
   },
   {
@@ -1161,6 +1161,18 @@
    "url": "https://leitura.com.br/produto/we-never-learn-15-tsutsui-taishi-9786559603015"
   },
   {
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | We Never Learn - 15",
+   "volumes": [
+    15
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-We-Never-Learn-15-117321.aspx"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "We never learn - 15",
    "volumes": [
@@ -1183,18 +1195,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/we-never-learn--15-14009037/p"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | We Never Learn - 15",
-   "volumes": [
-    15
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-We-Never-Learn-15-117321.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -1419,18 +1419,6 @@
    "url": "https://tavernadorei.com.br/products/we-never-learn-vol-18"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | We Never Learn -18",
-   "volumes": [
-    18
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-We-Never-Learn-18-122690.aspx"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "We Never Learn # 18",
    "volumes": [
@@ -1453,6 +1441,18 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma japones)",
    "url": "https://www.amazon.com.br/dp/6525902215"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | We Never Learn -18",
+   "volumes": [
+    18
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-We-Never-Learn-18-122690.aspx"
   },
   {
    "loja": "Leitura",
