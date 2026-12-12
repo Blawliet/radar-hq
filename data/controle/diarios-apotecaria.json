@@ -1,6 +1,6 @@
 {
  "serie": "Diários de uma Apotecária",
- "quando": "2026-12-11 21:22",
+ "quando": "2026-12-12 20:02",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -40,7 +40,7 @@
    "volumes": [
     1
    ],
-   "preco": 40.41,
+   "preco": 40.24,
    "preco_lista": 44.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -72,7 +72,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Jujutsu Kaisen #0 zero",
+   "titulo": "Berserk - Ed. Luxo #01",
    "volumes": [
     1
    ],
@@ -288,11 +288,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Blue Period #19 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Garota Mágica Dandelion #01 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     4
    ],
-   "preco": 41.7,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -504,11 +504,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Initial D #24 FINAL (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Claymore remix #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     7
    ],
-   "preco": 75.0,
+   "preco": 94.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -576,11 +576,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Ranma ½ Wideban #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Bug Ego #01 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     8
    ],
-   "preco": 85.4,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -755,18 +755,6 @@
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-10"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Kusuriya No Hitorigoto - Diários De Uma Apotecária 10",
-   "volumes": [
-    10
-   ],
-   "preco": 44.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Kusuriya-No-Hitorigoto-Diarios-De-Uma-Apotecaria-10-140558.aspx"
-  },
-  {
    "loja": "Mirane Comics",
    "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #14",
    "volumes": [
@@ -777,6 +765,18 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-10/"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Kusuriya No Hitorigoto - Diários De Uma Apotecária 10",
+   "volumes": [
+    10
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Kusuriya-No-Hitorigoto-Diarios-De-Uma-Apotecaria-10-140558.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -875,18 +875,6 @@
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Kusuriya-No-Hitorigoto-Diarios-De-Uma-Apotecaria-11-141514.aspx"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Kusuriya No Hitorigoto - Diários de uma Apotecária 12",
-   "volumes": [
-    12
-   ],
-   "preco": 18.53,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525926238"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária Vol 12",
    "volumes": [
@@ -933,6 +921,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Kusuriya-No-Hitorigoto-Diarios-De-Uma-Apotecaria-12-142304.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kusuriya No Hitorigoto - Diários de uma Apotecária 12",
+   "volumes": [
+    12
+   ],
+   "preco": 46.69,
+   "preco_lista": 49.15,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525926238"
   },
   {
    "loja": "Taverna do Rei",
@@ -1031,6 +1031,18 @@
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Kusuriya-No-Hitorigoto-Diarios-De-Uma-Apotecaria-13-142572.aspx"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Kusuriya No Hitorigoto - Diários de uma Apotecária 14",
+   "volumes": [
+    14
+   ],
+   "preco": 21.89,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525935067"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária 14",
    "volumes": [
@@ -1041,18 +1053,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/kusuriya-no-hitorigoto---diarios-de-uma-apotecaria-14-lv531019/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kusuriya No Hitorigoto - Diários de uma Apotecária 14",
-   "volumes": [
-    14
-   ],
-   "preco": 39.23,
-   "preco_lista": 41.48,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525935067"
   },
   {
    "loja": "Comix Book Shop",
@@ -1235,18 +1235,6 @@
    "url": "https://www.livrariascuritiba.com.br/kusuriya-no-hitorigoto---diarios-de-uma-apotecaria-16-lv552543/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 16",
-   "volumes": [
-    16
-   ],
-   "preco": 39.98,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525949300"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária Vol 16",
    "volumes": [
@@ -1257,6 +1245,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-16.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 16",
+   "volumes": [
+    16
+   ],
+   "preco": 41.33,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525949300"
   },
   {
    "loja": "Leitura",
@@ -1353,6 +1353,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Kusuriya-No-Hitorigoto-Diarios-De-Uma-Apotecaria-17-164068.aspx"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #10",
+   "volumes": [
+    17
+   ],
+   "preco": 42.7,
+   "preco_lista": 44.9,
+   "disponivel": false,
+   "motivo": "JSON-LD diz outofstock",
+   "url": "https://miranecomics.com.br/produtos/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-17-pre-venda-janeiro-2027-cbrm8/"
   },
   {
    "loja": "Leitura",
