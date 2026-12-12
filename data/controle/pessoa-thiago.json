@@ -1,6 +1,6 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-11 21:24",
+ "quando": "2026-12-12 20:04",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -327,7 +327,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Batman: padrões sombrios vol. 02",
    "volume": 2,
-   "preco": 40.94,
+   "preco": 43.1,
    "preco_lista": 47.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -467,6 +467,17 @@
   },
   {
    "item": "coringa-o-mundo",
+   "loja": "Mirane Comics",
+   "titulo": "Tokyo Revengers #01",
+   "volume": null,
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/coringa-o-mundo/"
+  },
+  {
+   "item": "coringa-o-mundo",
    "loja": "Mundos Infinitos",
    "titulo": "DC | Coringa: O Mundo",
    "volume": null,
@@ -486,17 +497,6 @@
    "disponivel": false,
    "motivo": "aviso na página: 'indisponivel'",
    "url": "https://mundosinfinitos.com.br/geek/produto/DC-Coringa-O-Mundo-Capa-Variante-Exclusiva-CCXP-2024-144840.aspx"
-  },
-  {
-   "item": "coringa-o-mundo",
-   "loja": "Mirane Comics",
-   "titulo": "Your Name Edição Única #Reimpressão",
-   "volume": null,
-   "preco": 99.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/coringa-o-mundo/"
   },
   {
    "item": "dylan-dog-omnibus",
@@ -526,7 +526,7 @@
    "titulo": "Dylan Dog omnibus vol. 4: Memórias do invisível",
    "volume": 4,
    "preco": 149.9,
-   "preco_lista": 37.49,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559517616"
@@ -643,24 +643,13 @@
   },
   {
    "item": "eternauta-segunda-parte",
-   "loja": "Pipoca & Nanquim",
-   "titulo": "O Eternauta: Segunda Parte ",
-   "volume": null,
-   "preco": 159.9,
-   "preco_lista": 159.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://pipocaenanquim.com.br/o-eternauta-segunda-parte.html"
-  },
-  {
-   "item": "eternauta-segunda-parte",
    "loja": "Mundos Infinitos",
    "titulo": "Comics | O Eternauta: Segunda Parte",
    "volume": null,
    "preco": 159.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
    "url": "https://mundosinfinitos.com.br/geek/produto/Comics-O-Eternauta-Segunda-Parte-148718.aspx"
   },
   {
@@ -669,7 +658,7 @@
    "titulo": "O Fantasma - A Fase Dc comics Completa",
    "volume": null,
    "preco": 259.9,
-   "preco_lista": 43.35,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559518477"
@@ -882,17 +871,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/o-melhor-da-dc-lanterna-verde-o-outro-lanterna-verde-da-terra"
-  },
-  {
-   "item": "lv-outro-lanterna",
-   "loja": "Comic Boom",
-   "titulo": "O Melhor Da DC – Lanterna Verde: O Outro Lanterna Verde Da Terra",
-   "volume": null,
-   "preco": 229.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://comicboom.com.br/o-melhor-da-dc-parcerias-perseguicao-ate-o-fim-dos-tempos-1"
   },
   {
    "item": "lv-outro-lanterna",
@@ -1281,6 +1259,17 @@
   },
   {
    "item": "superman-quatro-estacoes-bolso",
+   "loja": "Leitura",
+   "titulo": "Superman: As Quatro Estações (DC de Bolso)",
+   "volume": null,
+   "preco": 47.42,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/superman-as-quatro-estacoes-dc-de-bolso-tim-sale-9786525939162"
+  },
+  {
+   "item": "superman-quatro-estacoes-bolso",
    "loja": "Amazon Brasil",
    "titulo": "Superman: As Quatro Estações (DC de Bolso)",
    "volume": null,
@@ -1289,17 +1278,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/652593916X"
-  },
-  {
-   "item": "superman-quatro-estacoes-bolso",
-   "loja": "Leitura",
-   "titulo": "Superman: As Quatro Estações (DC de Bolso)",
-   "volume": null,
-   "preco": 52.22,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/superman-as-quatro-estacoes-dc-de-bolso-tim-sale-9786525939162"
   },
   {
    "item": "superman-quatro-estacoes-bolso",
@@ -1358,17 +1336,6 @@
   },
   {
    "item": "tmnt-anos-perdidos",
-   "loja": "Mirane Comics",
-   "titulo": "Absolute Batman #01 capa variante",
-   "volume": null,
-   "preco": 19.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/tartarugas-ninja-o-ultimo-ronin-anos-perdidos-1vhtl/"
-  },
-  {
-   "item": "tmnt-anos-perdidos",
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: O Último Ronin – Anos Perdidos",
    "volume": null,
@@ -1380,14 +1347,14 @@
   },
   {
    "item": "tmnt-anos-perdidos",
-   "loja": "Amazon Brasil",
-   "titulo": "Tartarugas Ninja: O Último Ronin– Anos Perdidos",
+   "loja": "Mirane Comics",
+   "titulo": "Prazer, Stan: A biografia em quadrinhos do lendário Stan Lee",
    "volume": null,
-   "preco": 24.46,
-   "preco_lista": 69.9,
+   "preco": 139.9,
+   "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0DJDFX8G1"
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/tartarugas-ninja-o-ultimo-ronin-anos-perdidos-1vhtl/"
   },
   {
    "item": "tmnt-classico",
