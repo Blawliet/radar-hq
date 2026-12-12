@@ -1,6 +1,6 @@
 {
  "serie": "Minha Adorável Cosplayer",
- "quando": "2026-12-10 11:48",
+ "quando": "2026-12-11 21:02",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -15,6 +15,7 @@
   "Amora Bookstore",
   "Taverna do Rei",
   "Livrarias Curitiba",
+  "Loja Mythos",
   "Leitura",
   "Comic City Store",
   "Mirane Comics",
@@ -34,18 +35,6 @@
    "url": "https://leitura.com.br/produto/sono-bisque-doll-01-fukuda-shinichi-9786525914374"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Sono bisque doll 01",
-   "volumes": [
-    1
-   ],
-   "preco": 50.33,
-   "preco_lista": 25.16,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/652591437X"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Sono Bisque Doll - Minha Adorável Cosplayer - Vol.01",
    "volumes": [
@@ -56,6 +45,30 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-01"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Minha Adorável Cosplayer - Sono Bisque Doll - 01",
+   "volumes": [
+    1
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Sono-Bisque-Doll-01-130765.aspx"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Sono bisque doll 01",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/652591437X"
   },
   {
    "loja": "Comix Book Shop",
@@ -82,28 +95,40 @@
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-02"
   },
   {
-   "loja": "Mirane Comics",
-   "titulo": "Jojo's Bizarre Adventure Parte 8 Jojolion #02 (PRÉ-VENDA) JANEIRO 2027",
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Minha Adorável Cosplayer - Sono Bisque Doll - 02",
    "volumes": [
     2
    ],
-   "preco": 44.6,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/sono-bisque-doll-minha-adoravel-cosplayer-02/"
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Sono-Bisque-Doll-02-131699.aspx"
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Pack Slam Dunk vols. 1 a 10",
+   "titulo": "Pack Shakugan no Shana: Livro vols. 1 a 3 (com avaria)",
    "volumes": [
     2
    ],
-   "preco": 349.0,
+   "preco": 80.7,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/pack-sono-bisque-doll-vols-1-e-2-1dhkz/"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Yu Yu Hakusho - Edição Definitiva #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "volumes": [
+    2
+   ],
+   "preco": 85.4,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/sono-bisque-doll-minha-adoravel-cosplayer-02/"
   },
   {
    "loja": "Amazon Brasil",
@@ -140,6 +165,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-03"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Minha Adorável Cosplayer - Sono Bisque Doll - 03",
+   "volumes": [
+    3
+   ],
+   "preco": 37.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-SONO-BISQUE-DOLL-MINHA-ADORAVEL-COSPLAYER-03-133396.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -202,12 +239,24 @@
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-04"
   },
   {
-   "loja": "Mirane Comics",
-   "titulo": "Initial D #24 FINAL (PRÉ-VENDA) JANEIRO 2027",
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Sono Bisque Doll: Minha Adorável Cosplayer - 04",
    "volumes": [
     4
    ],
-   "preco": 75.0,
+   "preco": 37.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Sono-Bisque-Doll-Minha-Adoravel-Cosplayer-04-133989.aspx"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    4
+   ],
+   "preco": 46.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -226,18 +275,6 @@
    "url": "https://www.amazon.com.br/dp/6525907438"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Sono bisque doll: minha adorável cosplayer 05",
-   "volumes": [
-    5
-   ],
-   "preco": 35.64,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-05-fukuda-shinichi-9786525905044"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Sono Bisque Doll - Minha Adorável Cosplayer - Vol.05",
    "volumes": [
@@ -248,6 +285,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-05"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Sono Bisque Doll: Minha Adorável Cosplayer - 05",
+   "volumes": [
+    5
+   ],
+   "preco": 37.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Sono-Bisque-Doll-Minha-Adoravel-Cosplayer-05-135182.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -262,6 +311,18 @@
    "url": "https://www.amazon.com.br/dp/6525905044"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Sono bisque doll: minha adorável cosplayer 05",
+   "volumes": [
+    5
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-05-fukuda-shinichi-9786525905044"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Sono Bisque Doll - Minha Adorável Cosplayer - Vol.06",
    "volumes": [
@@ -272,6 +333,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-06"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Sono Bisque Doll: Minha Adorável Cosplayer - 06",
+   "volumes": [
+    6
+   ],
+   "preco": 37.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Sono-Bisque-Doll-Minha-Adoravel-Cosplayer-06-135604.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -346,6 +419,18 @@
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-07"
   },
   {
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Sono Bisque Doll: Minha Adorável Cosplayer - 07",
+   "volumes": [
+    7
+   ],
+   "preco": 40.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Sono-Bisque-Doll-Minha-Adoravel-Cosplayer-07-136122.aspx"
+  },
+  {
    "loja": "Comic Boom",
    "titulo": "Sono Bisque Doll - Minha Adorável Cosplayer #8",
    "volumes": [
@@ -356,18 +441,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/sono-bisque-doll-minha-adoravel-cosplayer-8"
-  },
-  {
-   "loja": "Ri Happy",
-   "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer 08 - Edição Especial",
-   "volumes": [
-    8
-   ],
-   "preco": 22.46,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque (botão ativado via JS)",
-   "url": "https://www.rihappy.com.br/sono-bisque-doll--minha-adoravel-cosplayer-08---edicao-especial-1003172457/p"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -454,6 +527,18 @@
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-08"
   },
   {
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Sono Bisque Doll: Minha Adorável Cosplayer - 08",
+   "volumes": [
+    8
+   ],
+   "preco": 40.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Sono-Bisque-Doll-Minha-Adoravel-Cosplayer-08-136333.aspx"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer 08",
    "volumes": [
@@ -490,12 +575,24 @@
    "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-08-edicao-especial-fukuda-shinichi-9786525919515"
   },
   {
-   "loja": "Mirane Comics",
-   "titulo": "Homunculus #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Sono Bisque Doll: Minha Adorável Cosplayer - 08 - Edição Especial",
    "volumes": [
     8
    ],
-   "preco": 47.4,
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Sono-Bisque-Doll-Minha-Adoravel-Cosplayer-08-Edicao-Especial-136331.aspx"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    8
+   ],
+   "preco": 46.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -538,17 +635,16 @@
    "url": "https://www.amazon.com.br/dp/652591888X"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit 2 Mangás Sono Bisque Doll - Volumes 9 e 10",
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Sono Bisque Doll: Minha Adorável Cosplayer - 09",
    "volumes": [
-    9,
-    10
+    9
    ],
-   "preco": 56.9,
-   "preco_lista": 59.9,
+   "preco": 40.9,
+   "preco_lista": null,
    "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HTLXWYNR"
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Sono-Bisque-Doll-Minha-Adoravel-Cosplayer-09-136641.aspx"
   },
   {
    "loja": "Taverna do Rei",
@@ -561,6 +657,19 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-09"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit 2 Mangás Sono Bisque Doll - Volumes 9 e 10",
+   "volumes": [
+    9,
+    10
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HTLXWYNR"
   },
   {
    "loja": "Leitura",
@@ -587,6 +696,18 @@
    "url": "https://www.amazon.com.br/dp/6525917182"
   },
   {
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Sono Bisque Doll: Minha Adorável Cosplayer 10",
+   "volumes": [
+    10
+   ],
+   "preco": 40.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Sono-Bisque-Doll-Minha-Adoravel-Cosplayer-10-137157.aspx"
+  },
+  {
    "loja": "Comic Boom",
    "titulo": "Sono Bisque Doll - Minha Adorável Cosplayer #11",
    "volumes": [
@@ -611,6 +732,18 @@
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-11"
   },
   {
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Sono Bisque Doll: Minha Adorável Cosplayer 11",
+   "volumes": [
+    11
+   ],
+   "preco": 40.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Sono-Bisque-Doll-Minha-Adoravel-Cosplayer-11-137710.aspx"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Sono bisque doll: minha adorável cosplayer 11",
    "volumes": [
@@ -633,6 +766,18 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-11-shinichi-fukuda-9786525915906"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Sono Bisque Doll: Minha Adorável Cosplayer - 12",
+   "volumes": [
+    12
+   ],
+   "preco": 37.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Sono-Bisque-Doll-Minha-Adoravel-Cosplayer-12-139060.aspx"
   },
   {
    "loja": "Taverna do Rei",
@@ -683,6 +828,18 @@
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-13"
   },
   {
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Sono Bisque Doll: Minha Adorável Cosplayer 13",
+   "volumes": [
+    13
+   ],
+   "preco": 40.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Sono-Bisque-Doll-Minha-Adoravel-Cosplayer-13-139681.aspx"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Sono Bisque Doll: minha adorável cosplayer 13",
    "volumes": [
@@ -725,7 +882,7 @@
     14
    ],
    "preco": 42.49,
-   "preco_lista": 44.83,
+   "preco_lista": 3.75,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525936853"
@@ -741,6 +898,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-14-shinichi-fukuda-9786525936857"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Sono Bisque Doll: Minha Adorável Cosplayer 14",
+   "volumes": [
+    14
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Sono-Bisque-Doll-Minha-Adoravel-Cosplayer-14-143279.aspx"
   },
   {
    "loja": "Taverna do Rei",
@@ -815,16 +984,16 @@
    "url": "https://panini.com.br/sono-bisque-doll-minha-adoravel-cosplayer-15"
   },
   {
-   "loja": "Mirane Comics",
-   "titulo": "Blue Period #19 (PRÉ-VENDA) JANEIRO 2027",
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Sono Bisque Doll: Minha Adorável Cosplayer 15",
    "volumes": [
     15
    ],
-   "preco": 41.7,
+   "preco": 47.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/sono-bisque-doll-minha-adoravel-cosplayer-15/"
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Sono-Bisque-Doll-Minha-Adoravel-Cosplayer-15-157298.aspx"
   },
   {
    "loja": "Taverna do Rei",
@@ -837,6 +1006,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-15"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Claymore remix #03 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    15
+   ],
+   "preco": 94.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/sono-bisque-doll-minha-adoravel-cosplayer-15/"
   }
  ]
 }
