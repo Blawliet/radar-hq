@@ -1,6 +1,6 @@
 {
  "serie": "Black Clover",
- "quando": "2026-12-11 21:08",
+ "quando": "2026-12-12 19:47",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -22,19 +22,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Black Clover Series 10-Book Collection Set II (Vol.11 to Vol.20) - A Saga of Power, Friendship, and Magic",
-   "volumes": [
-    11,
-    20
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B0F2FRZSM6"
-  },
   {
    "loja": "Taverna do Rei",
    "titulo": "Black Clover - Vol.13",
@@ -82,6 +69,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/black-clover-n-14.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Black Clover - Vol.14",
+   "volumes": [
+    14
+   ],
+   "preco": 34.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/black-clover-vol-14"
   },
   {
    "loja": "Mundos Infinitos",
@@ -313,18 +312,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Black Clover Manga Set, Vol. 18-25",
-   "volumes": [
-    18
-   ],
-   "preco": 460.28,
-   "preco_lista": 51.16,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B07XLKQQSB"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Black clover vol. 18",
    "volumes": [
     18
@@ -358,6 +345,18 @@
    "disponivel": false,
    "motivo": "aviso na página: 'indisponivel'",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Black-Clover-19-110926.aspx"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Black Clover - Vol.19",
+   "volumes": [
+    19
+   ],
+   "preco": 34.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/black-clover-vol-19"
   },
   {
    "loja": "Amazon Brasil",
@@ -1176,6 +1175,18 @@
    "url": "https://leitura.com.br/produto/black-clover-vol-34-yuki-tabata-9786525904955"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Black clover vol. 35",
+   "volumes": [
+    35
+   ],
+   "preco": 53.18,
+   "preco_lista": 55.98,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525922828"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Black Clover - Vol.35",
    "volumes": [
@@ -1201,27 +1212,15 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yu Yu Hakusho - Edição Definitiva #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Claymore remix #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     35
    ],
-   "preco": 85.4,
+   "preco": 94.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/black-clover-35/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Black clover vol. 35",
-   "volumes": [
-    35
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6525922828"
   },
   {
    "loja": "Leitura",
@@ -1249,11 +1248,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Capitão Tsubasa #07 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Homunculus #01 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     36
    ],
-   "preco": 63.6,
+   "preco": 47.4,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1296,18 +1295,6 @@
    "url": "https://www.amazon.com.br/dp/6525954398"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Black Clover Vol. 37",
-   "volumes": [
-    37
-   ],
-   "preco": 36.99,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/black-clover-vol-37-yuki-tabata-9786525954394"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Black Clover nº 37",
    "volumes": [
@@ -1344,18 +1331,6 @@
    "url": "https://tavernadorei.com.br/products/black-clover-vol-37"
   },
   {
-   "loja": "Mirane Comics",
-   "titulo": "Blue Period #19 (PRÉ-VENDA) JANEIRO 2027",
-   "volumes": [
-    37
-   ],
-   "preco": 41.7,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/black-clover-37/"
-  },
-  {
    "loja": "Mundos Infinitos",
    "titulo": "Mangá | Black Clover Vol. 37",
    "volumes": [
@@ -1366,6 +1341,30 @@
    "disponivel": false,
    "motivo": "aviso na página: 'indisponivel'",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Black-Clover-Vol-37-157279.aspx"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Capitão Tsubasa #06 (PRÉ-VENDA) DEZEMBRO 2026",
+   "volumes": [
+    37
+   ],
+   "preco": 59.8,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/black-clover-37/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Black Clover Vol. 37",
+   "volumes": [
+    37
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/black-clover-vol-37-yuki-tabata-9786525954394"
   }
  ]
 }
