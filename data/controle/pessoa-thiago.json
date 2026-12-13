@@ -1,6 +1,6 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-12 20:04",
+ "quando": "2026-12-13 19:30",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -468,9 +468,9 @@
   {
    "item": "coringa-o-mundo",
    "loja": "Mirane Comics",
-   "titulo": "Tokyo Revengers #01",
+   "titulo": "Chainsaw Man #01",
    "volume": null,
-   "preco": 47.9,
+   "preco": 46.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -526,7 +526,7 @@
    "titulo": "Dylan Dog omnibus vol. 4: Memórias do invisível",
    "volume": 4,
    "preco": 149.9,
-   "preco_lista": null,
+   "preco_lista": 37.49,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559517616"
@@ -648,8 +648,8 @@
    "volume": null,
    "preco": 159.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Comics-O-Eternauta-Segunda-Parte-148718.aspx"
   },
   {
@@ -658,7 +658,7 @@
    "titulo": "O Fantasma - A Fase Dc comics Completa",
    "volume": null,
    "preco": 259.9,
-   "preco_lista": null,
+   "preco_lista": 43.35,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559518477"
@@ -764,17 +764,6 @@
   },
   {
    "item": "guerras-de-lucas-2",
-   "loja": "Leitura",
-   "titulo": "As Guerras De Lucas – Episódio 2",
-   "volume": 2,
-   "preco": 149.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/as-guerras-de-lucas-episodio-2-renaud-roche-laurent-hopman-9786598916923"
-  },
-  {
-   "item": "guerras-de-lucas-2",
    "loja": "Mundos Infinitos",
    "titulo": "Comics | As Guerras de Lucas - Episódio 2",
    "volume": 2,
@@ -783,6 +772,17 @@
    "disponivel": false,
    "motivo": "aviso na página: 'indisponivel'",
    "url": "https://mundosinfinitos.com.br/geek/produto/Comics-As-Guerras-de-Lucas-Episodio-2-160750.aspx"
+  },
+  {
+   "item": "guerras-de-lucas-2",
+   "loja": "Leitura",
+   "titulo": "As Guerras De Lucas – Episódio 2",
+   "volume": 2,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/as-guerras-de-lucas-episodio-2-renaud-roche-laurent-hopman-9786598916923"
   },
   {
    "item": "lv-dia-mais-claro",
@@ -1262,7 +1262,7 @@
    "loja": "Leitura",
    "titulo": "Superman: As Quatro Estações (DC de Bolso)",
    "volume": null,
-   "preco": 47.42,
+   "preco": 50.07,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -1347,10 +1347,21 @@
   },
   {
    "item": "tmnt-anos-perdidos",
-   "loja": "Mirane Comics",
-   "titulo": "Prazer, Stan: A biografia em quadrinhos do lendário Stan Lee",
+   "loja": "Amazon Brasil",
+   "titulo": "Tartarugas Ninja: O Último Ronin– Anos Perdidos",
    "volume": null,
-   "preco": 139.9,
+   "preco": 24.46,
+   "preco_lista": 69.9,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0DJDFX8G1"
+  },
+  {
+   "item": "tmnt-anos-perdidos",
+   "loja": "Mirane Comics",
+   "titulo": "The Walking Dead #22",
+   "volume": null,
+   "preco": 36.0,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
