@@ -1,6 +1,6 @@
 {
  "serie": "Spawn Origens",
- "quando": "2026-12-12 19:44",
+ "quando": "2026-12-13 19:10",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -64,18 +64,6 @@
    "url": "https://leitura.com.br/produto/spawn-origens-vol-12-todd-mcfarlane-9786525924823"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn: Origens Vol. 12",
-   "volumes": [
-    12
-   ],
-   "preco": 42.78,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525924820"
-  },
-  {
    "loja": "Mundos Infinitos",
    "titulo": "Comics | Spawn: Origens Vol. 12",
    "volumes": [
@@ -89,17 +77,27 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Coleção Spawn: Origens Vol. 26 + Spawn Vol. 13 + Spawn: Origens Vol. 24",
+   "titulo": "Spawn: Origens Vol. 12",
    "volumes": [
-    13,
-    24,
-    26
+    12
    ],
-   "preco": 134.04,
-   "preco_lista": 141.09,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9CGWFS"
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525924820"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn: Origens Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0FSJL3VN6"
   },
   {
    "loja": "Amazon Brasil",
@@ -510,6 +508,18 @@
    "url": "https://www.livrariascuritiba.com.br/spawn--origens-21-lv548499/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn: Origens Vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 42.77,
+   "preco_lista": 54.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525950015"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Spawn: Origens Vol. 21",
    "volumes": [
@@ -532,18 +542,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/spawn-origens-vol-21.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn: Origens Vol. 21",
-   "volumes": [
-    21
-   ],
-   "preco": 49.81,
-   "preco_lista": 52.43,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525950015"
   },
   {
    "loja": "Taverna do Rei",
@@ -851,18 +849,6 @@
    "url": "https://www.amazon.com.br/dp/6525946786"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Spawn: Origens Vol. 25",
-   "volumes": [
-    25
-   ],
-   "preco": 49.9,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/spawn-origens-vol-25"
-  },
-  {
    "loja": "Comic Boom",
    "titulo": "Spawn: Origens #25",
    "volumes": [
@@ -1157,7 +1143,7 @@
     30
    ],
    "preco": 54.9,
-   "preco_lista": null,
+   "preco_lista": 62.91,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6562525594"
