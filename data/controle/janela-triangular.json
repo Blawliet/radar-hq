@@ -1,6 +1,6 @@
 {
  "serie": "A Noite Além da Janela Triangular",
- "quando": "2026-12-12 19:48",
+ "quando": "2026-12-13 19:14",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -176,7 +176,7 @@
    "volumes": [
     7
    ],
-   "preco": 31.09,
+   "preco": 31.24,
    "preco_lista": 36.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -279,18 +279,6 @@
    "url": "https://www.rika.com.br/noite-alem-da-janela-triangular--08-14011428/p"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | A Noite Além da Janela Triangular: Volume 08",
-   "volumes": [
-    8
-   ],
-   "preco": 36.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-A-Noite-alem-da-Janela-Triangular-Volume-08-139349.aspx"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "A Noite Além da Janela Triangular 8",
    "volumes": [
@@ -301,6 +289,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/a-noite-alem-da-janela-triangular-8/"
+  },
+  {
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | A Noite Além da Janela Triangular: Volume 08",
+   "volumes": [
+    8
+   ],
+   "preco": 36.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-A-Noite-alem-da-Janela-Triangular-Volume-08-139349.aspx"
   },
   {
    "loja": "Amazon Brasil",
