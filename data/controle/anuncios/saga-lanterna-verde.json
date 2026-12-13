@@ -1,6 +1,6 @@
 {
  "serie": "A Saga do Lanterna Verde",
- "quando": "2026-12-12 20:09",
+ "quando": "2026-12-13 19:36",
  "achados": [
   {
    "loja": "OLX",
@@ -65,6 +65,19 @@
   },
   {
    "loja": "OLX",
+   "titulo": "HQS A Saga do Lanterna Verde volume 3 e 6",
+   "preco": 70.0,
+   "volumes": [
+    3,
+    6
+   ],
+   "volumes_txt": "3, 6",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/regiao-de-sorocaba/livros-e-revistas/hqs-a-saga-do-lanterna-verde-volume-3-e-6-1552185776"
+  },
+  {
+   "loja": "OLX",
    "titulo": "A SAGA DO LANTERNA VERDE VOLUME 7, NOVA, LACRADA EDITORA PANINI",
    "preco": 150.0,
    "volumes": [
@@ -74,6 +87,18 @@
    "novo": true,
    "uf": "SP",
    "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/a-saga-do-lanterna-verde-volume-7-nova-lacrada-editora-panini-1518736738"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "A Saga do Lanterna Verde Volume 8 - HQ - Panini",
+   "preco": 58.0,
+   "volumes": [
+    8
+   ],
+   "volumes_txt": "8",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/a-saga-do-lanterna-verde-volume-8-hq-panini-1555397154"
   }
  ]
 }

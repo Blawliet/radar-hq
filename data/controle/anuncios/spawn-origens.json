@@ -1,6 +1,6 @@
 {
  "serie": "Spawn Origens",
- "quando": "2026-12-12 20:10",
+ "quando": "2026-12-13 19:37",
  "achados": [
   {
    "loja": "Enjoei",
@@ -162,6 +162,18 @@
    "url": "https://www.enjoei.com.br/p/spawn-origens-vol-1-106960870"
   },
   {
+   "loja": "OLX",
+   "titulo": "Spawn Origens volume 1 e Spawn 1",
+   "preco": 69.0,
+   "volumes": [
+    1
+   ],
+   "volumes_txt": "1",
+   "novo": false,
+   "uf": "RS",
+   "url": "https://rs.olx.com.br/regioes-de-porto-alegre-torres-e-santa-cruz-do-sul/livros-e-revistas/spawn-origens-volume-1-e-spawn-1-1560125582"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "kit 2 hqs spawn origens volume 1 e spawn volume 1",
    "preco": 99.0,
@@ -283,6 +295,33 @@
    "url": "https://ma.olx.com.br/regiao-de-sao-luis/livros-e-revistas/spawn-origens-1-a-16-lacradas-1555652249"
   },
   {
+   "loja": "OLX",
+   "titulo": "HQ Spawn origens volume 1 até 16",
+   "preco": 580.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "volumes_txt": "1 a 16",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/hq-spawn-origens-volume-1-ate-16-1542587021"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "hq spawn origens volume 2 panini",
    "preco": 14.0,
@@ -365,18 +404,6 @@
    "novo": false,
    "uf": "PB",
    "url": "https://pb.olx.com.br/paraiba/livros-e-revistas/spawn-origens-vol-17-panini-comics-1532765859"
-  },
-  {
-   "loja": "OLX",
-   "titulo": "Spawn origens e edição 35 anos",
-   "preco": 30.0,
-   "volumes": [
-    35
-   ],
-   "volumes_txt": "35",
-   "novo": false,
-   "uf": "DF",
-   "url": "https://df.olx.com.br/distrito-federal-e-regiao/livros-e-revistas/spawn-origens-e-edicao-35-anos-1560451387"
   }
  ]
 }
