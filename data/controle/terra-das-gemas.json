@@ -1,6 +1,6 @@
 {
  "serie": "Terra das Gemas",
- "quando": "2026-12-12 19:29",
+ "quando": "2026-12-13 18:56",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -71,6 +71,18 @@
    "url": "https://www.comix.com.br/terra-das-gemas-volume-01.html"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Terra das Gemas - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/terra-das-gemas-vol-01"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Terra das Gemas # 01",
    "volumes": [
@@ -81,18 +93,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/terra-das-gemas--01-14009069/p"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Terra das Gemas - Vol.01",
-   "volumes": [
-    1
-   ],
-   "preco": 39.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/terra-das-gemas-vol-01"
   },
   {
    "loja": "Mundos Infinitos",
@@ -227,6 +227,18 @@
    "url": "https://amorabookstore.com.br/produto/terra-das-gemas-3/"
   },
   {
+   "loja": "Mundos Infinitos",
+   "titulo": "Mangá | Terra das Gemas (Houseki no Kuni) - 03",
+   "volumes": [
+    3
+   ],
+   "preco": 32.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-03-127201.aspx"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Terra das Gemas # 03",
    "volumes": [
@@ -249,18 +261,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/terra-das-gemas-vol-03"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Terra das Gemas (Houseki no Kuni) - 03",
-   "volumes": [
-    3
-   ],
-   "preco": 32.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-03-127201.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -415,7 +415,7 @@
    "preco": 28.9,
    "preco_lista": 28.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/terra-das-gemas--06-14011739/p"
   },
   {
@@ -487,7 +487,7 @@
    "preco": 28.9,
    "preco_lista": 28.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/terra-das-gemas--07-14011740/p"
   },
   {
@@ -650,8 +650,8 @@
    ],
    "preco": 32.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-Volume-09-137891.aspx"
   },
   {
@@ -735,7 +735,7 @@
    "preco": 27.9,
    "preco_lista": 39.9,
    "disponivel": true,
-   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/terra-das-gemas-11---houseki-no-kuni-lv540622/p"
   },
   {
@@ -811,18 +811,6 @@
    "url": "https://leitura.com.br/produto/terra-das-gemas-houseki-no-kuni-volume-12-haruko-ichikawa-9788583624431"
   },
   {
-   "loja": "Amora Bookstore",
-   "titulo": "Terra das Gemas 12",
-   "volumes": [
-    12
-   ],
-   "preco": 40.0,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo API: em estoque",
-   "url": "https://amorabookstore.com.br/produto/terra-das-gemas-12/"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Terra das Gemas - Vol.12",
    "volumes": [
@@ -830,8 +818,8 @@
    ],
    "preco": 39.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/terra-das-gemas-vol-12"
   },
   {
@@ -842,9 +830,21 @@
    ],
    "preco": 39.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-Volume-12-157028.aspx"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Terra das Gemas 12",
+   "volumes": [
+    12
+   ],
+   "preco": 40.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/terra-das-gemas-12/"
   },
   {
    "loja": "Amazon Brasil",
@@ -902,8 +902,8 @@
    ],
    "preco": 39.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
    "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-Volume-13-Final-158021.aspx"
   }
  ]
