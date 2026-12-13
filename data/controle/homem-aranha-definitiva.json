@@ -1,6 +1,6 @@
 {
  "serie": "O Espetacular Homem-Aranha: Edição Definitiva",
- "quando": "2026-12-12 19:59",
+ "quando": "2026-12-13 19:26",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -563,6 +563,18 @@
    "url": "https://leitura.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol-10-gerry-conway-bill-mantlo-ros-9786525912455"
   },
   {
+   "loja": "Leitura",
+   "titulo": "O espetacular homem-aranha edição definitiva vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 153.84,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol-11-gerry-conway-9786525909035"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "O Espetacular Homem Aranha: Edição Definitiva Vol 11",
    "volumes": [
@@ -597,18 +609,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525909031"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "O espetacular homem-aranha edição definitiva vol. 11",
-   "volumes": [
-    11
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol-11-gerry-conway-9786525909035"
   },
   {
    "loja": "Comix Book Shop",
@@ -851,18 +851,6 @@
    "url": "https://comicboom.com.br/o-espetacular-homem-aranha-edic-o-definitiva-vol-17"
   },
   {
-   "loja": "Leitura",
-   "titulo": "O Espetacular Homem-Aranha Edição Definitiva Vol. 17",
-   "volumes": [
-    17
-   ],
-   "preco": 212.72,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol-17-keith-pollard-9786525953595"
-  },
-  {
    "loja": "Mundos Infinitos",
    "titulo": "Marvel | O Espetacular Homem-Aranha Edição Definitiva Vol. 17",
    "volumes": [
@@ -887,12 +875,24 @@
    "url": "https://panini.com.br/o-espetacular-homem-aranha-edicao-definitiva-vol-17"
   },
   {
+   "loja": "Leitura",
+   "titulo": "O Espetacular Homem-Aranha Edição Definitiva Vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol-17-keith-pollard-9786525953595"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "O espetacular homem-aranha edição definitiva vol. 18",
    "volumes": [
     18
    ],
-   "preco": 199.81,
+   "preco": 193.06,
    "preco_lista": 227.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
