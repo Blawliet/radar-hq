@@ -1,6 +1,6 @@
 {
  "serie": "A Saga do Flash",
- "quando": "2026-12-12 20:00",
+ "quando": "2026-12-13 19:27",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -203,6 +203,18 @@
    "url": "https://leitura.com.br/produto/a-saga-do-flash-04-larocque-greg-9786525905419"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do flash 05",
+   "volumes": [
+    5
+   ],
+   "preco": 26.51,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525922968"
+  },
+  {
    "loja": "Leitura",
    "titulo": "A saga do flash 05",
    "volumes": [
@@ -261,18 +273,6 @@
    "disponivel": false,
    "motivo": "aviso na página: 'indisponivel'",
    "url": "https://mundosinfinitos.com.br/geek/produto/Comics-A-Saga-do-Flash-05-135631.aspx"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "A saga do flash 05",
-   "volumes": [
-    5
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem preço",
-   "url": "https://www.amazon.com.br/dp/6525922968"
   },
   {
    "loja": "Mundos Infinitos",
@@ -587,6 +587,18 @@
    "url": "https://www.amazon.com.br/dp/6525928826"
   },
   {
+   "loja": "Mundos Infinitos",
+   "titulo": "DC | A Saga Do Flash 11",
+   "volumes": [
+    11
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo",
+   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-11-140536.aspx"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "A Saga do Flash - Vol.11",
    "volumes": [
@@ -599,24 +611,12 @@
    "url": "https://tavernadorei.com.br/products/a-saga-do-flash-vol-11"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "DC | A Saga Do Flash 11",
-   "volumes": [
-    11
-   ],
-   "preco": 39.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-A-Saga-Do-Flash-11-140536.aspx"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "A Saga do Flash 12",
    "volumes": [
     12
    ],
-   "preco": 32.68,
+   "preco": 34.4,
    "preco_lista": 45.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1192,8 +1192,8 @@
    "volumes": [
     20
    ],
-   "preco": 49.81,
-   "preco_lista": 52.43,
+   "preco": 49.4,
+   "preco_lista": 54.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/652595147X"
