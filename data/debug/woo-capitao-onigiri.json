@@ -247,8 +247,14 @@
  },
  "kit lanterna verde panini": {
   "http": 200,
-  "itens": 0,
-  "exemplos": []
+  "itens": 1,
+  "exemplos": [
+   {
+    "nome": "Lanterna Verde Dc Deluxe – Hal Jordan:Procurado (Festival de HQs)",
+    "estoque": true,
+    "compravel": true
+   }
+  ]
  },
  "dandadan kit": {
   "http": 200,
@@ -600,13 +606,45 @@
  },
  "box hq": {
   "http": 200,
-  "itens": 0,
-  "exemplos": []
+  "itens": 12,
+  "exemplos": [
+   {
+    "nome": "World of Warcraft – Crônica – Vol.1 (Festival de HQs)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "William Golding – Senhor das Moscas (Festival de HQs)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Vingadores – Todos Querem Dominar o Mundo (Festival de HQs)",
+    "estoque": true,
+    "compravel": true
+   }
+  ]
  },
  "kit hq panini": {
   "http": 200,
-  "itens": 0,
-  "exemplos": []
+  "itens": 12,
+  "exemplos": [
+   {
+    "nome": "World of Warcraft – Crônica – Vol.1 (Festival de HQs)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "William Golding – Senhor das Moscas (Festival de HQs)",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Vingadores – Todos Querem Dominar o Mundo (Festival de HQs)",
+    "estoque": true,
+    "compravel": true
+   }
+  ]
  },
  "colecao completa manga": {
   "http": 200,
@@ -680,8 +718,14 @@
  },
  "batman ano 100": {
   "http": 200,
-  "itens": 0,
-  "exemplos": []
+  "itens": 1,
+  "exemplos": [
+   {
+    "nome": "Os Novos 52 – Batman Ano Zero (Festival de HQs)",
+    "estoque": true,
+    "compravel": true
+   }
+  ]
  },
  "tartarugas ninja colecao classica": {
   "http": 200,
