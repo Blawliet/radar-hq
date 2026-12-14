@@ -70,7 +70,7 @@ SERIES = {
                                 "exige": ["definitiv"], "faltam": range(2, 23),
                                 "consultas": ["espetacular homem aranha edicao definitiva", "homem aranha edicao definitiva"],
                                 "por_volume": "espetacular homem aranha edicao definitiva {n}",
-                                "evitar": ["colecao definitiva", "salvat", "omnibus", "marvel saga", "biblioteca historica",
+                                "evitar": ["colecao definitiva", "salvat", "omnibus", "marvel saga", "biblioteca historica", "tiras", "jornal",
                                            "miranha", "miles morales", "superior", "noir", "pelucia", "funko"]},
     # o mangá da Panini sai como "Kusuriya No Hitorigoto - Diários De Uma Apotecária NN";
     # a light novel da Alt é "Diários de uma apotecária N (Kusuriya no Hitorigoto)" ou "... Livro N"

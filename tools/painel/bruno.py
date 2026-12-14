@@ -25,6 +25,8 @@ NOVAS = {"noragami", "minha-adoravel-cosplayer", "spawn-origens", "spawn", "juju
 
 # palavras que o título precisa ter (depois de normalizado), por série
 EXIGE = {"diarios-apotecaria": ["hitorigoto diarios"]}
+# palavras que tiram a oferta da série (outra edição com nome parecido)
+EVITA = {"homem-aranha-definitiva": [" tiras ", " jornal "]}
 import sys as _sys
 _sys.path.insert(0, str(RAIZ / "src"))
 from texto import normalizar
@@ -44,8 +46,9 @@ for k, (nome, tot, tenho) in SERIES.items():
         if not set(vols) - tenho: continue
         if k in NOVAS and "estrangeira" in (a["motivo"] or ""): continue
         if k in NOVAS and not any(t in a["titulo"].lower() for t in ("noragami", "cosplayer", "bisque", "spawn", "jujutsu", "black clover", "stone", "janela")): continue
-        if "series)" in a["titulo"].lower(): continue
-        if k in EXIGE and not all(e in " " + normalizar(a["titulo"]) + " " for e in EXIGE[k]): continue                                   # gibi americano avulso
+        if "series)" in a["titulo"].lower(): continue                                   # gibi americano avulso
+        if k in EXIGE and not all(e in " " + normalizar(a["titulo"]) + " " for e in EXIGE[k]): continue
+        if any(e in " " + normalizar(a["titulo"]) + " " for e in EVITA.get(k, [])): continue
         if k == "spawn" and "combo" in a["titulo"].lower() and vols == [1, 11]: vols = list(range(1, 12))
         if k == "spawn" and (max(vols) > 13 or " et " in a["titulo"].lower()): continue   # Spawn antigo (Abril) e francês
         if "sanji" in a["titulo"].lower() or "collection set" in a["titulo"].lower(): continue
