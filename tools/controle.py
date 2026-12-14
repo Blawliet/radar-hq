@@ -86,6 +86,10 @@ SERIES = {
     "saga-lanterna-verde": {"nome": "A Saga do Lanterna Verde", "chave": "saga do lanterna verde", "faltam": range(1, 31),
                             "consultas": ["a saga do lanterna verde"], "por_volume": "a saga do lanterna verde {n}",
                             "evitar": ["tropa", "absolute", "funko", "lego", "boneco", "camiseta", "anel"]},
+    # só a edição nova da JBC (Wideban, 2 em 1, desde 2021); a antiga meio-tankô fica de fora
+    "inuyasha": {"nome": "Inuyasha (Wideban)", "chave": "inuyasha", "exige": ["wideban"], "faltam": range(4, 31),
+                 "consultas": ["inuyasha wideban"], "por_volume": "inuyasha wideban {n}",
+                 "evitar": ["yashahime", "hanyo", "artbook", "funko", "pelucia", "boneco", "camiseta", "chaveiro"]},
     "janela-triangular": {"nome": "A Noite Além da Janela Triangular", "chave": "janela triangular",
                           "faltam": range(6, 11), "consultas": ["noite alem da janela triangular", "janela triangular"],
                           "por_volume": "janela triangular {n}"},
@@ -147,6 +151,7 @@ TITULOS = {   # nome como a editora escreve, com pontuação, para a 2ª e 3ª t
     "dr-stone": ["Dr. Stone", "Dr Stone"], "janela-triangular": ["A Noite Além da Janela Triangular"],
     "spawn-origens": ["Spawn: Origens", "Spawn Origens"], "spawn": ["Spawn"],
     "diarios-apotecaria": ["Diários de uma Apotecária", "Kusuriya no Hitorigoto"],
+    "inuyasha": ["Inuyasha Wideban", "Inuyasha - Wideban"],
     "saga-flash": ["A Saga do Flash"], "saga-lanterna-verde": ["A Saga do Lanterna Verde"],
     "homem-aranha-definitiva": ["O Espetacular Homem-Aranha: Edição Definitiva", "Homem-Aranha Edição Definitiva"],
 }
