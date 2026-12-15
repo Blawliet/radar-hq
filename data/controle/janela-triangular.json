@@ -1,6 +1,6 @@
 {
  "serie": "A Noite Além da Janela Triangular",
- "quando": "2026-12-13 19:14",
+ "quando": "2026-12-14 23:26",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -33,8 +33,8 @@
     6,
     7
    ],
-   "preco": 185.4,
-   "preco_lista": 195.16,
+   "preco": 188.35,
+   "preco_lista": 198.26,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HLYK8VJP"
@@ -50,26 +50,11 @@
     6,
     7
    ],
-   "preco": 185.4,
-   "preco_lista": 195.16,
+   "preco": 188.35,
+   "preco_lista": 198.26,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9GK9S6"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção A Noite Além da Janela Triangular Vol. 3 a 6",
-   "volumes": [
-    3,
-    4,
-    5,
-    6
-   ],
-   "preco": 123.95,
-   "preco_lista": 130.47,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9MPZ7X"
   },
   {
    "loja": "Amazon Brasil",
@@ -80,11 +65,26 @@
     5,
     6
    ],
-   "preco": 123.95,
-   "preco_lista": 130.47,
+   "preco": 125.91,
+   "preco_lista": 132.54,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HLYD7G16"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção A Noite Além da Janela Triangular Vol. 3 a 6",
+   "volumes": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "preco": 125.91,
+   "preco_lista": 132.54,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HM9MPZ7X"
   },
   {
    "loja": "Amazon Brasil",
@@ -147,18 +147,6 @@
    "url": "https://amorabookstore.com.br/produto/a-noite-alem-da-janela-triangular-6/"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | A Noite Além da Janela Triangular - 06",
-   "volumes": [
-    6
-   ],
-   "preco": 36.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-A-Noite-Alem-da-Janela-Triangular-Volume-06-137042.aspx"
-  },
-  {
    "loja": "Leitura",
    "titulo": "A noite além da janela triangular: volume 07",
    "volumes": [
@@ -169,18 +157,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/a-noite-alem-da-janela-triangular-volume-07-yamashita-tomoko-9788583625179"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "A Noite Além da Janela Triangular: Volume 07",
-   "volumes": [
-    7
-   ],
-   "preco": 31.24,
-   "preco_lista": 36.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8583625174"
   },
   {
    "loja": "Rika Comic Shop",
@@ -207,18 +183,6 @@
    "url": "https://www.comix.com.br/a-noite-alem-da-janela-triangular-volume-07.html"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | A Noite Além da Janela Triangular - 07",
-   "volumes": [
-    7
-   ],
-   "preco": 36.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-A-Noite-Alem-da-Janela-Triangular-Volume-07-137889.aspx"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "A Noite Além da Janela Triangular 7",
    "volumes": [
@@ -229,6 +193,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/a-noite-alem-da-janela-triangular-7/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A Noite Além da Janela Triangular: Volume 07",
+   "volumes": [
+    7
+   ],
+   "preco": 31.09,
+   "preco_lista": 36.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8583625174"
   },
   {
    "loja": "Amazon Brasil",
@@ -291,30 +267,6 @@
    "url": "https://amorabookstore.com.br/produto/a-noite-alem-da-janela-triangular-8/"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | A Noite Além da Janela Triangular: Volume 08",
-   "volumes": [
-    8
-   ],
-   "preco": 36.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-A-Noite-alem-da-Janela-Triangular-Volume-08-139349.aspx"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "A Noite Além da Janela Triangular: Volume 09",
-   "volumes": [
-    9
-   ],
-   "preco": 14.06,
-   "preco_lista": 36.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8583625190"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "A Noite Além Da Janela Triangular 9",
    "volumes": [
@@ -351,18 +303,6 @@
    "url": "https://leitura.com.br/produto/a-noite-alem-da-janela-triangular-volume-09-tomoko-yamashita-9788583625193"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | A Noite Além da Janela Triangular: Volume 09",
-   "volumes": [
-    9
-   ],
-   "preco": 36.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-A-Noite-Alem-da-Janela-Triangular-Volume-09-143439.aspx"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "A Noite Além da Janela Triangular 9",
    "volumes": [
@@ -376,15 +316,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "A Noite Além da Janela Triangular: Volume 10",
+   "titulo": "A Noite Além da Janela Triangular: Volume 09",
    "volumes": [
-    10
+    9
    ],
-   "preco": 17.57,
+   "preco": 14.06,
    "preco_lista": 36.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8583625131"
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8583625190"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -435,16 +375,16 @@
    "url": "https://amorabookstore.com.br/produto/a-noite-alem-da-janela-triangular-10/"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | A Noite Além da Janela Triangular: Volume 10",
+   "loja": "Amazon Brasil",
+   "titulo": "A Noite Além da Janela Triangular: Volume 10",
    "volumes": [
     10
    ],
-   "preco": 36.9,
-   "preco_lista": null,
+   "preco": 17.57,
+   "preco_lista": 36.9,
    "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-A-Noite-Alem-da-Janela-Triangular-Volume-10-150045.aspx"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8583625131"
   }
  ]
 }
