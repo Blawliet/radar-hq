@@ -1,6 +1,6 @@
 {
  "serie": "O Espetacular Homem-Aranha: Edição Definitiva",
- "quando": "2026-12-13 19:26",
+ "quando": "2026-12-14 23:39",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -22,30 +22,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Rika Comic Shop",
-   "titulo": "Espetacular Homem-Aranha - As Tiras - Edição Definitiva - Volume 2 (1979-1981)",
-   "volumes": [
-    2
-   ],
-   "preco": 119.9,
-   "preco_lista": 119.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
-   "url": "https://www.rika.com.br/espetacular-homem-aranha---as-tiras---edicao-definitiva---volume-2--1979-1981--15009664/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Homem-aranha: as tiras vol. 2 (1979-1981): edição definitiva",
-   "volumes": [
-    2
-   ],
-   "preco": 138.61,
-   "preco_lista": 146.11,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/655960876X"
-  },
   {
    "loja": "Livrarias Curitiba",
    "titulo": "O Espetacular Homem-Aranha: Edição Definitiva 2",
@@ -191,18 +167,6 @@
    "url": "https://leitura.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol-3-sr-john-romita-9786525926568"
   },
   {
-   "loja": "Comix Book Shop",
-   "titulo": "Homem-Aranha: As Tiras Vol. 4 (1983-1984) - Edição Definitiva",
-   "volumes": [
-    4
-   ],
-   "preco": 179.91,
-   "preco_lista": 199.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/homem-aranha-as-tiras-vol-03-1981-1982-edicao-definitiva-1.html"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "O Espetacular Homem-Aranha Edição Definitiva Vol. 4",
    "volumes": [
@@ -249,18 +213,6 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol-4-stan-lee-9786555125023"
-  },
-  {
-   "loja": "Comix Book Shop",
-   "titulo": "Homem-Aranha: As Tiras Vol. 5 (1985-1986) - Edição Definitiva",
-   "volumes": [
-    5
-   ],
-   "preco": 224.91,
-   "preco_lista": 249.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/homem-aranha-as-tiras-vol-5-1985-1986-edic-o-definitiva.html"
   },
   {
    "loja": "Comix Book Shop",
@@ -515,18 +467,6 @@
    "url": "https://comicboom.com.br/o-espetacular-homem-aranha-edicao-definitiva-vol-9"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Marvel | O Espetacular Homem-Aranha Edição Definitiva Vol. 9",
-   "volumes": [
-    9
-   ],
-   "preco": 244.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Marvel-O-Espetacular-Homem-Aranha-Edicao-Definitiva-Vol-9-163124.aspx"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "O Espetacular Homem Aranha: Edição Definitiva Vol 09",
    "volumes": [
@@ -623,18 +563,6 @@
    "url": "https://www.comix.com.br/o-espetacular-homem-aranha-edic-o-definitiva-vol-12-html.html"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Marvel | O Espetacular Homem-Aranha Edição Definitiva Vol. 12",
-   "volumes": [
-    12
-   ],
-   "preco": 206.4,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Marvel-O-Espetacular-Homem-Aranha-Edicao-Definitiva-Vol-12-135087.aspx"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "O espetacular homem-aranha edição definitiva vol. 12",
    "volumes": [
@@ -690,21 +618,9 @@
    ],
    "preco": 215.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/o-espetacular-homem-aranha-edicao-definitiva-vol-13"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Marvel | O Espetacular Homem-Aranha Edição Definitiva Vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": 215.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Marvel-O-Espetacular-Homem-Aranha-Edicao-Definitiva-Vol-13-135872.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -717,18 +633,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525915589"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Marvel | O Espetacular Homem-Aranha Edição Definitiva Vol. 14",
-   "volumes": [
-    14
-   ],
-   "preco": 205.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Marvel-O-Espetacular-Homem-Aranha-Edicao-Definitiva-Vol-14-138323.aspx"
   },
   {
    "loja": "Leitura",
@@ -748,23 +652,11 @@
    "volumes": [
     15
    ],
-   "preco": 161.4,
+   "preco": 167.67,
    "preco_lista": 221.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525927749"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Marvel | O Espetacular Homem-Aranha Edição Definitiva Vol. 15",
-   "volumes": [
-    15
-   ],
-   "preco": 221.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Marvel-O-Espetacular-Homem-Aranha-Edicao-Definitiva-Vol-15-142281.aspx"
   },
   {
    "loja": "Leitura",
@@ -777,18 +669,6 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol-15-mantlo-bill-9786525927749"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Marvel | O Espetacular Homem-Aranha Edição Definitiva Vol. 16",
-   "volumes": [
-    16
-   ],
-   "preco": 221.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Marvel-O-Espetacular-Homem-Aranha-Edicao-Definitiva-Vol-16-156626.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -851,16 +731,16 @@
    "url": "https://comicboom.com.br/o-espetacular-homem-aranha-edic-o-definitiva-vol-17"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Marvel | O Espetacular Homem-Aranha Edição Definitiva Vol. 17",
+   "loja": "Leitura",
+   "titulo": "O Espetacular Homem-Aranha Edição Definitiva Vol. 17",
    "volumes": [
     17
    ],
-   "preco": 227.9,
+   "preco": 212.72,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Marvel-O-Espetacular-Homem-Aranha-Edicao-Definitiva-Vol-17-161121.aspx"
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol-17-keith-pollard-9786525953595"
   },
   {
    "loja": "Loja Panini",
@@ -875,24 +755,12 @@
    "url": "https://panini.com.br/o-espetacular-homem-aranha-edicao-definitiva-vol-17"
   },
   {
-   "loja": "Leitura",
-   "titulo": "O Espetacular Homem-Aranha Edição Definitiva Vol. 17",
-   "volumes": [
-    17
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol-17-keith-pollard-9786525953595"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "O espetacular homem-aranha edição definitiva vol. 18",
    "volumes": [
     18
    ],
-   "preco": 193.06,
+   "preco": 205.1,
    "preco_lista": 227.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -933,18 +801,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/o-espetacular-homem-aranha-edicao-definitiva-vol-18"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Marvel | O Espetacular Homem-Aranha Edição Definitiva Vol. 18",
-   "volumes": [
-    18
-   ],
-   "preco": 227.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Marvel-O-Espetacular-Homem-Aranha-Edicao-Definitiva-Vol-18-162668.aspx"
   }
  ]
 }
