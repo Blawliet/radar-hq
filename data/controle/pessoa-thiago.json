@@ -1,6 +1,6 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-13 19:30",
+ "quando": "2026-12-14 23:50",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -302,17 +302,6 @@
   },
   {
    "item": "batman-neal-adams-absoluta",
-   "loja": "Mundos Infinitos",
-   "titulo": "DC | Batman Por Neal Adams - Edição Absoluta Vol. 2",
-   "volume": 2,
-   "preco": 249.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-Batman-Por-Neal-Adams-Edicao-Absoluta-Vol-2-156809.aspx"
-  },
-  {
-   "item": "batman-neal-adams-absoluta",
    "loja": "Loja Panini",
    "titulo": "Batman Por Neal Adams - Edição Absoluta Vol. 2",
    "volume": 2,
@@ -327,7 +316,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Batman: padrões sombrios vol. 02",
    "volume": 2,
-   "preco": 43.1,
+   "preco": 40.94,
    "preco_lista": 47.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -354,17 +343,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/batman-padroes-sombrios-vol-02-hayden-sherman-9786525951577"
-  },
-  {
-   "item": "batman-padroes-sombrios",
-   "loja": "Mundos Infinitos",
-   "titulo": "DC | Batman: Padrões Sombrios Vol. 02",
-   "volume": 2,
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-Batman-Padroes-Sombrios-Vol-02-162984.aspx"
   },
   {
    "item": "coringa-o-mundo",
@@ -435,17 +413,6 @@
   {
    "item": "coringa-o-mundo",
    "loja": "Loja Panini",
-   "titulo": "Coringa: O Mundo",
-   "volume": null,
-   "preco": 89.9,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/coringa-o-mundo"
-  },
-  {
-   "item": "coringa-o-mundo",
-   "loja": "Loja Panini",
    "titulo": "Coringa: O Mundo - Capa Variante",
    "volume": null,
    "preco": 89.9,
@@ -453,6 +420,17 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/coringa-o-mundo-capa-variante"
+  },
+  {
+   "item": "coringa-o-mundo",
+   "loja": "Loja Panini",
+   "titulo": "Coringa: O Mundo",
+   "volume": null,
+   "preco": 89.9,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/coringa-o-mundo"
   },
   {
    "item": "coringa-o-mundo",
@@ -468,42 +446,20 @@
   {
    "item": "coringa-o-mundo",
    "loja": "Mirane Comics",
-   "titulo": "Chainsaw Man #01",
+   "titulo": "Bleach Remix #01",
    "volume": null,
-   "preco": 46.9,
+   "preco": 69.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/coringa-o-mundo/"
   },
   {
-   "item": "coringa-o-mundo",
-   "loja": "Mundos Infinitos",
-   "titulo": "DC | Coringa: O Mundo",
-   "volume": null,
-   "preco": 89.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-Coringa-O-Mundo-138945.aspx"
-  },
-  {
-   "item": "coringa-o-mundo",
-   "loja": "Mundos Infinitos",
-   "titulo": "DC | Coringa: O Mundo | Capa Variante Exclusiva CCXP 2024",
-   "volume": null,
-   "preco": 89.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/DC-Coringa-O-Mundo-Capa-Variante-Exclusiva-CCXP-2024-144840.aspx"
-  },
-  {
    "item": "dylan-dog-omnibus",
    "loja": "Amazon Brasil",
    "titulo": "Dylan Dog omnibus vol. 5: Morgana",
    "volume": 5,
-   "preco": 132.31,
+   "preco": 132.41,
    "preco_lista": 159.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -544,17 +500,6 @@
   },
   {
    "item": "dylan-dog-omnibus",
-   "loja": "Mundos Infinitos",
-   "titulo": "Comics | Dylan Dog omnibus vol. 4",
-   "volume": 4,
-   "preco": 149.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Dylan-Dog-omnibus-vol-4-156551.aspx"
-  },
-  {
-   "item": "dylan-dog-omnibus",
    "loja": "Loja Mythos",
    "titulo": "DYLAN DOG OMNIBUS VOL. 05",
    "volume": 5,
@@ -577,22 +522,11 @@
   },
   {
    "item": "dylan-dog-omnibus",
-   "loja": "Mundos Infinitos",
-   "titulo": "Comics | Dylan Dog omnibus vol. 5",
-   "volume": 5,
-   "preco": 159.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Dylan-Dog-omnibus-vol-5-158464.aspx"
-  },
-  {
-   "item": "dylan-dog-omnibus",
    "loja": "Amazon Brasil",
    "titulo": "Combo Dylan Dog Omnibus Vol. 5 + Dylan Dog Omnibus Vol. 3 + Dylan Dog",
    "volume": 5,
-   "preco": 352.72,
-   "preco_lista": 371.28,
+   "preco": 358.3,
+   "preco_lista": 377.16,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9F3BFL"
@@ -607,17 +541,6 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/dylan-dog-omnibus-vol-4-sclavi-tiziano-9786559517619"
-  },
-  {
-   "item": "eternauta-segunda-parte",
-   "loja": "Amazon Brasil",
-   "titulo": "O Eternauta - Segunda Parte (Edição definitiva)",
-   "volume": null,
-   "preco": 124.37,
-   "preco_lista": 159.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6554482539"
   },
   {
    "item": "eternauta-segunda-parte",
@@ -643,22 +566,22 @@
   },
   {
    "item": "eternauta-segunda-parte",
-   "loja": "Mundos Infinitos",
-   "titulo": "Comics | O Eternauta: Segunda Parte",
+   "loja": "Amazon Brasil",
+   "titulo": "O Eternauta - Segunda Parte (Edição definitiva)",
    "volume": null,
-   "preco": 159.9,
-   "preco_lista": null,
+   "preco": 156.0,
+   "preco_lista": 31.2,
    "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-O-Eternauta-Segunda-Parte-148718.aspx"
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6554482539"
   },
   {
    "item": "fantasma-fase-dc",
    "loja": "Amazon Brasil",
    "titulo": "O Fantasma - A Fase Dc comics Completa",
    "volume": null,
-   "preco": 259.9,
-   "preco_lista": 43.35,
+   "preco": 217.12,
+   "preco_lista": 259.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559518477"
@@ -673,17 +596,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-o-fantasma-a-fase-dc-junho2026"
-  },
-  {
-   "item": "fantasma-fase-dc",
-   "loja": "Mundos Infinitos",
-   "titulo": "Comics | O Fantasma - A Fase Dc comics Completa",
-   "volume": null,
-   "preco": 259.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-O-Fantasma-A-Fase-Dc-comics-Completa-161787.aspx"
   },
   {
    "item": "fantasma-fase-dc",
@@ -706,17 +618,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559517764"
-  },
-  {
-   "item": "fantasma-fase-marvel",
-   "loja": "Mundos Infinitos",
-   "titulo": "Comics | O Fantasma - A Fase Marvel Completa",
-   "volume": null,
-   "preco": 159.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-O-Fantasma-A-Fase-Marvel-Completa-157201.aspx"
   },
   {
    "item": "fantasma-fase-marvel",
@@ -764,24 +665,13 @@
   },
   {
    "item": "guerras-de-lucas-2",
-   "loja": "Mundos Infinitos",
-   "titulo": "Comics | As Guerras de Lucas - Episódio 2",
-   "volume": 2,
-   "preco": 149.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-As-Guerras-de-Lucas-Episodio-2-160750.aspx"
-  },
-  {
-   "item": "guerras-de-lucas-2",
    "loja": "Leitura",
    "titulo": "As Guerras De Lucas – Episódio 2",
    "volume": 2,
-   "preco": null,
+   "preco": 149.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/as-guerras-de-lucas-episodio-2-renaud-roche-laurent-hopman-9786598916923"
   },
   {
@@ -829,17 +719,6 @@
    "url": "https://panini.com.br/grandes-eventos-dc-lanterna-verde-o-dia-mais-claro-02"
   },
   {
-   "item": "lv-dia-mais-claro",
-   "loja": "Mundos Infinitos",
-   "titulo": "DC | Grandes Eventos DC: Lanterna Verde: O Dia Mais Claro 02",
-   "volume": 2,
-   "preco": 178.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-Grandes-Eventos-DC-Lanterna-Verde-O-Dia-Mais-Claro-02-156823.aspx"
-  },
-  {
    "item": "lv-outro-lanterna",
    "loja": "Amazon Brasil",
    "titulo": "O Melhor Da DC - Lanterna Verde: O Outro Lanterna Verde da Terra",
@@ -871,17 +750,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/o-melhor-da-dc-lanterna-verde-o-outro-lanterna-verde-da-terra"
-  },
-  {
-   "item": "lv-outro-lanterna",
-   "loja": "Mundos Infinitos",
-   "titulo": "DC | O Melhor Da DC - Lanterna Verde: O Outro Lanterna Verde Da Terra",
-   "volume": null,
-   "preco": 229.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-O-Melhor-Da-DC-Lanterna-Verde-O-Outro-Lanterna-Verde-Da-Terra-161536.aspx"
   },
   {
    "item": "nossos-melhores-amigos-friends",
@@ -950,17 +818,6 @@
    "url": "https://comicboom.com.br/o-melhor-da-dc-parcerias-perseguicao-ate-o-fim-dos-tempos"
   },
   {
-   "item": "parcerias-perseguicao",
-   "loja": "Mundos Infinitos",
-   "titulo": "DC | O Melhor Da DC - Parcerias: Perseguição Até O Fim Dos Tempos!",
-   "volume": null,
-   "preco": 209.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-O-Melhor-Da-DC-Parcerias-Perseguicao-Ate-O-Fim-Dos-Tempos-160698.aspx"
-  },
-  {
    "item": "sja-geoff-johns",
    "loja": "Amazon Brasil",
    "titulo": "Sociedade da justiça da América por geoff johns vol. 3 (omnibus)",
@@ -970,6 +827,17 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/652591633X"
+  },
+  {
+   "item": "sja-geoff-johns",
+   "loja": "Comic Boom",
+   "titulo": "Sociedade da Justiça da América por Geoff Johns Vol. 3 (DC Omnibus)",
+   "volume": 3,
+   "preco": 199.45,
+   "preco_lista": 389.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/sociedade-da-justica-da-america-por-geoff-johns-vol-3-dc-omnibus"
   },
   {
    "item": "sja-geoff-johns",
@@ -995,17 +863,6 @@
   },
   {
    "item": "sja-geoff-johns",
-   "loja": "Comic Boom",
-   "titulo": "Sociedade da Justiça da América por Geoff Johns Vol. 3 (DC Omnibus)",
-   "volume": 3,
-   "preco": 389.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://comicboom.com.br/sociedade-da-justica-da-america-por-geoff-johns-vol-3-dc-omnibus"
-  },
-  {
-   "item": "sja-geoff-johns",
    "loja": "Taverna do Rei",
    "titulo": "Sociedade da Justiça da América por Geoff Johns - Vol.03 - (Omnibus)",
    "volume": 3,
@@ -1014,17 +871,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/sociedade-da-justica-da-america-por-geoff-johns-vol-03-omnibus"
-  },
-  {
-   "item": "sja-geoff-johns",
-   "loja": "Mundos Infinitos",
-   "titulo": "DC | Sociedade Da Justiça Da América Por Geoff Johns Vol. 3 (Omnibus)",
-   "volume": 3,
-   "preco": 389.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-Sociedade-Da-Justica-Da-America-Por-Geoff-Johns-Vol-3-Omnibus-137642.aspx"
   },
   {
    "item": "sja-geoff-johns",
@@ -1094,22 +940,11 @@
   },
   {
    "item": "supergirl-o-mundo",
-   "loja": "Mundos Infinitos",
-   "titulo": "DC | Supergirl: O Mundo",
-   "volume": null,
-   "preco": 105.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-Supergirl-O-Mundo-160697.aspx"
-  },
-  {
-   "item": "supergirl-o-mundo",
    "loja": "Amazon Brasil",
    "titulo": "Combo Supergirl: O Mundo + Supergirl (2026) Vol. 01",
    "volume": 1,
-   "preco": 141.6,
-   "preco_lista": 149.05,
+   "preco": 143.84,
+   "preco_lista": 151.41,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9N5VB3"
@@ -1119,7 +954,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Superman: Mundos Em Guerra Vol. 2",
    "volume": 2,
-   "preco": 105.62,
+   "preco": 108.33,
    "preco_lista": 139.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1157,17 +992,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/superman-mundos-em-guerra-vol-02"
-  },
-  {
-   "item": "superman-mundos-em-guerra",
-   "loja": "Mundos Infinitos",
-   "titulo": "DC",
-   "volume": 2,
-   "preco": 139.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-Superman-Mundos-Em-Guerra-Vol-2-157231.aspx"
   },
   {
    "item": "superman-mundos-em-guerra",
@@ -1302,17 +1126,6 @@
    "url": "https://tavernadorei.com.br/products/superman-as-quatro-estacoes-dc-de-bolso"
   },
   {
-   "item": "superman-quatro-estacoes-bolso",
-   "loja": "Mundos Infinitos",
-   "titulo": "DC | Superman: As Quatro Estações (DC De Bolso)",
-   "volume": null,
-   "preco": 56.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-DC-Superman-As-Quatro-Estacoes-DC-De-Bolso-147800.aspx"
-  },
-  {
    "item": "tmnt-anos-perdidos",
    "loja": "Leitura",
    "titulo": "Tartarugas Ninja: O Último Ronin – Anos Perdidos",
@@ -1359,9 +1172,9 @@
   {
    "item": "tmnt-anos-perdidos",
    "loja": "Mirane Comics",
-   "titulo": "The Walking Dead #22",
+   "titulo": "Batman: Padrões Sombrios #01",
    "volume": null,
-   "preco": 36.0,
+   "preco": 47.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1388,17 +1201,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6586672724"
-  },
-  {
-   "item": "tmnt-classico",
-   "loja": "Mundos Infinitos",
-   "titulo": "Comics | Tartarugas Ninja: Coleção Clássica Vol. 6",
-   "volume": 6,
-   "preco": 149.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Tartarugas-Ninja-Colecao-Classica-Vol6-130868.aspx"
   },
   {
    "item": "tmnt-preto-branco-verde",
@@ -1467,17 +1269,6 @@
    "url": "https://tavernadorei.com.br/products/tartarugas-ninja-preto-branco-verde"
   },
   {
-   "item": "tmnt-preto-branco-verde",
-   "loja": "Mundos Infinitos",
-   "titulo": "Comics | Tartarugas Ninja: Preto, Branco e Verde",
-   "volume": null,
-   "preco": 89.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Livro-Tartarugas-Ninja-Preto-Branco-e-Verde-157544.aspx"
-  },
-  {
    "item": "tmnt-ultimo-ronin",
    "loja": "Pipoca & Nanquim",
    "titulo": "Tartarugas Ninja: O Último Ronin (Reimpressão)",
@@ -1504,7 +1295,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: O Último Ronin II - Re-evolução",
    "volume": null,
-   "preco": 95.82,
+   "preco": 106.78,
    "preco_lista": 124.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1531,39 +1322,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/tartarugas-ninja--o-ultimo-ronin-2---re-evolucao-lv559186/p"
-  },
-  {
-   "item": "tmnt-ultimo-ronin",
-   "loja": "Mundos Infinitos",
-   "titulo": "Comics | Tartarugas Ninja: O Último Ronin",
-   "volume": null,
-   "preco": 124.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Tartarugas-Ninja-O-Ultimo-Ronin-132225.aspx"
-  },
-  {
-   "item": "tmnt-ultimo-ronin",
-   "loja": "Mundos Infinitos",
-   "titulo": "Livros | Tartarugas Ninja: O Último Ronin II - Re-evolução",
-   "volume": null,
-   "preco": 124.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Livro-Tartarugas-Ninja-O-Ultimo-Ronin-II-Re-evolucao-163214.aspx"
-  },
-  {
-   "item": "tmnt-ultimo-ronin",
-   "loja": "Mundos Infinitos",
-   "titulo": "Comics | Tartarugas Ninja: O Último Ronin | Anos Perdidos",
-   "volume": null,
-   "preco": 119.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Comics-Tartarugas-Ninja-O-Ultimo-Ronin-Anos-Perdidos-139363.aspx"
   },
   {
    "item": "tmnt-ultimo-ronin",
