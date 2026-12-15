@@ -1,6 +1,6 @@
 {
  "serie": "Terra das Gemas",
- "quando": "2026-12-13 18:56",
+ "quando": "2026-12-14 23:06",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -95,18 +95,6 @@
    "url": "https://www.rika.com.br/terra-das-gemas--01-14009069/p"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Terra das Gemas (Houseki No Kuni) - 01",
-   "volumes": [
-    1
-   ],
-   "preco": 39.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-No-Kuni-01-116535.aspx"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Terra das Gemas # 02",
    "volumes": [
@@ -150,21 +138,9 @@
    ],
    "preco": 29.79,
    "preco_lista": 32.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6586799880"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Terra das Gemas (Houseki no Kuni) - 02",
-   "volumes": [
-    2
-   ],
-   "preco": 32.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-02-127200.aspx"
   },
   {
    "loja": "Amora Bookstore",
@@ -225,18 +201,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/terra-das-gemas-3/"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Terra das Gemas (Houseki no Kuni) - 03",
-   "volumes": [
-    3
-   ],
-   "preco": 32.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-03-127201.aspx"
   },
   {
    "loja": "Rika Comic Shop",
@@ -323,30 +287,6 @@
    "url": "https://tavernadorei.com.br/products/terra-das-gemas-vol-04"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Terra das Gemas (Houseki No Kuni) - 04",
-   "volumes": [
-    4
-   ],
-   "preco": 32.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-Volume-04-130410.aspx"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 05",
-   "volumes": [
-    5
-   ],
-   "preco": 28.39,
-   "preco_lista": 32.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8583623929"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Terra das gemas (houseki no kuni): volume 05",
    "volumes": [
@@ -359,16 +299,16 @@
    "url": "https://leitura.com.br/produto/terra-das-gemas-houseki-no-kuni-volume-05-ichikawa-haruko-9788583623922"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Terra das Gemas (Houseki No Kuni) - 05",
+   "loja": "Amazon Brasil",
+   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 05",
    "volumes": [
     5
    ],
-   "preco": 32.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-Volume-05-133370.aspx"
+   "preco": 28.39,
+   "preco_lista": 32.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8583623929"
   },
   {
    "loja": "Amora Bookstore",
@@ -415,7 +355,7 @@
    "preco": 28.9,
    "preco_lista": 28.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/terra-das-gemas--06-14011739/p"
   },
   {
@@ -429,18 +369,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/terra-das-gemas-volume-06.html"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Terra das Gemas (Houseki No Kuni) - 06",
-   "volumes": [
-    6
-   ],
-   "preco": 32.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-Volume-06-135066.aspx"
   },
   {
    "loja": "Amora Bookstore",
@@ -487,37 +415,8 @@
    "preco": 28.9,
    "preco_lista": 28.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/terra-das-gemas--07-14011740/p"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Terra das Gemas (Houseki No Kuni) - 07",
-   "volumes": [
-    7
-   ],
-   "preco": 32.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-Volume-07-135477.aspx"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Terra Das Gemas (Houseki No Kuni) Vol. 7 A 12",
-   "volumes": [
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9N9R5G"
   },
   {
    "loja": "Leitura",
@@ -549,8 +448,8 @@
    "volumes": [
     8
    ],
-   "preco": 29.79,
-   "preco_lista": 32.9,
+   "preco": 32.9,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8583624453"
@@ -568,18 +467,6 @@
    "url": "https://amorabookstore.com.br/produto/terra-das-gemas-8/"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Terra das Gemas (Houseki no Kuni) - 08",
-   "volumes": [
-    8
-   ],
-   "preco": 32.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-Volume-08-137041.aspx"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Coleção Terra Das Gemas (Houseki No Kuni) Vol. 8 A 11",
    "volumes": [
@@ -588,10 +475,10 @@
     10,
     11
    ],
-   "preco": 121.3,
-   "preco_lista": 127.68,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "preco": 123.21,
+   "preco_lista": 129.7,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HM9Q8ZBM"
   },
   {
@@ -643,18 +530,6 @@
    "url": "https://amorabookstore.com.br/produto/terra-das-gemas-9/"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Terra das Gemas (Houseki no Kuni) - 09",
-   "volumes": [
-    9
-   ],
-   "preco": 32.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-Volume-09-137891.aspx"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Terra das Gemas (Houseki no Kuni): Volume 10",
    "volumes": [
@@ -672,8 +547,8 @@
    "volumes": [
     10
    ],
-   "preco": 29.79,
-   "preco_lista": 32.9,
+   "preco": 32.9,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8583624410"
@@ -701,18 +576,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/terra-das-gemas-10/"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Terra das Gemas (Houseki no Kuni): Volume 10",
-   "volumes": [
-    10
-   ],
-   "preco": 32.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-Volume-10-142372.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -763,18 +626,6 @@
    "url": "https://amorabookstore.com.br/produto/terra-das-gemas-11/"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Terra das Gemas (Houseki no Kuni) - 11",
-   "volumes": [
-    11
-   ],
-   "preco": 39.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-Volume-11-152881.aspx"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Terra das Gemas (Houseki no Kuni): Volume 12",
    "volumes": [
@@ -823,18 +674,6 @@
    "url": "https://tavernadorei.com.br/products/terra-das-gemas-vol-12"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Terra das Gemas (Houseki no Kuni): Volume 12",
-   "volumes": [
-    12
-   ],
-   "preco": 39.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-Volume-12-157028.aspx"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "Terra das Gemas 12",
    "volumes": [
@@ -845,18 +684,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/terra-das-gemas-12/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 13 (Final)",
-   "volumes": [
-    13
-   ],
-   "preco": 22.5,
-   "preco_lista": 39.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/858362626X"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -895,16 +722,16 @@
    "url": "https://www.comix.com.br/terra-das-gemas-volume-13.html"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Terra das Gemas (Houseki no Kuni): Volume 13 (Final)",
+   "loja": "Amazon Brasil",
+   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 13 (Final)",
    "volumes": [
     13
    ],
-   "preco": 39.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Terra-das-Gemas-Houseki-no-Kuni-Volume-13-Final-158021.aspx"
+   "preco": 22.5,
+   "preco_lista": 39.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/858362626X"
   }
  ]
 }
