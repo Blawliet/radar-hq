@@ -1,6 +1,6 @@
 {
  "serie": "Dr. Stone",
- "quando": "2026-12-13 19:21",
+ "quando": "2026-12-14 23:32",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -109,18 +109,6 @@
    "url": "https://panini.com.br/dr-stone-vol-8-amaeg008r"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Dr. Stone - 08",
-   "volumes": [
-    8
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-8-116982.aspx"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Dr. Stone - Tome 08: Hot Line (French Edition)",
    "volumes": [
@@ -205,18 +193,6 @@
    "url": "https://amorabookstore.com.br/produto/dr-stone-13-2/"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Dr. Stone - 13",
-   "volumes": [
-    13
-   ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-13-116112.aspx"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Dr Stone 14",
    "volumes": [
@@ -239,18 +215,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/dr-stone-vol-14-riichiro-inagaki-9786555125160"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Dr. Stone Vol. 14",
-   "volumes": [
-    14
-   ],
-   "preco": 42.23,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555125160"
   },
   {
    "loja": "Comix Book Shop",
@@ -277,16 +241,16 @@
    "url": "https://panini.com.br/dr-stone-vol-14"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Dr. Stone - 14",
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. Stone Vol. 14",
    "volumes": [
     14
    ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-14-116983.aspx"
+   "preco": 42.23,
+   "preco_lista": 47.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555125160"
   },
   {
    "loja": "Amora Bookstore",
@@ -337,18 +301,6 @@
    "url": "https://leitura.com.br/produto/dr-stone-vol-15-riichiro-inagaki-9786555129106"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Dr. stone vol. 15",
-   "volumes": [
-    15
-   ],
-   "preco": 42.28,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555129107"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Dr. Stone - Edição 15 (Reimpressão)",
    "volumes": [
@@ -397,16 +349,16 @@
    "url": "https://tavernadorei.com.br/products/dr-stone-vol-15"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Dr. Stone - 15",
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. stone vol. 15",
    "volumes": [
     15
    ],
-   "preco": 47.9,
-   "preco_lista": null,
+   "preco": 45.5,
+   "preco_lista": 47.9,
    "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-15-116125.aspx"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555129107"
   },
   {
    "loja": "Rika Comic Shop",
@@ -481,18 +433,6 @@
    "url": "https://tavernadorei.com.br/products/dr-stone-vol-16"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Dr. Stone - 16",
-   "volumes": [
-    16
-   ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-16-116130.aspx"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Dr. Stone # 17",
    "volumes": [
@@ -503,18 +443,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/dr--stone--17-14008147/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Dr. stone vol. 17",
-   "volumes": [
-    17
-   ],
-   "preco": 29.9,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559600858"
   },
   {
    "loja": "Leitura",
@@ -541,6 +469,18 @@
    "url": "https://www.comix.com.br/dr-stone-edic-o-17.html"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. stone vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 45.5,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559600858"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Dr. Stone Vol. 17",
    "volumes": [
@@ -563,18 +503,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/dr-stone-vol-17"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Dr. Stone - 17",
-   "volumes": [
-    17
-   ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-17-116137.aspx"
   },
   {
    "loja": "Rika Comic Shop",
@@ -637,18 +565,6 @@
    "url": "https://panini.com.br/dr-stone-vol-18"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Dr. Stone - 18",
-   "volumes": [
-    18
-   ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-18-116141.aspx"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Dr. Stone # 19",
    "volumes": [
@@ -697,18 +613,6 @@
    "url": "https://www.comix.com.br/dr-stone-edic-o-19.html"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Dr. stone vol. 19",
-   "volumes": [
-    19
-   ],
-   "preco": 44.94,
-   "preco_lista": 47.31,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559820297"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Dr. Stone Vol. 19",
    "volumes": [
@@ -733,16 +637,28 @@
    "url": "https://tavernadorei.com.br/products/dr-stone-vol-19"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Dr. Stone - 19",
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. Stone - Tome 19: Un million de maïssiens ! (French Edition)",
    "volumes": [
     19
    ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-19-116145.aspx"
+   "preco": 24.82,
+   "preco_lista": 31.02,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B09MKPLBW8"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. stone vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": 44.94,
+   "preco_lista": 47.31,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559820297"
   },
   {
    "loja": "Comic Boom",
@@ -841,18 +757,6 @@
    "url": "https://tavernadorei.com.br/products/dr-stone-vol-20"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Dr. Stone - 20",
-   "volumes": [
-    20
-   ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-20-116152.aspx"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Dr. Stone # 21",
    "volumes": [
@@ -949,30 +853,6 @@
    "url": "https://amorabookstore.com.br/produto/dr-stone-21-2/"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Dr. Stone - 21",
-   "volumes": [
-    21
-   ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-21-116165.aspx"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Dr. stone vol. 22",
-   "volumes": [
-    22
-   ],
-   "preco": 34.1,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559604810"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Dr. Stone 22",
    "volumes": [
@@ -1021,40 +901,40 @@
    "url": "https://amorabookstore.com.br/produto/dr-stone-22/"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Dr. Stone - Vol.22",
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Dr. Stone Vol. 22 + Dr. Stone - 24 + Dr. Stone - 23",
    "volumes": [
     22
    ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/dr-stone-vol-22"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Dr. Stone - 22",
-   "volumes": [
-    22
-   ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-22-116984.aspx"
+   "preco": 134.71,
+   "preco_lista": 141.8,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9MFMWW"
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Dr. stone - 23",
+   "titulo": "Dr. Stone - Tome 22: Our stone world (French Edition)",
    "volumes": [
-    23
+    22
    ],
-   "preco": 33.9,
+   "preco": 24.82,
+   "preco_lista": 31.02,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B0BJ534SJC"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. stone vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": 34.1,
    "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559602303"
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559604810"
   },
   {
    "loja": "Taverna do Rei",
@@ -1129,16 +1009,16 @@
    "url": "https://amorabookstore.com.br/produto/dr-stone-23-2/"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Dr. Stone - 23",
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. stone - 23",
    "volumes": [
     23
    ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-23-119084.aspx"
+   "preco": 33.9,
+   "preco_lista": 47.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559602303"
   },
   {
    "loja": "Amazon Brasil",
@@ -1213,18 +1093,6 @@
    "url": "https://panini.com.br/dr-stone-vol-24"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Dr. Stone - 24",
-   "volumes": [
-    24
-   ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-24-122670.aspx"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "Dr. stone 24",
    "volumes": [
@@ -1278,7 +1146,7 @@
    "volumes": [
     25
    ],
-   "preco": 39.99,
+   "preco": 42.38,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -1319,30 +1187,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/dr-stone-25/"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Dr. Stone - 25",
-   "volumes": [
-    25
-   ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-25-128524.aspx"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Dr. Stone - 26",
-   "volumes": [
-    26
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-26-130580.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -1401,7 +1245,7 @@
    "preco": 27.9,
    "preco_lista": 39.9,
    "disponivel": true,
-   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/dr-stone-27-lv525441/p"
   },
   {
@@ -1429,20 +1273,8 @@
    "url": "https://panini.com.br/dr-stone-vol-27"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Dr. Stone Vol. 27",
-   "volumes": [
-    27
-   ],
-   "preco": 39.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Dr-Stone-Vol-27-140572.aspx"
-  },
-  {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     27
    ],
