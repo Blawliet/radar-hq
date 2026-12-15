@@ -1,6 +1,6 @@
 {
  "serie": "Noragami",
- "quando": "2026-12-13 19:04",
+ "quando": "2026-12-14 23:14",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -71,24 +71,12 @@
    "url": "https://tavernadorei.com.br/products/noragami-vol-01"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 01",
-   "volumes": [
-    1
-   ],
-   "preco": 34.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/mangas-Noragami-Ed-1.aspx"
-  },
-  {
    "loja": "Mirane Comics",
-   "titulo": "Your Name Edição Única #Reimpressão",
+   "titulo": "Dragon Ball Super #01",
    "volumes": [
     1
    ],
-   "preco": 99.9,
+   "preco": 47.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -103,7 +91,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8542604342"
   },
   {
@@ -143,30 +131,6 @@
    "url": "https://tavernadorei.com.br/products/noragami-vol-02"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 02",
-   "volumes": [
-    2
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Edicao-2.aspx"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 2",
-   "volumes": [
-    2
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/8542604598"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami # 03",
    "volumes": [
@@ -179,16 +143,16 @@
    "url": "https://www.rika.com.br/noragami--0314006013/p"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 03",
+   "loja": "Leitura",
+   "titulo": "Noragami vol. 3",
    "volumes": [
     3
    ],
-   "preco": 29.9,
+   "preco": 19.0,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Edicao-3.aspx"
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/noragami-vol-3-adachitoka-9788542605198"
   },
   {
    "loja": "Rika Comic Shop",
@@ -223,20 +187,8 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8542605195"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Noragami vol. 3",
-   "volumes": [
-    3
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/noragami-vol-3-adachitoka-9788542605198"
   },
   {
    "loja": "Rika Comic Shop",
@@ -275,18 +227,6 @@
    "url": "https://leitura.com.br/produto/noragami-vol-4-adachitoka-9788542605624"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 4",
-   "volumes": [
-    4
-   ],
-   "preco": 28.85,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542605624"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "Noragami antigo 4",
    "volumes": [
@@ -299,6 +239,18 @@
    "url": "https://amorabookstore.com.br/produto/noragami-antigo-4/"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 4",
+   "volumes": [
+    4
+   ],
+   "preco": 28.85,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542605624"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Noragami - Vol.04",
    "volumes": [
@@ -309,18 +261,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/noragami-vol-04"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 04",
-   "volumes": [
-    4
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Produto-117200.aspx"
   },
   {
    "loja": "Amora Bookstore",
@@ -359,18 +299,6 @@
    "url": "https://www.rika.com.br/noragami--05--reimpressao--14009000/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 5",
-   "volumes": [
-    5
-   ],
-   "preco": 28.85,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542606000"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Noragami - Vol.05",
    "volumes": [
@@ -395,18 +323,6 @@
    "url": "https://leitura.com.br/produto/noragami-vol-5-adachitoka-9788542606003"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 05",
-   "volumes": [
-    5
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/mangas-Noragami-Ed-5.aspx"
-  },
-  {
    "loja": "Ri Happy",
    "titulo": "Livro Mangá - Noragami - Volume 05 - Panini",
    "volumes": [
@@ -417,6 +333,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/livro-manga---noragami---volume-05---panini-1003072840/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542606000"
   },
   {
    "loja": "Rika Comic Shop",
@@ -450,8 +378,8 @@
    ],
    "preco": 28.85,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8542607341"
   },
   {
@@ -465,18 +393,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/noragami-vol-06"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 06",
-   "volumes": [
-    6
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/manga-Noragami-Edicao-6.aspx"
   },
   {
    "loja": "Leitura",
@@ -508,7 +424,7 @@
    "volumes": [
     7
    ],
-   "preco": 28.85,
+   "preco": 29.9,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -525,18 +441,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/noragami-vol-07"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 07",
-   "volumes": [
-    7
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/manga-Noragami-Edicao-7.aspx"
   },
   {
    "loja": "Rika Comic Shop",
@@ -575,18 +479,6 @@
    "url": "https://www.rika.com.br/noragami--0814006018/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 8",
-   "volumes": [
-    8
-   ],
-   "preco": 28.85,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542608186"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Noragami - Vol.08",
    "volumes": [
@@ -599,18 +491,6 @@
    "url": "https://tavernadorei.com.br/products/noragami-vol-08"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 08",
-   "volumes": [
-    8
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Edicao-8.aspx"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami (Reimpressão) # 08",
    "volumes": [
@@ -621,6 +501,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--08--reimpressao--14009003/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542608186"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -659,18 +551,6 @@
    "url": "https://leitura.com.br/produto/noragami-vol-9-adachitoka-9788542608694"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 9",
-   "volumes": [
-    9
-   ],
-   "preco": 28.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542608690"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Noragami - Vol.09",
    "volumes": [
@@ -683,18 +563,6 @@
    "url": "https://tavernadorei.com.br/products/noragami-vol-09"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 09",
-   "volumes": [
-    9
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Edicao-9.aspx"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami (Reimpressão) # 09",
    "volumes": [
@@ -705,6 +573,32 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--09--reimpressao--14009004/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Noragami Vol. 9 + Noragami Vol. 10 + Noragami Vol. 11",
+   "volumes": [
+    9,
+    10,
+    11
+   ],
+   "preco": 85.9,
+   "preco_lista": 90.42,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM98PMG1"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 28.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542608690"
   },
   {
    "loja": "Rika Comic Shop",
@@ -731,6 +625,18 @@
    "url": "https://www.livrariascuritiba.com.br/noragami-10-lv426418/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Noragami vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 27.23,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/noragami-vol-10-adachitoka-9788542609424"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Noragami vol. 10",
    "volumes": [
@@ -741,18 +647,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542609425"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Noragami vol. 10",
-   "volumes": [
-    10
-   ],
-   "preco": 28.88,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/noragami-vol-10-adachitoka-9788542609424"
   },
   {
    "loja": "Taverna do Rei",
@@ -779,16 +673,30 @@
    "url": "https://www.rika.com.br/noragami--10--reimpressao--14009005/p"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 10",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Noragami Vol. 12 + Noragami Vol. 10 + Noragami vol. 11",
    "volumes": [
-    10
+    10,
+    11,
+    12
    ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/manga-Noragami-Edicao10.aspx"
+   "preco": 85.9,
+   "preco_lista": 90.42,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9GRWRL"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Noragami 11",
+   "volumes": [
+    11
+   ],
+   "preco": 14.7,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/noragami-11-lv428836/p"
   },
   {
    "loja": "Capitão Onigiri",
@@ -839,18 +747,6 @@
    "url": "https://amorabookstore.com.br/produto/noragami-reimpressao-11/"
   },
   {
-   "loja": "Livrarias Curitiba",
-   "titulo": "Noragami 11",
-   "volumes": [
-    11
-   ],
-   "preco": 22.1,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
-   "url": "https://www.livrariascuritiba.com.br/noragami-11-lv428836/p"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Noragami - 11",
    "volumes": [
@@ -861,18 +757,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/noragami-n-11.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 11",
-   "volumes": [
-    11
-   ],
-   "preco": 28.85,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542610407"
   },
   {
    "loja": "Taverna do Rei",
@@ -887,18 +771,6 @@
    "url": "https://tavernadorei.com.br/products/noragami-vol-11"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 11",
-   "volumes": [
-    11
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-edicao-11.aspx"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami (Reimpressão) # 11",
    "volumes": [
@@ -909,6 +781,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--11--reimpressao--14009006/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 28.0,
+   "preco_lista": 29.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542610407"
   },
   {
    "loja": "Ri Happy",
@@ -988,8 +872,8 @@
    "volumes": [
     12
    ],
-   "preco": 28.0,
-   "preco_lista": 29.9,
+   "preco": 29.9,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542611314"
@@ -1017,18 +901,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--12--reimpressao--14009007/p"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 12",
-   "volumes": [
-    12
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Edicao-12.aspx"
   },
   {
    "loja": "Ri Happy",
@@ -1115,18 +987,6 @@
    "url": "https://leitura.com.br/produto/noragami-vol-13-adac-adachitoka-9788542611847"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": 28.29,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542611845"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Noragami - Vol.13",
    "volumes": [
@@ -1139,18 +999,6 @@
    "url": "https://tavernadorei.com.br/products/noragami-vol-13"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 13",
-   "volumes": [
-    13
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Edicao-13.aspx"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami (Reimpressão) # 13",
    "volumes": [
@@ -1161,6 +1009,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--13--reimpressao--14009008/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 27.23,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542611845"
   },
   {
    "loja": "Leitura",
@@ -1223,18 +1083,6 @@
    "url": "https://tavernadorei.com.br/products/noragami-vol-14"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 14",
-   "volumes": [
-    14
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Edicao-14.aspx"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Noragami vol. 14",
    "volumes": [
@@ -1243,7 +1091,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem preço",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8542613511"
   },
   {
@@ -1281,18 +1129,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/noragami-n-15.html"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 15",
-   "volumes": [
-    15
-   ],
-   "preco": 34.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Edicao-15.aspx"
   },
   {
    "loja": "Rika Comic Shop",
@@ -1355,18 +1191,6 @@
    "url": "https://www.rika.com.br/noragami--16-14006545/p"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 16",
-   "volumes": [
-    16
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Edicao-16.aspx"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Noragami vol. 16",
    "volumes": [
@@ -1408,7 +1232,7 @@
    "volumes": [
     17
    ],
-   "preco": 28.85,
+   "preco": 29.9,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1437,18 +1261,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--17-14007055/p"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 17",
-   "volumes": [
-    17
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/manga-Noragami-Edicao-17.aspx"
   },
   {
    "loja": "Leitura",
@@ -1487,18 +1299,6 @@
    "url": "https://www.rika.com.br/noragami--18-14007056/p"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 18",
-   "volumes": [
-    18
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-18.aspx"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Noragami vol. 18",
    "volumes": [
@@ -1535,18 +1335,6 @@
    "url": "https://leitura.com.br/produto/noragami-vol-19-adachitoka-9788542623420"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 19",
-   "volumes": [
-    19
-   ],
-   "preco": 34.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-19-117212.aspx"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Noragami vol. 20",
    "volumes": [
@@ -1571,18 +1359,6 @@
    "url": "https://tavernadorei.com.br/products/noragami-vol-20"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 20",
-   "volumes": [
-    20
-   ],
-   "preco": 34.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-20-117213.aspx"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Noragami vol. 20",
    "volumes": [
@@ -1591,7 +1367,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8542624890"
   },
   {
@@ -1605,18 +1381,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--21-14007059/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 21",
-   "volumes": [
-    21
-   ],
-   "preco": 28.9,
-   "preco_lista": 34.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542629523"
   },
   {
    "loja": "Comix Book Shop",
@@ -1643,16 +1407,16 @@
    "url": "https://leitura.com.br/produto/noragami-vol-21-adachitoka-9788542629521"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 21",
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 21",
    "volumes": [
     21
    ],
-   "preco": 34.9,
-   "preco_lista": null,
+   "preco": 28.9,
+   "preco_lista": 34.9,
    "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-21-117214.aspx"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542629523"
   },
   {
    "loja": "Rika Comic Shop",
@@ -1684,23 +1448,11 @@
    "volumes": [
     22
    ],
-   "preco": 32.9,
+   "preco": 32.93,
    "preco_lista": 34.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555125713"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 22",
-   "volumes": [
-    22
-   ],
-   "preco": 34.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-22-117156.aspx"
   },
   {
    "loja": "Leitura",
@@ -1715,18 +1467,6 @@
    "url": "https://leitura.com.br/produto/noragami-vol-23-adachitoka-9786555128680"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 23",
-   "volumes": [
-    23
-   ],
-   "preco": 34.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-23-117215.aspx"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Noragami vol. 23",
    "volumes": [
@@ -1735,32 +1475,8 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555128682"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 24",
-   "volumes": [
-    24
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-24-117216.aspx"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 24",
-   "volumes": [
-    24
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6559604632"
   },
   {
    "loja": "Leitura",
@@ -1799,27 +1515,15 @@
    "url": "https://tavernadorei.com.br/products/noragami-vol-25"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 25",
-   "volumes": [
-    25
-   ],
-   "preco": 32.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Vol-25-129914.aspx"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Noragami Omnibus 9 (Vol. 25-27): stray god",
    "volumes": [
     25
    ],
-   "preco": 119.33,
-   "preco_lista": 39.79,
+   "preco": 119.39,
+   "preco_lista": 39.81,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0DJCSMG1T"
   },
   {
@@ -1835,36 +1539,12 @@
    "url": "https://www.amazon.com.br/dp/6559827585"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.26",
-   "volumes": [
-    26
-   ],
-   "preco": 34.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-26"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 26",
-   "volumes": [
-    26
-   ],
-   "preco": 34.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Vol-26-133984.aspx"
-  },
-  {
    "loja": "Mirane Comics",
-   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Capitão Tsubasa #07 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     26
    ],
-   "preco": 42.7,
+   "preco": 63.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1879,7 +1559,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6525907500"
   },
   {
@@ -1895,28 +1575,40 @@
    "url": "https://leitura.com.br/produto/noragami-vol-26-adachitoka-9786525907505"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Noragami - 27",
+   "loja": "Amora Bookstore",
+   "titulo": "Noragami Completo 27 volumes",
    "volumes": [
     27
    ],
-   "preco": 34.9,
+   "preco": 500.0,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Vol-27-138757.aspx"
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/noragami-completo-27-volumes/"
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     27
    ],
-   "preco": 47.4,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/noragami-27/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami: Stray God 27",
+   "volumes": [
+    27
+   ],
+   "preco": 68.19,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0CHRHPQ22"
   },
   {
    "loja": "Amazon Brasil",
