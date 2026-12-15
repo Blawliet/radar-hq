@@ -1,6 +1,6 @@
 {
  "serie": "Food Wars",
- "quando": "2026-12-13 18:59",
+ "quando": "2026-12-14 23:10",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -22,18 +22,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Livrarias Curitiba",
-   "titulo": "Food Wars 1",
-   "volumes": [
-    1
-   ],
-   "preco": 25.4,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
-   "url": "https://www.livrariascuritiba.com.br/food-wars-1-lv449831/p"
-  },
   {
    "loja": "Leitura",
    "titulo": "Food wars! vol. 1",
@@ -69,30 +57,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/food-wars-vol-01"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 01",
-   "volumes": [
-    1
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-1.aspx"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars do sanji - baseado em one piece de eiichiro oda 01",
-   "volumes": [
-    1
-   ],
-   "preco": 40.63,
-   "preco_lista": 52.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525947219"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -131,18 +95,6 @@
    "url": "https://panini.com.br/food-wars-do-sanji-baseado-em-one-piece-de-eiichiro-oda-01"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars Do Sanji - Baseado Em ONE PIECE De Eiichiro Oda 01",
-   "volumes": [
-    1
-   ],
-   "preco": 52.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-Do-Sanji-Baseado-Em-ONE-PIECE-De-Eiichiro-Oda-01-162065.aspx"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Food Wars! Shokugeki no Soma - Vols. 1 ao 5: 1-5",
    "volumes": [
@@ -160,20 +112,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Coleção Food Wars! Vol. 1 A 6",
+   "titulo": "Food wars do sanji - baseado em one piece de eiichiro oda 01",
    "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+    1
    ],
-   "preco": 185.22,
-   "preco_lista": 194.97,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9653SJ"
+   "preco": 52.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525947219"
   },
   {
    "loja": "Amazon Brasil",
@@ -184,20 +131,8 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/8542620194"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 2",
-   "volumes": [
-    2
-   ],
-   "preco": 22.51,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542620453"
   },
   {
    "loja": "Comix Book Shop",
@@ -236,16 +171,16 @@
    "url": "https://panini.com.br/food-wars-vol-2-amaez002r"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 02",
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 2",
    "volumes": [
     2
    ],
-   "preco": 33.9,
-   "preco_lista": null,
+   "preco": 22.51,
+   "preco_lista": 33.9,
    "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-2.aspx"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542620453"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -256,7 +191,7 @@
    "preco": 25.4,
    "preco_lista": 33.9,
    "disponivel": true,
-   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/food-wars-3-lv452660/p"
   },
   {
@@ -308,36 +243,12 @@
    "url": "https://panini.com.br/food-wars-vol-3-amaez003r"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 03",
-   "volumes": [
-    3
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-3.aspx"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 4",
-   "volumes": [
-    4
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542623460"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Food Wars 4",
    "volumes": [
     4
    ],
-   "preco": 25.1,
+   "preco": 18.3,
    "preco_lista": 33.9,
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
@@ -380,16 +291,16 @@
    "url": "https://tavernadorei.com.br/products/food-wars-vol-04"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 04",
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 4",
    "volumes": [
     4
    ],
-   "preco": 33.9,
+   "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-4-116086.aspx"
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/8542623460"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -397,23 +308,11 @@
    "volumes": [
     5
    ],
-   "preco": 14.9,
+   "preco": 16.6,
    "preco_lista": 33.9,
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/food-wars-5-lv454723/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 5",
-   "volumes": [
-    5
-   ],
-   "preco": 26.36,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542624106"
   },
   {
    "loja": "Leitura",
@@ -440,18 +339,6 @@
    "url": "https://www.comix.com.br/food-wars-n-05.html"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 05",
-   "volumes": [
-    5
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-5-116087.aspx"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Coleção Food wars! Vol. 5, 7, 8, 9, 10",
    "volumes": [
@@ -459,11 +346,35 @@
     6,
     7
    ],
-   "preco": 154.56,
-   "preco_lista": 162.69,
+   "preco": 157.01,
+   "preco_lista": 165.27,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9Q91CH"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 26.36,
+   "preco_lista": 33.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542624106"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Food Wars – Vol.6(Festival de Avulsos #132 + #133 + #134)",
+   "volumes": [
+    6
+   ],
+   "preco": 14.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/food-wars-vol-6festival-de-avulsos-132-133-134/"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -478,30 +389,6 @@
    "url": "https://www.livrariascuritiba.com.br/food-wars-6-lv456044/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Food wars! vol. 6",
-   "volumes": [
-    6
-   ],
-   "preco": 27.61,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/food-wars-vol-6-yuto-tsukuda-9788542624939"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 6",
-   "volumes": [
-    6
-   ],
-   "preco": 28.67,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542624939"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Food Wars - 6",
    "volumes": [
@@ -512,34 +399,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/food-wars-n-06.html"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 06",
-   "volumes": [
-    6
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-6-116088.aspx"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Food Wars! Vols. 6-10",
-   "volumes": [
-    6,
-    7,
-    8,
-    9,
-    10
-   ],
-   "preco": 91.74,
-   "preco_lista": 96.57,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555123982"
   },
   {
    "loja": "Comix Book Shop",
@@ -556,6 +415,34 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/box-food-wars-ed-do-6-ao-10.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Food Wars! Vols. 6-10",
+   "volumes": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "preco": 91.74,
+   "preco_lista": 96.57,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555123982"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/food-wars-vol-6-yuto-tsukuda-9788542624939"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -582,18 +469,6 @@
    "url": "https://leitura.com.br/produto/food-wars-vol-7-yuto-tsukuda-9788542625882"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 7",
-   "volumes": [
-    7
-   ],
-   "preco": 28.25,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542625889"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Food Wars - 7",
    "volumes": [
@@ -606,24 +481,24 @@
    "url": "https://www.comix.com.br/food-wars-n-07.html"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 07",
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 7",
    "volumes": [
     7
    ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-7-116089.aspx"
+   "preco": 28.25,
+   "preco_lista": 33.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542625889"
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Capitão Tsubasa #07 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     7
    ],
-   "preco": 45.5,
+   "preco": 63.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -678,24 +553,12 @@
    "url": "https://www.comix.com.br/food-wars-n-08.html"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 08",
-   "volumes": [
-    8
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-8-116090.aspx"
-  },
-  {
    "loja": "Mirane Comics",
-   "titulo": "Capitão Tsubasa #06 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     8
    ],
-   "preco": 59.8,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -712,18 +575,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/food-wars-9-lv460378/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 9",
-   "volumes": [
-    9
-   ],
-   "preco": 22.9,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542627768"
   },
   {
    "loja": "Leitura",
@@ -762,16 +613,28 @@
    "url": "https://tavernadorei.com.br/products/food-wars-vol-09"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 09",
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 9",
    "volumes": [
     9
    ],
-   "preco": 33.9,
+   "preco": 22.9,
+   "preco_lista": 33.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542627768"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Food Wars – Vol.10(Festival de Avulsos #132 + #133 + #134)",
+   "volumes": [
+    10
+   ],
+   "preco": 14.0,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-9-116094.aspx"
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/food-wars-vol-10festival-de-avulsos-132-133-134/"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -846,18 +709,6 @@
    "url": "https://tavernadorei.com.br/products/food-wars-vol-10"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 10",
-   "volumes": [
-    10
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-10-116096.aspx"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Food wars! vol. 11",
    "volumes": [
@@ -880,18 +731,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/food-wars--11-14006972/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 11",
-   "volumes": [
-    11
-   ],
-   "preco": 26.87,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542628748"
   },
   {
    "loja": "Comix Book Shop",
@@ -918,16 +757,16 @@
    "url": "https://tavernadorei.com.br/products/food-wars-vol-11"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 11",
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 11",
    "volumes": [
     11
    ],
-   "preco": 22.9,
+   "preco": 27.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-11-116097.aspx"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542628748"
   },
   {
    "loja": "Rika Comic Shop",
@@ -940,18 +779,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/food-wars--12-14007646/p"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 12",
-   "volumes": [
-    12
-   ],
-   "preco": 22.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-12-116102.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -988,18 +815,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/food-wars-vol-13-yuto-tsukuda-9786555120172"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 13",
-   "volumes": [
-    13
-   ],
-   "preco": 22.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-13-117006.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -1062,18 +877,6 @@
    "url": "https://www.comix.com.br/food-wars-n-14.html"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 14",
-   "volumes": [
-    14
-   ],
-   "preco": 22.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-14-116107.aspx"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Food Wars! Vol. 15",
    "volumes": [
@@ -1096,18 +899,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/food-wars--15-14007649/p"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 15",
-   "volumes": [
-    15
-   ],
-   "preco": 22.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-15-116109.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -1146,18 +937,6 @@
    "url": "https://www.rika.com.br/food-wars--16-14007650/p"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 16",
-   "volumes": [
-    16
-   ],
-   "preco": 22.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-16-117007.aspx"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Food Wars! Vol. 16",
    "volumes": [
@@ -1192,18 +971,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/food-wars--17-14007651/p"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 17",
-   "volumes": [
-    17
-   ],
-   "preco": 22.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-17-116114.aspx"
   },
   {
    "loja": "Amazon Brasil",
@@ -1254,18 +1021,6 @@
    "url": "https://www.comix.com.br/food-wars-n-18.html"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 18",
-   "volumes": [
-    18
-   ],
-   "preco": 22.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-18-116116.aspx"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Food Wars! Vol. 18",
    "volumes": [
@@ -1302,18 +1057,6 @@
    "url": "https://www.comix.com.br/food-wars-n-19.html"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 19",
-   "volumes": [
-    19
-   ],
-   "preco": 22.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-19-117008.aspx"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Food Wars! Vol. 19",
    "volumes": [
@@ -1322,8 +1065,20 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem preço",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555125195"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! Cofanetto (Vol. 19-24)",
+   "volumes": [
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0DQM39WPW"
   },
   {
    "loja": "Leitura",
@@ -1362,18 +1117,6 @@
    "url": "https://leitura.com.br/produto/food-wars-volume-20-yuto-tsukuda-9786555125726"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 20",
-   "volumes": [
-    20
-   ],
-   "preco": 22.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-20-116121.aspx"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Food Wars - 20",
    "volumes": [
@@ -1394,20 +1137,8 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555125721"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 21",
-   "volumes": [
-    21
-   ],
-   "preco": 19.0,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555129069"
   },
   {
    "loja": "Leitura",
@@ -1458,16 +1189,16 @@
    "url": "https://tavernadorei.com.br/products/food-wars-vol-21"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 21",
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 21",
    "volumes": [
     21
    ],
-   "preco": 29.9,
-   "preco_lista": null,
+   "preco": 19.0,
+   "preco_lista": 29.9,
    "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-21-116126.aspx"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555129069"
   },
   {
    "loja": "Rika Comic Shop",
@@ -1480,18 +1211,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/food-wars--22-14007656/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 22",
-   "volumes": [
-    22
-   ],
-   "preco": 19.0,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555128240"
   },
   {
    "loja": "Leitura",
@@ -1518,18 +1237,6 @@
    "url": "https://www.comix.com.br/food-wars-n-22.html"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 22",
-   "volumes": [
-    22
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-22-116127.aspx"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Food Wars - Vol.22",
    "volumes": [
@@ -1540,6 +1247,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/food-wars-vol-22"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": 19.0,
+   "preco_lista": 29.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555128240"
   },
   {
    "loja": "Rika Comic Shop",
@@ -1614,30 +1333,6 @@
    "url": "https://www.capitaoonigiri.com.br/produto/food-wars-completo-faltando-o-23-lotes-368-369/"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 23",
-   "volumes": [
-    23
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-23-116131.aspx"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 24",
-   "volumes": [
-    24
-   ],
-   "preco": 19.0,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559600122"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Food wars! vol. 24",
    "volumes": [
@@ -1686,16 +1381,16 @@
    "url": "https://tavernadorei.com.br/products/food-wars-vol-24"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 24",
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 24",
    "volumes": [
     24
    ],
-   "preco": 29.9,
-   "preco_lista": null,
+   "preco": 19.0,
+   "preco_lista": 29.9,
    "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-24-116134.aspx"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559600122"
   },
   {
    "loja": "Amazon Brasil",
@@ -1758,42 +1453,6 @@
    "url": "https://tavernadorei.com.br/products/food-wars-vol-25"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 25",
-   "volumes": [
-    25
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-25-117009.aspx"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! Cofanetto (Vol. 25-30)",
-   "volumes": [
-    25
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma italiano)",
-   "url": "https://www.amazon.com.br/dp/B0F1R45KMW"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 26",
-   "volumes": [
-    26
-   ],
-   "preco": 15.58,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559601501"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Food Wars 26",
    "volumes": [
@@ -1843,29 +1502,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Coleção Food Wars! Vol. 26 + Food Wars! Vol. 29 + Food Wars! Vol. 27",
-   "volumes": [
-    26,
-    27,
-    29
-   ],
-   "preco": 84.56,
-   "preco_lista": 89.01,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9NBNPY"
-  },
-  {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 26",
+   "titulo": "Food wars! vol. 26",
    "volumes": [
     26
    ],
-   "preco": 29.9,
-   "preco_lista": null,
+   "preco": 15.58,
+   "preco_lista": 29.9,
    "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-26-116139.aspx"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559601501"
   },
   {
    "loja": "Comix Book Shop",
@@ -1928,30 +1573,6 @@
    "url": "https://tavernadorei.com.br/products/food-wars-vol-27"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 27",
-   "volumes": [
-    27
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-27-116142.aspx"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars!. Il terzo turno (Vol. 27)",
-   "volumes": [
-    27
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma italiano)",
-   "url": "https://www.amazon.com.br/dp/B0F1QYX2PB"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Food Wars nº 28",
    "volumes": [
@@ -1962,18 +1583,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/food-wars-n-733.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 28",
-   "volumes": [
-    28
-   ],
-   "preco": 19.0,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559821374"
   },
   {
    "loja": "Leitura",
@@ -2012,16 +1621,16 @@
    "url": "https://tavernadorei.com.br/products/food-wars-vol-28"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 28",
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 28",
    "volumes": [
     28
    ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-28-116144.aspx"
+   "preco": 19.0,
+   "preco_lista": 29.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559821374"
   },
   {
    "loja": "Comix Book Shop",
@@ -2072,18 +1681,6 @@
    "url": "https://tavernadorei.com.br/products/food-wars-vol-29"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 29",
-   "volumes": [
-    29
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-29-116146.aspx"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Food Wars # 29",
    "volumes": [
@@ -2132,18 +1729,6 @@
    "url": "https://www.rika.com.br/food-wars--30-14008214/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 30",
-   "volumes": [
-    30
-   ],
-   "preco": 25.93,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559609464"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Food Wars - Vol.30",
    "volumes": [
@@ -2156,16 +1741,16 @@
    "url": "https://tavernadorei.com.br/products/food-wars-vol-30"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 30",
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 30",
    "volumes": [
     30
    ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-30-116149.aspx"
+   "preco": 19.0,
+   "preco_lista": 29.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559609464"
   },
   {
    "loja": "Comix Book Shop",
@@ -2192,18 +1777,6 @@
    "url": "https://leitura.com.br/produto/food-wars-vol-31-tsukuda-yuto-9786559608126"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 31",
-   "volumes": [
-    31
-   ],
-   "preco": 19.0,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559608123"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Food Wars 31",
    "volumes": [
@@ -2228,18 +1801,6 @@
    "url": "https://tavernadorei.com.br/products/food-wars-vol-31"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 31",
-   "volumes": [
-    31
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-31-116153.aspx"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Food Wars # 31",
    "volumes": [
@@ -2252,6 +1813,18 @@
    "url": "https://www.rika.com.br/food-wars--31-14008215/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 31",
+   "volumes": [
+    31
+   ],
+   "preco": 19.0,
+   "preco_lista": 29.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559608123"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Food Wars nº 32",
    "volumes": [
@@ -2262,18 +1835,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/food-wars-n-737.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 32",
-   "volumes": [
-    32
-   ],
-   "preco": 19.0,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559607097"
   },
   {
    "loja": "Leitura",
@@ -2312,28 +1873,16 @@
    "url": "https://www.rika.com.br/food-wars--32-14008216/p"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 32",
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 32",
    "volumes": [
     32
    ],
-   "preco": 29.9,
-   "preco_lista": null,
+   "preco": 19.0,
+   "preco_lista": 29.9,
    "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-32-116161.aspx"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 33",
-   "volumes": [
-    33
-   ],
-   "preco": 15.0,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559606163"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559607097"
   },
   {
    "loja": "Comix Book Shop",
@@ -2384,18 +1933,6 @@
    "url": "https://tavernadorei.com.br/products/food-wars-vol-33"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 33",
-   "volumes": [
-    33
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-33-116166.aspx"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Food Wars # 33",
    "volumes": [
@@ -2406,6 +1943,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/food-wars--33-14008217/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 33",
+   "volumes": [
+    33
+   ],
+   "preco": 15.0,
+   "preco_lista": 33.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559606163"
   },
   {
    "loja": "Comix Book Shop",
@@ -2468,18 +2017,6 @@
    "url": "https://tavernadorei.com.br/products/food-wars-vol-34"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 34",
-   "volumes": [
-    34
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-34-117010.aspx"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Food Wars # 34",
    "volumes": [
@@ -2540,30 +2077,6 @@
    "url": "https://www.rika.com.br/food-wars--35-14008219/p"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 35",
-   "volumes": [
-    35
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-35-117011.aspx"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars - 36",
-   "volumes": [
-    36
-   ],
-   "preco": 19.0,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559603237"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Food wars - 36",
    "volumes": [
@@ -2600,18 +2113,6 @@
    "url": "https://tavernadorei.com.br/products/food-wars-vol-36"
   },
   {
-   "loja": "Mundos Infinitos",
-   "titulo": "Mangá | Food Wars - 36",
-   "volumes": [
-    36
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://mundosinfinitos.com.br/geek/produto/Manga-Food-Wars-36-117012.aspx"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Coleçao Food Wars Com 36 Volumes ",
    "volumes": [
@@ -2622,6 +2123,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/colecao-food-wars-com-36-volumes.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars - 36",
+   "volumes": [
+    36
+   ],
+   "preco": 19.0,
+   "preco_lista": 33.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559603237"
   }
  ]
 }
