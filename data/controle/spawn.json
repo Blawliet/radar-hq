@@ -1,6 +1,6 @@
 {
  "serie": "Spawn (mensal)",
- "quando": "2026-12-15 23:49",
+ "quando": "2026-12-16 14:42",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -136,6 +136,19 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Spawn n°11 - spawn n°21 et 22",
+   "volumes": [
+    11,
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B003X12HDQ"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Spawn Vol. 12",
    "volumes": [
     12
@@ -202,8 +215,8 @@
    ],
    "preco": 36.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/spawn-vol-12"
   },
   {
@@ -262,7 +275,7 @@
     13
    ],
    "preco": 47.9,
-   "preco_lista": null,
+   "preco_lista": 14.98,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525952476"
@@ -382,19 +395,6 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B000VI4K7K"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn n°18 - spawn 35 et 36",
-   "volumes": [
-    18,
-    35
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma desconhecido)",
-   "url": "https://www.amazon.com.br/dp/B003A5LF4W"
   },
   {
    "loja": "Amazon Brasil",
@@ -661,6 +661,18 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma desconhecido)",
    "url": "https://www.amazon.com.br/dp/B003A5GOHA"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn #29 : Father",
+   "volumes": [
+    29
+   ],
+   "preco": 616.0,
+   "preco_lista": 57.49,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B000VO3M6O"
   },
   {
    "loja": "Amazon Brasil",
