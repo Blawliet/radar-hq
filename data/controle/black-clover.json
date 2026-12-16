@@ -1,6 +1,6 @@
 {
  "serie": "Black Clover",
- "quando": "2026-12-15 23:54",
+ "quando": "2026-12-16 14:48",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -244,8 +244,8 @@
    "volumes": [
     18
    ],
-   "preco": 460.28,
-   "preco_lista": 51.16,
+   "preco": 445.79,
+   "preco_lista": 55.75,
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B07XLKQQSB"
@@ -936,7 +936,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     35
    ],
@@ -972,11 +972,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     36
    ],
-   "preco": 46.5,
+   "preco": 78.8,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1031,6 +1031,18 @@
    "url": "https://www.amazon.com.br/dp/6525954398"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Black Clover Vol. 37",
+   "volumes": [
+    37
+   ],
+   "preco": 36.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/black-clover-vol-37-yuki-tabata-9786525954394"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Black Clover nº 37",
    "volumes": [
@@ -1050,33 +1062,21 @@
    ],
    "preco": 48.3,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/black-clover-vol-37"
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Capitão Tsubasa #06 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     37
    ],
-   "preco": 47.4,
+   "preco": 59.8,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/black-clover-37/"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Black Clover Vol. 37",
-   "volumes": [
-    37
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/black-clover-vol-37-yuki-tabata-9786525954394"
   }
  ]
 }
