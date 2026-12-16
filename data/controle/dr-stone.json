@@ -1,6 +1,6 @@
 {
  "serie": "Dr. Stone",
- "quando": "2026-12-16 00:00",
+ "quando": "2026-12-16 14:50",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -356,8 +356,8 @@
    ],
    "preco": 47.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/dr-stone-vol-15"
   },
   {
@@ -428,8 +428,8 @@
    ],
    "preco": 47.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/dr-stone-vol-16"
   },
   {
@@ -500,8 +500,8 @@
    ],
    "preco": 47.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/dr-stone-vol-17"
   },
   {
@@ -601,18 +601,6 @@
    "url": "https://panini.com.br/dr-stone-vol-19"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Dr. stone vol. 19",
-   "volumes": [
-    19
-   ],
-   "preco": 41.18,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/dr-stone-vol-19-inagaki-riichiro-9786559820290"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Dr. stone vol. 19",
    "volumes": [
@@ -644,9 +632,21 @@
    ],
    "preco": 47.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/dr-stone-vol-19"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dr. stone vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/dr-stone-vol-19-inagaki-riichiro-9786559820290"
   },
   {
    "loja": "Comic Boom",
@@ -740,8 +740,8 @@
    ],
    "preco": 47.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/dr-stone-vol-20"
   },
   {
@@ -767,18 +767,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559606171"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Dr. Stone - Vol.21",
-   "volumes": [
-    21
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/dr-stone-vol-21"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -841,6 +829,18 @@
    "url": "https://amorabookstore.com.br/produto/dr-stone-21-2/"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Dr. Stone - Vol.21",
+   "volumes": [
+    21
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/dr-stone-vol-21"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Dr. stone vol. 22",
    "volumes": [
@@ -851,18 +851,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559604810"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Dr. Stone - Vol.22",
-   "volumes": [
-    22
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/dr-stone-vol-22"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -925,6 +913,18 @@
    "url": "https://www.amazon.com.br/dp/B0BJ534SJC"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Dr. Stone - Vol.22",
+   "volumes": [
+    22
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/dr-stone-vol-22"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Dr. stone - 23",
    "volumes": [
@@ -935,18 +935,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559602303"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Dr. Stone - Vol.23",
-   "volumes": [
-    23
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/dr-stone-vol-23"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1009,6 +997,18 @@
    "url": "https://amorabookstore.com.br/produto/dr-stone-23-2/"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Dr. Stone - Vol.23",
+   "volumes": [
+    23
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/dr-stone-vol-23"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Dr. stone - 24",
    "volumes": [
@@ -1019,18 +1019,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525902444"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Dr. Stone - Vol.24",
-   "volumes": [
-    24
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/dr-stone-vol-24"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1081,6 +1069,18 @@
    "url": "https://www.comix.com.br/dr-stone-edic-o-24.html"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Dr. Stone - Vol.24",
+   "volumes": [
+    24
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/dr-stone-vol-24"
+  },
+  {
    "loja": "Amora Bookstore",
    "titulo": "Dr. stone 24",
    "volumes": [
@@ -1103,18 +1103,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559829537"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Dr. Stone - Vol.25",
-   "volumes": [
-    25
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/dr-stone-vol-25"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1175,6 +1163,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/dr-stone-volume-25-riichiro-inagaki-boichi-9786559829538"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Dr. Stone - Vol.25",
+   "volumes": [
+    25
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/dr-stone-vol-25"
   },
   {
    "loja": "Amazon Brasil",
