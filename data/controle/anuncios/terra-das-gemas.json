@@ -1,19 +1,7 @@
 {
  "serie": "Terra das Gemas",
- "quando": "2026-12-14 23:51",
+ "quando": "2026-12-16 00:20",
  "achados": [
-  {
-   "loja": "Enjoei",
-   "titulo": "livro terra das gemas vol 1 haruko ichikawa",
-   "preco": 14.0,
-   "volumes": [
-    1
-   ],
-   "volumes_txt": "1",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/livro-terra-das-gemas-vol-1-haruko-ichikawa-152905345"
-  },
   {
    "loja": "Enjoei",
    "titulo": "mangá terra das gemas volume 1",
@@ -51,6 +39,18 @@
    "url": "https://www.enjoei.com.br/p/manga-terra-das-gemas-vol-1-133665995"
   },
   {
+   "loja": "OLX",
+   "titulo": "Mangá terra das gemas volume 1",
+   "preco": 30.0,
+   "volumes": [
+    1
+   ],
+   "volumes_txt": "1",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/vale-do-paraiba-e-litoral-norte/livros-e-revistas/manga-terra-das-gemas-volume-1-1556277473"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "mangá terra das gemas volume 1",
    "preco": 35.0,
@@ -61,6 +61,32 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/manga-terra-das-gemas-volume-1-155665812"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Mangás Terra das Gemas (Houseki no Kuni) - Vols. 1 e 2 (NewPOP)",
+   "preco": 40.0,
+   "volumes": [
+    1,
+    2
+   ],
+   "volumes_txt": "1, 2",
+   "novo": false,
+   "uf": "MG",
+   "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/livros-e-revistas/mangas-terra-das-gemas-houseki-no-kuni-vols-1-e-2-newpop-1556878296"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Mangás Terra das Gemas (Houseki no Kuni) - Vols. 1 e 2 (NewPOP)",
+   "preco": 40.0,
+   "volumes": [
+    1,
+    2
+   ],
+   "volumes_txt": "1, 2",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.olx.com.br/vi/1556878296"
   },
   {
    "loja": "Enjoei",
@@ -81,6 +107,30 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/manga-terra-das-gemas-volumes-1-a-9-155023808"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Coleção completa Terra das Gemas 1-13",
+   "preco": 285.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "volumes_txt": "1 a 13",
+   "novo": false,
+   "uf": "RS",
+   "url": "https://rs.olx.com.br/regioes-de-porto-alegre-torres-e-santa-cruz-do-sul/livros-e-revistas/colecao-completa-terra-das-gemas-1-13-1552882920"
   },
   {
    "loja": "Enjoei",
@@ -117,6 +167,18 @@
    "url": "https://www.enjoei.com.br/p/manga-terra-das-gemas-2-haruko-ichikawa-153906993"
   },
   {
+   "loja": "OLX",
+   "titulo": "Terra das gemas volume 2",
+   "preco": 18.0,
+   "volumes": [
+    2
+   ],
+   "volumes_txt": "2",
+   "novo": false,
+   "uf": "SC",
+   "url": "https://sc.olx.com.br/oeste-de-santa-catarina/livros-e-revistas/terra-das-gemas-volume-2-1444207008"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "mangá terra das gemas vol 2",
    "preco": 23.0,
@@ -129,6 +191,30 @@
    "url": "https://www.enjoei.com.br/p/manga-terra-das-gemas-vol-2-133534344"
   },
   {
+   "loja": "OLX",
+   "titulo": "Mangá Terra das Gemas (Houseki no Kuni) - vol 5 [LACRADO]",
+   "preco": 15.0,
+   "volumes": [
+    5
+   ],
+   "volumes_txt": "5",
+   "novo": true,
+   "uf": "MG",
+   "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/livros-e-revistas/manga-terra-das-gemas-houseki-no-kuni-vol-5-lacrado-1509376954"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Mangá Terra das Gemas (Houseki no Kuni) - vol 5 [LACRADO]",
+   "preco": 15.0,
+   "volumes": [
+    5
+   ],
+   "volumes_txt": "5",
+   "novo": true,
+   "uf": "",
+   "url": "https://www.olx.com.br/vi/1509376954"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "livro terra das gemas 5",
    "preco": 25.0,
@@ -139,6 +225,16 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/livro-terra-das-gemas-5-135923858"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Terra das Gemas (Houseki no Kuni) Coleção Completa",
+   "preco": 300.0,
+   "volumes": [],
+   "volumes_txt": "coleção completa",
+   "novo": false,
+   "uf": "BA",
+   "url": "https://ba.olx.com.br/regiao-de-vitoria-da-conquista-e-barreiras/livros-e-revistas/terra-das-gemas-houseki-no-kuni-colecao-completa-1539555177"
   }
  ]
 }
