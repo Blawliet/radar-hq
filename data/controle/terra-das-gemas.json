@@ -1,6 +1,6 @@
 {
  "serie": "Terra das Gemas",
- "quando": "2026-12-14 23:06",
+ "quando": "2026-12-15 23:35",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -91,7 +91,7 @@
    "preco": 47.3,
    "preco_lista": 47.3,
    "disponivel": true,
-   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/terra-das-gemas--01-14009069/p"
   },
   {
@@ -138,8 +138,8 @@
    ],
    "preco": 29.79,
    "preco_lista": 32.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6586799880"
   },
   {
@@ -287,6 +287,18 @@
    "url": "https://tavernadorei.com.br/products/terra-das-gemas-vol-04"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 05",
+   "volumes": [
+    5
+   ],
+   "preco": 28.39,
+   "preco_lista": 32.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8583623929"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Terra das gemas (houseki no kuni): volume 05",
    "volumes": [
@@ -297,18 +309,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/terra-das-gemas-houseki-no-kuni-volume-05-ichikawa-haruko-9788583623922"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 05",
-   "volumes": [
-    5
-   ],
-   "preco": 28.39,
-   "preco_lista": 32.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8583623929"
   },
   {
    "loja": "Amora Bookstore",
@@ -419,6 +419,23 @@
    "url": "https://www.rika.com.br/terra-das-gemas--07-14011740/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Terra Das Gemas (Houseki No Kuni) Vol. 7 A 12",
+   "volumes": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9N9R5G"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Terra das gemas (houseki no kuni): volume 08",
    "volumes": [
@@ -448,7 +465,7 @@
    "volumes": [
     8
    ],
-   "preco": 32.9,
+   "preco": 32.86,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -477,8 +494,8 @@
    ],
    "preco": 123.21,
    "preco_lista": 129.7,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9Q8ZBM"
   },
   {
@@ -547,8 +564,8 @@
    "volumes": [
     10
    ],
-   "preco": 32.9,
-   "preco_lista": null,
+   "preco": 29.79,
+   "preco_lista": 32.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8583624410"
@@ -686,6 +703,18 @@
    "url": "https://amorabookstore.com.br/produto/terra-das-gemas-12/"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 13 (Final)",
+   "volumes": [
+    13
+   ],
+   "preco": 22.5,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/858362626X"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Terra Das Gemas 13 - Houseki No Kuni",
    "volumes": [
@@ -720,18 +749,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/terra-das-gemas-volume-13.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 13 (Final)",
-   "volumes": [
-    13
-   ],
-   "preco": 22.5,
-   "preco_lista": 39.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/858362626X"
   }
  ]
 }
