@@ -1,6 +1,6 @@
 {
  "serie": "Inuyasha (Wideban)",
- "quando": "2026-12-16 00:15",
+ "quando": "2026-12-16 15:05",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -148,18 +148,6 @@
    "url": "https://leitura.com.br/produto/inuyasha-vol-05-wideban-rumiko-takahashi-9786555943665"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Inuyasha Vol. 05 - Wideban: Edição Brasileira",
-   "volumes": [
-    5
-   ],
-   "preco": 64.57,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555943661"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "Inuyasha Inu-yasha Wideban 5",
    "volumes": [
@@ -170,6 +158,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/inuyasha-inu-yasha-wideban-5/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Inuyasha Vol. 05 - Wideban: Edição Brasileira",
+   "volumes": [
+    5
+   ],
+   "preco": 66.99,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555943661"
   },
   {
    "loja": "Rika Comic Shop",
@@ -237,7 +237,7 @@
    "volumes": [
     7
    ],
-   "preco": 61.64,
+   "preco": 62.0,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -357,7 +357,7 @@
    "volumes": [
     10
    ],
-   "preco": 68.11,
+   "preco": 68.02,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -405,7 +405,7 @@
    "volumes": [
     12
    ],
-   "preco": 69.41,
+   "preco": 70.18,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -465,10 +465,10 @@
    "volumes": [
     14
    ],
-   "preco": null,
+   "preco": 62.0,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/inuyasha-vol-14-wideban-rumiko-takahashi-9786555947991"
   },
   {
@@ -477,7 +477,7 @@
    "volumes": [
     15
    ],
-   "preco": 62.9,
+   "preco": 59.75,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -537,10 +537,10 @@
    "volumes": [
     16
    ],
-   "preco": 67.87,
+   "preco": null,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/inuyasha-vol-16-wideban-rumiko-takahashi-9786555949698"
   },
   {
@@ -549,7 +549,7 @@
    "volumes": [
     17
    ],
-   "preco": 59.75,
+   "preco": 53.06,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -609,7 +609,7 @@
    "volumes": [
     18
    ],
-   "preco": 55.64,
+   "preco": 52.24,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -688,6 +688,18 @@
    "url": "https://www.livrariascuritiba.com.br/inuyasha-19---wideban-lv553686/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Inuyasha Vol. 19 - Wideban",
+   "volumes": [
+    19
+   ],
+   "preco": 69.66,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/inuyasha-vol-19-wideban-rumiko-takahashi-9788545717645"
+  },
+  {
    "loja": "Comic Boom",
    "titulo": "Inuyasha Wideban #19",
    "volumes": [
@@ -710,18 +722,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/inuyasha-wideban-19/"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Inuyasha Vol. 19 - Wideban",
-   "volumes": [
-    19
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/inuyasha-vol-19-wideban-rumiko-takahashi-9788545717645"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -789,7 +789,7 @@
    "volumes": [
     21
    ],
-   "preco": 70.18,
+   "preco": 62.0,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
