@@ -1,6 +1,6 @@
 {
  "serie": "Inuyasha (Wideban)",
- "quando": "2026-12-14 23:47",
+ "quando": "2026-12-16 00:15",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -148,6 +148,18 @@
    "url": "https://leitura.com.br/produto/inuyasha-vol-05-wideban-rumiko-takahashi-9786555943665"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Inuyasha Vol. 05 - Wideban: Edição Brasileira",
+   "volumes": [
+    5
+   ],
+   "preco": 64.57,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555943661"
+  },
+  {
    "loja": "Amora Bookstore",
    "titulo": "Inuyasha Inu-yasha Wideban 5",
    "volumes": [
@@ -158,18 +170,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/inuyasha-inu-yasha-wideban-5/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Inuyasha Vol. 05 - Wideban: Edição Brasileira",
-   "volumes": [
-    5
-   ],
-   "preco": 71.99,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555943661"
   },
   {
    "loja": "Rika Comic Shop",
@@ -189,7 +189,7 @@
    "volumes": [
     6
    ],
-   "preco": 50.79,
+   "preco": 57.87,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -309,7 +309,7 @@
    "volumes": [
     8
    ],
-   "preco": 64.57,
+   "preco": 62.02,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -357,7 +357,7 @@
    "volumes": [
     10
    ],
-   "preco": 66.09,
+   "preco": 68.11,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -405,7 +405,7 @@
    "volumes": [
     12
    ],
-   "preco": 45.89,
+   "preco": 69.41,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -465,10 +465,10 @@
    "volumes": [
     14
    ],
-   "preco": 62.0,
+   "preco": null,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/inuyasha-vol-14-wideban-rumiko-takahashi-9786555947991"
   },
   {
@@ -609,7 +609,7 @@
    "volumes": [
     18
    ],
-   "preco": 55.23,
+   "preco": 55.64,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -688,18 +688,6 @@
    "url": "https://www.livrariascuritiba.com.br/inuyasha-19---wideban-lv553686/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Inuyasha Vol. 19 - Wideban",
-   "volumes": [
-    19
-   ],
-   "preco": 69.66,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/inuyasha-vol-19-wideban-rumiko-takahashi-9788545717645"
-  },
-  {
    "loja": "Comic Boom",
    "titulo": "Inuyasha Wideban #19",
    "volumes": [
@@ -722,6 +710,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/inuyasha-wideban-19/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Inuyasha Vol. 19 - Wideban",
+   "volumes": [
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/inuyasha-vol-19-wideban-rumiko-takahashi-9788545717645"
   },
   {
    "loja": "Livrarias Curitiba",
