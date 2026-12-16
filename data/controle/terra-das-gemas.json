@@ -1,6 +1,6 @@
 {
  "serie": "Terra das Gemas",
- "quando": "2026-12-15 23:35",
+ "quando": "2026-12-16 14:29",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,18 +23,6 @@
  ],
  "achados": [
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 01",
-   "volumes": [
-    1
-   ],
-   "preco": 22.16,
-   "preco_lista": 39.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6586799872"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "Terra das Gemas 1",
    "volumes": [
@@ -45,6 +33,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/terra-das-gemas-1/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 01",
+   "volumes": [
+    1
+   ],
+   "preco": 32.08,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6586799872"
   },
   {
    "loja": "Leitura",
@@ -71,18 +71,6 @@
    "url": "https://www.comix.com.br/terra-das-gemas-volume-01.html"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Terra das Gemas - Vol.01",
-   "volumes": [
-    1
-   ],
-   "preco": 39.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/terra-das-gemas-vol-01"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Terra das Gemas # 01",
    "volumes": [
@@ -91,8 +79,20 @@
    "preco": 47.3,
    "preco_lista": 47.3,
    "disponivel": true,
-   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/terra-das-gemas--01-14009069/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Terra das Gemas - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/terra-das-gemas-vol-01"
   },
   {
    "loja": "Rika Comic Shop",
@@ -244,7 +244,7 @@
    "volumes": [
     4
    ],
-   "preco": 28.73,
+   "preco": 28.53,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -328,7 +328,7 @@
    "volumes": [
     6
    ],
-   "preco": 28.44,
+   "preco": 25.17,
    "preco_lista": 32.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -465,7 +465,7 @@
    "volumes": [
     8
    ],
-   "preco": 32.86,
+   "preco": 32.01,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -600,7 +600,7 @@
    "volumes": [
     11
    ],
-   "preco": 24.97,
+   "preco": 27.9,
    "preco_lista": 39.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -679,18 +679,6 @@
    "url": "https://leitura.com.br/produto/terra-das-gemas-houseki-no-kuni-volume-12-haruko-ichikawa-9788583624431"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Terra das Gemas - Vol.12",
-   "volumes": [
-    12
-   ],
-   "preco": 39.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/terra-das-gemas-vol-12"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "Terra das Gemas 12",
    "volumes": [
@@ -701,6 +689,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/terra-das-gemas-12/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Terra das Gemas - Vol.12",
+   "volumes": [
+    12
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/terra-das-gemas-vol-12"
   },
   {
    "loja": "Amazon Brasil",
@@ -732,7 +732,7 @@
    "volumes": [
     13
    ],
-   "preco": 33.53,
+   "preco": 33.99,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
