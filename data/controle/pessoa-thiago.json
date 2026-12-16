@@ -1,6 +1,6 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-16 00:19",
+ "quando": "2026-12-16 15:13",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -324,6 +324,17 @@
   },
   {
    "item": "batman-padroes-sombrios",
+   "loja": "Livrarias Curitiba",
+   "titulo": "Batman: Padrões Sombrios 2",
+   "volume": 2,
+   "preco": 43.1,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/batman--padroes-sombrios-2-lv559486/p"
+  },
+  {
+   "item": "batman-padroes-sombrios",
    "loja": "Leitura",
    "titulo": "Batman: padrões sombrios vol. 02",
    "volume": 2,
@@ -343,6 +354,17 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525933587"
+  },
+  {
+   "item": "coringa-o-mundo",
+   "loja": "Livrarias Curitiba",
+   "titulo": "Coringa: O Mundo 1",
+   "volume": 1,
+   "preco": 40.5,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/coringa--o-mundo-1-lv519730/p"
   },
   {
    "item": "coringa-o-mundo",
@@ -424,7 +446,7 @@
   {
    "item": "coringa-o-mundo",
    "loja": "Mirane Comics",
-   "titulo": "Berserk - Ed. Luxo #01",
+   "titulo": "Horimiya #01",
    "volume": null,
    "preco": 44.9,
    "preco_lista": null,
@@ -437,11 +459,22 @@
    "loja": "Amazon Brasil",
    "titulo": "Dylan Dog omnibus vol. 5: Morgana",
    "volume": 5,
-   "preco": 134.28,
+   "preco": 125.68,
    "preco_lista": 159.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559517802"
+  },
+  {
+   "item": "dylan-dog-omnibus",
+   "loja": "Amazon Brasil",
+   "titulo": "Dylan Dog omnibus vol. 4: Memórias do invisível",
+   "volume": 4,
+   "preco": 142.4,
+   "preco_lista": 149.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559517616"
   },
   {
    "item": "dylan-dog-omnibus",
@@ -453,17 +486,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/dylan-dog-omnibus-vol-5.html"
-  },
-  {
-   "item": "dylan-dog-omnibus",
-   "loja": "Amazon Brasil",
-   "titulo": "Dylan Dog omnibus vol. 4: Memórias do invisível",
-   "volume": 4,
-   "preco": 149.9,
-   "preco_lista": 37.49,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559517616"
   },
   {
    "item": "dylan-dog-omnibus",
@@ -808,6 +830,17 @@
   },
   {
    "item": "sja-geoff-johns",
+   "loja": "Livrarias Curitiba",
+   "titulo": "Sociedade Da Justiça Da América Por Geoff Johns 3",
+   "volume": 3,
+   "preco": 292.4,
+   "preco_lista": 389.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/sociedade-da-justica-da-america-por-geoff-johns-3-lv516181/p"
+  },
+  {
+   "item": "sja-geoff-johns",
    "loja": "Leitura",
    "titulo": "Sociedade da justiça da América por geoff johns vol. 3 (omnibus)",
    "volume": 3,
@@ -841,6 +874,17 @@
   },
   {
    "item": "supergirl-o-mundo",
+   "loja": "Leitura",
+   "titulo": "Supergirl: o mundo",
+   "volume": null,
+   "preco": 55.1,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/supergirl-o-mundo-mariko-tamaki-9786525951508"
+  },
+  {
+   "item": "supergirl-o-mundo",
    "loja": "Amazon Brasil",
    "titulo": "Supergirl: o mundo",
    "volume": null,
@@ -849,6 +893,17 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/652595150X"
+  },
+  {
+   "item": "supergirl-o-mundo",
+   "loja": "Livrarias Curitiba",
+   "titulo": "Supergirl: O Mundo",
+   "volume": null,
+   "preco": 79.4,
+   "preco_lista": 105.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/supergirl--o-mundo-lv552564/p"
   },
   {
    "item": "supergirl-o-mundo",
@@ -884,22 +939,11 @@
    "url": "https://www.amazon.com.br/dp/B0HM9N5VB3"
   },
   {
-   "item": "supergirl-o-mundo",
-   "loja": "Leitura",
-   "titulo": "Supergirl: o mundo",
-   "volume": null,
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/supergirl-o-mundo-mariko-tamaki-9786525951508"
-  },
-  {
    "item": "superman-mundos-em-guerra",
    "loja": "Amazon Brasil",
    "titulo": "Superman: Mundos Em Guerra Vol. 2",
    "volume": 2,
-   "preco": 123.6,
+   "preco": 105.62,
    "preco_lista": 139.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1017,6 +1061,17 @@
   },
   {
    "item": "superman-quatro-estacoes-bolso",
+   "loja": "Livrarias Curitiba",
+   "titulo": "Superman: As Quatro Estações - Dc De Bolso",
+   "volume": null,
+   "preco": 42.7,
+   "preco_lista": 56.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/superman--as-quatro-estacoes---dc-de-bolso-lv536145/p"
+  },
+  {
+   "item": "superman-quatro-estacoes-bolso",
    "loja": "Leitura",
    "titulo": "Superman: As Quatro Estações (DC de Bolso)",
    "volume": null,
@@ -1072,17 +1127,6 @@
   },
   {
    "item": "tmnt-anos-perdidos",
-   "loja": "Comic Boom",
-   "titulo": "Tartarugas Ninja - O Último Ronin: Anos Perdidos",
-   "volume": null,
-   "preco": 119.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://comicboom.com.br/tartarugas-ninja-o-ultimo-ronin-anos-perdidos"
-  },
-  {
-   "item": "tmnt-anos-perdidos",
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: O Último Ronin – Anos Perdidos",
    "volume": null,
@@ -1094,25 +1138,25 @@
   },
   {
    "item": "tmnt-anos-perdidos",
-   "loja": "Amazon Brasil",
-   "titulo": "Tartarugas Ninja: O Último Ronin– Anos Perdidos",
-   "volume": null,
-   "preco": 24.46,
-   "preco_lista": 69.9,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0DJDFX8G1"
-  },
-  {
-   "item": "tmnt-anos-perdidos",
    "loja": "Mirane Comics",
-   "titulo": "Morte - Conrad",
+   "titulo": "Absolute Batman #02",
    "volume": null,
-   "preco": 89.9,
+   "preco": 24.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/tartarugas-ninja-o-ultimo-ronin-anos-perdidos-1vhtl/"
+  },
+  {
+   "item": "tmnt-classico",
+   "loja": "Amazon Brasil",
+   "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 6 | Reimpressão",
+   "volume": 6,
+   "preco": 94.92,
+   "preco_lista": 149.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6586672724"
   },
   {
    "item": "tmnt-classico",
@@ -1126,15 +1170,15 @@
    "url": "https://pipocaenanquim.com.br/tartarugas-ninja-colec-o-classica-vol-6.html"
   },
   {
-   "item": "tmnt-classico",
+   "item": "tmnt-preto-branco-verde",
    "loja": "Amazon Brasil",
-   "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 6 | Reimpressão",
-   "volume": 6,
-   "preco": 116.03,
-   "preco_lista": 149.9,
+   "titulo": "Tartarugas Ninja: Preto, Branco e Verde",
+   "volume": null,
+   "preco": 54.99,
+   "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6586672724"
+   "url": "https://www.amazon.com.br/dp/6554482075"
   },
   {
    "item": "tmnt-preto-branco-verde",
@@ -1149,14 +1193,14 @@
   },
   {
    "item": "tmnt-preto-branco-verde",
-   "loja": "Amazon Brasil",
-   "titulo": "Tartarugas Ninja: Preto, Branco e Verde",
+   "loja": "Livrarias Curitiba",
+   "titulo": "Tartarugas Ninja: Preto, Branco E Verde",
    "volume": null,
-   "preco": 64.88,
+   "preco": 68.3,
    "preco_lista": 89.9,
    "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6554482075"
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/tartarugas-ninja--preto--branco-e-verde-lv548032/p"
   },
   {
    "item": "tmnt-preto-branco-verde",
@@ -1212,6 +1256,17 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6554480471"
+  },
+  {
+   "item": "tmnt-ultimo-ronin",
+   "loja": "Livrarias Curitiba",
+   "titulo": "Tartarugas Ninja: O Último Ronin 2 - Re-Evolução",
+   "volume": null,
+   "preco": 112.4,
+   "preco_lista": 124.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/tartarugas-ninja--o-ultimo-ronin-2---re-evolucao-lv559186/p"
   },
   {
    "item": "tmnt-ultimo-ronin",
