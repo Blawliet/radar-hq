@@ -1,6 +1,6 @@
 {
  "serie": "We Never Learn",
- "quando": "2026-12-14 23:03",
+ "quando": "2026-12-15 23:32",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -22,6 +22,23 @@
   "Mundos Infinitos"
  ],
  "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção We Never Learn Vol. 1 A 6",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "preco": 188.17,
+   "preco_lista": 198.07,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9FTKF7"
+  },
   {
    "loja": "Amora Bookstore",
    "titulo": "We Never Learn Pacote 1 ao 19",
@@ -88,16 +105,18 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Coleção We Never Learn Vol. 4 + We Never Learn Volume 2 + We Never Learn",
+   "titulo": "Coleção We Never Learn Vol. 2 A 5",
    "volumes": [
     2,
-    4
+    3,
+    4,
+    5
    ],
-   "preco": 96.23,
-   "preco_lista": 101.3,
+   "preco": 126.88,
+   "preco_lista": 133.56,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9C8Z92"
+   "url": "https://www.amazon.com.br/dp/B0HM9NGHY6"
   },
   {
    "loja": "Amazon Brasil",
@@ -111,6 +130,18 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9J7NQS"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "We never learn vol. 4",
+   "volumes": [
+    4
+   ],
+   "preco": 14.15,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555129972"
   },
   {
    "loja": "Comix Book Shop",
@@ -135,18 +166,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/we-never-learn-4-lv472964/p"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "We Never Learn - Vol.04",
-   "volumes": [
-    4
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-04"
   },
   {
    "loja": "Leitura",
@@ -174,19 +193,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Coleção We Never Learn Vol. 7 + We Never Learn Vol. 4 + We Never Learn",
-   "volumes": [
-    4,
-    7
-   ],
-   "preco": 94.7,
-   "preco_lista": 99.68,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9L3M34"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Kit We Never Learn Vol. 6 + We never learn vol. 5 + We Never Learn Vol. 4",
    "volumes": [
     4,
@@ -200,16 +206,16 @@
    "url": "https://www.amazon.com.br/dp/B0HLYC7TG5"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn vol. 4",
+   "loja": "Taverna do Rei",
+   "titulo": "We Never Learn - Vol.04",
    "volumes": [
     4
    ],
-   "preco": null,
+   "preco": 29.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6555129972"
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-04"
   },
   {
    "loja": "Comix Book Shop",
@@ -272,16 +278,17 @@
    "url": "https://leitura.com.br/produto/we-never-learn-vol-5-taishi-tsutsui-9786559601684"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "We Never Learn - Vol.05",
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção We Never Learn Vol. 6 + We never learn vol. 5 + We Never Learn",
    "volumes": [
-    5
+    5,
+    6
    ],
-   "preco": 29.9,
-   "preco_lista": null,
+   "preco": 96.23,
+   "preco_lista": 101.3,
    "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-05"
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM96X43S"
   },
   {
    "loja": "Amazon Brasil",
@@ -292,8 +299,44 @@
    "preco": 10.22,
    "preco_lista": 33.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/6559601684"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "We Never Learn - Vol.05",
+   "volumes": [
+    5
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-05"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "We Never Learn Vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 16.95,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/we-never-learn-vol-6-amwnl006r"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "We never learn vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 29.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559822796"
   },
   {
    "loja": "Leitura",
@@ -308,18 +351,6 @@
    "url": "https://leitura.com.br/produto/we-never-learn-vol-6-tsutsui-taishi-9786559822799"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "We Never Learn Vol. 6",
-   "volumes": [
-    6
-   ],
-   "preco": 33.9,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/we-never-learn-vol-6-amwnl006r"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "We Never Learn # 06",
    "volumes": [
@@ -330,6 +361,19 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/we-never-learn--6-14008570/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção We Never Learn Vol. 6 + We Never Learn Vol. 7 + We Never Learn",
+   "volumes": [
+    6,
+    7
+   ],
+   "preco": 94.7,
+   "preco_lista": 99.68,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HMB29YSB"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -368,16 +412,28 @@
    "url": "https://www.rika.com.br/we-never-learn--7-14008571/p"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "We Never Learn - Vol.07",
+   "loja": "Loja Panini",
+   "titulo": "We Never Learn Vol. 7",
    "volumes": [
     7
    ],
-   "preco": 29.9,
-   "preco_lista": null,
+   "preco": 16.95,
+   "preco_lista": 33.9,
    "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-07"
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/we-never-learn-vol-7-amwnl007r"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "We never learn vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 19.0,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559821218"
   },
   {
    "loja": "Leitura",
@@ -392,30 +448,6 @@
    "url": "https://leitura.com.br/produto/we-never-learn-vol-7-tsutsui-taishi-9786559821211"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "We Never Learn Vol. 7",
-   "volumes": [
-    7
-   ],
-   "preco": 33.9,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/we-never-learn-vol-7-amwnl007r"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn vol. 7",
-   "volumes": [
-    7
-   ],
-   "preco": 19.0,
-   "preco_lista": 33.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6559821218"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Coleção We Never Learn Vol. 7 A 12",
    "volumes": [
@@ -428,9 +460,21 @@
    ],
    "preco": 181.02,
    "preco_lista": 190.55,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9NWPG9"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "We Never Learn - Vol.07",
+   "volumes": [
+    7
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-07"
   },
   {
    "loja": "Comix Book Shop",
@@ -445,6 +489,30 @@
    "url": "https://www.comix.com.br/we-never-learn-n-08.html"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "We Never Learn Vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 16.95,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/we-never-learn-vol-8-amwnl008r"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "We never learn vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 19.0,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559820106"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "We Never Learn # 08",
    "volumes": [
@@ -455,18 +523,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/we-never-learn--8-14008572/p"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "We Never Learn - Vol.08",
-   "volumes": [
-    8
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-08"
   },
   {
    "loja": "Leitura",
@@ -481,28 +537,16 @@
    "url": "https://leitura.com.br/produto/we-never-learn-vol-8-tsutsui-taishi-9786559820108"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "We Never Learn Vol. 8",
+   "loja": "Taverna do Rei",
+   "titulo": "We Never Learn - Vol.08",
    "volumes": [
     8
    ],
-   "preco": 33.9,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/we-never-learn-vol-8-amwnl008r"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn vol. 8",
-   "volumes": [
-    8
-   ],
-   "preco": 19.0,
-   "preco_lista": 33.9,
+   "preco": 29.9,
+   "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6559820106"
+   "motivo": "Shopify variant.available | HTTP 429",
+   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-08"
   },
   {
    "loja": "Comix Book Shop",
@@ -529,6 +573,18 @@
    "url": "https://www.rika.com.br/we-never-learn--9-14008573/p"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "We Never Learn Vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 16.95,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/we-never-learn-vol-9-amwnl009r"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "We never learn vol. 9",
    "volumes": [
@@ -553,18 +609,6 @@
    "url": "https://www.livrariascuritiba.com.br/we-never-learn-9-lv477621/p"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "We Never Learn - Vol.09",
-   "volumes": [
-    9
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-09"
-  },
-  {
    "loja": "Leitura",
    "titulo": "We never learn vol. 9",
    "volumes": [
@@ -577,16 +621,29 @@
    "url": "https://leitura.com.br/produto/we-never-learn-vol-9-tsutsui-taishi-9786559609260"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "We Never Learn Vol. 9",
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção We Never Learn Vol. 10 + We Never Learn Vol. 9 + We Never Learn",
+   "volumes": [
+    9,
+    10
+   ],
+   "preco": 94.7,
+   "preco_lista": 99.68,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9HX4H5"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "We Never Learn - Vol.09",
    "volumes": [
     9
    ],
-   "preco": 33.9,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/we-never-learn-vol-9-amwnl009r"
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-09"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -613,16 +670,28 @@
    "url": "https://www.comix.com.br/we-never-learn-n-10.html"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "We Never Learn - Vol.10",
+   "loja": "Loja Panini",
+   "titulo": "We Never Learn Vol. 10",
    "volumes": [
     10
    ],
-   "preco": 29.9,
-   "preco_lista": null,
+   "preco": 16.95,
+   "preco_lista": 33.9,
    "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-10"
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/we-never-learn-vol-10-amwnl010r"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "We never learn vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 19.0,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559607968"
   },
   {
    "loja": "Leitura",
@@ -635,18 +704,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/we-never-learn-vol-10-tsutsui-taishi-9786559607969"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "We Never Learn Vol. 10",
-   "volumes": [
-    10
-   ],
-   "preco": 33.9,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/we-never-learn-vol-10-amwnl010r"
   },
   {
    "loja": "Rika Comic Shop",
@@ -662,15 +719,40 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "We never learn vol. 10",
+   "titulo": "Coleção We Never Learn Vol. 11 + We Never Learn Vol. 10 + We Never Learn",
+   "volumes": [
+    10,
+    11
+   ],
+   "preco": 90.63,
+   "preco_lista": 95.4,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9KWL9H"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "We Never Learn - Vol.10",
    "volumes": [
     10
    ],
-   "preco": 19.0,
-   "preco_lista": 33.9,
+   "preco": 29.9,
+   "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6559607968"
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-10"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "We never learn vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 12.5,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559606821"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -728,21 +810,9 @@
    ],
    "preco": 29.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-11"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn vol. 11",
-   "volumes": [
-    11
-   ],
-   "preco": 12.5,
-   "preco_lista": 29.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6559606821"
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-11"
   },
   {
    "loja": "Comix Book Shop",
@@ -793,18 +863,6 @@
    "url": "https://comicboom.com.br/we-never-learn-12"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "We Never Learn - Vol.12",
-   "volumes": [
-    12
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-12"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Coleção We Never Vol. 12 + We Never Learn Vol. 13 + We Never Learn Vol. 14",
    "volumes": [
@@ -817,6 +875,18 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9GCFW3"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "We Never Learn - Vol.12",
+   "volumes": [
+    12
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-12"
   },
   {
    "loja": "Amazon Brasil",
@@ -951,18 +1021,6 @@
    "url": "https://www.livrariascuritiba.com.br/we-never-learn-14-lv484758/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn vol. 14",
-   "volumes": [
-    14
-   ],
-   "preco": 29.9,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559604535"
-  },
-  {
    "loja": "Comic Boom",
    "titulo": "We Never Learn #14",
    "volumes": [
@@ -999,18 +1057,6 @@
    "url": "https://leitura.com.br/produto/we-never-learn-15-tsutsui-taishi-9786559603015"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn - 15",
-   "volumes": [
-    15
-   ],
-   "preco": 37.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559603016"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "We Never Learn # 15",
    "volumes": [
@@ -1023,6 +1069,18 @@
    "url": "https://www.rika.com.br/we-never-learn--15-14009037/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "We never learn - 15",
+   "volumes": [
+    15
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6559603016"
+  },
+  {
    "loja": "Leitura",
    "titulo": "We never learn - 16",
    "volumes": [
@@ -1033,6 +1091,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/we-never-learn-16-tsutsui-taishi-9786559824441"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "We never learn - 16",
+   "volumes": [
+    16
+   ],
+   "preco": 20.34,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559824446"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1054,21 +1124,9 @@
    ],
    "preco": 33.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-16"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn - 16",
-   "volumes": [
-    16
-   ],
-   "preco": 20.34,
-   "preco_lista": 33.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6559824446"
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-16"
   },
   {
    "loja": "Comix Book Shop",
@@ -1107,6 +1165,18 @@
    "url": "https://www.livrariascuritiba.com.br/we-never-learn-17-lv488023/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "We never learn - 17",
+   "volumes": [
+    17
+   ],
+   "preco": 27.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/652590367X"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "We Never Learn - Vol.17",
    "volumes": [
@@ -1129,18 +1199,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/we-never-learn--17-14009039/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn - 17",
-   "volumes": [
-    17
-   ],
-   "preco": 27.9,
-   "preco_lista": 33.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/652590367X"
   },
   {
    "loja": "Comix Book Shop",
@@ -1179,18 +1237,6 @@
    "url": "https://www.livrariascuritiba.com.br/we-never-learn-18-lv488879/p"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "We Never Learn - Vol.18",
-   "volumes": [
-    18
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-18"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "We Never Learn # 18",
    "volumes": [
@@ -1213,6 +1259,18 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma japones)",
    "url": "https://www.amazon.com.br/dp/6525902215"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "We Never Learn - Vol.18",
+   "volumes": [
+    18
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/we-never-learn-vol-18"
   },
   {
    "loja": "Leitura",
@@ -1246,8 +1304,8 @@
    ],
    "preco": 33.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/we-never-learn-vol-19"
   },
   {
@@ -1273,6 +1331,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/we-never-learn-n-20.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "We never learn - 20",
+   "volumes": [
+    20
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/6559829383"
   },
   {
    "loja": "Leitura",
