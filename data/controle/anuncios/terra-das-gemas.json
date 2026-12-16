@@ -1,6 +1,6 @@
 {
  "serie": "Terra das Gemas",
- "quando": "2026-12-16 00:20",
+ "quando": "2026-12-16 15:14",
  "achados": [
   {
    "loja": "Enjoei",
@@ -155,6 +155,25 @@
    "url": "https://www.enjoei.com.br/p/colecao-manga-terra-das-gemas-1-ao-11-154867785"
   },
   {
+   "loja": "OLX",
+   "titulo": "Mangá terra das gemas volume 1 ao 8 + volume 10",
+   "preco": 500.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "volumes_txt": "1 a 8",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/regiao-de-bauru-e-marilia/livros-e-revistas/manga-terra-das-gemas-volume-1-ao-8-volume-10-1552737812"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "mangá terra das gemas 2 haruko ichikawa",
    "preco": 14.0,
@@ -165,18 +184,6 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/manga-terra-das-gemas-2-haruko-ichikawa-153906993"
-  },
-  {
-   "loja": "OLX",
-   "titulo": "Terra das gemas volume 2",
-   "preco": 18.0,
-   "volumes": [
-    2
-   ],
-   "volumes_txt": "2",
-   "novo": false,
-   "uf": "SC",
-   "url": "https://sc.olx.com.br/oeste-de-santa-catarina/livros-e-revistas/terra-das-gemas-volume-2-1444207008"
   },
   {
    "loja": "Enjoei",

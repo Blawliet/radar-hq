@@ -1,6 +1,6 @@
 {
  "serie": "Dr. Stone",
- "quando": "2026-12-16 00:22",
+ "quando": "2026-12-16 15:16",
  "achados": [
   {
    "loja": "OLX",
@@ -37,18 +37,6 @@
    "novo": true,
    "uf": "MG",
    "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/livros-e-revistas/manga-dr-stone-volume-01-novo-lacrado-1534639838"
-  },
-  {
-   "loja": "OLX",
-   "titulo": "Mangá Dr. Stone Volume 1 - Panini",
-   "preco": 30.0,
-   "volumes": [
-    1
-   ],
-   "volumes_txt": "1",
-   "novo": false,
-   "uf": "SP",
-   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/manga-dr-stone-volume-1-panini-1554923049"
   },
   {
    "loja": "Enjoei",
@@ -115,15 +103,18 @@
   },
   {
    "loja": "OLX",
-   "titulo": "1-7 volumes - mangá dr. Stone",
+   "titulo": "Dr Stone Volumes 1 a 4",
    "preco": 80.0,
    "volumes": [
-    1
+    1,
+    2,
+    3,
+    4
    ],
-   "volumes_txt": "1",
+   "volumes_txt": "1 a 4",
    "novo": false,
-   "uf": "ES",
-   "url": "https://es.olx.com.br/norte-do-espirito-santo/livros-e-revistas/1-7-volumes-manga-dr-stone-1557810016"
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/dr-stone-volumes-1-a-4-1559867156"
   },
   {
    "loja": "OLX",
@@ -182,6 +173,34 @@
    "novo": false,
    "uf": "DF",
    "url": "https://df.olx.com.br/distrito-federal-e-regiao/livros-e-revistas/dr-stone-1-a-8-1527460542"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Dr Stone volumes 1 ao 17 + 19",
+   "preco": 449.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "volumes_txt": "1 a 17",
+   "novo": false,
+   "uf": "RS",
+   "url": "https://rs.olx.com.br/regioes-de-pelotas-rio-grande-e-bage/livros-e-revistas/dr-stone-volumes-1-ao-17-19-1506973513"
   },
   {
    "loja": "Enjoei",
@@ -295,6 +314,18 @@
    "url": "https://rj.olx.com.br/rio-de-janeiro-e-regiao/livros-e-revistas/manga-dr-stone-vol-2-1490623147"
   },
   {
+   "loja": "OLX",
+   "titulo": "Dr. STONE Vol. 3",
+   "preco": 25.0,
+   "volumes": [
+    3
+   ],
+   "volumes_txt": "3",
+   "novo": false,
+   "uf": "MG",
+   "url": "https://mg.olx.com.br/regiao-de-montes-claros-e-diamantina/livros-e-revistas/dr-stone-vol-3-1523253233"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "lote mangá dr stone volumes 6 e 10 | panini",
    "preco": 61.0,
@@ -309,15 +340,15 @@
   },
   {
    "loja": "OLX",
-   "titulo": "Shonen Jump - Número 8 - Mashle - Dr Stone - Black Clover - Jujutsu Kaisen - Sakamoto Days",
-   "preco": 70.0,
+   "titulo": "Dr. STONE Vol. 7",
+   "preco": 37.0,
    "volumes": [
-    8
+    7
    ],
-   "volumes_txt": "8",
+   "volumes_txt": "7",
    "novo": false,
-   "uf": "SP",
-   "url": "https://sp.olx.com.br/regiao-de-ribeirao-preto/livros-e-revistas/shonen-jump-numero-8-mashle-dr-stone-black-clover-jujutsu-kaisen-sakamoto-days-1531309581"
+   "uf": "MG",
+   "url": "https://mg.olx.com.br/regiao-de-montes-claros-e-diamantina/livros-e-revistas/dr-stone-vol-7-1523253348"
   },
   {
    "loja": "Enjoei",
@@ -380,6 +411,18 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/manga-dr-stone-volume-10-150429685"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Dr. STONE Vol. 10",
+   "preco": 35.0,
+   "volumes": [
+    10
+   ],
+   "volumes_txt": "10",
+   "novo": false,
+   "uf": "MG",
+   "url": "https://mg.olx.com.br/regiao-de-montes-claros-e-diamantina/livros-e-revistas/dr-stone-vol-10-1523253442"
   },
   {
    "loja": "Enjoei",
@@ -519,6 +562,18 @@
   },
   {
    "loja": "OLX",
+   "titulo": "Dr. STONE Vol. 19",
+   "preco": 34.0,
+   "volumes": [
+    19
+   ],
+   "volumes_txt": "19",
+   "novo": false,
+   "uf": "MG",
+   "url": "https://mg.olx.com.br/regiao-de-montes-claros-e-diamantina/livros-e-revistas/dr-stone-vol-19-1523253605"
+  },
+  {
+   "loja": "OLX",
    "titulo": "Mangá Dr. Stone Vol. 20",
    "preco": 20.0,
    "volumes": [
@@ -528,6 +583,42 @@
    "novo": false,
    "uf": "MG",
    "url": "https://mg.olx.com.br/regiao-de-montes-claros-e-diamantina/livros-e-revistas/manga-dr-stone-vol-20-1551880146"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Dr. STONE Vol. 21",
+   "preco": 33.0,
+   "volumes": [
+    21
+   ],
+   "volumes_txt": "21",
+   "novo": false,
+   "uf": "MG",
+   "url": "https://mg.olx.com.br/regiao-de-montes-claros-e-diamantina/livros-e-revistas/dr-stone-vol-21-1523254049"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Dr. STONE Vol. 22",
+   "preco": 35.0,
+   "volumes": [
+    22
+   ],
+   "volumes_txt": "22",
+   "novo": false,
+   "uf": "MG",
+   "url": "https://mg.olx.com.br/regiao-de-montes-claros-e-diamantina/livros-e-revistas/dr-stone-vol-22-1523254159"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Dr. STONE Vol. 25",
+   "preco": 32.0,
+   "volumes": [
+    25
+   ],
+   "volumes_txt": "25",
+   "novo": false,
+   "uf": "MG",
+   "url": "https://mg.olx.com.br/regiao-de-montes-claros-e-diamantina/livros-e-revistas/dr-stone-vol-25-1523254356"
   },
   {
    "loja": "Enjoei",
