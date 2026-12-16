@@ -1,6 +1,6 @@
 {
  "serie": "Black Clover",
- "quando": "2026-12-14 23:25",
+ "quando": "2026-12-15 23:54",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,19 +23,6 @@
  ],
  "achados": [
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Black Clover Series 10-Book Collection Set II (Vol.11 to Vol.20) - A Saga of Power, Friendship, and Magic",
-   "volumes": [
-    11,
-    20
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B0F2FRZSM6"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Black Clover - Vol.13",
    "volumes": [
@@ -56,7 +43,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555121947"
   },
   {
@@ -72,6 +59,18 @@
    "url": "https://www.comix.com.br/black-clover-n-14.html"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Black Clover - Vol.14",
+   "volumes": [
+    14
+   ],
+   "preco": 34.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/black-clover-vol-14"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Black Clover Vol. 14",
    "volumes": [
@@ -80,7 +79,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555122927"
   },
   {
@@ -116,7 +115,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555125144"
   },
   {
@@ -164,7 +163,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/6555129123"
   },
   {
@@ -190,6 +189,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/black-clover-vol-17"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Black clover vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555127392"
   },
   {
    "loja": "Leitura",
@@ -229,6 +240,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Black Clover Manga Set, Vol. 18-25",
+   "volumes": [
+    18
+   ],
+   "preco": 460.28,
+   "preco_lista": 51.16,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B07XLKQQSB"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Black clover vol. 18",
    "volumes": [
     18
@@ -236,20 +259,8 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6559600815"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Black Clover Manga Set, Vol. 18-25",
-   "volumes": [
-    18
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B07XLKQQSB"
   },
   {
    "loja": "Leitura",
@@ -284,7 +295,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6559822575"
   },
   {
@@ -332,7 +343,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6559820343"
   },
   {
@@ -368,21 +379,8 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6559608166"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Black Clover Series 10-Book Collection Set III (Vol.21 to Vol.30) - The Battle for the Clover Kingdom Continues",
-   "volumes": [
-    21,
-    30
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B0F2G58FXG"
   },
   {
    "loja": "Leitura",
@@ -525,7 +523,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6559602400"
   },
   {
@@ -621,7 +619,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525901510"
   },
   {
@@ -647,6 +645,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/black-clover-vol-27"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Black clover - volume 27",
+   "volumes": [
+    27
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6559829618"
   },
   {
    "loja": "Leitura",
@@ -753,7 +763,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6559825868"
   },
   {
@@ -926,11 +936,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     35
    ],
-   "preco": 42.7,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -945,7 +955,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525922828"
   },
   {
@@ -962,11 +972,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     36
    ],
-   "preco": 78.8,
+   "preco": 46.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -997,16 +1007,28 @@
    "url": "https://leitura.com.br/produto/black-clover-vol-36-yuki-tabata-9786525915043"
   },
   {
-   "loja": "Leitura",
+   "loja": "Loja Panini",
    "titulo": "Black Clover Vol. 37",
    "volumes": [
     37
    ],
-   "preco": 36.99,
-   "preco_lista": null,
+   "preco": 35.12,
+   "preco_lista": 43.9,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/black-clover-vol-37-yuki-tabata-9786525954394"
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/black-clover-vol-37"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Black Clover Vol. 37",
+   "volumes": [
+    37
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525954398"
   },
   {
    "loja": "Comix Book Shop",
@@ -1021,18 +1043,6 @@
    "url": "https://www.comix.com.br/black-clover-n-37.html"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Black Clover Vol. 37",
-   "volumes": [
-    37
-   ],
-   "preco": 43.9,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/black-clover-vol-37"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Black Clover - Vol.37",
    "volumes": [
@@ -1045,28 +1055,28 @@
    "url": "https://tavernadorei.com.br/products/black-clover-vol-37"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Black Clover Vol. 37",
-   "volumes": [
-    37
-   ],
-   "preco": 36.99,
-   "preco_lista": 43.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525954398"
-  },
-  {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     37
    ],
-   "preco": 44.6,
+   "preco": 47.4,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/black-clover-37/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Black Clover Vol. 37",
+   "volumes": [
+    37
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/black-clover-vol-37-yuki-tabata-9786525954394"
   }
  ]
 }
