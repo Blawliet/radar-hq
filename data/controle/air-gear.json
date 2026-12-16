@@ -1,6 +1,6 @@
 {
  "serie": "Air Gear",
- "quando": "2026-12-15 23:33",
+ "quando": "2026-12-16 14:28",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -31,7 +31,7 @@
    "preco": 9.5,
    "preco_lista": 9.5,
    "disponivel": true,
-   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/air-gear--1114000068/p"
   },
   {
@@ -153,18 +153,6 @@
    "disponivel": false,
    "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/B0DP85TR8B"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Air Gear - Vol 15",
-   "volumes": [
-    15
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0FCVHCVTZ"
   },
   {
    "loja": "Rika Comic Shop",
