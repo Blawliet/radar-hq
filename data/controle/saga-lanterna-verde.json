@@ -1,6 +1,6 @@
 {
  "serie": "A Saga do Lanterna Verde",
- "quando": "2026-12-16 15:01",
+ "quando": "2026-12-17 11:01",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -76,7 +76,7 @@
    "volumes": [
     3
    ],
-   "preco": 34.1,
+   "preco": 35.9,
    "preco_lista": 47.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -119,16 +119,16 @@
    "url": "https://panini.com.br/a-saga-do-lanterna-verde-03"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "A Saga do Lanterna Verde 04",
+   "loja": "Taverna do Rei",
+   "titulo": "A Saga do Lanterna Verde - Vol.04",
    "volumes": [
     4
    ],
-   "preco": null,
+   "preco": 45.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6525938341"
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/a-saga-do-lanterna-verde-vol-04"
   },
   {
    "loja": "Amazon Brasil",
@@ -140,7 +140,7 @@
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0G334DBVX"
+   "url": "https://www.amazon.com.br/dp/6525938341"
   },
   {
    "loja": "Leitura",
@@ -227,6 +227,18 @@
    "url": "https://panini.com.br/a-saga-do-lanterna-verde-06"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "A Saga do Lanterna Verde - Vol.07",
+   "volumes": [
+    7
+   ],
+   "preco": 45.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/a-saga-do-lanterna-verde-vol-07"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "A Saga do Lanterna Verde 07",
    "volumes": [
@@ -287,6 +299,18 @@
    "url": "https://www.livrariascuritiba.com.br/a-saga-do-lanterna-verde-9-lv551282/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do lanterna verde 09",
+   "volumes": [
+    9
+   ],
+   "preco": 36.75,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525951771"
+  },
+  {
    "loja": "Leitura",
    "titulo": "A saga do lanterna verde 09",
    "volumes": [
@@ -297,18 +321,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-09-ethan-van-sciver-9786525951775"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "A saga do lanterna verde 09",
-   "volumes": [
-    9
-   ],
-   "preco": 42.64,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525951771"
   },
   {
    "loja": "Loja Panini",
@@ -472,8 +484,8 @@
    "volumes": [
     12
    ],
-   "preco": 47.4,
-   "preco_lista": 49.9,
+   "preco": 44.82,
+   "preco_lista": 47.18,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6562528224"
