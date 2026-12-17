@@ -1,6 +1,6 @@
 {
  "serie": "Inuyasha (Wideban)",
- "quando": "2026-12-16 15:05",
+ "quando": "2026-12-17 11:06",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -165,7 +165,7 @@
    "volumes": [
     5
    ],
-   "preco": 66.99,
+   "preco": 65.98,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -405,7 +405,7 @@
    "volumes": [
     12
    ],
-   "preco": 70.18,
+   "preco": 61.64,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -513,7 +513,7 @@
    "volumes": [
     16
    ],
-   "preco": 60.33,
+   "preco": 59.9,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -537,10 +537,10 @@
    "volumes": [
     16
    ],
-   "preco": null,
+   "preco": 67.87,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/inuyasha-vol-16-wideban-rumiko-takahashi-9786555949698"
   },
   {
