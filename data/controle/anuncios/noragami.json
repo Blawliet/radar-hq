@@ -1,6 +1,6 @@
 {
  "serie": "Noragami",
- "quando": "2026-12-16 15:15",
+ "quando": "2026-12-17 11:14",
  "achados": [
   {
    "loja": "Enjoei",
@@ -28,6 +28,19 @@
   },
   {
    "loja": "Enjoei",
+   "titulo": "manga noragami volumes 1 e 3",
+   "preco": 20.0,
+   "volumes": [
+    1,
+    3
+   ],
+   "volumes_txt": "1, 3",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/manga-noragami-volumes-1-e-3-148552146"
+  },
+  {
+   "loja": "Enjoei",
    "titulo": "noragami vol 1",
    "preco": 21.0,
    "volumes": [
@@ -37,19 +50,6 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/noragami-vol-1-133136267"
-  },
-  {
-   "loja": "Enjoei",
-   "titulo": "manga noragami volumes 1 e 3",
-   "preco": 21.0,
-   "volumes": [
-    1,
-    3
-   ],
-   "volumes_txt": "1, 3",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/manga-noragami-volumes-1-e-3-148552146"
   },
   {
    "loja": "OLX",
@@ -64,22 +64,9 @@
    "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/noragami-volume-1-adachitoka-planet-manga-panini-comics-1425856039"
   },
   {
-   "loja": "OLX",
-   "titulo": "Noragami (mangá) - volume 1 e 2",
-   "preco": 30.0,
-   "volumes": [
-    1,
-    2
-   ],
-   "volumes_txt": "1, 2",
-   "novo": false,
-   "uf": "SP",
-   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/noragami-manga-volume-1-e-2-1551823199"
-  },
-  {
    "loja": "Enjoei",
    "titulo": "mangás noragami vol 1 e 2 adachitoka",
-   "preco": 72.0,
+   "preco": 70.0,
    "volumes": [
     1,
     2
@@ -557,26 +544,6 @@
   },
   {
    "loja": "Enjoei",
-   "titulo": "mangás noragami volumes 2 ao 10",
-   "preco": 116.0,
-   "volumes": [
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-   ],
-   "volumes_txt": "2 a 10",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/mangas-noragami-volumes-2-ao-10-155068743"
-  },
-  {
-   "loja": "Enjoei",
    "titulo": "mangá noragami volume 3 adachitoka",
    "preco": 19.0,
    "volumes": [
@@ -601,18 +568,6 @@
   },
   {
    "loja": "Enjoei",
-   "titulo": "noragami - volume 4",
-   "preco": 18.0,
-   "volumes": [
-    4
-   ],
-   "volumes_txt": "4",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/noragami-volume-4-130467403"
-  },
-  {
-   "loja": "Enjoei",
    "titulo": "mangá noragami volume 4",
    "preco": 18.0,
    "volumes": [
@@ -622,6 +577,18 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/manga-noragami-volume-4-152642854"
+  },
+  {
+   "loja": "Enjoei",
+   "titulo": "noragami - volume 4",
+   "preco": 18.0,
+   "volumes": [
+    4
+   ],
+   "volumes_txt": "4",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/noragami-volume-4-130467403"
   },
   {
    "loja": "Enjoei",
@@ -760,7 +727,7 @@
   {
    "loja": "Enjoei",
    "titulo": "mangá noragami volume 7 adachitoka",
-   "preco": 42.0,
+   "preco": 40.0,
    "volumes": [
     7
    ],
@@ -816,6 +783,18 @@
    "novo": false,
    "uf": "SP",
    "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/noragami-vol-11-panini-manga-1395067230"
+  },
+  {
+   "loja": "Enjoei",
+   "titulo": "mangá noragami volume 11 lacrado",
+   "preco": 14.0,
+   "volumes": [
+    11
+   ],
+   "volumes_txt": "11",
+   "novo": true,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/manga-noragami-volume-11-lacrado-151773398"
   },
   {
    "loja": "OLX",
