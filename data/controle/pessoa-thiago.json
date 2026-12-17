@@ -1,6 +1,6 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-16 15:13",
+ "quando": "2026-12-17 11:11",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -291,17 +291,6 @@
   },
   {
    "item": "batman-neal-adams-absoluta",
-   "loja": "Taverna do Rei",
-   "titulo": "Batman Por Neal Adams - Edição Absoluta - Vol.02",
-   "volume": 2,
-   "preco": 249.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/batman-por-neal-adams-edicao-absoluta-vol-02"
-  },
-  {
-   "item": "batman-neal-adams-absoluta",
    "loja": "Loja Panini",
    "titulo": "Batman Por Neal Adams - Edição Absoluta Vol. 2",
    "volume": 2,
@@ -310,6 +299,17 @@
    "disponivel": false,
    "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/batman-por-neal-adams-edicao-absoluta-vol-2"
+  },
+  {
+   "item": "batman-neal-adams-absoluta",
+   "loja": "Taverna do Rei",
+   "titulo": "Batman Por Neal Adams - Edição Absoluta - Vol.02",
+   "volume": 2,
+   "preco": 249.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/batman-por-neal-adams-edicao-absoluta-vol-02"
   },
   {
    "item": "batman-padroes-sombrios",
@@ -371,7 +371,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Coringa: O Mundo - Capa Variante Exclusiva Ccxp",
    "volume": null,
-   "preco": 61.65,
+   "preco": 73.48,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -434,25 +434,25 @@
   },
   {
    "item": "coringa-o-mundo",
-   "loja": "Taverna do Rei",
-   "titulo": "Coringa - O Mundo",
-   "volume": null,
-   "preco": 89.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/coringa-o-mundo"
-  },
-  {
-   "item": "coringa-o-mundo",
    "loja": "Mirane Comics",
-   "titulo": "Horimiya #01",
+   "titulo": "Berserk - Ed. Luxo #01",
    "volume": null,
    "preco": 44.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/coringa-o-mundo/"
+  },
+  {
+   "item": "coringa-o-mundo",
+   "loja": "Taverna do Rei",
+   "titulo": "Coringa - O Mundo",
+   "volume": null,
+   "preco": 89.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/coringa-o-mundo"
   },
   {
    "item": "dylan-dog-omnibus",
@@ -489,6 +489,28 @@
   },
   {
    "item": "dylan-dog-omnibus",
+   "loja": "Loja Mythos",
+   "titulo": "DYLAN DOG OMNIBUS VOL. 04",
+   "volume": 4,
+   "preco": 149.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-04-novembro2025"
+  },
+  {
+   "item": "dylan-dog-omnibus",
+   "loja": "Loja Mythos",
+   "titulo": "DYLAN DOG OMNIBUS VOL. 05",
+   "volume": 5,
+   "preco": 159.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-05-fevereiro2026"
+  },
+  {
+   "item": "dylan-dog-omnibus",
    "loja": "Leitura",
    "titulo": "Dylan Dog omnibus vol. 5",
    "volume": 5,
@@ -511,28 +533,6 @@
   },
   {
    "item": "dylan-dog-omnibus",
-   "loja": "Loja Mythos",
-   "titulo": "DYLAN DOG OMNIBUS VOL. 04",
-   "volume": 4,
-   "preco": 149.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-04-novembro2025"
-  },
-  {
-   "item": "dylan-dog-omnibus",
-   "loja": "Loja Mythos",
-   "titulo": "DYLAN DOG OMNIBUS VOL. 05",
-   "volume": 5,
-   "preco": 159.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-05-fevereiro2026"
-  },
-  {
-   "item": "dylan-dog-omnibus",
    "loja": "Leitura",
    "titulo": "Dylan Dog omnibus vol. 4",
    "volume": 4,
@@ -541,17 +541,6 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/dylan-dog-omnibus-vol-4-sclavi-tiziano-9786559517619"
-  },
-  {
-   "item": "eternauta-segunda-parte",
-   "loja": "Leitura",
-   "titulo": "O Eternauta - Segunda Parte (Edição definitiva)",
-   "volume": null,
-   "preco": 141.63,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/o-eternauta-segunda-parte-edicao-definitiva-hector-oesterheld-francisco-solano-l-9786554482530"
   },
   {
    "item": "eternauta-segunda-parte",
@@ -576,11 +565,22 @@
    "url": "https://www.amazon.com.br/dp/6554482539"
   },
   {
+   "item": "eternauta-segunda-parte",
+   "loja": "Leitura",
+   "titulo": "O Eternauta - Segunda Parte (Edição definitiva)",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/o-eternauta-segunda-parte-edicao-definitiva-hector-oesterheld-francisco-solano-l-9786554482530"
+  },
+  {
    "item": "fantasma-fase-dc",
    "loja": "Amazon Brasil",
    "titulo": "O Fantasma - A Fase Dc comics Completa",
    "volume": null,
-   "preco": 216.34,
+   "preco": 210.87,
    "preco_lista": 259.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -593,8 +593,8 @@
    "volume": null,
    "preco": 259.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-o-fantasma-a-fase-dc-junho2026"
   },
   {
@@ -654,17 +654,6 @@
   },
   {
    "item": "guerras-de-lucas-2",
-   "loja": "Taverna do Rei",
-   "titulo": "As Guerras de Lucas - Episódio 2",
-   "volume": 2,
-   "preco": 149.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/as-guerras-de-lucas-episodio-2"
-  },
-  {
-   "item": "guerras-de-lucas-2",
    "loja": "Leitura",
    "titulo": "As Guerras De Lucas – Episódio 2",
    "volume": 2,
@@ -673,6 +662,17 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/as-guerras-de-lucas-episodio-2-renaud-roche-laurent-hopman-9786598916923"
+  },
+  {
+   "item": "guerras-de-lucas-2",
+   "loja": "Taverna do Rei",
+   "titulo": "As Guerras de Lucas - Episódio 2",
+   "volume": 2,
+   "preco": 149.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/as-guerras-de-lucas-episodio-2"
   },
   {
    "item": "lv-dia-mais-claro",
@@ -724,7 +724,7 @@
    "titulo": "O Melhor Da DC - Lanterna Verde: O Outro Lanterna Verde da Terra",
    "volume": null,
    "preco": 172.43,
-   "preco_lista": 229.9,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525946530"
@@ -818,6 +818,17 @@
    "url": "https://comicboom.com.br/o-melhor-da-dc-parcerias-perseguicao-ate-o-fim-dos-tempos"
   },
   {
+   "item": "parcerias-perseguicao",
+   "loja": "Taverna do Rei",
+   "titulo": "O Melhor Da DC - Parcerias: Perseguição Até O Fim Dos Tempos",
+   "volume": null,
+   "preco": 209.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/o-melhor-da-dc-parcerias-perseguicao-ate-o-fim-dos-tempos"
+  },
+  {
    "item": "sja-geoff-johns",
    "loja": "Amazon Brasil",
    "titulo": "Sociedade da justiça da América por geoff johns vol. 3 (omnibus)",
@@ -852,17 +863,6 @@
   },
   {
    "item": "sja-geoff-johns",
-   "loja": "Taverna do Rei",
-   "titulo": "Sociedade da Justiça da América por Geoff Johns - Vol.03 - (Omnibus)",
-   "volume": 3,
-   "preco": 389.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/sociedade-da-justica-da-america-por-geoff-johns-vol-03-omnibus"
-  },
-  {
-   "item": "sja-geoff-johns",
    "loja": "Loja Panini",
    "titulo": "Sociedade Da Justiça Da América Por Geoff Johns Vol. 3 (Omnibus)",
    "volume": 3,
@@ -871,6 +871,17 @@
    "disponivel": false,
    "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/sociedade-da-justica-da-america-por-geoff-johns-vol-3-omnibus"
+  },
+  {
+   "item": "sja-geoff-johns",
+   "loja": "Taverna do Rei",
+   "titulo": "Sociedade da Justiça da América por Geoff Johns - Vol.03 - (Omnibus)",
+   "volume": 3,
+   "preco": 389.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/sociedade-da-justica-da-america-por-geoff-johns-vol-03-omnibus"
   },
   {
    "item": "supergirl-o-mundo",
@@ -943,7 +954,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Superman: Mundos Em Guerra Vol. 2",
    "volume": 2,
-   "preco": 105.62,
+   "preco": 108.33,
    "preco_lista": 139.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -973,17 +984,6 @@
   },
   {
    "item": "superman-mundos-em-guerra",
-   "loja": "Taverna do Rei",
-   "titulo": "Superman - Mundos em Guerra - Vol.02",
-   "volume": 2,
-   "preco": 139.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/superman-mundos-em-guerra-vol-02"
-  },
-  {
-   "item": "superman-mundos-em-guerra",
    "loja": "Loja Panini",
    "titulo": "Superman: Mundos Em Guerra Vol. 2",
    "volume": 2,
@@ -992,6 +992,17 @@
    "disponivel": false,
    "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/superman-mundos-em-guerra-vol-2"
+  },
+  {
+   "item": "superman-mundos-em-guerra",
+   "loja": "Taverna do Rei",
+   "titulo": "Superman - Mundos em Guerra - Vol.02",
+   "volume": 2,
+   "preco": 139.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify variant.available | HTTP 429",
+   "url": "https://tavernadorei.com.br/products/superman-mundos-em-guerra-vol-02"
   },
   {
    "item": "superman-o-mundo",
@@ -1055,8 +1066,8 @@
    "volume": null,
    "preco": 108.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/superman-o-mundo"
   },
   {
@@ -1110,8 +1121,8 @@
    "volume": null,
    "preco": 56.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/superman-as-quatro-estacoes-dc-de-bolso"
   },
   {
@@ -1138,10 +1149,21 @@
   },
   {
    "item": "tmnt-anos-perdidos",
-   "loja": "Mirane Comics",
-   "titulo": "Absolute Batman #02",
+   "loja": "Amazon Brasil",
+   "titulo": "Tartarugas Ninja: O Último Ronin– Anos Perdidos",
    "volume": null,
-   "preco": 24.9,
+   "preco": 24.46,
+   "preco_lista": 69.9,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0DJDFX8G1"
+  },
+  {
+   "item": "tmnt-anos-perdidos",
+   "loja": "Mirane Comics",
+   "titulo": "Star Wars: O Mandaloriano e a Criança",
+   "volume": null,
+   "preco": 79.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1152,7 +1174,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 6 | Reimpressão",
    "volume": 6,
-   "preco": 94.92,
+   "preco": 88.24,
    "preco_lista": 149.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1231,8 +1253,8 @@
    "volume": null,
    "preco": 89.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/tartarugas-ninja-preto-branco-verde"
   },
   {
@@ -1289,6 +1311,17 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://pipocaenanquim.com.br/tartarugas-ninja-o-ultimo-ronin-2-re-evolucao.html"
+  },
+  {
+   "item": "tmnt-ultimo-ronin",
+   "loja": "Taverna do Rei",
+   "titulo": "Tartarugas Ninja - O Último Ronin - Peter Laird e Kevin Eastman",
+   "volume": null,
+   "preco": 112.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/tartarugas-ninja-o-ultimo-ronin-peter-laird-e-kevin-eastman"
   },
   {
    "item": "tmnt-ultimo-ronin",
