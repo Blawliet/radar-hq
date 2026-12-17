@@ -1,6 +1,6 @@
 {
  "serie": "Terra das Gemas",
- "quando": "2026-12-16 14:29",
+ "quando": "2026-12-17 10:25",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -40,7 +40,7 @@
    "volumes": [
     1
    ],
-   "preco": 32.08,
+   "preco": 31.8,
    "preco_lista": 39.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -699,7 +699,7 @@
    "preco": 39.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
+   "motivo": "Shopify variant.available | HTTP 429",
    "url": "https://tavernadorei.com.br/products/terra-das-gemas-vol-12"
   },
   {
