@@ -1,6 +1,6 @@
 {
  "serie": "O Espetacular Homem-Aranha: Edição Definitiva",
- "quando": "2026-12-16 14:58",
+ "quando": "2026-12-17 10:58",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -299,18 +299,6 @@
    "url": "https://www.livrariascuritiba.com.br/o-espetacular-homem-aranha---edicao-definitiva-7-lv485740/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "O espetacular homem-aranha edição definitiva vol.07",
-   "volumes": [
-    7
-   ],
-   "preco": 197.19,
-   "preco_lista": 243.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559603679"
-  },
-  {
    "loja": "Leitura",
    "titulo": "O espetacular homem-aranha edição definitiva vol.07",
    "volumes": [
@@ -321,6 +309,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol07-stan-lee-gerry-conway-len-wei-9786559603671"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O espetacular homem-aranha edição definitiva vol.07",
+   "volumes": [
+    7
+   ],
+   "preco": 208.53,
+   "preco_lista": 243.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559603679"
   },
   {
    "loja": "Loja Panini",
