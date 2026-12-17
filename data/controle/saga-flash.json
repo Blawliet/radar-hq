@@ -1,6 +1,6 @@
 {
  "serie": "A Saga do Flash",
- "quando": "2026-12-16 15:00",
+ "quando": "2026-12-17 10:57",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -69,6 +69,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/saga-do-flash--02-15009479/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "A Saga do Flash - Vol.02",
+   "volumes": [
+    2
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/a-saga-do-flash-vol-02"
   },
   {
    "loja": "Amazon Brasil",
@@ -952,8 +964,8 @@
    "volumes": [
     20
    ],
-   "preco": 49.4,
-   "preco_lista": 54.9,
+   "preco": 49.81,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/652595147X"
