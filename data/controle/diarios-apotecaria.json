@@ -1,6 +1,6 @@
 {
  "serie": "Diários de uma Apotecária",
- "quando": "2026-12-16 15:01",
+ "quando": "2026-12-17 10:58",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,6 +23,18 @@
  ],
  "achados": [
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 01",
+   "volumes": [
+    1
+   ],
+   "preco": 32.01,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525921570"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária 1",
    "volumes": [
@@ -33,18 +45,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/kusuriya-no-hitorigoto---diarios-de-uma-apotecaria-1-lv510417/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 01",
-   "volumes": [
-    1
-   ],
-   "preco": 38.59,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525921570"
   },
   {
    "loja": "Leitura",
@@ -408,7 +408,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     7
    ],
@@ -558,8 +558,8 @@
    ],
    "preco": 44.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-09"
   },
   {
@@ -630,8 +630,8 @@
    ],
    "preco": 44.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-10"
   },
   {
@@ -726,8 +726,8 @@
    ],
    "preco": 44.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-11"
   },
   {
@@ -858,8 +858,8 @@
    ],
    "preco": 44.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-13"
   },
   {
@@ -880,7 +880,7 @@
    "volumes": [
     14
    ],
-   "preco": 33.7,
+   "preco": 32.01,
    "preco_lista": 44.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -942,8 +942,8 @@
    ],
    "preco": 44.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-14"
   },
   {
