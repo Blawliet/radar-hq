@@ -1,6 +1,6 @@
 {
  "serie": "A Noite Além da Janela Triangular",
- "quando": "2026-12-16 14:46",
+ "quando": "2026-12-17 10:44",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -363,18 +363,6 @@
    "url": "https://leitura.com.br/produto/a-noite-alem-da-janela-triangular-volume-10-tomoko-yamashita-9788583625131"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "A Noite Além da Janela Triangular - Vol.10",
-   "volumes": [
-    10
-   ],
-   "preco": 36.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/a-noite-alem-da-janela-triangular-vol-10"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "A Noite Além da Janela Triangular 10",
    "volumes": [
@@ -385,6 +373,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/a-noite-alem-da-janela-triangular-10/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "A Noite Além da Janela Triangular - Vol.10",
+   "volumes": [
+    10
+   ],
+   "preco": 36.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/a-noite-alem-da-janela-triangular-vol-10"
   }
  ]
 }
