@@ -1,6 +1,6 @@
 {
  "serie": "A Saga do Lanterna Verde",
- "quando": "2026-12-17 11:01",
+ "quando": "2026-12-18 10:40",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -347,18 +347,6 @@
    "url": "https://www.livrariascuritiba.com.br/a-saga-do-lanterna-verde-10-lv553980/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "A Saga do Lanterna Verde 10",
-   "volumes": [
-    10
-   ],
-   "preco": 37.32,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525951291"
-  },
-  {
    "loja": "Leitura",
    "titulo": "A Saga do Lanterna Verde 10",
    "volumes": [
@@ -381,6 +369,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/a-saga-do-lanterna-verde-10"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A Saga do Lanterna Verde 10",
+   "volumes": [
+    10
+   ],
+   "preco": 49.27,
+   "preco_lista": 51.89,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525951291"
   },
   {
    "loja": "Loja Panini",
@@ -479,18 +479,6 @@
    "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-12-geoff-johns-9786562528220"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "A saga do lanterna verde 12",
-   "volumes": [
-    12
-   ],
-   "preco": 44.82,
-   "preco_lista": 47.18,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6562528224"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "A Saga Do Lanterna Verde 12",
    "volumes": [
@@ -501,6 +489,30 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/a-saga-do-lanterna-verde-12"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do lanterna verde 12",
+   "volumes": [
+    12
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6562528224"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "A Saga do Lanterna Verde #12",
+   "volumes": [
+    12
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/a-saga-do-lanterna-verde-12"
   },
   {
    "loja": "Loja Panini",
