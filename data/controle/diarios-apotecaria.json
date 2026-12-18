@@ -1,6 +1,6 @@
 {
  "serie": "Diários de uma Apotecária",
- "quando": "2026-12-17 10:58",
+ "quando": "2026-12-18 10:38",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,18 +23,6 @@
  ],
  "achados": [
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 01",
-   "volumes": [
-    1
-   ],
-   "preco": 32.01,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525921570"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária 1",
    "volumes": [
@@ -45,6 +33,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/kusuriya-no-hitorigoto---diarios-de-uma-apotecaria-1-lv510417/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 01",
+   "volumes": [
+    1
+   ],
+   "preco": 38.59,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525921570"
   },
   {
    "loja": "Leitura",
@@ -84,11 +84,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Death Note - Black Edition #01",
+   "titulo": "Chainsaw Man #01",
    "volumes": [
     1
    ],
-   "preco": 69.9,
+   "preco": 46.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -132,7 +132,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     2
    ],
@@ -153,18 +153,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-02"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária 03",
-   "volumes": [
-    3
-   ],
-   "preco": 44.9,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
-   "url": "https://panini.com.br/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-03-akusu003r3"
   },
   {
    "loja": "Amazon Brasil",
@@ -252,11 +240,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     4
    ],
-   "preco": 78.8,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -407,18 +395,6 @@
    "url": "https://panini.com.br/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-07"
   },
   {
-   "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
-   "volumes": [
-    7
-   ],
-   "preco": 44.6,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-07/"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária - Vol.07",
    "volumes": [
@@ -429,6 +405,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-07"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    7
+   ],
+   "preco": 46.5,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-07/"
   },
   {
    "loja": "Amazon Brasil",
@@ -468,11 +456,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     8
    ],
-   "preco": 42.7,
+   "preco": 46.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -497,7 +485,7 @@
     9
    ],
    "preco": 39.23,
-   "preco_lista": 41.48,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525929849"
@@ -652,7 +640,7 @@
    "volumes": [
     11
    ],
-   "preco": 21.89,
+   "preco": 33.7,
    "preco_lista": 44.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -700,7 +688,7 @@
    "volumes": [
     11
    ],
-   "preco": 42.18,
+   "preco": 42.37,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -861,18 +849,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-13"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kusuriya no hitorigoto - Diários de uma apotecária 13",
-   "volumes": [
-    13
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0FSJX1G2M"
   },
   {
    "loja": "Amazon Brasil",
