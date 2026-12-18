@@ -1,6 +1,6 @@
 {
  "serie": "Food Wars",
- "quando": "2026-12-17 10:28",
+ "quando": "2026-12-18 10:07",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -33,6 +33,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/food-wars-vol-1-amaez001r"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 25.73,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542620194"
   },
   {
    "loja": "Leitura",
@@ -95,6 +107,23 @@
    "url": "https://leitura.com.br/produto/food-wars-do-sanji-baseado-em-one-piece-de-eiichiro-oda-01-yuto-tsukuda-9786525947211"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Food Wars! Vol. 1 A 6",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "preco": 188.17,
+   "preco_lista": 198.07,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9653SJ"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Food Wars - Vol.01",
    "volumes": [
@@ -105,18 +134,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/food-wars-vol-01"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem preço",
-   "url": "https://www.amazon.com.br/dp/8542620194"
   },
   {
    "loja": "Loja Panini",
@@ -251,6 +268,18 @@
    "url": "https://www.livrariascuritiba.com.br/food-wars-4-lv453691/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Food wars! vol. 4",
+   "volumes": [
+    4
+   ],
+   "preco": 27.61,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/food-wars-vol-4-yuto-tsukuda-9788542623468"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Food Wars - 4",
    "volumes": [
@@ -287,18 +316,6 @@
    "url": "https://www.amazon.com.br/dp/8542623460"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Food wars! vol. 4",
-   "volumes": [
-    4
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/food-wars-vol-4-yuto-tsukuda-9788542623468"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Food Wars 5",
    "volumes": [
@@ -316,7 +333,7 @@
    "volumes": [
     5
    ],
-   "preco": 26.36,
+   "preco": 28.9,
    "preco_lista": 33.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -430,8 +447,8 @@
     9,
     10
    ],
-   "preco": 91.74,
-   "preco_lista": 96.57,
+   "preco": 104.4,
+   "preco_lista": 109.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6555123982"
@@ -502,7 +519,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     7
    ],
@@ -562,11 +579,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     8
    ],
-   "preco": 44.6,
+   "preco": 78.8,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -629,7 +646,7 @@
    "preco": 33.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
+   "motivo": "Shopify variant.available | HTTP 429",
    "url": "https://tavernadorei.com.br/products/food-wars-vol-09"
   },
   {
@@ -861,18 +878,6 @@
    "url": "https://www.rika.com.br/food-wars--14-14007648/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 14",
-   "volumes": [
-    14
-   ],
-   "preco": 19.0,
-   "preco_lista": 22.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555121289"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Food wars! vol. 14",
    "volumes": [
@@ -895,6 +900,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/food-wars-n-14.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555121289"
   },
   {
    "loja": "Leitura",
@@ -1161,6 +1178,18 @@
    "url": "https://www.amazon.com.br/dp/6555125721"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 19.0,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555129069"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Food wars! vol. 21",
    "volumes": [
@@ -1195,18 +1224,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/food-wars-n-21.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 21",
-   "volumes": [
-    21
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555129069"
   },
   {
    "loja": "Taverna do Rei",
@@ -1322,23 +1339,11 @@
    "volumes": [
     23
    ],
-   "preco": 27.9,
+   "preco": 29.9,
    "preco_lista": 29.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6555127325"
-  },
-  {
-   "loja": "Capitão Onigiri",
-   "titulo": "Food Wars – Completo (faltando o 23) (Lotes #368 + #369)",
-   "volumes": [
-    23
-   ],
-   "preco": 792.0,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo is_in_stock | botão de compra ativo",
-   "url": "https://www.capitaoonigiri.com.br/produto/food-wars-completo-faltando-o-23-lotes-368-369/"
   },
   {
    "loja": "Taverna do Rei",
@@ -1351,18 +1356,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/food-wars-vol-23"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 24",
-   "volumes": [
-    24
-   ],
-   "preco": 19.0,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559600122"
   },
   {
    "loja": "Leitura",
@@ -1385,7 +1378,7 @@
    "preco": 20.9,
    "preco_lista": 20.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/food-wars--24-14008208/p"
   },
   {
@@ -1399,6 +1392,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/food-wars-n-24.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 24",
+   "volumes": [
+    24
+   ],
+   "preco": 28.85,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559600122"
   },
   {
    "loja": "Taverna do Rei",
@@ -1571,18 +1576,6 @@
    "url": "https://www.comix.com.br/food-wars-n-732.html"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 27",
-   "volumes": [
-    27
-   ],
-   "preco": 19.0,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559822656"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Food wars! vol. 27",
    "volumes": [
@@ -1617,6 +1610,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/food-wars-vol-27"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 27",
+   "volumes": [
+    27
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6559822656"
   },
   {
    "loja": "Amazon Brasil",
@@ -1747,7 +1752,7 @@
    "preco": 29.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify variant.available | HTTP 429",
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/food-wars-vol-29"
   },
   {
@@ -1939,7 +1944,7 @@
    "preco": 29.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify variant.available | HTTP 429",
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/food-wars-vol-32"
   },
   {
@@ -2011,7 +2016,7 @@
    "preco": 33.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify variant.available | HTTP 429",
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/food-wars-vol-33"
   },
   {
@@ -2039,6 +2044,18 @@
    "url": "https://www.comix.com.br/food-wars-n-739.html"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 34",
+   "volumes": [
+    34
+   ],
+   "preco": 19.0,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559605450"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Food wars! vol. 34",
    "volumes": [
@@ -2049,18 +2066,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/food-wars-vol-34-tsukuda-yuto-9786559605453"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 34",
-   "volumes": [
-    34
-   ],
-   "preco": 20.38,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559605450"
   },
   {
    "loja": "Rika Comic Shop",
