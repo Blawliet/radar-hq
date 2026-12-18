@@ -1,6 +1,6 @@
 {
  "serie": "Noragami",
- "quando": "2026-12-17 10:33",
+ "quando": "2026-12-18 10:12",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -72,7 +72,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Horimiya #01",
+   "titulo": "Atelier of Witch Hat #01",
    "volumes": [
     1
    ],
@@ -91,7 +91,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/8542604342"
   },
   {
@@ -244,7 +244,7 @@
    "volumes": [
     4
    ],
-   "preco": 29.9,
+   "preco": 28.85,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -316,7 +316,7 @@
    "volumes": [
     5
    ],
-   "preco": 29.9,
+   "preco": 28.85,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -436,7 +436,7 @@
    "volumes": [
     7
    ],
-   "preco": 29.9,
+   "preco": 28.85,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -496,7 +496,7 @@
    "volumes": [
     8
    ],
-   "preco": 29.9,
+   "preco": 28.96,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -640,8 +640,8 @@
    "volumes": [
     10
    ],
-   "preco": 28.29,
-   "preco_lista": 29.9,
+   "preco": 28.96,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542609425"
@@ -676,7 +676,7 @@
    "volumes": [
     11
    ],
-   "preco": 14.7,
+   "preco": 13.2,
    "preco_lista": 29.9,
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
@@ -1171,7 +1171,7 @@
    "preco": 35.4,
    "preco_lista": 35.4,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/noragami--16-14006545/p"
   },
   {
@@ -1216,7 +1216,7 @@
    "volumes": [
     17
    ],
-   "preco": 29.9,
+   "preco": 28.96,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1295,18 +1295,6 @@
    "url": "https://www.amazon.com.br/dp/8542620550"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 19",
-   "volumes": [
-    19
-   ],
-   "preco": 28.9,
-   "preco_lista": 34.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542623428"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Noragami vol. 19",
    "volumes": [
@@ -1317,6 +1305,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/noragami-vol-19-adachitoka-9788542623420"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/8542623428"
   },
   {
    "loja": "Leitura",
@@ -1536,11 +1536,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     26
    ],
-   "preco": 45.5,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1571,24 +1571,12 @@
    "url": "https://leitura.com.br/produto/noragami-vol-26-adachitoka-9786525907505"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 27",
-   "volumes": [
-    27
-   ],
-   "preco": 34.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/652593432X"
-  },
-  {
    "loja": "Mirane Comics",
-   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     27
    ],
-   "preco": 47.4,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1605,6 +1593,18 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/noragami-completo-27-volumes/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 27",
+   "volumes": [
+    27
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/652593432X"
   },
   {
    "loja": "Leitura",
