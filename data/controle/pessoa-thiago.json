@@ -1,6 +1,6 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-17 11:11",
+ "quando": "2026-12-18 10:49",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -283,7 +283,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Batman por Neal Adams - Edição Absoluta Vol. 2",
    "volume": 2,
-   "preco": 121.83,
+   "preco": 187.4,
    "preco_lista": 249.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -313,17 +313,6 @@
   },
   {
    "item": "batman-padroes-sombrios",
-   "loja": "Amazon Brasil",
-   "titulo": "Batman: padrões sombrios vol. 02",
-   "volume": 2,
-   "preco": 40.94,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525951577"
-  },
-  {
-   "item": "batman-padroes-sombrios",
    "loja": "Livrarias Curitiba",
    "titulo": "Batman: Padrões Sombrios 2",
    "volume": 2,
@@ -332,6 +321,17 @@
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/batman--padroes-sombrios-2-lv559486/p"
+  },
+  {
+   "item": "batman-padroes-sombrios",
+   "loja": "Amazon Brasil",
+   "titulo": "Batman: padrões sombrios vol. 02",
+   "volume": 2,
+   "preco": 43.98,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525951577"
   },
   {
    "item": "batman-padroes-sombrios",
@@ -435,7 +435,7 @@
   {
    "item": "coringa-o-mundo",
    "loja": "Mirane Comics",
-   "titulo": "Berserk - Ed. Luxo #01",
+   "titulo": "Atelier of Witch Hat #01",
    "volume": null,
    "preco": 44.9,
    "preco_lista": null,
@@ -489,28 +489,6 @@
   },
   {
    "item": "dylan-dog-omnibus",
-   "loja": "Loja Mythos",
-   "titulo": "DYLAN DOG OMNIBUS VOL. 04",
-   "volume": 4,
-   "preco": 149.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-04-novembro2025"
-  },
-  {
-   "item": "dylan-dog-omnibus",
-   "loja": "Loja Mythos",
-   "titulo": "DYLAN DOG OMNIBUS VOL. 05",
-   "volume": 5,
-   "preco": 159.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-05-fevereiro2026"
-  },
-  {
-   "item": "dylan-dog-omnibus",
    "loja": "Leitura",
    "titulo": "Dylan Dog omnibus vol. 5",
    "volume": 5,
@@ -533,6 +511,28 @@
   },
   {
    "item": "dylan-dog-omnibus",
+   "loja": "Loja Mythos",
+   "titulo": "DYLAN DOG OMNIBUS VOL. 04",
+   "volume": 4,
+   "preco": 97.44,
+   "preco_lista": 149.9,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-04-novembro2025"
+  },
+  {
+   "item": "dylan-dog-omnibus",
+   "loja": "Loja Mythos",
+   "titulo": "DYLAN DOG OMNIBUS VOL. 05",
+   "volume": 5,
+   "preco": 103.94,
+   "preco_lista": 159.9,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-05-fevereiro2026"
+  },
+  {
+   "item": "dylan-dog-omnibus",
    "loja": "Leitura",
    "titulo": "Dylan Dog omnibus vol. 4",
    "volume": 4,
@@ -541,6 +541,17 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/dylan-dog-omnibus-vol-4-sclavi-tiziano-9786559517619"
+  },
+  {
+   "item": "eternauta-segunda-parte",
+   "loja": "Leitura",
+   "titulo": "O Eternauta - Segunda Parte (Edição definitiva)",
+   "volume": null,
+   "preco": 141.63,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/o-eternauta-segunda-parte-edicao-definitiva-hector-oesterheld-francisco-solano-l-9786554482530"
   },
   {
    "item": "eternauta-segunda-parte",
@@ -558,22 +569,11 @@
    "loja": "Amazon Brasil",
    "titulo": "O Eternauta - Segunda Parte (Edição definitiva)",
    "volume": null,
-   "preco": 156.0,
-   "preco_lista": 31.2,
+   "preco": 174.7,
+   "preco_lista": 183.89,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6554482539"
-  },
-  {
-   "item": "eternauta-segunda-parte",
-   "loja": "Leitura",
-   "titulo": "O Eternauta - Segunda Parte (Edição definitiva)",
-   "volume": null,
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/o-eternauta-segunda-parte-edicao-definitiva-hector-oesterheld-francisco-solano-l-9786554482530"
   },
   {
    "item": "fantasma-fase-dc",
@@ -591,10 +591,10 @@
    "loja": "Loja Mythos",
    "titulo": "O FANTASMA ? A FASE DC",
    "volume": null,
-   "preco": 259.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "preco": 168.94,
+   "preco_lista": 259.9,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
    "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-o-fantasma-a-fase-dc-junho2026"
   },
   {
@@ -635,22 +635,11 @@
    "loja": "Amazon Brasil",
    "titulo": "As Guerras de Lucas – Episódio 2",
    "volume": 2,
-   "preco": 85.43,
+   "preco": 87.49,
    "preco_lista": 149.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6598916925"
-  },
-  {
-   "item": "guerras-de-lucas-2",
-   "loja": "Comix Zone",
-   "titulo": "As Guerras de Lucas – Episódio II",
-   "volume": null,
-   "preco": 149.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo is_in_stock | botão de compra ativo + JSON-LD instock",
-   "url": "https://comixzone.com.br/produto/as-guerras-de-lucas-volume-2/"
   },
   {
    "item": "guerras-de-lucas-2",
@@ -724,7 +713,7 @@
    "titulo": "O Melhor Da DC - Lanterna Verde: O Outro Lanterna Verde da Terra",
    "volume": null,
    "preco": 172.43,
-   "preco_lista": null,
+   "preco_lista": 229.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525946530"
@@ -753,22 +742,11 @@
   },
   {
    "item": "nossos-melhores-amigos-friends",
-   "loja": "Comix Zone",
-   "titulo": "Nossos Melhores Amigos – A Verdadeira História de Friends",
-   "volume": null,
-   "preco": 90.95,
-   "preco_lista": 129.9,
-   "disponivel": true,
-   "motivo": "Woo is_in_stock | botão de compra ativo + JSON-LD instock",
-   "url": "https://comixzone.com.br/produto/nossos-melhores-amigos/"
-  },
-  {
-   "item": "nossos-melhores-amigos-friends",
    "loja": "Amazon Brasil",
    "titulo": "Nossos Melhores Amigos – A Verdadeira História de Friends (Volume Único)",
    "volume": null,
-   "preco": 129.9,
-   "preco_lista": 32.49,
+   "preco": 116.91,
+   "preco_lista": 129.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6584191206"
@@ -899,7 +877,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Supergirl: o mundo",
    "volume": null,
-   "preco": 77.57,
+   "preco": 68.83,
    "preco_lista": 105.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -954,7 +932,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Superman: Mundos Em Guerra Vol. 2",
    "volume": 2,
-   "preco": 108.33,
+   "preco": 100.06,
    "preco_lista": 139.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1001,7 +979,7 @@
    "preco": 139.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify variant.available | HTTP 429",
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/superman-mundos-em-guerra-vol-02"
   },
   {
@@ -1083,6 +1061,17 @@
   },
   {
    "item": "superman-quatro-estacoes-bolso",
+   "loja": "Amazon Brasil",
+   "titulo": "Superman: As Quatro Estações (DC de Bolso)",
+   "volume": null,
+   "preco": 47.0,
+   "preco_lista": 56.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/652593916X"
+  },
+  {
+   "item": "superman-quatro-estacoes-bolso",
    "loja": "Leitura",
    "titulo": "Superman: As Quatro Estações (DC de Bolso)",
    "volume": null,
@@ -1091,17 +1080,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/superman-as-quatro-estacoes-dc-de-bolso-tim-sale-9786525939162"
-  },
-  {
-   "item": "superman-quatro-estacoes-bolso",
-   "loja": "Amazon Brasil",
-   "titulo": "Superman: As Quatro Estações (DC de Bolso)",
-   "volume": null,
-   "preco": 52.22,
-   "preco_lista": 56.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/652593916X"
   },
   {
    "item": "superman-quatro-estacoes-bolso",
@@ -1174,7 +1152,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 6 | Reimpressão",
    "volume": 6,
-   "preco": 88.24,
+   "preco": 88.13,
    "preco_lista": 149.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1254,7 +1232,7 @@
    "preco": 89.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
+   "motivo": "Shopify variant.available | HTTP 429",
    "url": "https://tavernadorei.com.br/products/tartarugas-ninja-preto-branco-verde"
   },
   {
