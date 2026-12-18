@@ -1,6 +1,6 @@
 {
  "serie": "Air Gear",
- "quando": "2026-12-17 11:12",
+ "quando": "2026-12-18 10:50",
  "achados": [
   {
    "loja": "Enjoei",
@@ -66,7 +66,7 @@
   {
    "loja": "Enjoei",
    "titulo": "mangá air gear volume 2 oh! great",
-   "preco": 14.0,
+   "preco": 13.0,
    "volumes": [
     2
    ],
@@ -74,18 +74,6 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/manga-air-gear-volume-2-oh-great-156418025"
-  },
-  {
-   "loja": "Enjoei",
-   "titulo": "manga air gear #4",
-   "preco": 10.0,
-   "volumes": [
-    4
-   ],
-   "volumes_txt": "4",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/manga-air-gear-4-59936836"
   },
   {
    "loja": "Enjoei",
@@ -124,6 +112,18 @@
    "url": "https://www.enjoei.com.br/p/manga-air-gear-volume-11-145850308"
   },
   {
+   "loja": "OLX",
+   "titulo": "AIR GEAR volume 18 - Edição Panini, ótimo estado",
+   "preco": 20.0,
+   "volumes": [
+    18
+   ],
+   "volumes_txt": "18",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/air-gear-volume-18-edicao-panini-otimo-estado-1492159708"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "mangá air gear volume 18 oh!great",
    "preco": 22.0,
@@ -146,6 +146,30 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/manga-air-gear-volume-24-153314922"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "AIR GEAR volume 29 - Edição Panini, NOVO, LACRADO",
+   "preco": 30.0,
+   "volumes": [
+    29
+   ],
+   "volumes_txt": "29",
+   "novo": true,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/air-gear-volume-29-edicao-panini-novo-lacrado-1492157279"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Air Gear Volume 33 lacrado",
+   "preco": 60.0,
+   "volumes": [
+    33
+   ],
+   "volumes_txt": "33",
+   "novo": true,
+   "uf": "BA",
+   "url": "https://ba.olx.com.br/grande-salvador/livros-e-revistas/air-gear-volume-33-lacrado-1554863676"
   }
  ]
 }

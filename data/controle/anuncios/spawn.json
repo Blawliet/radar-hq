@@ -1,7 +1,19 @@
 {
  "serie": "Spawn (mensal)",
- "quando": "2026-12-17 11:17",
+ "quando": "2026-12-18 10:54",
  "achados": [
+  {
+   "loja": "OLX",
+   "titulo": "Spawn origem ed Pixel vol 1",
+   "preco": 42.0,
+   "volumes": [
+    1
+   ],
+   "volumes_txt": "1",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/regiao-de-juazeiro-do-norte-e-sobral/livros-e-revistas/spawn-origem-ed-pixel-vol-1-1481308868"
+  },
   {
    "loja": "Enjoei",
    "titulo": "hq rara spawn: the impaler #1",
@@ -25,18 +37,6 @@
    "novo": false,
    "uf": "CE",
    "url": "https://ce.olx.com.br/regiao-de-juazeiro-do-norte-e-sobral/livros-e-revistas/spawn-compendium-vol-1-1500586391"
-  },
-  {
-   "loja": "OLX",
-   "titulo": "Spawn Especial Vol. 2 Feudo de Sangue Capa Dura Panini",
-   "preco": 30.0,
-   "volumes": [
-    2
-   ],
-   "volumes_txt": "2",
-   "novo": false,
-   "uf": "SP",
-   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/spawn-especial-vol-2-feudo-de-sangue-capa-dura-panini-1429850501"
   },
   {
    "loja": "OLX",
@@ -100,6 +100,18 @@
   },
   {
    "loja": "Enjoei",
+   "titulo": "kit: 5 revistas spawn - números 96, 97, 98, 99, 102",
+   "preco": 30.0,
+   "volumes": [
+    5
+   ],
+   "volumes_txt": "5",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/kit-5-revistas-spawn-numeros-96-97-98-99-102-155913761"
+  },
+  {
+   "loja": "Enjoei",
    "titulo": "spawn #006",
    "preco": 15.0,
    "volumes": [
@@ -121,6 +133,65 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/hq-spawn-numero-6-editora-abril-118649774"
+  },
+  {
+   "loja": "Enjoei",
+   "titulo": "kit: 6 revistas spawn - números 11, 12, 15, 16, 19, 20",
+   "preco": 30.0,
+   "volumes": [
+    6,
+    11,
+    12,
+    15,
+    16,
+    19,
+    20
+   ],
+   "volumes_txt": "6, 11, 12, 15, 16, 19, 20",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/kit-6-revistas-spawn-numeros-11-12-15-16-19-20-155914295"
+  },
+  {
+   "loja": "Enjoei",
+   "titulo": "kit 7 revistas spawn números 31 32 33 35 36 41 53",
+   "preco": 34.0,
+   "volumes": [
+    7,
+    31,
+    32,
+    33,
+    35,
+    36
+   ],
+   "volumes_txt": "7, 31, 32, 33, 35, 36",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/kit-7-revistas-spawn-numeros-31-32-33-35-36-41-53-155914019"
+  },
+  {
+   "loja": "Enjoei",
+   "titulo": "coleção 7 fitas vhs spawn todd mcfarlane",
+   "preco": 196.0,
+   "volumes": [
+    7
+   ],
+   "volumes_txt": "7",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/colecao-7-fitas-vhs-spawn-todd-mcfarlane-154739407"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Spawn Call of Duty Modern Warfare II | McFarlane 7?",
+   "preco": 300.0,
+   "volumes": [
+    7
+   ],
+   "volumes_txt": "7",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/hobbies-e-colecoes/spawn-call-of-duty-modern-warfare-ii-mcfarlane-7-1561803421"
   },
   {
    "loja": "Enjoei",
