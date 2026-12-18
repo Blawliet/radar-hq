@@ -1,6 +1,6 @@
 {
  "serie": "Inuyasha (Wideban)",
- "quando": "2026-12-17 11:06",
+ "quando": "2026-12-18 10:44",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -129,7 +129,7 @@
    "volumes": [
     4
    ],
-   "preco": 65.68,
+   "preco": 65.66,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -292,6 +292,18 @@
    "url": "https://www.rika.com.br/inuyasha-wideban--07-14009437/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Inuyasha Vol. 08 - Wideban: Edição Brasileira",
+   "volumes": [
+    8
+   ],
+   "preco": 49.62,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555944927"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Inuyasha vol. 08 - wideban",
    "volumes": [
@@ -302,18 +314,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/inuyasha-vol-08-wideban-rumiko-takahashi-9786555944921"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Inuyasha Vol. 08 - Wideban: Edição Brasileira",
-   "volumes": [
-    8
-   ],
-   "preco": 62.02,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555944927"
   },
   {
    "loja": "Rika Comic Shop",
@@ -405,7 +405,7 @@
    "volumes": [
     12
    ],
-   "preco": 61.64,
+   "preco": 69.41,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -801,7 +801,7 @@
    "volumes": [
     21
    ],
-   "preco": 71.92,
+   "preco": 66.74,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
