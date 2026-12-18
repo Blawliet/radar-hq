@@ -1,6 +1,6 @@
 {
  "serie": "Dr. Stone",
- "quando": "2026-12-17 10:51",
+ "quando": "2026-12-18 10:29",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -85,18 +85,6 @@
    "url": "https://www.livrariascuritiba.com.br/dr--stone-8-lv457733/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Dr. stone vol. 8",
-   "volumes": [
-    8
-   ],
-   "preco": 29.49,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/dr-stone-vol-8-riichiro-inagaki-9788542624199"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Dr. Stone # 08",
    "volumes": [
@@ -119,6 +107,18 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma frances)",
    "url": "https://www.amazon.com.br/dp/B07YCT39V7"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dr. stone vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/dr-stone-vol-8-riichiro-inagaki-9788542624199"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -357,7 +357,7 @@
    "preco": 47.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
+   "motivo": "Shopify variant.available | HTTP 429",
    "url": "https://tavernadorei.com.br/products/dr-stone-vol-15"
   },
   {
@@ -618,7 +618,7 @@
    "volumes": [
     19
    ],
-   "preco": 42.28,
+   "preco": 42.23,
    "preco_lista": 47.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -793,18 +793,6 @@
    "url": "https://leitura.com.br/produto/dr-stone-vol-21-riichiro-inagaki-9786559606177"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Dr. stone vol. 21",
-   "volumes": [
-    21
-   ],
-   "preco": 43.42,
-   "preco_lista": 45.71,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559606171"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Dr. Stone - Edição 21",
    "volumes": [
@@ -815,6 +803,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/dr-stone-edic-o-21.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. stone vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 44.94,
+   "preco_lista": 47.31,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559606171"
   },
   {
    "loja": "Amora Bookstore",
@@ -887,6 +887,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/dr-stone-22/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. Stone - Tome 22: Our stone world (French Edition)",
+   "volumes": [
+    22
+   ],
+   "preco": 24.82,
+   "preco_lista": 31.02,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B0BJ534SJC"
   },
   {
    "loja": "Taverna do Rei",
@@ -1214,11 +1226,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Capitão Tsubasa #07 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     27
    ],
-   "preco": 63.6,
+   "preco": 46.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
