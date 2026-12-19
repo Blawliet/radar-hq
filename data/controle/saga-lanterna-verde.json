@@ -1,6 +1,6 @@
 {
  "serie": "A Saga do Lanterna Verde",
- "quando": "2026-12-18 10:40",
+ "quando": "2026-12-19 10:06",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -71,18 +71,6 @@
    "url": "https://panini.com.br/a-saga-do-lanterna-verde-02"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "A Saga do Lanterna Verde 03",
-   "volumes": [
-    3
-   ],
-   "preco": 35.9,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525936411"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "A Saga Do Lanterna Verde 3",
    "volumes": [
@@ -105,6 +93,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-03-gibbons-dave-9786525936413"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A Saga do Lanterna Verde 03",
+   "volumes": [
+    3
+   ],
+   "preco": 35.9,
+   "preco_lista": 47.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525936411"
   },
   {
    "loja": "Loja Panini",
@@ -163,7 +163,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6525940486"
   },
   {
@@ -184,23 +184,11 @@
    "volumes": [
     6
    ],
-   "preco": 42.31,
+   "preco": 34.5,
    "preco_lista": 45.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525941628"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "A saga do lanterna verde 06",
-   "volumes": [
-    6
-   ],
-   "preco": 42.31,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-06-sciver-ethan-van-9786525941622"
   },
   {
    "loja": "Comic Boom",
@@ -247,7 +235,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555169672"
   },
   {
@@ -271,7 +259,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6525953316"
   },
   {
@@ -299,18 +287,6 @@
    "url": "https://www.livrariascuritiba.com.br/a-saga-do-lanterna-verde-9-lv551282/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "A saga do lanterna verde 09",
-   "volumes": [
-    9
-   ],
-   "preco": 36.75,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525951771"
-  },
-  {
    "loja": "Leitura",
    "titulo": "A saga do lanterna verde 09",
    "volumes": [
@@ -335,6 +311,18 @@
    "url": "https://panini.com.br/a-saga-do-lanterna-verde-09"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do lanterna verde 09",
+   "volumes": [
+    9
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525951771"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "A Saga Do Lanterna Verde 10",
    "volumes": [
@@ -345,6 +333,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/a-saga-do-lanterna-verde-10-lv553980/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A Saga do Lanterna Verde 10",
+   "volumes": [
+    10
+   ],
+   "preco": 37.32,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525951291"
   },
   {
    "loja": "Leitura",
@@ -369,18 +369,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/a-saga-do-lanterna-verde-10"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "A Saga do Lanterna Verde 10",
-   "volumes": [
-    10
-   ],
-   "preco": 49.27,
-   "preco_lista": 51.89,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525951291"
   },
   {
    "loja": "Loja Panini",
@@ -419,6 +407,18 @@
    "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-11-geoff-johns-9786525945637"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do lanterna verde 11",
+   "volumes": [
+    11
+   ],
+   "preco": 46.76,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525945631"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "A Saga Do Lanterna Verde 11",
    "volumes": [
@@ -429,18 +429,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/a-saga-do-lanterna-verde-11"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "A saga do lanterna verde 11",
-   "volumes": [
-    11
-   ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525945631"
   },
   {
    "loja": "Comic Boom",
@@ -472,11 +460,23 @@
    "volumes": [
     12
    ],
-   "preco": 43.98,
+   "preco": 43.82,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-12-geoff-johns-9786562528220"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do lanterna verde 12",
+   "volumes": [
+    12
+   ],
+   "preco": 44.82,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6562528224"
   },
   {
    "loja": "Loja Panini",
@@ -491,30 +491,6 @@
    "url": "https://panini.com.br/a-saga-do-lanterna-verde-12"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "A saga do lanterna verde 12",
-   "volumes": [
-    12
-   ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6562528224"
-  },
-  {
-   "loja": "Comic Boom",
-   "titulo": "A Saga do Lanterna Verde #12",
-   "volumes": [
-    12
-   ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://comicboom.com.br/a-saga-do-lanterna-verde-12"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "A Saga Do Lanterna Verde 13",
    "volumes": [
@@ -527,18 +503,6 @@
    "url": "https://panini.com.br/a-saga-do-lanterna-verde-13"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "A saga do lanterna verde 13",
-   "volumes": [
-    13
-   ],
-   "preco": 49.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6562525748"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "A Saga Do Lanterna Verde 13",
    "volumes": [
@@ -549,6 +513,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/a-saga-do-lanterna-verde-13-lv561765/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do lanterna verde 13",
+   "volumes": [
+    13
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6562525748"
   },
   {
    "loja": "Leitura",
