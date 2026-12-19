@@ -1,6 +1,6 @@
 {
  "serie": "Dr. Stone",
- "quando": "2026-12-18 10:29",
+ "quando": "2026-12-19 09:55",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -85,6 +85,18 @@
    "url": "https://www.livrariascuritiba.com.br/dr--stone-8-lv457733/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Dr. stone vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 29.49,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/dr-stone-vol-8-riichiro-inagaki-9788542624199"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Dr. Stone # 08",
    "volumes": [
@@ -107,18 +119,6 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma frances)",
    "url": "https://www.amazon.com.br/dp/B07YCT39V7"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Dr. stone vol. 8",
-   "volumes": [
-    8
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/dr-stone-vol-8-riichiro-inagaki-9788542624199"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -357,7 +357,7 @@
    "preco": 47.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify variant.available | HTTP 429",
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/dr-stone-vol-15"
   },
   {
@@ -793,6 +793,18 @@
    "url": "https://leitura.com.br/produto/dr-stone-vol-21-riichiro-inagaki-9786559606177"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. stone vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 43.42,
+   "preco_lista": 45.71,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559606171"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Dr. Stone - Edição 21",
    "volumes": [
@@ -803,18 +815,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/dr-stone-edic-o-21.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Dr. stone vol. 21",
-   "volumes": [
-    21
-   ],
-   "preco": 44.94,
-   "preco_lista": 47.31,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559606171"
   },
   {
    "loja": "Amora Bookstore",
@@ -949,6 +949,18 @@
    "url": "https://leitura.com.br/produto/dr-stone-23-riichiro-inagaki-9786559602308"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. stone - 23",
+   "volumes": [
+    23
+   ],
+   "preco": 40.7,
+   "preco_lista": 43.07,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559602303"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Dr. Stone - Edição 23 (Reimpressão)",
    "volumes": [
@@ -959,18 +971,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/dr-stone-edic-o-23.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Dr. stone - 23",
-   "volumes": [
-    23
-   ],
-   "preco": 44.94,
-   "preco_lista": 47.31,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559602303"
   },
   {
    "loja": "Amora Bookstore",
@@ -1149,7 +1149,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/655982778X"
   },
   {
@@ -1213,28 +1213,28 @@
    "url": "https://panini.com.br/dr-stone-vol-27"
   },
   {
+   "loja": "Mirane Comics",
+   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    27
+   ],
+   "preco": 45.5,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/dr-stone-27/"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Dr. Stone Vol. 27",
    "volumes": [
     27
    ],
-   "preco": 37.18,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/dr-stone-vol-27-riichiro-inagaki-9786525928913"
-  },
-  {
-   "loja": "Mirane Comics",
-   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
-   "volumes": [
-    27
-   ],
-   "preco": 46.5,
+   "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/dr-stone-27/"
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/dr-stone-vol-27-riichiro-inagaki-9786525928913"
   }
  ]
 }
