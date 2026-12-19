@@ -1,6 +1,6 @@
 {
  "serie": "Spawn Origens",
- "quando": "2026-12-18 10:19",
+ "quando": "2026-12-19 09:44",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -22,19 +22,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Spawn: Origens Vol. 23 + Spawn Apresenta: Sam & Twitch Vol. 3",
-   "volumes": [
-    3,
-    23
-   ],
-   "preco": 130.28,
-   "preco_lista": 137.14,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9GH17W"
-  },
   {
    "loja": "Amazon Brasil",
    "titulo": "Coleção Spawn: Origens Vol. 7 A 12",
@@ -87,18 +74,6 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525924820"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn: Origens Vol. 12",
-   "volumes": [
-    12
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0FSJL3VN6"
   },
   {
    "loja": "Amazon Brasil",
@@ -169,7 +144,7 @@
    "preco": 49.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
+   "motivo": "Shopify variant.available | HTTP 429",
    "url": "https://tavernadorei.com.br/products/spawn-origens-vol-15"
   },
   {
@@ -561,6 +536,18 @@
    "url": "https://www.livrariascuritiba.com.br/spawn--origens-22-lv550039/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn: origens vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": 39.71,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525948703"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Spawn: origens vol. 22",
    "volumes": [
@@ -583,18 +570,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/spawn-origens-vol-22"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn: origens vol. 22",
-   "volumes": [
-    22
-   ],
-   "preco": 49.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525948703"
   },
   {
    "loja": "Amazon Brasil",
@@ -730,18 +705,6 @@
    "url": "https://www.livrariascuritiba.com.br/spawn--origens-25-lv554639/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn: Origens Vol. 25",
-   "volumes": [
-    25
-   ],
-   "preco": 38.28,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525946786"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Spawn: Origens Vol. 25",
    "volumes": [
@@ -752,6 +715,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/spawn-origens-vol-25-lan-medina-9786525946788"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn: Origens Vol. 25",
+   "volumes": [
+    25
+   ],
+   "preco": 46.69,
+   "preco_lista": 49.15,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525946786"
   },
   {
    "loja": "Comic Boom",
@@ -800,18 +775,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525945151"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Spawn: Origens Vol. 26",
-   "volumes": [
-    26
-   ],
-   "preco": 49.9,
-   "preco_lista": 49.9,
-   "disponivel": false,
-   "motivo": "Magento IN_STOCK | JSON-LD diz outofstock",
-   "url": "https://panini.com.br/spawn-origens-vol-26"
   },
   {
    "loja": "Comic Boom",
@@ -903,7 +866,7 @@
    "volumes": [
     28
    ],
-   "preco": 50.55,
+   "preco": 50.37,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
