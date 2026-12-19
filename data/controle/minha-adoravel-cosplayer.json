@@ -1,6 +1,6 @@
 {
  "serie": "Minha Adorável Cosplayer",
- "quando": "2026-12-18 10:17",
+ "quando": "2026-12-19 09:43",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -119,18 +119,6 @@
    "url": "https://www.amazon.com.br/dp/6525911621"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Sono bisque doll 02",
-   "volumes": [
-    2
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/sono-bisque-doll-02-shinichi-fukuda-9786525911625"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Sono Bisque Doll - Minha Adorável Cosplayer - Vol.03",
    "volumes": [
@@ -165,6 +153,18 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-03-shinichi-fukuda-9786525909882"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Sono bisque doll: minha adorável cosplayer 04",
+   "volumes": [
+    4
+   ],
+   "preco": 32.48,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-04-shinichi-fukuda-9786525907437"
   },
   {
    "loja": "Comix Book Shop",
@@ -215,18 +215,6 @@
    "url": "https://www.amazon.com.br/dp/6525907438"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Sono bisque doll: minha adorável cosplayer 04",
-   "volumes": [
-    4
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-04-shinichi-fukuda-9786525907437"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Sono Bisque Doll - Minha Adorável Cosplayer - Vol.05",
    "volumes": [
@@ -263,6 +251,18 @@
    "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-05-fukuda-shinichi-9786525905044"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Sono bisque doll: minha adorável cosplayer 06",
+   "volumes": [
+    6
+   ],
+   "preco": 34.11,
+   "preco_lista": 37.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525922534"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Sono Bisque Doll - Minha Adorável Cosplayer - Vol.06",
    "volumes": [
@@ -275,18 +275,6 @@
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-06"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Sono bisque doll: minha adorável cosplayer 06",
-   "volumes": [
-    6
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6525922534"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Sono bisque doll: minha adorável cosplayer 06",
    "volumes": [
@@ -297,18 +285,6 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-06-shinichi-fukuda-9786525922539"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Sono bisque doll: minha adorável cosplayer 07",
-   "volumes": [
-    7
-   ],
-   "preco": 40.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-07-shinichi-fukuda-9786525920610"
   },
   {
    "loja": "Taverna do Rei",
@@ -333,6 +309,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525920612"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Sono bisque doll: minha adorável cosplayer 07",
+   "volumes": [
+    7
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-07-shinichi-fukuda-9786525920610"
   },
   {
    "loja": "Comic Boom",
@@ -400,7 +388,7 @@
    "volumes": [
     8
    ],
-   "preco": 39.9,
+   "preco": 38.85,
    "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -417,18 +405,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/minha-adoravel-cosplayer-8/"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Sono Bisque Doll - Minha Adorável Cosplayer - Vol.08",
-   "volumes": [
-    8
-   ],
-   "preco": 40.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-08"
   },
   {
    "loja": "Comix Book Shop",
@@ -479,8 +455,20 @@
    "url": "https://panini.com.br/sono-bisque-doll-minha-adoravel-cosplayer-08-edicao-especial"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Sono Bisque Doll - Minha Adorável Cosplayer - Vol.08",
+   "volumes": [
+    8
+   ],
+   "preco": 40.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-08"
+  },
+  {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     8
    ],
@@ -680,7 +668,7 @@
    "preco": 35.9,
    "preco_lista": 47.9,
    "disponivel": true,
-   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/sono-bisque-doll-14-lv531774/p"
   },
   {
@@ -701,8 +689,8 @@
    "volumes": [
     14
    ],
-   "preco": 49.23,
-   "preco_lista": 4.71,
+   "preco": 50.52,
+   "preco_lista": 53.18,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525936853"
@@ -781,7 +769,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     15
    ],
