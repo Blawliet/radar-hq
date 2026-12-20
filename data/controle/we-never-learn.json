@@ -1,6 +1,6 @@
 {
  "serie": "We Never Learn",
- "quando": "2026-12-19 09:26",
+ "quando": "2026-12-20 09:33",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -68,6 +68,42 @@
    "url": "https://amorabookstore.com.br/produto/we-never-learn-pacote-1-ao-4/"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção We Never Learn Vol. 1 A 6",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "preco": 188.17,
+   "preco_lista": 198.07,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HM9FTKF7"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit We Never Learn Vol. 1 ao 8",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "preco": 213.94,
+   "preco_lista": 225.2,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0GMVD992X"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Kit We Never Learn Vol. 1 ao 8",
    "volumes": [
@@ -88,19 +124,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Coleção We Never Learn Vol. 4 + We Never Learn Volume 2 + We Never Learn",
-   "volumes": [
-    2,
-    4
-   ],
-   "preco": 96.23,
-   "preco_lista": 101.3,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9C8Z92"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Coleção We Never Learn Vol. 2 A 5",
    "volumes": [
     2,
@@ -110,8 +133,8 @@
    ],
    "preco": 126.88,
    "preco_lista": 133.56,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HM9NGHY6"
   },
   {
@@ -123,8 +146,8 @@
    ],
    "preco": 96.75,
    "preco_lista": 101.84,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HM9J7NQS"
   },
   {
@@ -177,19 +200,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Coleção We Never Learn Vol. 7 + We Never Learn Vol. 4 + We Never Learn",
-   "volumes": [
-    4,
-    7
-   ],
-   "preco": 94.7,
-   "preco_lista": 99.68,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9L3M34"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Kit We Never Learn Vol. 6 + We never learn vol. 5 + We Never Learn Vol. 4",
    "volumes": [
     4,
@@ -223,7 +233,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555129972"
   },
   {
@@ -295,7 +305,7 @@
    "preco": 11.42,
    "preco_lista": 33.9,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6559601684"
   },
   {
@@ -312,15 +322,16 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "We never learn vol. 6",
+   "titulo": "Coleção We Never Learn Vol. 6 + We never learn vol. 5 + We Never Learn",
    "volumes": [
+    5,
     6
    ],
-   "preco": 15.9,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559822796"
+   "preco": 96.23,
+   "preco_lista": 101.3,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HM96X43S"
   },
   {
    "loja": "Loja Panini",
@@ -360,6 +371,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "We never learn vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 15.9,
+   "preco_lista": 33.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559822796"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Coleção We Never Learn Vol. 6 + We Never Learn Vol. 7 + We Never Learn",
    "volumes": [
     6,
@@ -367,8 +390,8 @@
    ],
    "preco": 94.7,
    "preco_lista": 99.68,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HMB29YSB"
   },
   {
@@ -420,18 +443,6 @@
    "url": "https://panini.com.br/we-never-learn-vol-7-amwnl007r"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn vol. 7",
-   "volumes": [
-    7
-   ],
-   "preco": 19.0,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559821218"
-  },
-  {
    "loja": "Leitura",
    "titulo": "We never learn vol. 7",
    "volumes": [
@@ -445,20 +456,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Coleção We Never Learn Vol. 7 A 12",
+   "titulo": "We never learn vol. 7",
    "volumes": [
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
+    7
    ],
-   "preco": 181.02,
-   "preco_lista": 190.55,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9NWPG9"
+   "preco": 19.0,
+   "preco_lista": 33.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559821218"
   },
   {
    "loja": "Taverna do Rei",
@@ -509,18 +515,6 @@
    "url": "https://www.rika.com.br/we-never-learn--8-14008572/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn vol. 8",
-   "volumes": [
-    8
-   ],
-   "preco": 27.9,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559820106"
-  },
-  {
    "loja": "Leitura",
    "titulo": "We never learn vol. 8",
    "volumes": [
@@ -531,6 +525,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/we-never-learn-vol-8-tsutsui-taishi-9786559820108"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "We never learn vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 27.9,
+   "preco_lista": 33.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559820106"
   },
   {
    "loja": "Taverna do Rei",
@@ -581,18 +587,6 @@
    "url": "https://panini.com.br/we-never-learn-vol-9-amwnl009r"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn vol. 9",
-   "volumes": [
-    9
-   ],
-   "preco": 16.95,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/655960926X"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "We Never Learn 9",
    "volumes": [
@@ -618,16 +612,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Coleção We Never Learn Vol. 10 + We Never Learn Vol. 9 + We Never Learn",
+   "titulo": "We never learn vol. 9",
    "volumes": [
-    9,
-    10
+    9
    ],
-   "preco": 94.7,
-   "preco_lista": 99.68,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9HX4H5"
+   "preco": 16.95,
+   "preco_lista": 33.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/655960926X"
   },
   {
    "loja": "Taverna do Rei",
@@ -642,6 +635,19 @@
    "url": "https://tavernadorei.com.br/products/we-never-learn-vol-09"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção We Never Learn Vol. 10 + We Never Learn Vol. 9 + We Never Learn",
+   "volumes": [
+    9,
+    10
+   ],
+   "preco": 94.7,
+   "preco_lista": 99.68,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HM9HX4H5"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "We Never Learn 10",
    "volumes": [
@@ -652,18 +658,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/we-never-learn-10-lv478867/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn vol. 10",
-   "volumes": [
-    10
-   ],
-   "preco": 13.29,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559607968"
   },
   {
    "loja": "Comix Book Shop",
@@ -715,16 +709,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Coleção We Never Learn Vol. 11 + We Never Learn Vol. 10 + We Never Learn",
+   "titulo": "We never learn vol. 10",
    "volumes": [
-    10,
-    11
+    10
    ],
-   "preco": 90.63,
-   "preco_lista": 95.4,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9KWL9H"
+   "preco": 25.32,
+   "preco_lista": 33.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559607968"
   },
   {
    "loja": "Taverna do Rei",
@@ -740,15 +733,16 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "We never learn vol. 11",
+   "titulo": "Coleção We Never Learn Vol. 11 + We Never Learn Vol. 10 + We Never Learn",
    "volumes": [
+    10,
     11
    ],
-   "preco": 12.51,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559606821"
+   "preco": 90.63,
+   "preco_lista": 95.4,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HM9KWL9H"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -799,6 +793,18 @@
    "url": "https://www.rika.com.br/we-never-learn--11-14008575/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "We never learn vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 12.51,
+   "preco_lista": 29.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559606821"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "We Never Learn - Vol.11",
    "volumes": [
@@ -807,7 +813,7 @@
    "preco": 29.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify variant.available | HTTP 429",
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/we-never-learn-vol-11"
   },
   {
@@ -859,20 +865,6 @@
    "url": "https://comicboom.com.br/we-never-learn-12"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção We Never Vol. 12 + We Never Learn Vol. 13 + We Never Learn Vol. 14",
-   "volumes": [
-    12,
-    13,
-    14
-   ],
-   "preco": 99.29,
-   "preco_lista": 104.52,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9GCFW3"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "We Never Learn - Vol.12",
    "volumes": [
@@ -893,20 +885,8 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6559606031"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": 14.04,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559605248"
   },
   {
    "loja": "Comix Book Shop",
@@ -957,6 +937,18 @@
    "url": "https://comicboom.com.br/we-never-learn-13"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "We never learn vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 14.04,
+   "preco_lista": 33.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559605248"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "We Never Learn - Vol.13",
    "volumes": [
@@ -965,7 +957,7 @@
    "preco": 33.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify variant.available | HTTP 429",
+   "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/we-never-learn-vol-13"
   },
   {
@@ -1029,6 +1021,18 @@
    "url": "https://comicboom.com.br/we-never-learn-14"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "We never learn vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": 29.9,
+   "preco_lista": 33.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559604535"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "We Never Learn nº 15",
    "volumes": [
@@ -1061,20 +1065,8 @@
    "preco": 47.0,
    "preco_lista": 47.0,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/we-never-learn--15-14009037/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn - 15",
-   "volumes": [
-    15
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6559603016"
   },
   {
    "loja": "Leitura",
@@ -1089,18 +1081,6 @@
    "url": "https://leitura.com.br/produto/we-never-learn-16-tsutsui-taishi-9786559824441"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn - 16",
-   "volumes": [
-    16
-   ],
-   "preco": 22.07,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559824446"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "We Never Learn 16",
    "volumes": [
@@ -1111,6 +1091,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/we-never-learn-16-lv486810/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "We never learn - 16",
+   "volumes": [
+    16
+   ],
+   "preco": 22.07,
+   "preco_lista": 33.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559824446"
   },
   {
    "loja": "Taverna do Rei",
@@ -1159,18 +1151,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/we-never-learn-17-lv488023/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn - 17",
-   "volumes": [
-    17
-   ],
-   "preco": 29.9,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/652590367X"
   },
   {
    "loja": "Rika Comic Shop",
@@ -1245,18 +1225,6 @@
    "url": "https://www.rika.com.br/we-never-learn--18-14009040/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn -18",
-   "volumes": [
-    18
-   ],
-   "preco": 29.9,
-   "preco_lista": 33.9,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma japones)",
-   "url": "https://www.amazon.com.br/dp/6525902215"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "We Never Learn - Vol.18",
    "volumes": [
@@ -1279,18 +1247,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/we-never-learn-19-taishi-tsutsui-9786525901138"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn - 19",
-   "volumes": [
-    19
-   ],
-   "preco": 29.9,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525901138"
   },
   {
    "loja": "Taverna do Rei",
@@ -1322,8 +1278,8 @@
    "volumes": [
     20
    ],
-   "preco": 30.51,
-   "preco_lista": 33.9,
+   "preco": 89.91,
+   "preco_lista": 99.9,
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/we-never-learn-n-20.html"
@@ -1337,7 +1293,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6559829383"
   },
   {
@@ -1372,8 +1328,8 @@
    ],
    "preco": 26.9,
    "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6559828182"
   }
  ]
