@@ -1,6 +1,6 @@
 {
  "serie": "Spawn Origens",
- "quando": "2026-12-19 09:44",
+ "quando": "2026-12-20 09:52",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -143,9 +143,24 @@
    ],
    "preco": 49.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify variant.available | HTTP 429",
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/spawn-origens-vol-15"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Spawn: Origens Vol. 16 a 19",
+   "volumes": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HLWN5ZBD"
   },
   {
    "loja": "Amazon Brasil",
@@ -292,6 +307,18 @@
    "url": "https://comicboom.com.br/spawn-origens-18"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Spawn - Origens - Vol.18",
+   "volumes": [
+    18
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/spawn-origens-vol-18"
+  },
+  {
    "loja": "Mirane Comics",
    "titulo": "Spawn Origens #01",
    "volumes": [
@@ -302,18 +329,6 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/spawn-origens-18/"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Spawn - Origens - Vol.18",
-   "volumes": [
-    18
-   ],
-   "preco": 49.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/spawn-origens-vol-18"
   },
   {
    "loja": "Amazon Brasil",
@@ -472,6 +487,18 @@
    "url": "https://panini.com.br/spawn-origens-vol-21"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Spawn - Origens - Vol.21",
+   "volumes": [
+    21
+   ],
+   "preco": 54.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/spawn-origens-vol-21"
+  },
+  {
    "loja": "Mirane Comics",
    "titulo": "Spawn Origens #01",
    "volumes": [
@@ -484,16 +511,16 @@
    "url": "https://miranecomics.com.br/produtos/spawn-origens-21/"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Spawn - Origens - Vol.21",
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Spawn: Origens Vol. 21 + Spawn: Origens Vol + Spawn: Origens Vol",
    "volumes": [
     21
    ],
-   "preco": 54.9,
+   "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/spawn-origens-vol-21"
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9KJT3D"
   },
   {
    "loja": "Amazon Brasil",
@@ -510,18 +537,6 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9DH5K6"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Spawn: Origens Vol. 21 + Spawn: Origens Vol + Spawn: Origens Vol",
-   "volumes": [
-    21
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9KJT3D"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -662,8 +677,8 @@
    "volumes": [
     24
    ],
-   "preco": 46.69,
-   "preco_lista": 49.15,
+   "preco": 47.4,
+   "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525947626"
@@ -686,10 +701,10 @@
    "volumes": [
     24
    ],
-   "preco": 49.9,
+   "preco": null,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/spawn-origens-vol-24-hine-david-9786525947624"
   },
   {
@@ -770,7 +785,7 @@
    "volumes": [
     26
    ],
-   "preco": 47.3,
+   "preco": 47.29,
    "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
