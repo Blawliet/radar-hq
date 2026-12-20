@@ -1,6 +1,6 @@
 {
  "serie": "A Saga do Flash",
- "quando": "2026-12-19 10:03",
+ "quando": "2026-12-20 10:08",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -43,7 +43,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6525912024"
   },
   {
@@ -79,7 +79,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6525910161"
   },
   {
@@ -107,16 +107,16 @@
    "url": "https://leitura.com.br/produto/a-saga-do-flash-03-larocque-greg-9786525907789"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "A saga do flash 03",
+   "loja": "Comix Book Shop",
+   "titulo": "A Saga Do Flash 03",
    "volumes": [
     3
    ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
-   "url": "https://www.amazon.com.br/dp/6525907780"
+   "preco": 134.91,
+   "preco_lista": 149.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/a-saga-do-flash-03.html"
   },
   {
    "loja": "Amazon Brasil",
@@ -127,7 +127,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6525905419"
   },
   {
@@ -211,7 +211,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6525920485"
   },
   {
@@ -247,7 +247,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6525918324"
   },
   {
@@ -271,7 +271,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6525916534"
   },
   {
@@ -285,18 +285,6 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/a-saga-do-flash-08-mike-wieringo-9786525916538"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "A saga do flash 09",
-   "volumes": [
-    9
-   ],
-   "preco": 29.9,
-   "preco_lista": 39.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525934508"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -321,6 +309,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/a-saga-do-flash-09-jimenez-oscar-9786525934501"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do flash 09",
+   "volumes": [
+    9
+   ],
+   "preco": 29.9,
+   "preco_lista": 39.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525934508"
   },
   {
    "loja": "Loja Panini",
@@ -364,11 +364,23 @@
    "volumes": [
     10
    ],
-   "preco": 37.31,
+   "preco": 34.98,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/a-saga-do-flash-10-ron-lim-9786525930855"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "A Saga Do Flash 10",
+   "volumes": [
+    10
+   ],
+   "preco": 35.91,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/a-saga-do-flash-10.html"
   },
   {
    "loja": "Comic Boom",
@@ -381,18 +393,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/a-saga-do-flash-10"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "A saga do flash 10",
-   "volumes": [
-    10
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
-   "url": "https://www.amazon.com.br/dp/6525930855"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -439,7 +439,7 @@
    "preco": 38.31,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6525928826"
   },
   {
@@ -475,7 +475,7 @@
    "preco": 34.4,
    "preco_lista": 45.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6525925932"
   },
   {
@@ -511,7 +511,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0FSJDRN9D"
   },
   {
@@ -522,8 +522,8 @@
    ],
    "preco": 45.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/652593530X"
   },
   {
@@ -537,18 +537,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/a-saga-do-flash-vol-13"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "A Saga do Flash 14",
-   "volumes": [
-    14
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
-   "url": "https://www.amazon.com.br/dp/6525937655"
   },
   {
    "loja": "Leitura",
@@ -573,6 +561,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-15-lv536770/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "A Saga Do Flash 15",
+   "volumes": [
+    15
+   ],
+   "preco": 41.31,
+   "preco_lista": 45.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/a-saga-do-flash-15.html"
   },
   {
    "loja": "Comic Boom",
@@ -607,7 +607,7 @@
    "preco": 34.4,
    "preco_lista": 45.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6525939267"
   },
   {
@@ -623,18 +623,6 @@
    "url": "https://tavernadorei.com.br/products/a-saga-do-flash-vol-15"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "A Saga do Flash 16",
-   "volumes": [
-    16
-   ],
-   "preco": 34.4,
-   "preco_lista": 45.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525941237"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "A Saga Do Flash 16",
    "volumes": [
@@ -645,6 +633,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-16-lv540178/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "A Saga Do Flash 16",
+   "volumes": [
+    16
+   ],
+   "preco": 41.31,
+   "preco_lista": 45.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/a-saga-do-flash-16.html"
   },
   {
    "loja": "Loja Panini",
@@ -671,6 +671,18 @@
    "url": "https://comicboom.com.br/a-saga-do-flash-16"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "A Saga do Flash 16",
+   "volumes": [
+    16
+   ],
+   "preco": 34.4,
+   "preco_lista": 45.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525941237"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "A Saga Do Flash - Vol.16",
    "volumes": [
@@ -679,20 +691,20 @@
    "preco": 45.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
+   "motivo": "Shopify variant.available | HTTP 429",
    "url": "https://tavernadorei.com.br/products/a-saga-do-flash-vol-16"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "A Saga do Flash 17",
+   "loja": "Comix Book Shop",
+   "titulo": "A Saga Do Flash 17",
    "volumes": [
     17
    ],
-   "preco": 47.31,
+   "preco": 46.71,
    "preco_lista": 51.9,
    "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525941865"
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/a-saga-do-flash-17.html"
   },
   {
    "loja": "Loja Panini",
@@ -717,6 +729,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/a-saga-do-flash-17"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A Saga do Flash 17",
+   "volumes": [
+    17
+   ],
+   "preco": 47.31,
+   "preco_lista": 51.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525941865"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -775,7 +799,7 @@
    "preco": 39.8,
    "preco_lista": 59.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555166460"
   },
   {
@@ -823,7 +847,7 @@
    "preco": 35.9,
    "preco_lista": 47.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6525952026"
   },
   {
@@ -837,6 +861,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-20-lv552557/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do Flash 20",
+   "volumes": [
+    20
+   ],
+   "preco": 49.4,
+   "preco_lista": 54.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/652595147X"
   },
   {
    "loja": "Leitura",
@@ -861,18 +897,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/a-saga-do-flash-20"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "A saga do Flash 20",
-   "volumes": [
-    20
-   ],
-   "preco": 49.4,
-   "preco_lista": 54.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
-   "url": "https://www.amazon.com.br/dp/652595147X"
   },
   {
    "loja": "Loja Panini",
@@ -904,10 +928,10 @@
    "volumes": [
     21
    ],
-   "preco": 47.9,
+   "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6525946611"
   },
   {
@@ -955,7 +979,7 @@
    "preco": 47.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6525945313"
   },
   {
@@ -1003,7 +1027,7 @@
    "preco": 47.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6562528038"
   },
   {
