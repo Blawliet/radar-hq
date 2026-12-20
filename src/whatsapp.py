@@ -178,7 +178,9 @@ class TelegramClient:
     @staticmethod
     def para_html(texto: str) -> str:
         texto = texto.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-        return re.sub(r"\*([^*\n]+)\*", r"<b>\1</b>", texto)
+        texto = re.sub(r"\*([^*\n]+)\*", r"<b>\1</b>", texto)
+        # ⟦123|Nome⟧ = menção pelo ID da conta (pessoa sem @usuario)
+        return re.sub(r"⟦(-?\d+)\|([^⟧]+)⟧", r'<a href="tg://user?id=\1">\2</a>', texto)
 
     def payload(self, texto: str, url_botao: str | None = None) -> dict:
         if len(texto) > 3900:                       # limite do Telegram: 4096 caracteres

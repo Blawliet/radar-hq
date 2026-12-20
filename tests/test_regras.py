@@ -1368,3 +1368,13 @@ def test_telegram_post_sem_preco_pega_preco_na_amazon():
     o = loja.validar(o)
     assert o.disponivel and o.preco == 80.99 and o.preco_lista == 149.98
     assert o.url == "https://link.amazon/B01"
+
+
+def test_marca_pessoas_no_telegram(monkeypatch):
+    from mensagem import marcar
+    from whatsapp import TelegramClient
+    monkeypatch.setenv("TELEGRAM_MARCAR", "Bruno=@bruno_teste;Thiago=123456")
+    assert marcar("Bruno") == "Bruno (@bruno_teste)"
+    assert marcar("Ivan") == "Ivan"
+    html = TelegramClient.para_html("👥 *Para:* " + marcar("Thiago"))
+    assert '<a href="tg://user?id=123456">Thiago</a>' in html

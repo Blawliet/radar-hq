@@ -1,7 +1,13 @@
 """Monta a mensagem no formato obrigatório do WhatsApp."""
 from __future__ import annotations
 
+import os
+from pathlib import Path
+
+import yaml
+
 from models import Decisao, Oferta
+from texto import normalizar
 
 
 def brl(v: float | None) -> str:
@@ -68,6 +74,38 @@ def campos(o: Oferta, d: Decisao) -> list[str]:
     )]
 
 
+def _marcacoes() -> dict[str, str]:
+    """Quem marcar no Telegram, por nome da pessoa.
+
+    Vem do segredo TELEGRAM_MARCAR ("Bruno=@usuario;Thiago=123456789") ou do campo
+    `telegram:` em config/pessoas/<nome>.yaml. "@usuario" vira menção comum; um número é o
+    ID da conta no Telegram e vira menção pelo nome (funciona para quem não tem @)."""
+    m: dict[str, str] = {}
+    pasta = Path(__file__).resolve().parents[1] / "config" / "pessoas"
+    for arq in sorted(pasta.glob("*.yaml")) if pasta.is_dir() else []:
+        try:
+            d = yaml.safe_load(arq.read_text(encoding="utf-8")) or {}
+        except Exception:  # noqa: BLE001
+            continue
+        if d.get("telegram"):
+            m[normalizar(str(d.get("nome") or arq.stem))] = str(d["telegram"]).strip()
+    for par in os.getenv("TELEGRAM_MARCAR", "").replace(",", ";").split(";"):
+        nome, _, quem = par.partition("=")
+        if nome.strip() and quem.strip():
+            m[normalizar(nome)] = quem.strip()
+    return m
+
+
+def marcar(nome: str, marcas: dict[str, str] | None = None) -> str:
+    """Nome com a marcação do Telegram, se houver: "Thiago (@thiago)" ou ⟦123|Thiago⟧."""
+    quem = (marcas if marcas is not None else _marcacoes()).get(normalizar(nome))
+    if not quem:
+        return nome
+    if quem.lstrip("-").isdigit():
+        return f"⟦{quem}|{nome}⟧"
+    return f"{nome} ({quem if quem.startswith('@') else '@' + quem})"
+
+
 def juntar_nomes(nomes: list[str]) -> str:
     nomes = [n for n in nomes if n]
     return nomes[0] if len(nomes) == 1 else ", ".join(nomes[:-1]) + " e " + nomes[-1]
@@ -98,7 +136,8 @@ def montar(o: Oferta, d: Decisao, interessados: list[str] | None = None,
     c = campos(o, d)
     topo = ["🚨 *NOVA OFERTA ENCONTRADA!*"]
     if interessados and any(interessados):
-        topo.append(f"👥 *Para:* {juntar_nomes(interessados)}")
+        marcas = _marcacoes()
+        topo.append(f"👥 *Para:* {juntar_nomes([marcar(n, marcas) for n in interessados if n])}")
     return "\n".join(topo + [
         "",
         f"📖 *Título:* {c[0]}",
