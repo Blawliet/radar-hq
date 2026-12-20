@@ -1,6 +1,6 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-19 10:15",
+ "quando": "2026-12-20 10:21",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -258,17 +258,6 @@
   },
   {
    "item": "batman-ano-100",
-   "loja": "Amazon Brasil",
-   "titulo": "Batman:ano 100 e outras histórias: edição de luxo",
-   "volume": null,
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542624580"
-  },
-  {
-   "item": "batman-ano-100",
    "loja": "Leitura",
    "titulo": "Batman:ano 100 e outras histórias",
    "volume": null,
@@ -277,17 +266,6 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/batman-ano-100-e-outras-historias-pope-paul-9788542624588"
-  },
-  {
-   "item": "batman-neal-adams-absoluta",
-   "loja": "Amazon Brasil",
-   "titulo": "Batman por Neal Adams - Edição Absoluta Vol. 2",
-   "volume": 2,
-   "preco": 187.4,
-   "preco_lista": 249.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525941385"
   },
   {
    "item": "batman-neal-adams-absoluta",
@@ -346,17 +324,6 @@
   },
   {
    "item": "coringa-o-mundo",
-   "loja": "Amazon Brasil",
-   "titulo": "Coringa: o mundo",
-   "volume": null,
-   "preco": 40.5,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525933587"
-  },
-  {
-   "item": "coringa-o-mundo",
    "loja": "Livrarias Curitiba",
    "titulo": "Coringa: O Mundo 1",
    "volume": 1,
@@ -365,17 +332,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/coringa--o-mundo-1-lv519730/p"
-  },
-  {
-   "item": "coringa-o-mundo",
-   "loja": "Amazon Brasil",
-   "titulo": "Coringa: O Mundo - Capa Variante Exclusiva Ccxp",
-   "volume": null,
-   "preco": 73.48,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525929466"
   },
   {
    "item": "coringa-o-mundo",
@@ -434,6 +390,17 @@
   },
   {
    "item": "coringa-o-mundo",
+   "loja": "Mirane Comics",
+   "titulo": "Dragon Ball Super #01",
+   "volume": null,
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/coringa-o-mundo/"
+  },
+  {
+   "item": "coringa-o-mundo",
    "loja": "Taverna do Rei",
    "titulo": "Coringa - O Mundo",
    "volume": null,
@@ -442,17 +409,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/coringa-o-mundo"
-  },
-  {
-   "item": "coringa-o-mundo",
-   "loja": "Mirane Comics",
-   "titulo": "One Piece 3 em 1 #01",
-   "volume": null,
-   "preco": 99.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/coringa-o-mundo/"
   },
   {
    "item": "dylan-dog-omnibus",
@@ -478,17 +434,6 @@
   },
   {
    "item": "dylan-dog-omnibus",
-   "loja": "Amazon Brasil",
-   "titulo": "Dylan Dog omnibus vol. 4: Memórias do invisível",
-   "volume": 4,
-   "preco": 142.4,
-   "preco_lista": 149.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559517616"
-  },
-  {
-   "item": "dylan-dog-omnibus",
    "loja": "Comix Book Shop",
    "titulo": "Dylan Dog Omnibus Vol. 05",
    "volume": 5,
@@ -508,28 +453,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/dylan-dog-omnibus-vol-5-tiziano-sclavi-giuseppe-ferrandino-meda-luigi-mignacco-s-9786559517800"
-  },
-  {
-   "item": "dylan-dog-omnibus",
-   "loja": "Amazon Brasil",
-   "titulo": "Combo Dylan Dog Omnibus Vol. 5 + Dylan Dog Omnibus Vol. 3 + Dylan Dog",
-   "volume": 5,
-   "preco": 358.3,
-   "preco_lista": 377.16,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9F3BFL"
-  },
-  {
-   "item": "dylan-dog-omnibus",
-   "loja": "Amazon Brasil",
-   "titulo": "Dylan Dog omnibus vol. 5: Morgana",
-   "volume": 5,
-   "preco": 125.68,
-   "preco_lista": 159.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6559517802"
   },
   {
    "item": "dylan-dog-omnibus",
@@ -565,17 +488,6 @@
    "url": "https://www.comix.com.br/o-eternauta-segunda-parte-edic-o-definitiva.html"
   },
   {
-   "item": "eternauta-segunda-parte",
-   "loja": "Amazon Brasil",
-   "titulo": "O Eternauta - Segunda Parte (Edição definitiva)",
-   "volume": null,
-   "preco": 174.7,
-   "preco_lista": 183.89,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6554482539"
-  },
-  {
    "item": "fantasma-fase-dc",
    "loja": "Loja Mythos",
    "titulo": "O FANTASMA ? A FASE DC",
@@ -585,17 +497,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-o-fantasma-a-fase-dc-junho2026"
-  },
-  {
-   "item": "fantasma-fase-dc",
-   "loja": "Amazon Brasil",
-   "titulo": "O Fantasma - A Fase Dc comics Completa",
-   "volume": null,
-   "preco": 181.91,
-   "preco_lista": 259.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559518477"
   },
   {
    "item": "fantasma-fase-dc",
@@ -610,17 +511,6 @@
   },
   {
    "item": "fantasma-fase-marvel",
-   "loja": "Amazon Brasil",
-   "titulo": "O Fantasma - A Fase Marvel Completa",
-   "volume": null,
-   "preco": 107.15,
-   "preco_lista": 159.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559517764"
-  },
-  {
-   "item": "fantasma-fase-marvel",
    "loja": "Leitura",
    "titulo": "O Fantasma - A Fase Marvel Completa",
    "volume": null,
@@ -629,28 +519,6 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/o-fantasma-a-fase-marvel-completa-quinones-peter-9786559517763"
-  },
-  {
-   "item": "guerras-de-lucas-2",
-   "loja": "Amazon Brasil",
-   "titulo": "As Guerras de Lucas – Episódio 2",
-   "volume": 2,
-   "preco": 90.17,
-   "preco_lista": 149.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6598916925"
-  },
-  {
-   "item": "guerras-de-lucas-2",
-   "loja": "Comix Zone",
-   "titulo": "As Guerras de Lucas – Episódio II",
-   "volume": null,
-   "preco": 149.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo is_in_stock | botão de compra ativo + JSON-LD instock",
-   "url": "https://comixzone.com.br/produto/as-guerras-de-lucas-volume-2/"
   },
   {
    "item": "guerras-de-lucas-2",
@@ -709,17 +577,6 @@
   },
   {
    "item": "lv-outro-lanterna",
-   "loja": "Amazon Brasil",
-   "titulo": "O Melhor Da DC - Lanterna Verde: O Outro Lanterna Verde da Terra",
-   "volume": null,
-   "preco": 172.43,
-   "preco_lista": 229.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525946530"
-  },
-  {
-   "item": "lv-outro-lanterna",
    "loja": "Leitura",
    "titulo": "O Melhor Da DC - Lanterna Verde: O Outro Lanterna Verde da Terra",
    "volume": null,
@@ -741,26 +598,15 @@
    "url": "https://panini.com.br/o-melhor-da-dc-lanterna-verde-o-outro-lanterna-verde-da-terra"
   },
   {
-   "item": "nossos-melhores-amigos-friends",
-   "loja": "Comix Zone",
-   "titulo": "Nossos Melhores Amigos – A Verdadeira História de Friends",
-   "volume": null,
-   "preco": 90.95,
-   "preco_lista": 129.9,
-   "disponivel": true,
-   "motivo": "Woo is_in_stock | botão de compra ativo + JSON-LD instock",
-   "url": "https://comixzone.com.br/produto/nossos-melhores-amigos/"
-  },
-  {
-   "item": "nossos-melhores-amigos-friends",
+   "item": "lv-outro-lanterna",
    "loja": "Amazon Brasil",
-   "titulo": "Nossos Melhores Amigos – A Verdadeira História de Friends (Volume Único)",
+   "titulo": "O Melhor Da DC - Lanterna Verde: O Outro Lanterna Verde da Terra",
    "volume": null,
-   "preco": 116.91,
-   "preco_lista": 129.9,
+   "preco": 172.43,
+   "preco_lista": 229.9,
    "disponivel": false,
    "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6584191206"
+   "url": "https://www.amazon.com.br/dp/6525946530"
   },
   {
    "item": "parcerias-perseguicao",
@@ -794,17 +640,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/o-melhor-da-dc-parcerias-perseguicao-ate-o-fim-dos-tempos"
-  },
-  {
-   "item": "parcerias-perseguicao",
-   "loja": "Amazon Brasil",
-   "titulo": "O melhor da DC - Parcerias: perseguição até o fim dos tempos!",
-   "volume": null,
-   "preco": 165.86,
-   "preco_lista": 209.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525952093"
   },
   {
    "item": "parcerias-perseguicao",
@@ -907,17 +742,6 @@
   },
   {
    "item": "superman-mundos-em-guerra",
-   "loja": "Amazon Brasil",
-   "titulo": "Superman: Mundos Em Guerra Vol. 2",
-   "volume": 2,
-   "preco": 100.06,
-   "preco_lista": 139.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555165502"
-  },
-  {
-   "item": "superman-mundos-em-guerra",
    "loja": "Comix Book Shop",
    "titulo": "Superman: Mundos Em Guerra Vol. 2",
    "volume": 2,
@@ -929,28 +753,6 @@
   },
   {
    "item": "superman-mundos-em-guerra",
-   "loja": "Leitura",
-   "titulo": "Superman: Mundos Em Guerra Vol. 2",
-   "volume": 2,
-   "preco": 133.62,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/superman-mundos-em-guerra-vol-2-joe-kelly-9786555165500"
-  },
-  {
-   "item": "superman-mundos-em-guerra",
-   "loja": "Taverna do Rei",
-   "titulo": "Superman - Mundos em Guerra - Vol.02",
-   "volume": 2,
-   "preco": 139.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/superman-mundos-em-guerra-vol-02"
-  },
-  {
-   "item": "superman-mundos-em-guerra",
    "loja": "Loja Panini",
    "titulo": "Superman: Mundos Em Guerra Vol. 2",
    "volume": 2,
@@ -959,6 +761,28 @@
    "disponivel": false,
    "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/superman-mundos-em-guerra-vol-2"
+  },
+  {
+   "item": "superman-mundos-em-guerra",
+   "loja": "Taverna do Rei",
+   "titulo": "Superman - Mundos em Guerra - Vol.02",
+   "volume": 2,
+   "preco": 139.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/superman-mundos-em-guerra-vol-02"
+  },
+  {
+   "item": "superman-mundos-em-guerra",
+   "loja": "Leitura",
+   "titulo": "Superman: Mundos Em Guerra Vol. 2",
+   "volume": 2,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/superman-mundos-em-guerra-vol-2-joe-kelly-9786555165500"
   },
   {
    "item": "superman-o-mundo",
@@ -1050,17 +874,6 @@
   },
   {
    "item": "superman-quatro-estacoes-bolso",
-   "loja": "Amazon Brasil",
-   "titulo": "Superman: As Quatro Estações (DC de Bolso)",
-   "volume": null,
-   "preco": 47.0,
-   "preco_lista": 56.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/652593916X"
-  },
-  {
-   "item": "superman-quatro-estacoes-bolso",
    "loja": "Taverna do Rei",
    "titulo": "Superman - As Quatro Estações (DC de Bolso)",
    "volume": null,
@@ -1080,28 +893,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/tartarugas-ninja-o-ultimo-ronin-anos-perdidos-kevin-eastman-tom-waltz-9786554481069"
-  },
-  {
-   "item": "tmnt-anos-perdidos",
-   "loja": "Amazon Brasil",
-   "titulo": "Tartarugas Ninja: O Último Ronin – Anos Perdidos",
-   "volume": null,
-   "preco": 24.46,
-   "preco_lista": 69.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6554481060"
-  },
-  {
-   "item": "tmnt-anos-perdidos",
-   "loja": "Amazon Brasil",
-   "titulo": "Tartarugas Ninja: O Último Ronin– Anos Perdidos",
-   "volume": null,
-   "preco": 24.46,
-   "preco_lista": 69.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0DJDFX8G1"
   },
   {
    "item": "tmnt-anos-perdidos",
@@ -1135,17 +926,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/tartarugas-ninja-colecao-classica-vol-6-reimpressao-kevin-eastman-9786586672725"
-  },
-  {
-   "item": "tmnt-preto-branco-verde",
-   "loja": "Amazon Brasil",
-   "titulo": "Tartarugas Ninja: Preto, Branco e Verde",
-   "volume": null,
-   "preco": 55.03,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6554482075"
   },
   {
    "item": "tmnt-preto-branco-verde",
@@ -1204,28 +984,6 @@
   },
   {
    "item": "tmnt-ultimo-ronin",
-   "loja": "Amazon Brasil",
-   "titulo": "Tartarugas Ninja: O Último Ronin II - Re-evolução",
-   "volume": null,
-   "preco": 106.78,
-   "preco_lista": 124.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6554485023"
-  },
-  {
-   "item": "tmnt-ultimo-ronin",
-   "loja": "Amazon Brasil",
-   "titulo": "Tartarugas Ninja: O Último Ronin | Reimpressão",
-   "volume": null,
-   "preco": 111.16,
-   "preco_lista": 124.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6554480471"
-  },
-  {
-   "item": "tmnt-ultimo-ronin",
    "loja": "Livrarias Curitiba",
    "titulo": "Tartarugas Ninja: O Último Ronin 2 - Re-Evolução",
    "volume": null,
@@ -1278,6 +1036,28 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://pipocaenanquim.com.br/tartarugas-ninja-o-ultimo-ronin-2-re-evolucao.html"
+  },
+  {
+   "item": "tmnt-ultimo-ronin",
+   "loja": "Amazon Brasil",
+   "titulo": "Tartarugas Ninja: O Último Ronin II - Re-evolução",
+   "volume": null,
+   "preco": 106.78,
+   "preco_lista": 124.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6554485023"
+  },
+  {
+   "item": "tmnt-ultimo-ronin",
+   "loja": "Amazon Brasil",
+   "titulo": "Tartarugas Ninja: O Último Ronin | Reimpressão",
+   "volume": null,
+   "preco": 111.16,
+   "preco_lista": 124.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6554480471"
   },
   {
    "item": "tmnt-ultimo-ronin",
