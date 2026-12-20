@@ -1,7 +1,32 @@
 {
  "serie": "A Saga do Lanterna Verde",
- "quando": "2026-12-19 10:18",
+ "quando": "2026-12-20 10:26",
  "achados": [
+  {
+   "loja": "OLX",
+   "titulo": "A Saga do Lanterna Verde - Volumes 2 e 3 | Estado de Novo | DC Comics",
+   "preco": 100.0,
+   "volumes": [
+    2,
+    3
+   ],
+   "volumes_txt": "2, 3",
+   "novo": true,
+   "uf": "AM",
+   "url": "https://am.olx.com.br/regiao-de-manaus/livros-e-revistas/a-saga-do-lanterna-verde-volumes-2-e-3-estado-de-novo-dc-comics-1559847498"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "A saga do Lanterna Verde vol. 3 Lacrado",
+   "preco": 35.0,
+   "volumes": [
+    3
+   ],
+   "volumes_txt": "3",
+   "novo": true,
+   "uf": "PR",
+   "url": "https://pr.olx.com.br/regiao-de-londrina/livros-e-revistas/a-saga-do-lanterna-verde-vol-3-lacrado-1535092084"
+  },
   {
    "loja": "Enjoei",
    "titulo": "hq a saga do lanterna verde vol 3 panini",
@@ -13,6 +38,43 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/hq-a-saga-do-lanterna-verde-vol-3-panini-153317584"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "HQS A Saga do Lanterna Verde volume 3 e 6",
+   "preco": 70.0,
+   "volumes": [
+    3,
+    6
+   ],
+   "volumes_txt": "3, 6",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/regiao-de-sorocaba/livros-e-revistas/hqs-a-saga-do-lanterna-verde-volume-3-e-6-1552185776"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "A SAGA DO LANTERNA VERDE VOLUME 7, NOVA, LACRADA EDITORA PANINI",
+   "preco": 150.0,
+   "volumes": [
+    7
+   ],
+   "volumes_txt": "7",
+   "novo": true,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/a-saga-do-lanterna-verde-volume-7-nova-lacrada-editora-panini-1518736738"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "HQ A Saga do Lanterna Verde Vol. 12 A Noite Mais Densa Panini Novo",
+   "preco": 30.0,
+   "volumes": [
+    12
+   ],
+   "volumes_txt": "12",
+   "novo": true,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/hq-a-saga-do-lanterna-verde-vol-12-a-noite-mais-densa-panini-novo-1562345315"
   }
  ]
 }
