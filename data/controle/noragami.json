@@ -1,6 +1,6 @@
 {
  "serie": "Noragami",
- "quando": "2026-12-20 09:45",
+ "quando": "2026-12-21 12:51",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -72,11 +72,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "That Time I Got Reincarnated as a Slime #01",
+   "titulo": "Death Note - Black Edition #01",
    "volumes": [
     1
    ],
-   "preco": 44.9,
+   "preco": 69.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -91,7 +91,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8542604342"
   },
   {
@@ -139,7 +139,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8542604598"
   },
   {
@@ -239,6 +239,18 @@
    "url": "https://leitura.com.br/produto/noragami-vol-4-adachitoka-9788542605624"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 4",
+   "volumes": [
+    4
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542605624"
+  },
+  {
    "loja": "Amora Bookstore",
    "titulo": "Noragami antigo 4",
    "volumes": [
@@ -249,18 +261,6 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/noragami-antigo-4/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 4",
-   "volumes": [
-    4
-   ],
-   "preco": 28.85,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542605624"
   },
   {
    "loja": "Taverna do Rei",
@@ -311,6 +311,18 @@
    "url": "https://www.rika.com.br/noragami--05--reimpressao--14009000/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542606000"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Noragami vol. 5",
    "volumes": [
@@ -333,18 +345,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/livro-manga---noragami---volume-05---panini-1003072840/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 5",
-   "volumes": [
-    5
-   ],
-   "preco": 28.85,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542606000"
   },
   {
    "loja": "Taverna do Rei",
@@ -431,6 +431,18 @@
    "url": "https://www.rika.com.br/noragami--0714006017/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542606876"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami (Reimpressão) # 07",
    "volumes": [
@@ -441,18 +453,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--07--reimpressao--14009002/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 7",
-   "volumes": [
-    7
-   ],
-   "preco": 28.85,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542606876"
   },
   {
    "loja": "Taverna do Rei",
@@ -491,6 +491,18 @@
    "url": "https://www.rika.com.br/noragami--0814006018/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542608186"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami (Reimpressão) # 08",
    "volumes": [
@@ -501,18 +513,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--08--reimpressao--14009003/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 8",
-   "volumes": [
-    8
-   ],
-   "preco": 28.96,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542608186"
   },
   {
    "loja": "Taverna do Rei",
@@ -563,6 +563,18 @@
    "url": "https://leitura.com.br/produto/noragami-vol-9-adachitoka-9788542608694"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 28.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542608690"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami (Reimpressão) # 09",
    "volumes": [
@@ -573,18 +585,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--09--reimpressao--14009004/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 9",
-   "volumes": [
-    9
-   ],
-   "preco": 28.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542608690"
   },
   {
    "loja": "Taverna do Rei",
@@ -623,6 +623,18 @@
    "url": "https://www.livrariascuritiba.com.br/noragami-10-lv426418/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 28.85,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542609425"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Noragami vol. 10",
    "volumes": [
@@ -645,18 +657,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--10--reimpressao--14009005/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 10",
-   "volumes": [
-    10
-   ],
-   "preco": 28.96,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542609425"
   },
   {
    "loja": "Taverna do Rei",
@@ -743,6 +743,18 @@
    "url": "https://www.comix.com.br/noragami-n-11.html"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 28.0,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542610407"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami (Reimpressão) # 11",
    "volumes": [
@@ -755,18 +767,6 @@
    "url": "https://www.rika.com.br/noragami--11--reimpressao--14009006/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 11",
-   "volumes": [
-    11
-   ],
-   "preco": 28.0,
-   "preco_lista": 29.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542610407"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Noragami - Vol.11",
    "volumes": [
@@ -775,7 +775,7 @@
    "preco": 29.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
+   "motivo": "Shopify variant.available | HTTP 429",
    "url": "https://tavernadorei.com.br/products/noragami-vol-11"
   },
   {
@@ -851,6 +851,18 @@
    "url": "https://leitura.com.br/produto/noragami-vol-12-adachitoka-9788542611311"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 28.0,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542611314"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami (Reimpressão) # 12",
    "volumes": [
@@ -861,18 +873,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--12--reimpressao--14009007/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 12",
-   "volumes": [
-    12
-   ],
-   "preco": 28.21,
-   "preco_lista": 29.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542611314"
   },
   {
    "loja": "Taverna do Rei",
@@ -959,6 +959,18 @@
    "url": "https://www.comix.com.br/noragami-n-13.html"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 27.23,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542611845"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Noragami vol. 13",
    "volumes": [
@@ -981,18 +993,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--13--reimpressao--14009008/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": 27.23,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542611845"
   },
   {
    "loja": "Taverna do Rei",
@@ -1067,6 +1067,18 @@
    "url": "https://tavernadorei.com.br/products/noragami-vol-14"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/8542613511"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Noragami vol. 15",
    "volumes": [
@@ -1077,6 +1089,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/noragami-vol-15-adachitoka-9788542614176"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 15",
+   "volumes": [
+    15
+   ],
+   "preco": 28.9,
+   "preco_lista": 34.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542614178"
   },
   {
    "loja": "Comix Book Shop",
@@ -1101,30 +1125,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--15-14006544/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 15",
-   "volumes": [
-    15
-   ],
-   "preco": 28.9,
-   "preco_lista": 34.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542614178"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.15",
-   "volumes": [
-    15
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-15"
   },
   {
    "loja": "Leitura",
@@ -1175,6 +1175,18 @@
    "url": "https://www.rika.com.br/noragami--16-14006545/p"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.16",
+   "volumes": [
+    16
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-16"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Noragami vol. 16",
    "volumes": [
@@ -1183,7 +1195,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/8542615875"
   },
   {
@@ -1211,6 +1223,18 @@
    "url": "https://amorabookstore.com.br/produto/noragami-reimpressao-17/"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542619412"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami # 17",
    "volumes": [
@@ -1221,18 +1245,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--17-14007055/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 17",
-   "volumes": [
-    17
-   ],
-   "preco": 28.96,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542619412"
   },
   {
    "loja": "Taverna do Rei",
@@ -1291,7 +1303,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8542620550"
   },
   {
@@ -1305,6 +1317,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/noragami-vol-19-adachitoka-9788542623420"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/8542623428"
   },
   {
    "loja": "Leitura",
@@ -1339,7 +1363,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8542624890"
   },
   {
@@ -1387,7 +1411,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8542629523"
   },
   {
@@ -1422,8 +1446,8 @@
    ],
    "preco": 34.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6555125713"
   },
   {
@@ -1447,7 +1471,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555128682"
   },
   {
@@ -1459,7 +1483,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6559604632"
   },
   {
@@ -1504,8 +1528,8 @@
    "volumes": [
     25
    ],
-   "preco": 113.09,
-   "preco_lista": 37.71,
+   "preco": 112.97,
+   "preco_lista": 37.67,
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B0DJCSMG1T"
@@ -1519,16 +1543,16 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6559827585"
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     26
    ],
-   "preco": 42.7,
+   "preco": 78.8,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1543,7 +1567,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525907500"
   },
   {
@@ -1560,15 +1584,27 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     27
    ],
-   "preco": 78.8,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/noragami-27/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami: Stray God 27",
+   "volumes": [
+    27
+   ],
+   "preco": 66.6,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B0CHRHPQ22"
   },
   {
    "loja": "Amora Bookstore",
@@ -1591,7 +1627,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/652593432X"
   },
   {
