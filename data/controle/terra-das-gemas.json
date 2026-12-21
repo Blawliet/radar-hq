@@ -1,6 +1,6 @@
 {
  "serie": "Terra das Gemas",
- "quando": "2026-12-20 09:37",
+ "quando": "2026-12-21 12:42",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -47,6 +47,18 @@
    "url": "https://leitura.com.br/produto/terra-das-gemas-houseki-no-kuni-volume-01-ichikawa-haruko-9786586799873"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 01",
+   "volumes": [
+    1
+   ],
+   "preco": 31.8,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6586799872"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Terra das Gemas - Volume 01",
    "volumes": [
@@ -69,18 +81,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/terra-das-gemas--01-14009069/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 01",
-   "volumes": [
-    1
-   ],
-   "preco": 31.8,
-   "preco_lista": 39.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6586799872"
   },
   {
    "loja": "Taverna do Rei",
@@ -138,8 +138,8 @@
    ],
    "preco": 29.79,
    "preco_lista": 32.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6586799880"
   },
   {
@@ -167,18 +167,6 @@
    "url": "https://tavernadorei.com.br/products/terra-das-gemas-vol-02"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 03",
-   "volumes": [
-    3
-   ],
-   "preco": 20.51,
-   "preco_lista": 32.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6586799503"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Terra das gemas (houseki no kuni): volume 03",
    "volumes": [
@@ -189,6 +177,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/terra-das-gemas-houseki-no-kuni-volume-03-ichikawa-haruko-9786586799507"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 03",
+   "volumes": [
+    3
+   ],
+   "preco": 29.8,
+   "preco_lista": 32.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6586799503"
   },
   {
    "loja": "Amora Bookstore",
@@ -239,6 +239,18 @@
    "url": "https://leitura.com.br/produto/terra-das-gemas-houseki-no-kuni-volume-04-ichikawa-haruko-9788583623298"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 04",
+   "volumes": [
+    4
+   ],
+   "preco": 27.04,
+   "preco_lista": 32.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8583623295"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Terra das Gemas - Volume 04",
    "volumes": [
@@ -263,18 +275,6 @@
    "url": "https://amorabookstore.com.br/produto/terra-das-gemas-4/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 04",
-   "volumes": [
-    4
-   ],
-   "preco": 27.04,
-   "preco_lista": 32.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8583623295"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Terra das Gemas - Vol.04",
    "volumes": [
@@ -285,6 +285,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/terra-das-gemas-vol-04"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 05",
+   "volumes": [
+    5
+   ],
+   "preco": 28.39,
+   "preco_lista": 32.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8583623929"
   },
   {
    "loja": "Leitura",
@@ -299,18 +311,6 @@
    "url": "https://leitura.com.br/produto/terra-das-gemas-houseki-no-kuni-volume-05-ichikawa-haruko-9788583623922"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 05",
-   "volumes": [
-    5
-   ],
-   "preco": 28.39,
-   "preco_lista": 32.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8583623929"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "Terra das gemas 5",
    "volumes": [
@@ -321,6 +321,18 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/terra-das-gemas-5/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 06",
+   "volumes": [
+    6
+   ],
+   "preco": 25.17,
+   "preco_lista": 32.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8583623635"
   },
   {
    "loja": "Leitura",
@@ -359,18 +371,6 @@
    "url": "https://www.comix.com.br/terra-das-gemas-volume-06.html"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 06",
-   "volumes": [
-    6
-   ],
-   "preco": 25.17,
-   "preco_lista": 32.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8583623635"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "Terra das Gemas 6",
    "volumes": [
@@ -394,8 +394,20 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0HLY7YD7D"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 07",
+   "volumes": [
+    7
+   ],
+   "preco": 23.8,
+   "preco_lista": 32.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8583623589"
   },
   {
    "loja": "Leitura",
@@ -423,18 +435,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 07",
-   "volumes": [
-    7
-   ],
-   "preco": 23.8,
-   "preco_lista": 32.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8583623589"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Coleção Terra Das Gemas (Houseki No Kuni) Vol. 7 A 12",
    "volumes": [
     7,
@@ -447,7 +447,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9N9R5G"
   },
   {
@@ -475,6 +475,18 @@
    "url": "https://www.comix.com.br/terra-das-gemas-volume-08.html"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 08",
+   "volumes": [
+    8
+   ],
+   "preco": 31.37,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8583624453"
+  },
+  {
    "loja": "Amora Bookstore",
    "titulo": "Terra das Gemas 8",
    "volumes": [
@@ -497,9 +509,21 @@
    ],
    "preco": 123.21,
    "preco_lista": 129.7,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9Q8ZBM"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 09",
+   "volumes": [
+    9
+   ],
+   "preco": 27.18,
+   "preco_lista": 32.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8583624461"
   },
   {
    "loja": "Leitura",
@@ -538,18 +562,6 @@
    "url": "https://amorabookstore.com.br/produto/terra-das-gemas-9/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 09",
-   "volumes": [
-    9
-   ],
-   "preco": 27.18,
-   "preco_lista": 32.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8583624461"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Terra das Gemas (Houseki no Kuni): Volume 10",
    "volumes": [
@@ -567,7 +579,7 @@
    "volumes": [
     10
    ],
-   "preco": 29.79,
+   "preco": 30.99,
    "preco_lista": 32.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -596,6 +608,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/terra-das-gemas-10/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 11",
+   "volumes": [
+    11
+   ],
+   "preco": 27.9,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8583624429"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -635,15 +659,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 11",
+   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 12",
    "volumes": [
-    11
+    12
    ],
-   "preco": 27.9,
+   "preco": 21.12,
    "preco_lista": 39.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8583624429"
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8583624437"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -663,7 +687,7 @@
    "volumes": [
     12
    ],
-   "preco": 33.99,
+   "preco": 33.98,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -682,18 +706,6 @@
    "url": "https://amorabookstore.com.br/produto/terra-das-gemas-12/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 12",
-   "volumes": [
-    12
-   ],
-   "preco": 21.12,
-   "preco_lista": 39.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8583624437"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Terra das Gemas - Vol.12",
    "volumes": [
@@ -704,6 +716,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/terra-das-gemas-vol-12"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 13 (Final)",
+   "volumes": [
+    13
+   ],
+   "preco": 22.5,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/858362626X"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -723,7 +747,7 @@
    "volumes": [
     13
    ],
-   "preco": 33.99,
+   "preco": 33.98,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -740,18 +764,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/terra-das-gemas-volume-13.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 13 (Final)",
-   "volumes": [
-    13
-   ],
-   "preco": 22.5,
-   "preco_lista": 39.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/858362626X"
   }
  ]
 }
