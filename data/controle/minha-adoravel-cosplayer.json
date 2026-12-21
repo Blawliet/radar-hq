@@ -1,6 +1,6 @@
 {
  "serie": "Minha Adorável Cosplayer",
- "quando": "2026-12-20 09:50",
+ "quando": "2026-12-21 12:56",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -47,6 +47,18 @@
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-01"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Sono bisque doll 01",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/652591437X"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer 02",
    "volumes": [
@@ -72,7 +84,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     2
    ],
@@ -84,15 +96,27 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Coleção Boys Run the Riot",
+   "titulo": "Pack Shakugan no Shana: Livro vols. 1 a 3 (com avaria)",
    "volumes": [
     2
    ],
-   "preco": 139.6,
+   "preco": 80.7,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/pack-sono-bisque-doll-vols-1-e-2-1dhkz/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Sono Bisque Doll 02- Idioma ‏: ‎Português",
+   "volumes": [
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525911621"
   },
   {
    "loja": "Taverna do Rei",
@@ -115,7 +139,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525909880"
   },
   {
@@ -168,11 +192,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     4
    ],
-   "preco": 46.5,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -187,7 +211,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525907438"
   },
   {
@@ -201,6 +225,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-05"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Sono bisque doll: minha adorável cosplayer 05",
+   "volumes": [
+    5
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525905044"
   },
   {
    "loja": "Leitura",
@@ -220,10 +256,10 @@
    "volumes": [
     6
    ],
-   "preco": 34.11,
+   "preco": 30.36,
    "preco_lista": 37.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525922534"
   },
   {
@@ -251,18 +287,6 @@
    "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-06-shinichi-fukuda-9786525922539"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Sono bisque doll: minha adorável cosplayer 07",
-   "volumes": [
-    7
-   ],
-   "preco": 40.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-07-shinichi-fukuda-9786525920610"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Sono Bisque Doll - Minha Adorável Cosplayer - Vol.07",
    "volumes": [
@@ -283,8 +307,20 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525920612"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Sono bisque doll: minha adorável cosplayer 07",
+   "volumes": [
+    7
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-07-shinichi-fukuda-9786525920610"
   },
   {
    "loja": "Comic Boom",
@@ -297,6 +333,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/sono-bisque-doll-minha-adoravel-cosplayer-8"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Sono bisque doll: minha adorável cosplayer 08",
+   "volumes": [
+    8
+   ],
+   "preco": 22.5,
+   "preco_lista": 40.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525919576"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -328,7 +376,7 @@
    "volumes": [
     8
    ],
-   "preco": 34.77,
+   "preco": 28.6,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -395,18 +443,6 @@
    "url": "https://panini.com.br/sono-bisque-doll-minha-adoravel-cosplayer-08-edicao-especial"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Sono bisque doll: minha adorável cosplayer 08",
-   "volumes": [
-    8
-   ],
-   "preco": 38.1,
-   "preco_lista": 40.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525919576"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Sono Bisque Doll - Minha Adorável Cosplayer - Vol.08",
    "volumes": [
@@ -417,6 +453,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-08"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    8
+   ],
+   "preco": 42.7,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/sono-bisque-doll-minha-adoravel-cosplayer-08-edicao-especial-pre-venda-abril-2024/"
   },
   {
    "loja": "Taverna do Rei",
@@ -431,18 +479,6 @@
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-08-edicao-especial"
   },
   {
-   "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
-   "volumes": [
-    8
-   ],
-   "preco": 78.8,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/sono-bisque-doll-minha-adoravel-cosplayer-08-edicao-especial-pre-venda-abril-2024/"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Sono bisque doll: minha adorável cosplayer 08 - edição especial",
    "volumes": [
@@ -451,7 +487,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525919517"
   },
   {
@@ -487,8 +523,21 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/652591888X"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit 2 Mangás Sono Bisque Doll - Volumes 9 e 10",
+   "volumes": [
+    9,
+    10
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HTLXWYNR"
   },
   {
    "loja": "Leitura",
@@ -510,8 +559,8 @@
    ],
    "preco": 38.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525917182"
   },
   {
@@ -520,10 +569,10 @@
    "volumes": [
     11
    ],
-   "preco": 38.43,
-   "preco_lista": 40.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "preco": 39.26,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525915902"
   },
   {
@@ -571,7 +620,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525914779"
   },
   {
@@ -607,7 +656,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525929652"
   },
   {
@@ -679,8 +728,20 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525936853"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer 15",
+   "volumes": [
+    15
+   ],
+   "preco": 35.9,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525954118"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -719,30 +780,6 @@
    "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-15-shinichi-fukuda-9786525954110"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer 15",
-   "volumes": [
-    15
-   ],
-   "preco": 29.88,
-   "preco_lista": 47.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525954118"
-  },
-  {
-   "loja": "Mirane Comics",
-   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
-   "volumes": [
-    15
-   ],
-   "preco": 47.4,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/sono-bisque-doll-minha-adoravel-cosplayer-15/"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer - Vol. 15",
    "volumes": [
@@ -753,6 +790,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-15"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Capitão Tsubasa #07 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    15
+   ],
+   "preco": 63.6,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/sono-bisque-doll-minha-adoravel-cosplayer-15/"
   }
  ]
 }
