@@ -1,6 +1,6 @@
 {
  "serie": "O Espetacular Homem-Aranha: Edição Definitiva",
- "quando": "2026-12-20 10:07",
+ "quando": "2026-12-21 13:12",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -33,6 +33,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/o-espetacular-homem-aranha--edicao-definitiva-2-lv534805/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O espetacular Homem-Aranha: Edição definitiva vol. 2",
+   "volumes": [
+    2
+   ],
+   "preco": 185.9,
+   "preco_lista": 234.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/652593074X"
   },
   {
    "loja": "Leitura",
@@ -72,15 +84,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "O espetacular Homem-Aranha: Edição definitiva vol. 2",
+   "titulo": "O espetacular homem-aranha: edicao definitiva vol. 2",
    "volumes": [
     2
    ],
-   "preco": 185.9,
-   "preco_lista": 234.9,
+   "preco": null,
+   "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/652593074X"
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/8542617126"
   },
   {
    "loja": "Leitura",
@@ -124,11 +136,23 @@
    "volumes": [
     3
    ],
-   "preco": 221.9,
-   "preco_lista": 247.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "preco": 247.9,
+   "preco_lista": 41.35,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525926564"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O espetacular homem-aranha vol. 3: edição definitiva",
+   "volumes": [
+    3
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/8542627113"
   },
   {
    "loja": "Leitura",
@@ -165,6 +189,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/o-espetacular-homem-aranha-edic-o-definitiva-vol-04.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O espetacular Homem-Aranha edição definitiva vol. 4 (Volume 4)",
+   "volumes": [
+    4
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555125020"
   },
   {
    "loja": "Leitura",
@@ -211,8 +247,20 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6559602222"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O espetacular homem-aranha vol. 6: edição definitiva",
+   "volumes": [
+    6
+   ],
+   "preco": 194.85,
+   "preco_lista": 227.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559608727"
   },
   {
    "loja": "Loja Panini",
@@ -239,18 +287,6 @@
    "url": "https://comicboom.com.br/o-espetacular-homem-aranha-edicao-definitiva-vol-6"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "O espetacular homem-aranha vol. 6: edição definitiva",
-   "volumes": [
-    6
-   ],
-   "preco": 194.85,
-   "preco_lista": 227.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6559608727"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "O Espetacular Homem-Aranha - Edição Definitiva 7",
    "volumes": [
@@ -275,6 +311,18 @@
    "url": "https://leitura.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol07-stan-lee-gerry-conway-len-wei-9786559603671"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "O espetacular homem-aranha edição definitiva vol.07",
+   "volumes": [
+    7
+   ],
+   "preco": 208.53,
+   "preco_lista": 243.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559603679"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "O Espetacular Homem-Aranha Edição Definitiva Vol. 7",
    "volumes": [
@@ -287,18 +335,6 @@
    "url": "https://panini.com.br/o-espetacular-homem-aranha-edicao-definitiva-vol-7"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "O espetacular homem-aranha edição definitiva vol.07",
-   "volumes": [
-    7
-   ],
-   "preco": 216.84,
-   "preco_lista": 243.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6559603679"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "O Espetacular Homem-Aranha: Edicao Definitiva 8",
    "volumes": [
@@ -309,6 +345,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/o-espetacular-homem-aranha--edicao-definitiva-8-lv491552/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O espetacular homem-aranha edição definitiva - volume 8",
+   "volumes": [
+    8
+   ],
+   "preco": 226.86,
+   "preco_lista": 254.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559829928"
   },
   {
    "loja": "Comix Book Shop",
@@ -359,18 +407,6 @@
    "url": "https://comicboom.com.br/o-espetacular-homem-aranha-edicao-definitiva-vol-8"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "O espetacular homem-aranha edição definitiva - volume 8",
-   "volumes": [
-    8
-   ],
-   "preco": 226.86,
-   "preco_lista": 254.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6559829928"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "O Espetacular Homem-Aranha - Edição Definitiva 9",
    "volumes": [
@@ -381,6 +417,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/o-espetacular-homem-aranha---edicao-definitiva-9-lv496269/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O espetacular homem-aranha edição definitiva vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 216.61,
+   "preco_lista": 244.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559825175"
   },
   {
    "loja": "Comix Book Shop",
@@ -432,26 +480,14 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "O espetacular homem-aranha edição definitiva vol. 9",
-   "volumes": [
-    9
-   ],
-   "preco": 216.61,
-   "preco_lista": 244.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6559825175"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "O espetacular homem-aranha edição definitiva - vol. 10",
    "volumes": [
     10
    ],
    "preco": 243.9,
    "preco_lista": 40.65,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525912458"
   },
   {
@@ -510,8 +546,8 @@
    ],
    "preco": 254.9,
    "preco_lista": 42.5,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525909031"
   },
   {
@@ -525,6 +561,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/o-espetacular-homem-aranha-edic-o-definitiva-vol-12-html.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O espetacular homem-aranha edição definitiva vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525905761"
   },
   {
    "loja": "Leitura",
@@ -551,6 +599,18 @@
    "url": "https://leitura.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol-13-bill-mantlo-9786525922096"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "O espetacular homem-aranha edição definitiva vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 215.9,
+   "preco_lista": 36.0,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525922097"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "O Espetacular Homem-Aranha - Edição Definitiva - Vol.13",
    "volumes": [
@@ -561,6 +621,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/o-espetacular-homem-aranha-edicao-definitiva-vol-13"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O espetacular homem-aranha edição definitiva vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": 176.58,
+   "preco_lista": 205.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525915589"
   },
   {
    "loja": "Leitura",
@@ -582,8 +654,8 @@
    ],
    "preco": 167.67,
    "preco_lista": 221.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525927749"
   },
   {
@@ -597,6 +669,18 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol-15-mantlo-bill-9786525927749"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O Espetacular Homem-Aranha Edição Definitiva Vol. 16",
+   "volumes": [
+    16
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525944015"
   },
   {
    "loja": "Leitura",
@@ -667,8 +751,20 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525953596"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O espetacular homem-aranha edição definitiva vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": 205.1,
+   "preco_lista": 227.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525950082"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -705,18 +801,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/o-espetacular-homem-aranha-edicao-definitiva-vol-18"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "O espetacular homem-aranha edição definitiva vol. 18",
-   "volumes": [
-    18
-   ],
-   "preco": 205.1,
-   "preco_lista": 227.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525950082"
   }
  ]
 }
