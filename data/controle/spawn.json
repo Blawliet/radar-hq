@@ -1,6 +1,6 @@
 {
  "serie": "Spawn (mensal)",
- "quando": "2026-12-20 09:51",
+ "quando": "2026-12-21 12:57",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -42,10 +42,10 @@
     1,
     29
    ],
-   "preco": 574.4,
-   "preco_lista": 53.61,
+   "preco": 545.68,
+   "preco_lista": 574.4,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B000KD30PE"
   },
   {
@@ -58,8 +58,8 @@
    ],
    "preco": 101.27,
    "preco_lista": 106.6,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9G5QCW"
   },
   {
@@ -72,8 +72,8 @@
    ],
    "preco": 126.58,
    "preco_lista": 133.24,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9813BD"
   },
   {
@@ -125,6 +125,18 @@
    "url": "https://panini.com.br/spawn-vol-11"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn Vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 34.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555167416"
+  },
+  {
    "loja": "Comic Boom",
    "titulo": "Spawn #11: Para Curar o Mal",
    "volumes": [
@@ -135,6 +147,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/spawn-11-para-curar-o-mal"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 27.7,
+   "preco_lista": 36.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525953472"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -185,18 +209,6 @@
    "url": "https://panini.com.br/spawn-vol-12"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn Vol. 12",
-   "volumes": [
-    12
-   ],
-   "preco": 27.7,
-   "preco_lista": 36.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525953472"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Spawn - Vol. 12",
    "volumes": [
@@ -218,7 +230,7 @@
    "preco": 354.95,
    "preco_lista": 33.12,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "edição estrangeira (idioma frances)",
    "url": "https://www.amazon.com.br/dp/B003A5JQHU"
   },
   {
@@ -232,6 +244,30 @@
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/spawn-13-lv556319/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Spawn vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 43.98,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-vol-13-todd-mcfarlane-9786525952475"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 44.94,
+   "preco_lista": 47.31,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525952476"
   },
   {
    "loja": "Loja Panini",
@@ -259,18 +295,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Spawn vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": 44.94,
-   "preco_lista": 47.31,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525952476"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Coleção Spawn Vol. 14 + Spawn Vol. 13 + Spawn Vol. 15",
    "volumes": [
     13,
@@ -279,33 +303,9 @@
    ],
    "preco": 131.1,
    "preco_lista": 138.0,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9VR7CF"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn (1992 series) #13",
-   "volumes": [
-    13
-   ],
-   "preco": 355.26,
-   "preco_lista": 33.15,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0060MO396"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Spawn vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/spawn-vol-13-todd-mcfarlane-9786525952475"
   },
   {
    "loja": "Amazon Brasil",
@@ -317,23 +317,9 @@
    ],
    "preco": 135.61,
    "preco_lista": 142.75,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9FG51H"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Spawn Vol. 16 + Spawn Vol. 15 + Spawn Vol. 17",
-   "volumes": [
-    15,
-    16,
-    17
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HM9BKTQC"
   },
   {
    "loja": "Amazon Brasil",
@@ -346,8 +332,44 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9JFDRM"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn No. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 587.87,
+   "preco_lista": 618.81,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B002USZEH4"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn #17 : Reflections Part Two (Image Comics)",
+   "volumes": [
+    17
+   ],
+   "preco": 599.0,
+   "preco_lista": 55.9,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B000VI4JU8"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn Origins Vol 17 TP by McFarlane, Todd, Holguin, Brian (2013) Paperback",
+   "volumes": [
+    17
+   ],
+   "preco": 1586.0,
+   "preco_lista": 148.02,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B00YDJ6QMA"
   },
   {
    "loja": "Amazon Brasil",
@@ -360,20 +382,8 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0HM965Q6P"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn Origins, Band 18 (German Edition)",
-   "volumes": [
-    18
-   ],
-   "preco": 189.9,
-   "preco_lista": 1182.0,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B09BJZNR9F"
   },
   {
    "loja": "Amazon Brasil",
@@ -384,7 +394,7 @@
    "preco": 692.0,
    "preco_lista": 64.58,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B000VI4K7K"
   },
   {
@@ -396,7 +406,7 @@
    "preco": 701.0,
    "preco_lista": 65.42,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B0060MO6NY"
   },
   {
@@ -408,8 +418,20 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "edição estrangeira (idioma frances)",
    "url": "https://www.amazon.com.br/dp/B003A5K0NO"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn (1992) #21",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0060MO7C4"
   },
   {
    "loja": "Amazon Brasil",
@@ -419,8 +441,8 @@
    ],
    "preco": 221.71,
    "preco_lista": 20.69,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0060MO85A"
   },
   {
@@ -432,7 +454,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "edição estrangeira (idioma frances)",
    "url": "https://www.amazon.com.br/dp/B00EWSPCJ0"
   },
   {
@@ -457,9 +479,153 @@
    ],
    "preco": 154.59,
    "preco_lista": 162.73,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9N9QCM"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn No. 25",
+   "volumes": [
+    25
+   ],
+   "preco": 545.68,
+   "preco_lista": 574.4,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B002USXQT2"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn #25",
+   "volumes": [
+    25
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B002YB9U68"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn World: 26",
+   "volumes": [
+    26
+   ],
+   "preco": 126.06,
+   "preco_lista": 31.53,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B0HRJHQF5S"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn - Volume 26",
+   "volumes": [
+    26
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/B0DY8V9SRW"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn No. 26",
+   "volumes": [
+    26
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B002UT78KY"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn - Volume 27",
+   "volumes": [
+    27
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/B0DY9K9RP3"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn No. 27",
+   "volumes": [
+    27
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B002UT18S2"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn No. 28",
+   "volumes": [
+    28
+   ],
+   "preco": 699.96,
+   "preco_lista": 736.8,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B002UT78RW"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn #28",
+   "volumes": [
+    28
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/B083V2LZ7T"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "SPAWN N° 28",
+   "volumes": [
+    28
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma desconhecido)",
+   "url": "https://www.amazon.com.br/dp/B003A5GOHA"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn #29 : Father",
+   "volumes": [
+    29
+   ],
+   "preco": 616.0,
+   "preco_lista": 57.49,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B000VO3M6O"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn - Volume 30",
+   "volumes": [
+    30
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/B0DY9G2S5L"
   }
  ]
 }
