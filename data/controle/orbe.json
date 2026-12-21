@@ -1,6 +1,6 @@
 {
  "serie": "Orbe: Sobre os Movimentos da Terra",
- "quando": "2026-12-20 09:30",
+ "quando": "2026-12-21 12:36",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -33,8 +33,8 @@
    ],
    "preco": 149.08,
    "preco_lista": 156.93,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HLYC1C1R"
   },
   {
@@ -48,9 +48,26 @@
    ],
    "preco": 149.08,
    "preco_lista": 156.93,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9L68TL"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Orbe: Sobre Os Movimentos Da Terra Vol. 1 A 6",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "preco": 221.22,
+   "preco_lista": 232.86,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9SJ7XP"
   },
   {
    "loja": "Amora Bookstore",
@@ -68,23 +85,6 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/orbe-sobre-os-movimentos-da-terra-pacote-1-ao-6/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Orbe: Sobre Os Movimentos Da Terra Vol. 1 A 6",
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "preco": 221.22,
-   "preco_lista": 232.86,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HM9SJ7XP"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -135,6 +135,34 @@
    "url": "https://leitura.com.br/produto/orbe-sobre-os-movimentos-da-terra-04-uoto-uoto-9786525934358"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Orbe: Sobre os Movimentos da Terra Vol. 4, 6, 7, 8",
+   "volumes": [
+    4,
+    5,
+    6
+   ],
+   "preco": 149.08,
+   "preco_lista": 156.93,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9L2QWN"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Orbe: Sobre os Movimentos da Terra Vol. 4, 6, 7, 8",
+   "volumes": [
+    4,
+    5,
+    6
+   ],
+   "preco": 149.08,
+   "preco_lista": 156.93,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HLYBCC3C"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Orbe: Sobre Os Movimentos Da Terra 04",
    "volumes": [
@@ -148,34 +176,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Coleção Orbe: Sobre os Movimentos da Terra Vol. 4, 6, 7, 8",
-   "volumes": [
-    4,
-    5,
-    6
-   ],
-   "preco": 149.08,
-   "preco_lista": 156.93,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HM9L2QWN"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Orbe: Sobre os Movimentos da Terra Vol. 4, 6, 7, 8",
-   "volumes": [
-    4,
-    5,
-    6
-   ],
-   "preco": 149.08,
-   "preco_lista": 156.93,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HLYBCC3C"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Orbe: sobre os movimentos da terra 04",
    "volumes": [
     4
@@ -183,7 +183,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525934354"
   },
   {
@@ -242,8 +242,8 @@
    ],
    "preco": 37.89,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525933099"
   },
   {
@@ -281,6 +281,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/orbe-sobre-os-movimentos-da-terra-6-14012051/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Orbe: sobre os movimentos da terra 06",
+   "volumes": [
+    6
+   ],
+   "preco": 38.1,
+   "preco_lista": 40.11,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525930251"
   },
   {
    "loja": "Comic Boom",
@@ -336,11 +348,23 @@
    "volumes": [
     7
    ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "preco": 38.61,
+   "preco_lista": 40.64,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525929911"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Orbe: Sobre os Movimentos da Terra 08",
+   "volumes": [
+    8
+   ],
+   "preco": 27.93,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525929199"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -401,18 +425,6 @@
    "disponivel": false,
    "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/orbe-sobre-os-movimentos-da-terra-08"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Orbe: Sobre os Movimentos da Terra 08",
-   "volumes": [
-    8
-   ],
-   "preco": 37.31,
-   "preco_lista": 39.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525929199"
   }
  ]
 }
