@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 import re
 from urllib.parse import quote, quote_plus, urljoin, urlparse, urlunparse
 
@@ -21,6 +22,16 @@ from models import Oferta
 from stock import _num, validar_html
 from stores.base import Fetcher, Loja
 from texto import normalizar
+
+# CEP público usado só para conferir se a loja entrega na cidade de São Paulo (Av. Paulista).
+CEP_ENTREGA = os.getenv("CEP_ENTREGA", "01310100")
+
+
+def _post_json(url: str, corpo: dict, headers: dict | None = None, timeout: float = 20):
+    import httpx
+    r = httpx.post(url, json=corpo, headers={"Accept": "application/json", **(headers or {})}, timeout=timeout)
+    r.raise_for_status()
+    return r.json()
 
 log = logging.getLogger("coleta")
 
@@ -129,14 +140,14 @@ class VtexLoja(Loja):
                     co = s.get("commertialOffer", {})
                     if co.get("AvailableQuantity", 0) > 0 and co.get("Price", 0) > 0:
                         if not melhor or co["Price"] < melhor[0]["Price"]:
-                            melhor = (co, s.get("sellerName"))
+                            melhor = (co, s.get("sellerName"), item.get("itemId"), s.get("sellerId"))
             if not melhor or not relevante(p.get("productName", ""), termo):
                 continue
-            co, vendedor = melhor
+            co, vendedor, sku, vend_id = melhor
             saida.append(Oferta(
                 loja=self.nome, titulo=p["productName"], url=limpar_url(p["link"]),
                 preco=float(co["Price"]), preco_lista=float(co.get("ListPrice") or 0) or None,
-                vendedor=vendedor, extra={"qtd_api": co.get("AvailableQuantity")},
+                vendedor=vendedor, extra={"qtd_api": co.get("AvailableQuantity"), "sku": sku, "seller": vend_id},
             ))
         return saida
 
@@ -150,7 +161,27 @@ class VtexLoja(Loja):
                 ("aviso na página", "botão de compra desabilitado")):
             o.disponivel = True
             o.motivo_estoque = f"VTEX API: {o.extra.get('qtd_api')} em estoque (página: {res.motivo})"
+        if o.disponivel and o.extra.get("sku"):
+            self._conferir_entrega(o)
         return o
+
+    def _conferir_entrega(self, o):
+        """Simula o frete para São Paulo: há produto que só sai para retirada numa loja física
+        (Livrarias Curitiba). Se a loja não entrega, não conta como em estoque."""
+        base = self.cfg["base"].rstrip("/")
+        try:
+            sim = _post_json(f"{base}/api/checkout/pub/orderForms/simulation?sc=1", {
+                "items": [{"id": str(o.extra["sku"]), "quantity": 1, "seller": str(o.extra.get("seller") or "1")}],
+                "postalCode": CEP_ENTREGA, "country": "BRA"})
+        except Exception as e:  # noqa: BLE001  (sem resposta: fica como estava)
+            log.info("%s: simulação de frete falhou (%s)", self.nome, str(e)[:100])
+            return
+        itens = sim.get("items") or []
+        slas = ((sim.get("logisticsInfo") or [{}])[0].get("slas") or [])
+        entrega = [x for x in slas if x.get("deliveryChannel", "delivery") == "delivery"]
+        if itens and itens[0].get("availability") != "available" or not entrega:
+            o.disponivel = False
+            o.motivo_estoque = "não entrega em São Paulo (só retirada em loja física)"
 
 
 # ----------------------------------------------------------------- Shopify
@@ -289,7 +320,48 @@ class HtmlLoja(Loja):
             if self._sem_preco <= 2 and r.status == 200 and r.html:
                 _salvar_debug(self.nome, o.url, r, "sem preço legível",
                               _texto_simples(BeautifulSoup(r.html, "lxml").get_text(" ")))
+        if o.disponivel and self.cfg.get("entrega_leitura"):
+            self._conferir_entrega_leitura(o, r)
         return o
+
+    def _conferir_entrega_leitura(self, o, r):
+        """Leitura: o livro pode estar em várias lojas físicas, e algumas não enviam
+        ("Esta loja não oferece envio", só retirada). Pede as ofertas do site e, da mais
+        barata para a mais cara, o frete para São Paulo: vale a primeira que entrega."""
+        isbn = re.search(r"(97[89]\d{10})", o.url)
+        if not isbn:
+            return
+        sku = isbn.group(1)
+        api = "https://auth.leitura.com.br/functions/v1"
+        try:
+            import httpx
+            chave = getattr(self, "_chave_leitura", None)
+            if not chave:
+                js = re.search(r'src="(/assets/index-[^"]+\.js)"', r.html or "")
+                corpo = (self.f.get(self.cfg["base"].rstrip("/") + js.group(1)).html or "") if js else ""
+                m = re.search(r"eyJ[\w-]{20,}\.[\w-]{20,}\.[\w-]{20,}", corpo)
+                # chave pública (anônima) do site, que qualquer visitante recebe; serve de reserva
+                chave = self._chave_leitura = m.group(0) if m else self.cfg.get("chave_publica", "")
+            h = {"apikey": chave, "Authorization": f"Bearer {chave}", "Content-Type": "application/json"}
+            res = httpx.post(f"{api}/resolve-product-offers", headers=h, timeout=25, json={
+                "storefront": "leitura", "skus": [sku], "includeOfferOptions": True}).json()
+            ofertas = ((res.get("resolutions") or [{}])[0].get("offerOptions") or [])
+            ofertas = sorted([x for x in ofertas if x.get("available") and x.get("price")], key=lambda x: x["price"])
+            for oferta in ofertas[:6]:
+                fr = httpx.post(f"{api}/calculate-shipping", headers=h, timeout=25, json={
+                    "cep": CEP_ENTREGA, "items": [{"sku": sku, "offer_id": oferta["offerId"], "quantity": 1}]})
+                if fr.status_code == 200 and (fr.json().get("quotes") or []):
+                    if abs(float(oferta["price"]) - float(o.preco or 0)) > 0.01:
+                        o.motivo_estoque = f"{o.motivo_estoque or ''} | entrega a partir de {oferta['sellerName']}"
+                        o.preco = float(oferta["price"])
+                    return
+        except Exception as e:  # noqa: BLE001  (sem resposta: fica como estava)
+            log.info("Leitura: não consegui conferir a entrega (%s)", str(e)[:100])
+            return
+        if ofertas:
+            o.disponivel = False
+            o.motivo_estoque = (f"só em loja física para retirada ({len(ofertas)} loja(s)); "
+                                "nenhuma das mais baratas envia para São Paulo")
 
     def _sem_nome_da_loja(self, titulo: str) -> str:
         """'Frieren 9 - Amora Book Store |' -> 'Frieren 9'"""

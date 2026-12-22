@@ -163,6 +163,9 @@ lojas:
     seletor_espera: 'text=/no pix|à vista|no cartão|avise-me|indisponível/i'
     max_resultados: 8
     tempo_max_min: 22       # site lento: com 15 min cobria só 60% das buscas
+    entrega_leitura: true   # estoque de loja física que só faz retirada não conta
+    # chave pública (anônima) que o site entrega a todo visitante; só usada se não der para lê-la do site
+    chave_publica: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InR0c3J6dWdsdWRwY3dpaWJ1ZmdhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzA1MDU1NjAsImV4cCI6MjA4NjA4MTU2MH0.Uvpf0gAaliVM2geXp3SY6cPrqSN4B5b8L-stau49UAQ"
 
   # Loja Integrada; recusa acesso simples (HTTP 403), então abre no navegador.
   # Os produtos ficam na raiz do site: pega só os links dos cartões da busca.
