@@ -94,6 +94,10 @@ SERIES = {
                       "consultas": ["battle royale omnibus"], "por_volume": "battle royale omnibus {n}",
                       "evitar": ["romance", "livro", "angels border", "ultimate", "filme", "blu ray", "dvd", "jogo", "funko",
                                  "deluxe", "remastered", "novel", "collection set"]},
+    "spy-x-family": {"nome": "Spy x Family", "chave": "spy x family", "faltam": range(4, 21),
+                     "consultas": ["spy x family"], "por_volume": "spy x family {n}",
+                     "evitar": ["funko", "boneco", "pelucia", "camiseta", "caneca", "chaveiro", "artbook", "guia",
+                                "romance", "light novel", "novel", "eyes only", "family portrait", "colorir", "filme"]},
     "janela-triangular": {"nome": "A Noite Além da Janela Triangular", "chave": "janela triangular",
                           "faltam": range(6, 11), "consultas": ["noite alem da janela triangular", "janela triangular"],
                           "por_volume": "janela triangular {n}"},
@@ -157,6 +161,7 @@ TITULOS = {   # nome como a editora escreve, com pontuação, para a 2ª e 3ª t
     "diarios-apotecaria": ["Diários de uma Apotecária", "Kusuriya no Hitorigoto"],
     "inuyasha": ["Inuyasha Wideban", "Inuyasha - Wideban"],
     "battle-royale": ["Battle Royale Omnibus", "Battle Royale - Omnibus"],
+    "spy-x-family": ["Spy x Family", "Spy X Family Vol."],
     "saga-flash": ["A Saga do Flash"], "saga-lanterna-verde": ["A Saga do Lanterna Verde"],
     "homem-aranha-definitiva": ["O Espetacular Homem-Aranha: Edição Definitiva", "Homem-Aranha Edição Definitiva"],
 }
