@@ -1,10 +1,11 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-21 13:27",
+ "quando": "2026-12-22 12:10",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
   "Amazon Brasil",
+  "Mercado Livre",
   "Ri Happy",
   "Rika Comic Shop",
   "Comix Book Shop",
@@ -302,6 +303,17 @@
   },
   {
    "item": "batman-neal-adams-absoluta",
+   "loja": "Ri Happy",
+   "titulo": "Batman Por Neal Adams - Edição Absoluta Vol. 2",
+   "volume": 2,
+   "preco": 249.9,
+   "preco_lista": 249.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/batman-por-neal-adams---edicao-absoluta-vol--2-1003266432/p"
+  },
+  {
+   "item": "batman-neal-adams-absoluta",
    "loja": "Taverna do Rei",
    "titulo": "Batman Por Neal Adams - Edição Absoluta - Vol.02",
    "volume": 2,
@@ -321,6 +333,17 @@
    "disponivel": false,
    "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/batman-por-neal-adams-edicao-absoluta-vol-2"
+  },
+  {
+   "item": "batman-neal-adams-absoluta",
+   "loja": "Mercado Livre",
+   "titulo": "Livro Batman Por Neal Adams - Edição Absoluta Vol. 2",
+   "volume": 2,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB76805479"
   },
   {
    "item": "batman-padroes-sombrios",
@@ -354,6 +377,17 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/batman-padroes-sombrios-vol-02-hayden-sherman-9786525951577"
+  },
+  {
+   "item": "batman-padroes-sombrios",
+   "loja": "Mercado Livre",
+   "titulo": "Batman: padrões sombrios vol. 02 - Sherman, Hayden - Panini - Capa Mole",
+   "volume": 2,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB85588658"
   },
   {
    "item": "coringa-o-mundo",
@@ -391,6 +425,17 @@
   {
    "item": "coringa-o-mundo",
    "loja": "Leitura",
+   "titulo": "Coringa: o mundo",
+   "volume": null,
+   "preco": 74.47,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
+   "url": "https://leitura.com.br/produto/coringa-o-mundo-johns-geoff-9786525933580"
+  },
+  {
+   "item": "coringa-o-mundo",
+   "loja": "Leitura",
    "titulo": "Coringa: O Mundo - Capa Variante Exclusiva Ccxp",
    "volume": null,
    "preco": 74.47,
@@ -398,17 +443,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/coringa-o-mundo-capa-variante-exclusiva-ccxp-diversos-autores-9786525929460"
-  },
-  {
-   "item": "coringa-o-mundo",
-   "loja": "Leitura",
-   "titulo": "Coringa: o mundo",
-   "volume": null,
-   "preco": 78.66,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/coringa-o-mundo-johns-geoff-9786525933580"
   },
   {
    "item": "coringa-o-mundo",
@@ -445,6 +479,17 @@
   },
   {
    "item": "coringa-o-mundo",
+   "loja": "Ri Happy",
+   "titulo": "Coringa: O Mundo",
+   "volume": null,
+   "preco": 89.9,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/coringa--o-mundo-1003202712/p"
+  },
+  {
+   "item": "coringa-o-mundo",
    "loja": "Taverna do Rei",
    "titulo": "Coringa - O Mundo",
    "volume": null,
@@ -466,26 +511,48 @@
    "url": "https://miranecomics.com.br/produtos/coringa-o-mundo/"
   },
   {
-   "item": "dylan-dog-omnibus",
-   "loja": "Loja Mythos",
-   "titulo": "DYLAN DOG OMNIBUS VOL. 04",
-   "volume": 4,
-   "preco": 97.44,
-   "preco_lista": 149.9,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-04-novembro2025"
+   "item": "coringa-o-mundo",
+   "loja": "Mercado Livre",
+   "titulo": "Coringa: O Mundo",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72968434"
   },
   {
-   "item": "dylan-dog-omnibus",
-   "loja": "Loja Mythos",
-   "titulo": "DYLAN DOG OMNIBUS VOL. 05",
-   "volume": 5,
-   "preco": 103.94,
-   "preco_lista": 159.9,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-05-fevereiro2026"
+   "item": "coringa-o-mundo",
+   "loja": "Mercado Livre",
+   "titulo": "Coringa: o mundo - Johns, Geoff - Panini - Capa Dura",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB42125324"
+  },
+  {
+   "item": "coringa-o-mundo",
+   "loja": "Mercado Livre",
+   "titulo": "Coringa: O Mundo - Capa Variante Exclusiva Ccxp - Panini - Dura",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB79051600"
+  },
+  {
+   "item": "coringa-o-mundo",
+   "loja": "Mercado Livre",
+   "titulo": "Coringa: O Mundo, De Dc Panini Comics, Editora Panini (2024)",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB59871738"
   },
   {
    "item": "dylan-dog-omnibus",
@@ -522,17 +589,6 @@
   },
   {
    "item": "dylan-dog-omnibus",
-   "loja": "Leitura",
-   "titulo": "Dylan Dog omnibus vol. 5",
-   "volume": 5,
-   "preco": 159.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/dylan-dog-omnibus-vol-5-tiziano-sclavi-giuseppe-ferrandino-meda-luigi-mignacco-s-9786559517800"
-  },
-  {
-   "item": "dylan-dog-omnibus",
    "loja": "Amazon Brasil",
    "titulo": "Combo Dylan Dog Omnibus Vol. 5 + Dylan Dog Omnibus Vol. 3 + Dylan Dog",
    "volume": 5,
@@ -541,6 +597,50 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9F3BFL"
+  },
+  {
+   "item": "dylan-dog-omnibus",
+   "loja": "Loja Mythos",
+   "titulo": "DYLAN DOG OMNIBUS VOL. 04",
+   "volume": 4,
+   "preco": 97.44,
+   "preco_lista": 149.9,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-04-novembro2025"
+  },
+  {
+   "item": "dylan-dog-omnibus",
+   "loja": "Loja Mythos",
+   "titulo": "DYLAN DOG OMNIBUS VOL. 05",
+   "volume": 5,
+   "preco": 103.94,
+   "preco_lista": 159.9,
+   "disponivel": false,
+   "motivo": "aviso na página: 'indisponivel'",
+   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-05-fevereiro2026"
+  },
+  {
+   "item": "dylan-dog-omnibus",
+   "loja": "Leitura",
+   "titulo": "Dylan Dog omnibus vol. 5",
+   "volume": 5,
+   "preco": 159.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (1 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/dylan-dog-omnibus-vol-5-tiziano-sclavi-giuseppe-ferrandino-meda-luigi-mignacco-s-9786559517800"
+  },
+  {
+   "item": "dylan-dog-omnibus",
+   "loja": "Mercado Livre",
+   "titulo": "Dylan Dog omnibus vol. 4 - Sclavi, Tiziano - Mythos Editora - Capa Mole",
+   "volume": 4,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB63118188"
   },
   {
    "item": "dylan-dog-omnibus",
@@ -577,25 +677,36 @@
   },
   {
    "item": "eternauta-segunda-parte",
-   "loja": "Pipoca & Nanquim",
-   "titulo": "O Eternauta: Segunda Parte ",
-   "volume": null,
-   "preco": 159.9,
-   "preco_lista": 159.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://pipocaenanquim.com.br/o-eternauta-segunda-parte.html"
-  },
-  {
-   "item": "eternauta-segunda-parte",
    "loja": "Amazon Brasil",
    "titulo": "O Eternauta - Segunda Parte (Edição definitiva)",
    "volume": null,
-   "preco": 161.4,
+   "preco": 156.0,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6554482539"
+  },
+  {
+   "item": "eternauta-segunda-parte",
+   "loja": "Mercado Livre",
+   "titulo": "O Eternauta - Segunda Parte (edição Definitiva) - Português",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71306721"
+  },
+  {
+   "item": "eternauta-segunda-parte",
+   "loja": "Mercado Livre",
+   "titulo": "O Eternauta - Segunda Parte (edição Definitiva), De Hector Oesterheld. Editora Pipoca E Nanquim (2025)",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB54819434"
   },
   {
    "item": "fantasma-fase-dc",
@@ -621,6 +732,17 @@
   },
   {
    "item": "fantasma-fase-dc",
+   "loja": "Mercado Livre",
+   "titulo": "O Fantasma - A Fase Dc comics Completa - Quinones, Peter - Mythos Editora - Capa Mole",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB76749281"
+  },
+  {
+   "item": "fantasma-fase-dc",
    "loja": "Leitura",
    "titulo": "O Fantasma - A Fase Dc comics Completa",
    "volume": null,
@@ -640,6 +762,17 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559517764"
+  },
+  {
+   "item": "fantasma-fase-marvel",
+   "loja": "Mercado Livre",
+   "titulo": "O Fantasma - A Fase Marvel Completa - Quinones, Peter - Mythos Editora - Capa Mole",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB68692397"
   },
   {
    "item": "fantasma-fase-marvel",
@@ -676,6 +809,17 @@
   },
   {
    "item": "guerras-de-lucas-2",
+   "loja": "Taverna do Rei",
+   "titulo": "As Guerras de Lucas - Episódio 2",
+   "volume": 2,
+   "preco": 149.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/as-guerras-de-lucas-episodio-2"
+  },
+  {
+   "item": "guerras-de-lucas-2",
    "loja": "Leitura",
    "titulo": "As Guerras De Lucas – Episódio 2",
    "volume": 2,
@@ -687,14 +831,25 @@
   },
   {
    "item": "guerras-de-lucas-2",
-   "loja": "Taverna do Rei",
-   "titulo": "As Guerras de Lucas - Episódio 2",
-   "volume": 2,
-   "preco": 149.9,
+   "loja": "Mercado Livre",
+   "titulo": "Las Guerras De Lucas Episodio Ii",
+   "volume": null,
+   "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/as-guerras-de-lucas-episodio-2"
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB70916334"
+  },
+  {
+   "item": "guerras-de-lucas-2",
+   "loja": "Mercado Livre",
+   "titulo": "As Guerras De Lucas Episódio Ii, De Laurent Hopman E Renaud Roche, Editora Comix Zone, 2026",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB88728529"
   },
   {
    "item": "lv-dia-mais-claro",
@@ -723,10 +878,10 @@
    "loja": "Leitura",
    "titulo": "Grandes Eventos DC: Lanterna Verde: O Dia Mais Claro 02",
    "volume": 2,
-   "preco": 173.38,
+   "preco": 167.42,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
    "url": "https://leitura.com.br/produto/grandes-eventos-dc-lanterna-verde-o-dia-mais-claro-02-geoff-johns-9786525941318"
   },
   {
@@ -741,11 +896,33 @@
    "url": "https://panini.com.br/grandes-eventos-dc-lanterna-verde-o-dia-mais-claro-02"
   },
   {
+   "item": "lv-dia-mais-claro",
+   "loja": "Ri Happy",
+   "titulo": "Grandes Eventos Dc: Lanterna Verde: O Dia Mais Claro 02",
+   "volume": 2,
+   "preco": 178.9,
+   "preco_lista": 178.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 100 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/grandes-eventos-dc--lanterna-verde--o-dia-mais-claro-02-1003271130/p"
+  },
+  {
+   "item": "lv-dia-mais-claro",
+   "loja": "Ri Happy",
+   "titulo": "Grandes Eventos DC: Lanterna Verde: O Dia Mais Claro 02",
+   "volume": 2,
+   "preco": 178.9,
+   "preco_lista": 178.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/grandes-eventos-dc--lanterna-verde--o-dia-mais-claro-02-1003266674/p"
+  },
+  {
    "item": "lv-outro-lanterna",
    "loja": "Amazon Brasil",
    "titulo": "O Melhor Da DC - Lanterna Verde: O Outro Lanterna Verde da Terra",
    "volume": null,
-   "preco": 172.43,
+   "preco": 205.75,
    "preco_lista": 229.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -774,6 +951,28 @@
    "url": "https://panini.com.br/o-melhor-da-dc-lanterna-verde-o-outro-lanterna-verde-da-terra"
   },
   {
+   "item": "lv-outro-lanterna",
+   "loja": "Ri Happy",
+   "titulo": "O Melhor Da DC - Lanterna Verde: O Outro Lanterna Verde Da Terra",
+   "volume": null,
+   "preco": 229.9,
+   "preco_lista": 229.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/o-melhor-da-dc---lanterna-verde--o-outro-lanterna-verde-da-terra-1003309627/p"
+  },
+  {
+   "item": "lv-outro-lanterna",
+   "loja": "Mercado Livre",
+   "titulo": "O Melhor Da DC - Lanterna Verde: O Outro Lanterna Verde da Terra - Greene, Sid - Panini - Capa Mole",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB78517735"
+  },
+  {
    "item": "nossos-melhores-amigos-friends",
    "loja": "Comix Zone",
    "titulo": "Nossos Melhores Amigos – A Verdadeira História de Friends",
@@ -800,7 +999,7 @@
    "loja": "Amazon Brasil",
    "titulo": "O melhor da DC - Parcerias: perseguição até o fim dos tempos!",
    "volume": null,
-   "preco": 165.86,
+   "preco": 165.47,
    "preco_lista": 209.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -830,6 +1029,17 @@
   },
   {
    "item": "parcerias-perseguicao",
+   "loja": "Ri Happy",
+   "titulo": "O Melhor Da DC - Parcerias: Perseguição Até O Fim Dos Tempos!",
+   "volume": null,
+   "preco": 209.9,
+   "preco_lista": 209.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/o-melhor-da-dc---parcerias--perseguicao-ate-o-fim-dos-tempos--1003303834/p"
+  },
+  {
+   "item": "parcerias-perseguicao",
    "loja": "Comic Boom",
    "titulo": "O Melhor Da DC - Parcerias: Perseguição Até O Fim Dos Tempos!",
    "volume": null,
@@ -851,15 +1061,37 @@
    "url": "https://tavernadorei.com.br/products/o-melhor-da-dc-parcerias-perseguicao-ate-o-fim-dos-tempos"
   },
   {
+   "item": "parcerias-perseguicao",
+   "loja": "Mercado Livre",
+   "titulo": "O melhor da DC - Parcerias: perseguição até o fim dos tempos! - Haney, Bob - Panini - Capa Mole",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB75953036"
+  },
+  {
    "item": "sja-geoff-johns",
    "loja": "Amazon Brasil",
    "titulo": "Sociedade da justiça da América por geoff johns vol. 3 (omnibus)",
    "volume": 3,
-   "preco": 146.21,
+   "preco": 251.75,
    "preco_lista": 389.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/652591633X"
+  },
+  {
+   "item": "sja-geoff-johns",
+   "loja": "Leitura",
+   "titulo": "Sociedade da justiça da América por geoff johns vol. 3 (omnibus)",
+   "volume": 3,
+   "preco": 261.74,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - BH Shopping",
+   "url": "https://leitura.com.br/produto/sociedade-da-justica-da-america-por-geoff-johns-vol-3-omnibus-johns-geoff-9786525916330"
   },
   {
    "item": "sja-geoff-johns",
@@ -874,14 +1106,14 @@
   },
   {
    "item": "sja-geoff-johns",
-   "loja": "Leitura",
-   "titulo": "Sociedade da justiça da América por geoff johns vol. 3 (omnibus)",
+   "loja": "Ri Happy",
+   "titulo": "Sociedade Da Justiça Da América Por Geoff Johns Vol. 3 (Omnibus)",
    "volume": 3,
-   "preco": 348.16,
-   "preco_lista": null,
+   "preco": 389.9,
+   "preco_lista": 389.9,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/sociedade-da-justica-da-america-por-geoff-johns-vol-3-omnibus-johns-geoff-9786525916330"
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/sociedade-da-justica-da-america-por-geoff-johns-vol--3--omnibus--1002988280/p"
   },
   {
    "item": "sja-geoff-johns",
@@ -904,6 +1136,17 @@
    "disponivel": false,
    "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/sociedade-da-justica-da-america-por-geoff-johns-vol-3-omnibus"
+  },
+  {
+   "item": "sja-geoff-johns",
+   "loja": "Mercado Livre",
+   "titulo": "Sociedade da justiça da América por geoff johns vol. 3 (omnibus) - Johns, Geoff - Panini - Capa Dura",
+   "volume": 3,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB41778779"
   },
   {
    "item": "supergirl-o-mundo",
@@ -951,6 +1194,17 @@
   },
   {
    "item": "supergirl-o-mundo",
+   "loja": "Ri Happy",
+   "titulo": "Supergirl: O Mundo",
+   "volume": null,
+   "preco": 105.9,
+   "preco_lista": 105.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/supergirl--o-mundo-1003303842/p"
+  },
+  {
+   "item": "supergirl-o-mundo",
    "loja": "Comic Boom",
    "titulo": "Supergirl: O Mundo",
    "volume": null,
@@ -970,6 +1224,17 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9N5VB3"
+  },
+  {
+   "item": "supergirl-o-mundo",
+   "loja": "Mercado Livre",
+   "titulo": "Supergirl: o mundo - Tamaki, Mariko - Panini - Capa Dura",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB78510508"
   },
   {
    "item": "superman-mundos-em-guerra",
@@ -1027,6 +1292,28 @@
    "url": "https://panini.com.br/superman-mundos-em-guerra-vol-2"
   },
   {
+   "item": "superman-mundos-em-guerra",
+   "loja": "Mercado Livre",
+   "titulo": "Superman: Mundos Em Guerra Vol. 2 - Kelly, Joe - Panini - Capa Dura",
+   "volume": 2,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB70692024"
+  },
+  {
+   "item": "superman-o-mundo",
+   "loja": "Leitura",
+   "titulo": "Superman: O Mundo",
+   "volume": null,
+   "preco": 78.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PR/Cascavel - Catuai Cascavel",
+   "url": "https://leitura.com.br/produto/superman-o-mundo-jurgens-dan-9786525937687"
+  },
+  {
    "item": "superman-o-mundo",
    "loja": "Amazon Brasil",
    "titulo": "Superman: O Mundo",
@@ -1036,17 +1323,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/652593768X"
-  },
-  {
-   "item": "superman-o-mundo",
-   "loja": "Leitura",
-   "titulo": "Superman: O Mundo",
-   "volume": null,
-   "preco": 103.6,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/superman-o-mundo-jurgens-dan-9786525937687"
   },
   {
    "item": "superman-o-mundo",
@@ -1072,6 +1348,17 @@
   },
   {
    "item": "superman-o-mundo",
+   "loja": "Ri Happy",
+   "titulo": "Superman: O Mundo",
+   "volume": null,
+   "preco": 108.9,
+   "preco_lista": 108.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/superman--o-mundo-1003183784/p"
+  },
+  {
+   "item": "superman-o-mundo",
    "loja": "Comic Boom",
    "titulo": "Superman: O Mundo",
    "volume": null,
@@ -1091,6 +1378,28 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/superman-o-mundo"
+  },
+  {
+   "item": "superman-o-mundo",
+   "loja": "Mercado Livre",
+   "titulo": "Superman: O Mundo",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72914717"
+  },
+  {
+   "item": "superman-o-mundo",
+   "loja": "Mercado Livre",
+   "titulo": "Superman: O Mundo - Jurgens, Dan - Panini - Capa Dura",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB65346294"
   },
   {
    "item": "superman-quatro-estacoes-bolso",
@@ -1116,17 +1425,6 @@
   },
   {
    "item": "superman-quatro-estacoes-bolso",
-   "loja": "Leitura",
-   "titulo": "Superman: As Quatro Estações (DC de Bolso)",
-   "volume": null,
-   "preco": 50.07,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/superman-as-quatro-estacoes-dc-de-bolso-tim-sale-9786525939162"
-  },
-  {
-   "item": "superman-quatro-estacoes-bolso",
    "loja": "Loja Panini",
    "titulo": "Superman: As Quatro Estações (DC De Bolso)",
    "volume": null,
@@ -1138,6 +1436,17 @@
   },
   {
    "item": "superman-quatro-estacoes-bolso",
+   "loja": "Ri Happy",
+   "titulo": "Superman: As Quatro Estações (DC De Bolso)",
+   "volume": null,
+   "preco": 56.9,
+   "preco_lista": 56.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/superman--as-quatro-estacoes--dc-de-bolso--1003274953/p"
+  },
+  {
+   "item": "superman-quatro-estacoes-bolso",
    "loja": "Taverna do Rei",
    "titulo": "Superman - As Quatro Estações (DC de Bolso)",
    "volume": null,
@@ -1146,6 +1455,39 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/superman-as-quatro-estacoes-dc-de-bolso"
+  },
+  {
+   "item": "superman-quatro-estacoes-bolso",
+   "loja": "Mercado Livre",
+   "titulo": "Superman: As Quatro Estações (dc De Bolso)",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72922332"
+  },
+  {
+   "item": "superman-quatro-estacoes-bolso",
+   "loja": "Mercado Livre",
+   "titulo": "Superman: As Quatro Estações (DC de Bolso) - Sale, Tim - Panini - Capa Mole",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB54209612"
+  },
+  {
+   "item": "superman-quatro-estacoes-bolso",
+   "loja": "Leitura",
+   "titulo": "Superman: As Quatro Estações (DC de Bolso)",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/superman-as-quatro-estacoes-dc-de-bolso-tim-sale-9786525939162"
   },
   {
    "item": "tmnt-anos-perdidos",
@@ -1196,11 +1538,22 @@
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 6 | Reimpressão",
    "volume": 6,
-   "preco": 88.0,
+   "preco": 87.81,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6586672724"
+  },
+  {
+   "item": "tmnt-classico",
+   "loja": "Leitura",
+   "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 6 (Reimpressão)",
+   "volume": 6,
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Jundiai - Maxi Shopping",
+   "url": "https://leitura.com.br/produto/tartarugas-ninja-colecao-classica-vol-6-reimpressao-kevin-eastman-9786586672725"
   },
   {
    "item": "tmnt-classico",
@@ -1214,23 +1567,12 @@
    "url": "https://pipocaenanquim.com.br/tartarugas-ninja-colec-o-classica-vol-6.html"
   },
   {
-   "item": "tmnt-classico",
-   "loja": "Leitura",
-   "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 6 (Reimpressão)",
-   "volume": 6,
-   "preco": 134.13,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/tartarugas-ninja-colecao-classica-vol-6-reimpressao-kevin-eastman-9786586672725"
-  },
-  {
    "item": "tmnt-preto-branco-verde",
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: Preto, Branco e Verde",
    "volume": null,
    "preco": 55.03,
-   "preco_lista": 89.9,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6554482075"
@@ -1262,10 +1604,10 @@
    "loja": "Leitura",
    "titulo": "Tartarugas Ninja: Preto, Branco e Verde",
    "volume": null,
-   "preco": 72.23,
+   "preco": 72.22,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Sao Paulo - Jardim Sul",
    "url": "https://leitura.com.br/produto/tartarugas-ninja-preto-branco-e-verde-declan-shalvey-9786554482073"
   },
   {
@@ -1286,8 +1628,8 @@
    "volume": null,
    "preco": 89.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify variant.available | HTTP 429",
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/tartarugas-ninja-preto-branco-verde"
   },
   {
@@ -1296,7 +1638,7 @@
    "titulo": "Tartarugas Ninja: O Último Ronin II - Re-evolução",
    "volume": null,
    "preco": 106.78,
-   "preco_lista": 124.9,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6554485023"
@@ -1306,7 +1648,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: O Último Ronin | Reimpressão",
    "volume": null,
-   "preco": 111.16,
+   "preco": 106.79,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1399,6 +1741,50 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/tartarugas-ninja-o-ultimo-ronin/"
+  },
+  {
+   "item": "tmnt-ultimo-ronin",
+   "loja": "Mercado Livre",
+   "titulo": "Tartarugas Ninja: O Último Ronin | Reimpressão - Laird, Peter - Pipoca e Nanquim - Capa Dura",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB22909732"
+  },
+  {
+   "item": "tmnt-ultimo-ronin",
+   "loja": "Mercado Livre",
+   "titulo": "Tartarugas Ninja: O Último Ronin II - Re-evolução - Eastman, Kevin - Pipoca e Nanquim - Capa Dura",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB79475306"
+  },
+  {
+   "item": "tmnt-ultimo-ronin",
+   "loja": "Mercado Livre",
+   "titulo": "Tmnt Ninja Turtles O último Ronin Rogue Abandonado Neca",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB53433793"
+  },
+  {
+   "item": "tmnt-ultimo-ronin",
+   "loja": "Mercado Livre",
+   "titulo": "Acessório Neca Mutant Teenage Ninja Turtles (o último Ronin)",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB53438883"
   }
  ]
 }
