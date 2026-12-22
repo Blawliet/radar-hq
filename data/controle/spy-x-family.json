@@ -1,6 +1,6 @@
 {
  "serie": "Spy x Family",
- "quando": "2026-12-22 03:43",
+ "quando": "2026-12-22 12:06",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -39,21 +39,19 @@
    "url": "https://tavernadorei.com.br/products/pack-spy-x-family-vols-1-ao-4"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Pack Spy X Family - Vols.01 ao 06",
+   "loja": "Leitura",
+   "titulo": "Kit Mangá Spy X Family Vols 1 Ao 4",
    "volumes": [
     1,
     2,
     3,
-    4,
-    5,
-    6
+    4
    ],
-   "preco": 255.4,
+   "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/pack-spy-x-family-vols-01-ao-06"
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/kit-manga-spy-x-family-vols-1-ao-4-tatsuya-endo-9783003021227"
   },
   {
    "loja": "Amazon Brasil",
@@ -169,7 +167,7 @@
    "volumes": [
     5
    ],
-   "preco": 42.65,
+   "preco": 44.9,
    "preco_lista": 47.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -258,18 +256,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
    "url": "https://panini.com.br/spy-x-family-vl-06"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spy x Family Manga Volumes 1-6 Set, 6 Books",
-   "volumes": [
-    6
-   ],
-   "preco": 388.87,
-   "preco_lista": 55.57,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HS1KN252"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -404,18 +390,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB72936532"
   },
   {
-   "loja": "Mercado Livre",
-   "titulo": "Livro Fisico - Spy X Family N.º 7",
-   "volumes": [
-    7
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB71344790"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Spy x family vol. 8",
    "volumes": [
@@ -433,8 +407,8 @@
    "volumes": [
     8
    ],
-   "preco": 42.57,
-   "preco_lista": 44.81,
+   "preco": 42.65,
+   "preco_lista": 44.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559604616"
@@ -582,6 +556,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/652590224X"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spy x Family - Coleção em 9 volumes - Panini",
+   "volumes": [
+    9
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0BG9CRK74"
   },
   {
    "loja": "Mercado Livre",
@@ -1249,8 +1235,8 @@
    "volumes": [
     17
    ],
-   "preco": 44.94,
-   "preco_lista": 47.31,
+   "preco": 45.5,
+   "preco_lista": 47.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525946018"
