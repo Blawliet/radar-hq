@@ -1,25 +1,8 @@
 {
  "serie": "Blue Lock",
- "quando": "2026-12-21 12:51",
+ "quando": "2026-12-22 03:30",
  "lojas": [
-  "Loja Panini",
-  "Pipoca & Nanquim",
-  "Amazon Brasil",
-  "Ri Happy",
-  "Rika Comic Shop",
-  "Comix Book Shop",
-  "Monstra",
-  "Comix Zone",
-  "Comic Boom",
-  "Capitão Onigiri",
-  "Amora Bookstore",
-  "Taverna do Rei",
-  "Livrarias Curitiba",
-  "Loja Mythos",
-  "Leitura",
-  "Comic City Store",
-  "Mirane Comics",
-  "Mundos Infinitos"
+  "Ri Happy"
  ],
  "achados": [
   {
@@ -239,6 +222,18 @@
    "url": "https://www.amazon.com.br/dp/6559828514"
   },
   {
+   "loja": "Ri Happy",
+   "titulo": "Blue Lock Vol. 3",
+   "volumes": [
+    3
+   ],
+   "preco": 44.56,
+   "preco_lista": 46.9,
+   "disponivel": false,
+   "motivo": "não entrega em São Paulo (só retirada em loja física)",
+   "url": "https://secure.rihappy.com.br/blue-lock-vol--3-1003308857/p"
+  },
+  {
    "loja": "Mirane Comics",
    "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
@@ -309,6 +304,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/blue-lock-vol-4.html"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Livro Mangá - Blue Lock - Vol. 04 - Panini",
+   "volumes": [
+    4
+   ],
+   "preco": 59.0,
+   "preco_lista": 59.0,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/livro-manga---blue-lock---vol--04---panini-1003072969/p"
   },
   {
    "loja": "Taverna do Rei",
@@ -383,6 +390,30 @@
    "url": "https://www.amazon.com.br/dp/6559825833"
   },
   {
+   "loja": "Ri Happy",
+   "titulo": "Blue Lock Vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/blue-lock-vol--5-1003308859/p"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Livro Mangá - Blue Lock - Vol. 05 - Panini",
+   "volumes": [
+    5
+   ],
+   "preco": 59.0,
+   "preco_lista": 59.0,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/livro-manga---blue-lock---vol--05---panini-1003072970/p"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Blue Lock Vol. 5",
    "volumes": [
@@ -441,6 +472,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/blue-lock-vol-6"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Blue Lock Vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/blue-lock-vol--6-1003308862/p"
   },
   {
    "loja": "Taverna do Rei",
@@ -513,6 +556,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/blue-lock-vol-7"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Blue Lock Vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/blue-lock-vol--7-1003308861/p"
   },
   {
    "loja": "Taverna do Rei",
@@ -599,6 +654,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/blue-lock-vol-08"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Blue Lock Vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/blue-lock-vol--8-1003308865/p"
   },
   {
    "loja": "Taverna do Rei",
@@ -695,6 +762,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/blue-lock-9"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Blue Lock Vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/blue-lock-vol--9-1003308864/p"
   },
   {
    "loja": "Taverna do Rei",
@@ -819,6 +898,18 @@
    "url": "https://amorabookstore.com.br/produto/blue-lock-10-2/"
   },
   {
+   "loja": "Ri Happy",
+   "titulo": "Blue Lock Vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/blue-lock-vol--10-1003308863/p"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Blue Lock - Vol.10",
    "volumes": [
@@ -901,6 +992,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/blue-lock-vol-11-yusuke-nomura-9786525910093"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Blue Lock Vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/blue-lock-vol--11-1003308867/p"
   },
   {
    "loja": "Taverna do Rei",
@@ -2377,6 +2480,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/blue-lock-vol-034"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Blue Lock Vol. 34",
+   "volumes": [
+    34
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/blue-lock-vol--34-1003308866/p"
   },
   {
    "loja": "Amora Bookstore",

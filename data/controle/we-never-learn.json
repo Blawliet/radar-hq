@@ -1,25 +1,8 @@
 {
  "serie": "We Never Learn",
- "quando": "2026-12-21 12:39",
+ "quando": "2026-12-22 03:32",
  "lojas": [
-  "Loja Panini",
-  "Pipoca & Nanquim",
-  "Amazon Brasil",
-  "Ri Happy",
-  "Rika Comic Shop",
-  "Comix Book Shop",
-  "Monstra",
-  "Comix Zone",
-  "Comic Boom",
-  "Capitão Onigiri",
-  "Amora Bookstore",
-  "Taverna do Rei",
-  "Livrarias Curitiba",
-  "Loja Mythos",
-  "Leitura",
-  "Comic City Store",
-  "Mirane Comics",
-  "Mundos Infinitos"
+  "Ri Happy"
  ],
  "achados": [
   {
@@ -347,6 +330,18 @@
    "url": "https://leitura.com.br/produto/we-never-learn-vol-6-tsutsui-taishi-9786559822799"
   },
   {
+   "loja": "Ri Happy",
+   "titulo": "We Never Learn Vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 33.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/we-never-learn-vol--6-1003208034/p"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "We Never Learn # 06",
    "volumes": [
@@ -456,6 +451,18 @@
    "url": "https://leitura.com.br/produto/we-never-learn-vol-7-tsutsui-taishi-9786559821211"
   },
   {
+   "loja": "Ri Happy",
+   "titulo": "We Never Learn Vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 33.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/we-never-learn-vol--7-1003208033/p"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Coleção We Never Learn Vol. 7 A 12",
    "volumes": [
@@ -545,6 +552,18 @@
    "url": "https://leitura.com.br/produto/we-never-learn-vol-8-tsutsui-taishi-9786559820108"
   },
   {
+   "loja": "Ri Happy",
+   "titulo": "We Never Learn Vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 33.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/we-never-learn-vol--8-1003208028/p"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "We Never Learn nº 09",
    "volumes": [
@@ -615,6 +634,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/we-never-learn-vol-9-tsutsui-taishi-9786559609260"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "We Never Learn Vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 33.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/we-never-learn-vol--9-1003210297/p"
   },
   {
    "loja": "Amazon Brasil",
@@ -700,6 +731,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/we-never-learn-vol-10-tsutsui-taishi-9786559607969"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "We Never Learn Vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 33.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/we-never-learn-vol--10-1003208042/p"
   },
   {
    "loja": "Rika Comic Shop",
@@ -1327,6 +1370,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/we-never-learn-n-20.html"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "We Never Learn Vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 33.9,
+   "preco_lista": 33.9,
+   "disponivel": false,
+   "motivo": "não entrega em São Paulo (só retirada em loja física)",
+   "url": "https://secure.rihappy.com.br/we-never-learn-vol--20-1002979431/p"
   },
   {
    "loja": "Amazon Brasil",
