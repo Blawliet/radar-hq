@@ -1,10 +1,11 @@
 {
  "serie": "Noragami",
- "quando": "2026-12-21 12:51",
+ "quando": "2026-12-22 11:29",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
   "Amazon Brasil",
+  "Mercado Livre",
   "Ri Happy",
   "Rika Comic Shop",
   "Comix Book Shop",
@@ -95,6 +96,18 @@
    "url": "https://www.amazon.com.br/dp/8542604342"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Noragami: Noragami, De Adachitoka. Série Noragami, Vol. 1. Editora Panini, Capa Mole, Edição 1 Em Português, 2022",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB25490412"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami # 02",
    "volumes": [
@@ -141,6 +154,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8542604598"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 2 - Adachitoka - Panini - Capa Mole",
+   "volumes": [
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19232198"
   },
   {
    "loja": "Rika Comic Shop",
@@ -203,6 +228,18 @@
    "url": "https://www.amazon.com.br/dp/8542605195"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 3 - Adachitoka - Panini - Capa Mole",
+   "volumes": [
+    3
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19214853"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami (Reimpressão) # 04",
    "volumes": [
@@ -244,7 +281,7 @@
    "volumes": [
     4
    ],
-   "preco": 29.9,
+   "preco": 28.85,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -273,6 +310,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/noragami-vol-04"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 4 - Adachitoka - Panini - Capa Mole",
+   "volumes": [
+    4
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19232194"
   },
   {
    "loja": "Amora Bookstore",
@@ -323,6 +372,18 @@
    "url": "https://www.amazon.com.br/dp/8542606000"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.05",
+   "volumes": [
+    5
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-05"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Noragami vol. 5",
    "volumes": [
@@ -347,16 +408,16 @@
    "url": "https://secure.rihappy.com.br/livro-manga---noragami---volume-05---panini-1003072840/p"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.05",
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 5 - Adachitoka - Panini - Capa Mole",
    "volumes": [
     5
    ],
-   "preco": 29.9,
+   "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-05"
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19232050"
   },
   {
    "loja": "Rika Comic Shop",
@@ -407,6 +468,22 @@
    "url": "https://tavernadorei.com.br/products/noragami-vol-06"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Kit Noragami Vol. 6 Ao 10",
+   "volumes": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71266201"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Noragami vol. 7",
    "volumes": [
@@ -443,6 +520,18 @@
    "url": "https://www.amazon.com.br/dp/8542606876"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.07",
+   "volumes": [
+    7
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-07"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami (Reimpressão) # 07",
    "volumes": [
@@ -455,16 +544,16 @@
    "url": "https://www.rika.com.br/noragami--07--reimpressao--14009002/p"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.07",
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 7 - Adachitoka - Panini - Capa Mole",
    "volumes": [
     7
    ],
-   "preco": 29.9,
+   "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-07"
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB30057219"
   },
   {
    "loja": "Leitura",
@@ -496,11 +585,23 @@
    "volumes": [
     8
    ],
-   "preco": 29.9,
+   "preco": 28.96,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542608186"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.08",
+   "volumes": [
+    8
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-08"
   },
   {
    "loja": "Rika Comic Shop",
@@ -513,18 +614,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--08--reimpressao--14009003/p"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.08",
-   "volumes": [
-    8
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-08"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -556,10 +645,10 @@
    "volumes": [
     9
    ],
-   "preco": 27.23,
+   "preco": 19.0,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PI/Teresina - Rio Poty",
    "url": "https://leitura.com.br/produto/noragami-vol-9-adachitoka-9788542608694"
   },
   {
@@ -575,6 +664,18 @@
    "url": "https://www.amazon.com.br/dp/8542608690"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.09",
+   "volumes": [
+    9
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-09"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami (Reimpressão) # 09",
    "volumes": [
@@ -587,16 +688,16 @@
    "url": "https://www.rika.com.br/noragami--09--reimpressao--14009004/p"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.09",
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 9 - Adachitoka - Panini - Capa Mole",
    "volumes": [
     9
    ],
-   "preco": 29.9,
+   "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-09"
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19232042"
   },
   {
    "loja": "Rika Comic Shop",
@@ -647,6 +748,18 @@
    "url": "https://leitura.com.br/produto/noragami-vol-10-adachitoka-9788542609424"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.10",
+   "volumes": [
+    10
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-10"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami (Reimpressão) # 10",
    "volumes": [
@@ -657,18 +770,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--10--reimpressao--14009005/p"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.10",
-   "volumes": [
-    10
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-10"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -755,6 +856,18 @@
    "url": "https://www.amazon.com.br/dp/8542610407"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.11",
+   "volumes": [
+    11
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-11"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami (Reimpressão) # 11",
    "volumes": [
@@ -767,28 +880,16 @@
    "url": "https://www.rika.com.br/noragami--11--reimpressao--14009006/p"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.11",
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 11 - Adachitoka - Panini - Capa Mole",
    "volumes": [
     11
    ],
-   "preco": 29.9,
+   "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify variant.available | HTTP 429",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-11"
-  },
-  {
-   "loja": "Ri Happy",
-   "titulo": "Revista - Planet Manga - Noragami - Edição 12 - Panini",
-   "volumes": [
-    12
-   ],
-   "preco": 9.91,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
-   "url": "https://secure.rihappy.com.br/revista---planet-manga---noragami---edicao-12---panini/p"
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19234234"
   },
   {
    "loja": "Capitão Onigiri",
@@ -863,6 +964,18 @@
    "url": "https://www.amazon.com.br/dp/8542611314"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.12",
+   "volumes": [
+    12
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-12"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami (Reimpressão) # 12",
    "volumes": [
@@ -875,28 +988,28 @@
    "url": "https://www.rika.com.br/noragami--12--reimpressao--14009007/p"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.12",
+   "loja": "Ri Happy",
+   "titulo": "Revista - Planet Manga - Noragami - Edição 12 - Panini",
    "volumes": [
     12
    ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-12"
-  },
-  {
-   "loja": "Ri Happy",
-   "titulo": "Revista - Planet Manga - Noragami - Edição 13 - Panini",
-   "volumes": [
-    13
-   ],
    "preco": 9.91,
    "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
-   "url": "https://secure.rihappy.com.br/revista---planet-manga---noragami---edicao-13---panini/p"
+   "disponivel": false,
+   "motivo": "não entrega em São Paulo (só retirada em loja física)",
+   "url": "https://secure.rihappy.com.br/revista---planet-manga---noragami---edicao-12---panini/p"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 12 - Adachitoka - Panini - Capa Mole",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB68501915"
   },
   {
    "loja": "Rika Comic Shop",
@@ -921,6 +1034,18 @@
    "disponivel": true,
    "motivo": "Woo is_in_stock | botão de compra ativo",
    "url": "https://www.capitaoonigiri.com.br/produto/noragami-vol-13-festival-de-avulsos-131/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Noragami vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de ES/Vitória - Shopping Vitória",
+   "url": "https://leitura.com.br/produto/noragami-vol-13-adac-adachitoka-9788542611847"
   },
   {
    "loja": "Amora Bookstore",
@@ -971,16 +1096,16 @@
    "url": "https://www.amazon.com.br/dp/8542611845"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Noragami vol. 13",
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.13",
    "volumes": [
     13
    ],
-   "preco": 27.23,
+   "preco": 29.9,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/noragami-vol-13-adac-adachitoka-9788542611847"
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-13"
   },
   {
    "loja": "Rika Comic Shop",
@@ -995,16 +1120,28 @@
    "url": "https://www.rika.com.br/noragami--13--reimpressao--14009008/p"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.13",
+   "loja": "Ri Happy",
+   "titulo": "Revista - Planet Manga - Noragami - Edição 13 - Panini",
    "volumes": [
     13
    ],
-   "preco": 29.9,
+   "preco": 9.91,
+   "preco_lista": 29.9,
+   "disponivel": false,
+   "motivo": "não entrega em São Paulo (só retirada em loja física)",
+   "url": "https://secure.rihappy.com.br/revista---planet-manga---noragami---edicao-13---panini/p"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Noragami - Vol. 13 - Adachitoka - Panini",
+   "volumes": [
+    13
+   ],
+   "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-13"
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB68529017"
   },
   {
    "loja": "Amora Bookstore",
@@ -1079,6 +1216,18 @@
    "url": "https://www.amazon.com.br/dp/8542613511"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 14 - Adachitoka, Adac - Panini - Capa Mole",
+   "volumes": [
+    14
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19232832"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Noragami vol. 15",
    "volumes": [
@@ -1125,6 +1274,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--15-14006544/p"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 15 - Adachitoka - Panini - Capa Mole",
+   "volumes": [
+    15
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19217509"
   },
   {
    "loja": "Leitura",
@@ -1199,6 +1360,18 @@
    "url": "https://www.amazon.com.br/dp/8542615875"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 16 - Adachitoka - Panini - Capa Mole",
+   "volumes": [
+    16
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19217511"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Noragami vol. 17",
    "volumes": [
@@ -1228,11 +1401,23 @@
    "volumes": [
     17
    ],
-   "preco": 29.9,
+   "preco": 28.96,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542619412"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Noragami - Vol.17",
+   "volumes": [
+    17
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/noragami-vol-17"
   },
   {
    "loja": "Rika Comic Shop",
@@ -1247,16 +1432,16 @@
    "url": "https://www.rika.com.br/noragami--17-14007055/p"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.17",
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 17 - Adachitoka - Panini - Capa Mole",
    "volumes": [
     17
    ],
-   "preco": 29.9,
+   "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-17"
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19217515"
   },
   {
    "loja": "Leitura",
@@ -1307,6 +1492,18 @@
    "url": "https://www.amazon.com.br/dp/8542620550"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 18 - Adachitoka - Panini - Capa Mole",
+   "volumes": [
+    18
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB68535509"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Noragami vol. 19",
    "volumes": [
@@ -1329,6 +1526,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8542623428"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 19 - Adachitoka - Panini - Capa Mole",
+   "volumes": [
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19213534"
   },
   {
    "loja": "Leitura",
@@ -1365,6 +1574,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8542624890"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 20 - Adachitoka - Panini - Capa Mole",
+   "volumes": [
+    20
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB68177851"
   },
   {
    "loja": "Rika Comic Shop",
@@ -1415,6 +1636,18 @@
    "url": "https://www.amazon.com.br/dp/8542629523"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 21 - Adachitoka - Panini - Capa Mole",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19228214"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami # 22",
    "volumes": [
@@ -1451,6 +1684,30 @@
    "url": "https://www.amazon.com.br/dp/6555125713"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Noragami Vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72944641"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Mangá - Noragami - 22 - Novo/lacrado",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB21571491"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Noragami vol. 23",
    "volumes": [
@@ -1475,6 +1732,18 @@
    "url": "https://www.amazon.com.br/dp/6555128682"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 23 - Adachitoka - Panini - Capa Mole",
+   "volumes": [
+    23
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19234665"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Noragami vol. 24",
    "volumes": [
@@ -1485,6 +1754,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6559604632"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 24 - Adachitoka - Panini - Capa Mole",
+   "volumes": [
+    24
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB21798590"
   },
   {
    "loja": "Leitura",
@@ -1547,6 +1828,18 @@
    "url": "https://www.amazon.com.br/dp/6559827585"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 25 - Adachitoka - Panini - Capa Mole",
+   "volumes": [
+    25
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB21798596"
+  },
+  {
    "loja": "Mirane Comics",
    "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
@@ -1569,6 +1862,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525907500"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 26 - Adachitoka - Panini - Capa Mole",
+   "volumes": [
+    26
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB30362203"
   },
   {
    "loja": "Leitura",
@@ -1629,6 +1934,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/652593432X"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Noragami vol. 27 - Adachitoka - Panini - Capa Mole",
+   "volumes": [
+    27
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB42920953"
   },
   {
    "loja": "Leitura",
