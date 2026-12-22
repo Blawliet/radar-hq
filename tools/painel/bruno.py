@@ -60,13 +60,15 @@ for k, (nome, tot, tenho) in SERIES.items():
         m = (a["motivo"] or "")
         if a["disponivel"]: sit = "Em estoque"
         elif "estrangeira" in m: sit = "Conferir no site"
+        elif m.startswith("ML: página do produto"): sit = "Conferir no site"   # catálogo do ML: preço só no site
         else: sit = "Esgotado"
         loja = a["loja"].replace("Amazon Brasil", "Amazon")
         rows.append(dict(serie=k, volume=vols[0] if len(vols) == 1 else "", volumes=faixa(vols),
                          tipo="avulso" if len(vols) == 1 else "pacote", loja=loja, titulo=a["titulo"],
                          preco=a["preco"] or "", preco_lista=(a["preco_lista"] or "") if (a["preco_lista"] or 0) > (a["preco"] or 0) else "",
                          situacao=sit, novo_usado="Usado" if "Festival" in a["titulo"] or loja.startswith("Capitão") else "Novo",
-                         fonte=VARRE, url=a["url"]))
+                         fonte="Página do produto no Mercado Livre (preço e vendedores no site)" if m.startswith("ML: página do produto") else VARRE,
+                         url=a["url"]))
 ML_AG = "https://lista.mercadolivre.com.br/air-gear"
 web = [
  # Air Gear no Mercado Livre (vendedores de usados), preços vistos na busca

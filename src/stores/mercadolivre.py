@@ -52,6 +52,7 @@ class MercadoLivreLoja(Loja):
         self.token: str | None = None
         self.token_expira = 0.0
         self.desligado = False           # sem credenciais ou acesso recusado: não insiste
+        self.sem_ofertas = False         # /products/{id}/items recusado: só o link do catálogo
         self.produtos_por_busca = int(cfg.get("produtos_por_busca", 6))
         # o domínio dos links de anúncio, para os links fixos (urls) baterem com esta loja
         self.dominio = "mercadolivre.com.br"
@@ -92,8 +93,15 @@ class MercadoLivreLoja(Loja):
         status, dados = self.f.get(f"{API}{caminho}", json=True,
                                    headers={"Authorization": f"Bearer {token}"})
         if status in (401, 403):
-            log.warning("Mercado Livre: %s em %s; desligando a loja nesta varredura.", status, caminho)
-            self.desligado = True
+            if "/items" in caminho:
+                # desde dez/2026 as ofertas do catálogo voltam 403; a busca de produtos segue
+                # liberada, então ainda dá para mandar o link da página do produto no site
+                if not self.sem_ofertas:
+                    log.warning("Mercado Livre: %s em %s; seguindo só com o link do catálogo.", status, caminho)
+                self.sem_ofertas = True
+            else:
+                log.warning("Mercado Livre: %s em %s; desligando a loja nesta varredura.", status, caminho)
+                self.desligado = True
         return status, dados
 
     # ---------------- busca
@@ -118,7 +126,11 @@ class MercadoLivreLoja(Loja):
         return saida
 
     def _melhor_oferta(self, produto_id: str, nome: str) -> Oferta | None:
+        if self.sem_ofertas:
+            return self._so_catalogo(produto_id, nome)
         status, dados = self._get(f"/products/{produto_id}/items?limit=20")
+        if self.sem_ofertas:
+            return self._so_catalogo(produto_id, nome)
         if status != 200 or not isinstance(dados, dict):
             return None
         ofertas = [i for i in (dados.get("results") or [])
@@ -137,8 +149,17 @@ class MercadoLivreLoja(Loja):
             extra={"ml_produto": produto_id, "ml_item": melhor["item_id"], "ml_ofertas": len(ofertas)},
         )
 
+    def _so_catalogo(self, produto_id: str, nome: str) -> Oferta:
+        """Página do produto no catálogo (lista os vendedores no site), sem preço."""
+        return Oferta(loja=self.nome, titulo=nome, url=f"https://www.mercadolivre.com.br/p/{produto_id}",
+                      preco=0, extra={"ml_produto": produto_id, "ml_catalogo": True})
+
     # ---------------- validação
     def validar(self, o):
+        if o.extra.get("ml_catalogo"):
+            o.disponivel = False          # sem preço não vira alerta; o painel mostra o link
+            o.motivo_estoque = "ML: página do produto no catálogo (preço e vendedores no site)"
+            return o
         # link fixo de produto do catálogo (.../p/MLB123): busca a melhor oferta pela API
         if not o.extra.get("ml_item"):
             m = re.search(r"/p/(MLB\d+)", o.url or "")
