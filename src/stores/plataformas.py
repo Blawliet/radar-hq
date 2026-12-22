@@ -127,11 +127,33 @@ PRODUTO_PADRAO = {
 
 # ----------------------------------------------------------------- VTEX
 class VtexLoja(Loja):
+    def _busca_inteligente(self, base, termo):
+        """Busca nova da VTEX (Intelligent Search) + detalhes por productId.
+
+        Algumas lojas (Ri Happy, dez/2026) recusam com HTTP 400 ("Scripts are not allowed")
+        qualquer busca antiga com mais de uma palavra; a busca nova responde, mas sem estoque
+        nem preço, que vêm do catálogo filtrado pelos ids (fq=productId, sem espaços)."""
+        st, res = self.f.get(f"{base}/api/io/_v/api/intelligent-search/product_search/"
+                             f"?query={quote(termo)}&count={max(self.max_resultados, 20)}&page=1&locale=pt-BR",
+                             json=True)
+        ids = [p.get("productId") for p in ((res or {}).get("products") or []) if p.get("productId")]
+        if not ids:
+            return st, []
+        fq = "&".join(f"fq=productId:{i}" for i in ids[:40])
+        return self.f.get(f"{base}/api/catalog_system/pub/products/search?{fq}&_from=0&_to=49", json=True)
+
     def buscar(self, termo):
         base = self.cfg["base"].rstrip("/")
         url = (f"{base}/api/catalog_system/pub/products/search?ft={quote(termo)}"
                f"&_from=0&_to={self.max_resultados - 1}")
-        status, dados = self.f.get(url, json=True)
+        if getattr(self, "_so_inteligente", False):
+            status, dados = self._busca_inteligente(base, termo)
+        else:
+            status, dados = self.f.get(url, json=True)
+            if status == 400 and " " in termo.strip():
+                log.info("%s: busca antiga recusou (HTTP 400); usando a busca nova da VTEX", self.nome)
+                self._so_inteligente = True
+                status, dados = self._busca_inteligente(base, termo)
         saida = []
         for p in dados or []:
             melhor = None
