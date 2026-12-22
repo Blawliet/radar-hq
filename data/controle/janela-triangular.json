@@ -1,10 +1,11 @@
 {
  "serie": "A Noite Além da Janela Triangular",
- "quando": "2026-12-21 13:01",
+ "quando": "2026-12-22 11:40",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
   "Amazon Brasil",
+  "Mercado Livre",
   "Ri Happy",
   "Rika Comic Shop",
   "Comix Book Shop",
@@ -58,21 +59,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Kit A Noite Além da Janela Triangular Vol. 3 a 6",
-   "volumes": [
-    3,
-    4,
-    5,
-    6
-   ],
-   "preco": 125.91,
-   "preco_lista": 132.54,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HLYD7G16"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Coleção A Noite Além da Janela Triangular Vol. 3 a 6",
    "volumes": [
     3,
@@ -85,6 +71,21 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9MPZ7X"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit A Noite Além da Janela Triangular Vol. 3 a 6",
+   "volumes": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "preco": 125.91,
+   "preco_lista": 132.54,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HLYD7G16"
   },
   {
    "loja": "Amazon Brasil",
@@ -147,6 +148,18 @@
    "url": "https://amorabookstore.com.br/produto/a-noite-alem-da-janela-triangular-6/"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "A noite além da janela triangular: volume 06 - Yamashita, Tomoko - NewPOP - Capa Mole",
+   "volumes": [
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB40723570"
+  },
+  {
    "loja": "Leitura",
    "titulo": "A noite além da janela triangular: volume 07",
    "volumes": [
@@ -164,7 +177,7 @@
    "volumes": [
     7
    ],
-   "preco": 31.19,
+   "preco": 31.49,
    "preco_lista": 36.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -207,12 +220,24 @@
    "url": "https://amorabookstore.com.br/produto/a-noite-alem-da-janela-triangular-7/"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "A noite além da janela triangular: volume 07 - Yamashita, Tomoko - NewPOP - Capa Mole",
+   "volumes": [
+    7
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB40622286"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "A Noite Além da Janela Triangular: Volume 08",
    "volumes": [
     8
    ],
-   "preco": 18.5,
+   "preco": 18.34,
    "preco_lista": 36.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -265,6 +290,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/a-noite-alem-da-janela-triangular-8/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "A noite além da janela triangular: volume 08 - Yamashita, Tomoko - NewPOP - Capa Mole",
+   "volumes": [
+    8
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB41488297"
   },
   {
    "loja": "Amazon Brasil",
@@ -327,6 +364,18 @@
    "url": "https://amorabookstore.com.br/produto/a-noite-alem-da-janela-triangular-9/"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "A noite além da janela triangular: volume 09 - Yamashita, Tomoko - NewPOP - Capa Mole",
+   "volumes": [
+    9
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB49306735"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "A Noite Além da Janela Triangular: Volume 10",
    "volumes": [
@@ -356,10 +405,10 @@
    "volumes": [
     10
    ],
-   "preco": 31.51,
+   "preco": 30.69,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
    "url": "https://leitura.com.br/produto/a-noite-alem-da-janela-triangular-volume-10-tomoko-yamashita-9788583625131"
   },
   {
@@ -385,6 +434,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/a-noite-alem-da-janela-triangular-10/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "A noite além da janela triangular: volume 10 - Yamashita, Tomoko - NewPOP - Capa Mole",
+   "volumes": [
+    10
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB54419393"
   }
  ]
 }
