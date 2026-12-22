@@ -90,6 +90,9 @@ SERIES = {
     "inuyasha": {"nome": "Inuyasha (Wideban)", "chave": "inuyasha", "exige": ["wideban"], "faltam": range(4, 31),
                  "consultas": ["inuyasha wideban"], "por_volume": "inuyasha wideban {n}",
                  "evitar": ["yashahime", "hanyo", "artbook", "funko", "pelucia", "boneco", "camiseta", "chaveiro"]},
+    "battle-royale": {"nome": "Battle Royale Omnibus", "chave": "battle royale", "faltam": [1, 3, 4],
+                      "consultas": ["battle royale omnibus"], "por_volume": "battle royale omnibus {n}",
+                      "evitar": ["romance", "livro", "angels border", "ultimate", "filme", "blu ray", "dvd", "jogo", "funko"]},
     "janela-triangular": {"nome": "A Noite Além da Janela Triangular", "chave": "janela triangular",
                           "faltam": range(6, 11), "consultas": ["noite alem da janela triangular", "janela triangular"],
                           "por_volume": "janela triangular {n}"},
@@ -152,6 +155,7 @@ TITULOS = {   # nome como a editora escreve, com pontuação, para a 2ª e 3ª t
     "spawn-origens": ["Spawn: Origens", "Spawn Origens"], "spawn": ["Spawn"],
     "diarios-apotecaria": ["Diários de uma Apotecária", "Kusuriya no Hitorigoto"],
     "inuyasha": ["Inuyasha Wideban", "Inuyasha - Wideban"],
+    "battle-royale": ["Battle Royale Omnibus", "Battle Royale - Omnibus"],
     "saga-flash": ["A Saga do Flash"], "saga-lanterna-verde": ["A Saga do Lanterna Verde"],
     "homem-aranha-definitiva": ["O Espetacular Homem-Aranha: Edição Definitiva", "Homem-Aranha Edição Definitiva"],
 }
