@@ -44,6 +44,8 @@ jobs:
         if: github.event.inputs.etapa != 'capas'
         env:
           CONTROLE_LOJAS: ${{ github.event.inputs.lojas }}
+          ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
+          ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
         run: python tools/controle.py "${{ github.event.inputs.series }}"
       - name: Capas
         run: python tools/capas.py

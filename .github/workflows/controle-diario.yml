@@ -48,6 +48,9 @@ jobs:
           key: pw-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
       - run: python -m playwright install --with-deps chromium
       - name: Varrer
+        env:
+          ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
+          ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
         run: python tools/controle.py "${{ matrix.serie }}"
       - name: Salvar resultado
         if: always()

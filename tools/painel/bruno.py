@@ -228,6 +228,9 @@ for k in SERIES:
                          tipo="avulso" if len(vols) == 1 else "pacote", loja=a["loja"], titulo=a["titulo"] + uf,
                          preco=a["preco"] or "", preco_lista="", situacao="Conferir no site",
                          novo_usado="Novo" if a["novo"] else "Usado", fonte=fonte, url=a["url"]))
+# Anúncios do Mercado Livre anotados à mão com link de busca (sem o anúncio): saem.
+# O Mercado Livre agora vem da varredura, com o link direto do anúncio.
+rows = [r for r in rows if not (r["loja"] == "Mercado Livre" and "lista.mercadolivre" in (r.get("url") or ""))]
 for i, r in enumerate(rows): r["id"] = i + 1
 campos = ["id","serie","volume","volumes","tipo","loja","titulo","preco","preco_lista","situacao","novo_usado","fonte","url"]
 with open(OUT / "ofertas.csv","w",newline="",encoding="utf-8") as f:

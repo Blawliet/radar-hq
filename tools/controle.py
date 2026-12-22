@@ -112,7 +112,7 @@ SERIES = {
 FORA = ["artbook", "episode nagi", "nagi", "livro de colorir", "colorir", "ingles", "english", "japones", "japanese", "espanol", "importad", " em ing", " em jpn",
         "kodansha", "viz media", "unlimited", "trick", "poster", "camiseta", "pelucia", "action figure",
         "chaveiro", "caneca", "funko", "dvd", "blu-ray"]
-LOJAS_FORA = ("Telegram", "Mercado Livre", "KaBuM")
+LOJAS_FORA = ("Telegram", "KaBuM")   # Mercado Livre entra pela API de catálogo (link direto do anúncio)
 SAIDA = RAIZ / "data" / "controle"
 LIMITE_LOJA = 14 * 60
 
