@@ -1,10 +1,11 @@
 {
  "serie": "Minha Adorável Cosplayer",
- "quando": "2026-12-21 12:56",
+ "quando": "2026-12-22 11:34",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
   "Amazon Brasil",
+  "Mercado Livre",
   "Ri Happy",
   "Rika Comic Shop",
   "Comix Book Shop",
@@ -30,8 +31,8 @@
    ],
    "preco": 41.48,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (1 loja(s)); nenhuma das mais baratas envia para São Paulo",
    "url": "https://leitura.com.br/produto/sono-bisque-doll-01-fukuda-shinichi-9786525914374"
   },
   {
@@ -143,6 +144,18 @@
    "url": "https://www.amazon.com.br/dp/6525909880"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Sono bisque doll: minha adorável cosplayer 03 - Fukuda, Shinichi - Panini - Capa Mole",
+   "volumes": [
+    3
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB25530237"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Sono bisque doll: minha adorável cosplayer 03",
    "volumes": [
@@ -155,18 +168,6 @@
    "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-03-shinichi-fukuda-9786525909882"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Sono bisque doll: minha adorável cosplayer 04",
-   "volumes": [
-    4
-   ],
-   "preco": 32.48,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-04-shinichi-fukuda-9786525907437"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer 04",
    "volumes": [
@@ -177,6 +178,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/sono-bisque-doll-minha-adoravel-cosplayer-04.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Sono bisque doll: minha adorável cosplayer 04",
+   "volumes": [
+    4
+   ],
+   "preco": 32.48,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (1 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-04-shinichi-fukuda-9786525907437"
   },
   {
    "loja": "Taverna do Rei",
@@ -215,6 +228,18 @@
    "url": "https://www.amazon.com.br/dp/6525907438"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Sono bisque doll: minha adorável cosplayer 04 - Fukuda, Shinichi - Panini - Capa Mole",
+   "volumes": [
+    4
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB40605058"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Sono Bisque Doll - Minha Adorável Cosplayer - Vol.05",
    "volumes": [
@@ -239,6 +264,18 @@
    "url": "https://www.amazon.com.br/dp/6525905044"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Sono bisque doll: minha adorável cosplayer 05 - Fukuda, Shinichi - Panini - Capa Mole",
+   "volumes": [
+    5
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB36466464"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Sono bisque doll: minha adorável cosplayer 05",
    "volumes": [
@@ -256,8 +293,8 @@
    "volumes": [
     6
    ],
-   "preco": 30.36,
-   "preco_lista": 37.9,
+   "preco": 47.9,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525922534"
@@ -273,6 +310,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-06"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Sono bisque doll: minha adorável cosplayer 06 - Fukuda, Shinichi - Panini - Capa Mole",
+   "volumes": [
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB39003679"
   },
   {
    "loja": "Leitura",
@@ -309,6 +358,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525920612"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Sono bisque doll: minha adorável cosplayer 07 - Fukuda, Shinichi - Panini - Capa Mole",
+   "volumes": [
+    7
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB34652212"
   },
   {
    "loja": "Leitura",
@@ -395,6 +456,18 @@
    "url": "https://amorabookstore.com.br/produto/minha-adoravel-cosplayer-8/"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Sono bisque doll: minha adorável cosplayer 08 - edição especial",
+   "volumes": [
+    8
+   ],
+   "preco": 41.49,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Salvador Shopping",
+   "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-08-edicao-especial-fukuda-shinichi-9786525919515"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer 08",
    "volumes": [
@@ -419,16 +492,16 @@
    "url": "https://www.comix.com.br/sono-bisque-doll-minha-adoravel-cosplayer-08-edic-o-especial.html"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Sono bisque doll: minha adorável cosplayer 08 - edição especial",
+   "loja": "Ri Happy",
+   "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer 08 - Edição Especial",
    "volumes": [
     8
    ],
-   "preco": 45.64,
-   "preco_lista": null,
+   "preco": 49.9,
+   "preco_lista": 49.9,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-08-edicao-especial-fukuda-shinichi-9786525919515"
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/sono-bisque-doll--minha-adoravel-cosplayer-08---edicao-especial-1003172457/p"
   },
   {
    "loja": "Loja Panini",
@@ -491,6 +564,30 @@
    "url": "https://www.amazon.com.br/dp/6525919517"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer 08",
+   "volumes": [
+    8
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72953198"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer 08 - Edição Espec",
+   "volumes": [
+    8
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB76652848"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Sono bisque doll: minha adorável cosplayer 09",
    "volumes": [
@@ -540,6 +637,18 @@
    "url": "https://www.amazon.com.br/dp/B0HTLXWYNR"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Sono bisque doll: minha adorável cosplayer 09 - Fukuda, Shinichi - Panini - Capa Mole",
+   "volumes": [
+    9
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB40646916"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Sono bisque doll: minha adorável cosplayer 10",
    "volumes": [
@@ -564,6 +673,18 @@
    "url": "https://www.amazon.com.br/dp/6525917182"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer 10",
+   "volumes": [
+    10
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB76693450"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Sono bisque doll: minha adorável cosplayer 11",
    "volumes": [
@@ -586,6 +707,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-11"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Sono bisque doll: minha adorável cosplayer 11 - Fukuda, Shinichi - Panini - Capa Mole",
+   "volumes": [
+    11
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB40623713"
   },
   {
    "loja": "Leitura",
@@ -624,6 +757,18 @@
    "url": "https://www.amazon.com.br/dp/6525914779"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Sono bisque doll: minha adorável cosplayer 12 - Fukuda, Shinichi - Panini - Capa Mole",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB40034031"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Sono bisque doll: minha adorável cosplayer 12",
    "volumes": [
@@ -660,6 +805,18 @@
    "url": "https://www.amazon.com.br/dp/6525929652"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer 13",
+   "volumes": [
+    13
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72923424"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Sono Bisque Doll: minha adorável cosplayer 13",
    "volumes": [
@@ -689,10 +846,10 @@
    "volumes": [
     14
    ],
-   "preco": 43.82,
+   "preco": 43.98,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PE/Recife - Recife Shopping",
    "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-14-shinichi-fukuda-9786525936857"
   },
   {
@@ -730,6 +887,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525936853"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer 14 - Shinichi, Fukuda - Panini - Capa Mole",
+   "volumes": [
+    14
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB53585850"
   },
   {
    "loja": "Amazon Brasil",
@@ -773,10 +942,10 @@
    "volumes": [
     15
    ],
-   "preco": 47.9,
+   "preco": 43.98,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Sorocaba - Iguatemi Esplanada",
    "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-15-shinichi-fukuda-9786525954110"
   },
   {
@@ -802,6 +971,18 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/sono-bisque-doll-minha-adoravel-cosplayer-15/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer 15 - Fukuda, Shinichi - Panini - Capa Mole",
+   "volumes": [
+    15
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB68187738"
   }
  ]
 }
