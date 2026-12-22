@@ -1,10 +1,11 @@
 {
  "serie": "Black Clover",
- "quando": "2026-12-21 13:01",
+ "quando": "2026-12-22 11:40",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
   "Amazon Brasil",
+  "Mercado Livre",
   "Ri Happy",
   "Rika Comic Shop",
   "Comix Book Shop",
@@ -45,6 +46,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555121947"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Mangá - Black Clover - 13 - Novo/lacrado",
+   "volumes": [
+    13
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB21576103"
   },
   {
    "loja": "Comix Book Shop",
@@ -261,6 +274,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6559600815"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Black Clover Volume 18 - Mangá Panini",
+   "volumes": [
+    18
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB68169976"
   },
   {
    "loja": "Leitura",
@@ -588,6 +613,30 @@
    "url": "https://www.amazon.com.br/dp/6525902541"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Black Clover: Black Clover, De Yuki Tabata. Série Black Clover, Vol. 25. Editora Panini, Capa Mole, Edição 1 Em Português, 2022",
+   "volumes": [
+    25
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB26610244"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Black clover - 25 - Tabata, Yûki - Panini - Capa Mole",
+   "volumes": [
+    25
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19233778"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Black clover - 25",
    "volumes": [
@@ -634,6 +683,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525901510"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Black clover - 26 - Tabata, Yûki - Panini - Capa Mole",
+   "volumes": [
+    26
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19233776"
   },
   {
    "loja": "Leitura",
@@ -1056,6 +1117,18 @@
    "url": "https://www.comix.com.br/black-clover-n-37.html"
   },
   {
+   "loja": "Taverna do Rei",
+   "titulo": "Black Clover - Vol.37",
+   "volumes": [
+    37
+   ],
+   "preco": 48.3,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/black-clover-vol-37"
+  },
+  {
    "loja": "Mirane Comics",
    "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
@@ -1066,18 +1139,6 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/black-clover-37/"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Black Clover - Vol.37",
-   "volumes": [
-    37
-   ],
-   "preco": 48.3,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/black-clover-vol-37"
   }
  ]
 }
