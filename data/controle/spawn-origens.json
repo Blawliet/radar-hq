@@ -1,6 +1,6 @@
 {
  "serie": "Spawn Origens",
- "quando": "2026-12-22 02:40",
+ "quando": "2026-12-22 02:45",
  "lojas": [
   "Mercado Livre"
  ],
@@ -57,6 +57,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525924820"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Spawn: Origens Vol. 12 - McFarlane, Todd - Panini - Capa Mole",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB53567597"
   },
   {
    "loja": "Amazon Brasil",
@@ -131,6 +143,18 @@
    "url": "https://tavernadorei.com.br/products/spawn-origens-vol-15"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Spawn: origens vol. 15 - McFarlane, Todd - Panini - Capa Mole",
+   "volumes": [
+    15
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB61760069"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Spawn: Origens Vol. 17",
    "volumes": [
@@ -201,6 +225,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/spawn-origens-17"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Spawn: Origens Vol. 17 - McFarlane, Todd - Panini - Capa Mole",
+   "volumes": [
+    17
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB63731532"
   },
   {
    "loja": "Amazon Brasil",
@@ -299,6 +335,18 @@
    "url": "https://leitura.com.br/produto/spawn-origens-vol-18-todd-mcfarlane-9786525944616"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Spawn: Origens Vol. 18 - McFarlane, Todd - Panini - Capa Mole",
+   "volumes": [
+    18
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71153509"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Spawn: Origens Vol. 19",
    "volumes": [
@@ -347,6 +395,18 @@
    "url": "https://panini.com.br/spawn-origens-vol-19"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Spawn: Origens Vol. 19 - McFarlane, Todd - Panini - Capa Mole",
+   "volumes": [
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB68176209"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Spawn: Origens Vol. 20",
    "volumes": [
@@ -393,6 +453,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/spawn-origens-vol-20"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Spawn: Origens Vol. 20 - Medina, Paco - Panini - Capa Mole",
+   "volumes": [
+    20
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71132677"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -507,6 +579,18 @@
    "url": "https://www.amazon.com.br/dp/B0HM9DH5K6"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Spawn: Origens Vol. 21 - McFarlane, Todd - Panini - Capa Mole",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB74375988"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Spawn: Origens 22",
    "volumes": [
@@ -566,6 +650,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9JFNQ6"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Spawn: origens vol. 22 - McFarlane, Todd - Panini - Capa Mole",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB76442001"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -628,6 +724,18 @@
    "url": "https://comicboom.com.br/spawn-origens-23"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Spawn: origens vol. 23 - McFarlane, Todd - Panini - Capa Mole",
+   "volumes": [
+    23
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB75876843"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Spawn: Origens 24",
    "volumes": [
@@ -674,6 +782,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/spawn-origens-24"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Spawn: Origens Vol. 24 - Hine, David - Panini - Capa Mole",
+   "volumes": [
+    24
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB76824660"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -724,6 +844,18 @@
    "url": "https://comicboom.com.br/spawn-origens-25"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Spawn: Origens Vol. 25 - Medina, Lan - Panini - Capa Mole",
+   "volumes": [
+    25
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB78932797"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Spawn Origens 26",
    "volumes": [
@@ -758,6 +890,18 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525945151"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Spawn: origens vol. 26 - Medina, Lan - Panini - Capa Mole",
+   "volumes": [
+    26
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB78525213"
   },
   {
    "loja": "Comic Boom",
@@ -820,6 +964,18 @@
    "url": "https://miranecomics.com.br/produtos/spawn-origens-27/"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Spawn: origens vol. 27 - Mayhew, Mike - Panini - Capa Mole",
+   "volumes": [
+    27
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB79083476"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Spawn: Origens 28",
    "volumes": [
@@ -880,6 +1036,18 @@
    "url": "https://panini.com.br/spawn-origens-vol-28"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Spawn: origens vol. 28 - McFarlane, Todd - Panini - Capa Mole",
+   "volumes": [
+    28
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB82512392"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Spawn: Origens Vol. 29",
    "volumes": [
@@ -926,6 +1094,18 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/spawn-origens-vol-29-todd-mcfarlane-9786562526257"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Spawn: origens vol. 29 - McFarlane, Todd - Panini - Capa Mole",
+   "volumes": [
+    29
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB88866376"
   },
   {
    "loja": "Loja Panini",
