@@ -1,6 +1,6 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-22 12:10",
+ "quando": "2026-12-23 11:54",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -502,9 +502,9 @@
   {
    "item": "coringa-o-mundo",
    "loja": "Mirane Comics",
-   "titulo": "Death Note - Black Edition #01",
+   "titulo": "Jujutsu Kaisen #01",
    "volume": null,
-   "preco": 69.9,
+   "preco": 47.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -634,13 +634,13 @@
   {
    "item": "dylan-dog-omnibus",
    "loja": "Mercado Livre",
-   "titulo": "Dylan Dog omnibus vol. 4 - Sclavi, Tiziano - Mythos Editora - Capa Mole",
-   "volume": 4,
+   "titulo": "Dylan Dog omnibus vol. 5 - Sclavi, Tiziano - Mythos Editora - Capa Mole",
+   "volume": 5,
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB63118188"
+   "url": "https://www.mercadolivre.com.br/p/MLB70896317"
   },
   {
    "item": "dylan-dog-omnibus",
@@ -680,10 +680,10 @@
    "loja": "Amazon Brasil",
    "titulo": "O Eternauta - Segunda Parte (Edição definitiva)",
    "volume": null,
-   "preco": 156.0,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "preco": 31.46,
+   "preco_lista": 89.9,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6554482539"
   },
   {
@@ -1037,17 +1037,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/o-melhor-da-dc---parcerias--perseguicao-ate-o-fim-dos-tempos--1003303834/p"
-  },
-  {
-   "item": "parcerias-perseguicao",
-   "loja": "Comic Boom",
-   "titulo": "O Melhor Da DC - Parcerias: Perseguição Até O Fim Dos Tempos!",
-   "volume": null,
-   "preco": 209.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://comicboom.com.br/o-melhor-da-dc-parcerias-perseguicao-ate-o-fim-dos-tempos"
   },
   {
    "item": "parcerias-perseguicao",
@@ -1425,6 +1414,17 @@
   },
   {
    "item": "superman-quatro-estacoes-bolso",
+   "loja": "Leitura",
+   "titulo": "Superman: As Quatro Estações (DC de Bolso)",
+   "volume": null,
+   "preco": 50.07,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/superman-as-quatro-estacoes-dc-de-bolso-tim-sale-9786525939162"
+  },
+  {
+   "item": "superman-quatro-estacoes-bolso",
    "loja": "Loja Panini",
    "titulo": "Superman: As Quatro Estações (DC De Bolso)",
    "volume": null,
@@ -1479,17 +1479,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB54209612"
   },
   {
-   "item": "superman-quatro-estacoes-bolso",
-   "loja": "Leitura",
-   "titulo": "Superman: As Quatro Estações (DC de Bolso)",
-   "volume": null,
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/superman-as-quatro-estacoes-dc-de-bolso-tim-sale-9786525939162"
-  },
-  {
    "item": "tmnt-anos-perdidos",
    "loja": "Leitura",
    "titulo": "Tartarugas Ninja: O Último Ronin – Anos Perdidos",
@@ -1513,21 +1502,10 @@
   },
   {
    "item": "tmnt-anos-perdidos",
-   "loja": "Amazon Brasil",
-   "titulo": "Tartarugas Ninja: O Último Ronin– Anos Perdidos",
-   "volume": null,
-   "preco": 24.46,
-   "preco_lista": 69.9,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0DJDFX8G1"
-  },
-  {
-   "item": "tmnt-anos-perdidos",
    "loja": "Mirane Comics",
-   "titulo": "Batman: Padrões Sombrios #01",
+   "titulo": "Mulher Maravilha: Força",
    "volume": null,
-   "preco": 47.9,
+   "preco": 31.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1538,7 +1516,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 6 | Reimpressão",
    "volume": 6,
-   "preco": 87.81,
+   "preco": 88.47,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1571,7 +1549,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: Preto, Branco e Verde",
    "volume": null,
-   "preco": 55.03,
+   "preco": 54.99,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1648,7 +1626,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: O Último Ronin | Reimpressão",
    "volume": null,
-   "preco": 106.79,
+   "preco": 107.59,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1767,17 +1745,6 @@
   {
    "item": "tmnt-ultimo-ronin",
    "loja": "Mercado Livre",
-   "titulo": "Tmnt Ninja Turtles O último Ronin Rogue Abandonado Neca",
-   "volume": null,
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB53433793"
-  },
-  {
-   "item": "tmnt-ultimo-ronin",
-   "loja": "Mercado Livre",
    "titulo": "Acessório Neca Mutant Teenage Ninja Turtles (o último Ronin)",
    "volume": null,
    "preco": null,
@@ -1785,6 +1752,17 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB53438883"
+  },
+  {
+   "item": "tmnt-ultimo-ronin",
+   "loja": "Mercado Livre",
+   "titulo": "Bandai Teenage Mutant Ninja Turtles O último Ronin Michelang",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB53052714"
   }
  ]
 }
