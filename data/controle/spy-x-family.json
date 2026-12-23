@@ -1,6 +1,6 @@
 {
  "serie": "Spy x Family",
- "quando": "2026-12-22 12:06",
+ "quando": "2026-12-23 11:48",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -167,7 +167,7 @@
    "volumes": [
     5
    ],
-   "preco": 44.9,
+   "preco": 42.65,
    "preco_lista": 47.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -314,7 +314,7 @@
    "preco": 37.74,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PR/Cascavel - Catuai Cascavel",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/spy-x-family-vol-7-tatsuya-endou-9786559609284"
   },
   {
@@ -407,8 +407,8 @@
    "volumes": [
     8
    ],
-   "preco": 42.65,
-   "preco_lista": 44.9,
+   "preco": 42.57,
+   "preco_lista": 44.81,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559604616"
@@ -558,18 +558,6 @@
    "url": "https://www.amazon.com.br/dp/652590224X"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spy x Family - Coleção em 9 volumes - Panini",
-   "volumes": [
-    9
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0BG9CRK74"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Spy x Family 09",
    "volumes": [
@@ -685,8 +673,8 @@
    ],
    "preco": 44.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (2 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/spy-x-family-vol-11-endou-tatsuya-9786525907123"
   },
   {
@@ -1235,8 +1223,8 @@
    "volumes": [
     17
    ],
-   "preco": 45.5,
-   "preco_lista": 47.9,
+   "preco": 44.94,
+   "preco_lista": 47.31,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525946018"
