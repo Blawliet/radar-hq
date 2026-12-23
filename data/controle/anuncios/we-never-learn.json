@@ -1,6 +1,6 @@
 {
  "serie": "We Never Learn",
- "quando": "2026-12-22 12:12",
+ "quando": "2026-12-23 11:55",
  "achados": [
   {
    "loja": "Enjoei",
@@ -63,18 +63,6 @@
    "novo": false,
    "uf": "MG",
    "url": "https://mg.olx.com.br/regiao-de-divinopolis/livros-e-revistas/we-never-learn-vol-1-1419569799"
-  },
-  {
-   "loja": "OLX",
-   "titulo": "We Never Learn Vol.01",
-   "preco": 30.0,
-   "volumes": [
-    1
-   ],
-   "volumes_txt": "1",
-   "novo": false,
-   "uf": "RN",
-   "url": "https://rn.olx.com.br/rio-grande-do-norte/livros-e-revistas/we-never-learn-vol-01-1562836507"
   },
   {
    "loja": "Enjoei",
@@ -244,6 +232,33 @@
    "novo": false,
    "uf": "CE",
    "url": "https://ce.olx.com.br/fortaleza-e-regiao/hobbies-e-colecoes/we-never-learn-volumes-1-a-14-taishi-tsutsui-manga-1369127785"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "We Never Learn volumes 1 ao 16 (lacrados) - Mangá Panini",
+   "preco": 320.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "volumes_txt": "1 a 16",
+   "novo": true,
+   "uf": "RS",
+   "url": "https://rs.olx.com.br/regioes-de-porto-alegre-torres-e-santa-cruz-do-sul/livros-e-revistas/we-never-learn-volumes-1-ao-16-lacrados-manga-panini-1544145262"
   },
   {
    "loja": "OLX",
@@ -451,13 +466,13 @@
   },
   {
    "loja": "OLX",
-   "titulo": "We Never Learn (Coleção completa)",
-   "preco": 450.0,
+   "titulo": "We Never Learn Coleção Completa LACRADRO",
+   "preco": 730.0,
    "volumes": [],
    "volumes_txt": "coleção completa",
-   "novo": false,
+   "novo": true,
    "uf": "SP",
-   "url": "https://sp.olx.com.br/regiao-de-ribeirao-preto/livros-e-revistas/we-never-learn-colecao-completa-1546657149"
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/we-never-learn-colecao-completa-lacradro-1354693732"
   }
  ]
 }

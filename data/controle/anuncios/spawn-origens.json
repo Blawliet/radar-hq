@@ -1,6 +1,6 @@
 {
  "serie": "Spawn Origens",
- "quando": "2026-12-22 12:16",
+ "quando": "2026-12-23 12:00",
  "achados": [
   {
    "loja": "OLX",
@@ -52,18 +52,6 @@
   },
   {
    "loja": "OLX",
-   "titulo": "HQ Spawn Origens 1",
-   "preco": 28.0,
-   "volumes": [
-    1
-   ],
-   "volumes_txt": "1",
-   "novo": false,
-   "uf": "ES",
-   "url": "https://es.olx.com.br/norte-do-espirito-santo/livros-e-revistas/hq-spawn-origens-1-1529891089"
-  },
-  {
-   "loja": "OLX",
    "titulo": "Spawn: Origens Vol. 01",
    "preco": 30.0,
    "volumes": [
@@ -85,6 +73,19 @@
    "novo": false,
    "uf": "SP",
    "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/spawn-origens-volume-1-dc-1427000927"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Spawn Origens Vol.1 e 2.",
+   "preco": 35.0,
+   "volumes": [
+    1,
+    2
+   ],
+   "volumes_txt": "1, 2",
+   "novo": false,
+   "uf": "PR",
+   "url": "https://pr.olx.com.br/regiao-de-londrina/livros-e-revistas/spawn-origens-vol-1-e-2-1544159457"
   },
   {
    "loja": "OLX",
@@ -180,6 +181,24 @@
   },
   {
    "loja": "OLX",
+   "titulo": "Spawn Origens Vol. 1 a 7",
+   "preco": 180.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "volumes_txt": "1 a 7",
+   "novo": false,
+   "uf": "RJ",
+   "url": "https://rj.olx.com.br/rio-de-janeiro-e-regiao/livros-e-revistas/spawn-origens-vol-1-a-7-1531614977"
+  },
+  {
+   "loja": "OLX",
    "titulo": "Spawn Origens - 1 a 3 - Panini - Novas e Lacradas",
    "preco": 200.0,
    "volumes": [
@@ -213,61 +232,6 @@
    "novo": true,
    "uf": "CE",
    "url": "https://ce.olx.com.br/fortaleza-e-regiao/hobbies-e-colecoes/spawn-origens-volumes-1-a-11-maioria-ainda-lacradas-1427379458"
-  },
-  {
-   "loja": "OLX",
-   "titulo": "Spawn Origens 1 a 16 Lacradas",
-   "preco": 450.0,
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16
-   ],
-   "volumes_txt": "1 a 16",
-   "novo": true,
-   "uf": "MA",
-   "url": "https://ma.olx.com.br/regiao-de-sao-luis/livros-e-revistas/spawn-origens-1-a-16-lacradas-1555652249"
-  },
-  {
-   "loja": "OLX",
-   "titulo": "Spawn Origens vol 1 a 17 (praticamente todas lacradas)",
-   "preco": 480.0,
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17
-   ],
-   "volumes_txt": "1 a 17",
-   "novo": true,
-   "uf": "SP",
-   "url": "https://sp.olx.com.br/regiao-de-sao-jose-do-rio-preto/livros-e-revistas/spawn-origens-vol-1-a-17-praticamente-todas-lacradas-1562592872"
   },
   {
    "loja": "OLX",
@@ -396,6 +360,30 @@
   },
   {
    "loja": "OLX",
+   "titulo": "Hq spawn origens vol 2",
+   "preco": 30.0,
+   "volumes": [
+    2
+   ],
+   "volumes_txt": "2",
+   "novo": false,
+   "uf": "MA",
+   "url": "https://ma.olx.com.br/regiao-de-sao-luis/livros-e-revistas/hq-spawn-origens-vol-2-1563107963"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Spawn Origens Volume 2",
+   "preco": 34.0,
+   "volumes": [
+    2
+   ],
+   "volumes_txt": "2",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/spawn-origens-volume-2-1545142504"
+  },
+  {
+   "loja": "OLX",
    "titulo": "Spawn Origens - 16 Primeiros Volumes",
    "preco": 550.0,
    "volumes": [
@@ -405,18 +393,6 @@
    "novo": false,
    "uf": "MG",
    "url": "https://mg.olx.com.br/regiao-de-divinopolis/livros-e-revistas/spawn-origens-16-primeiros-volumes-1518581425"
-  },
-  {
-   "loja": "OLX",
-   "titulo": "Spawn Origens Vol 17 - Panini Comics",
-   "preco": 20.0,
-   "volumes": [
-    17
-   ],
-   "volumes_txt": "17",
-   "novo": false,
-   "uf": "PB",
-   "url": "https://pb.olx.com.br/paraiba/livros-e-revistas/spawn-origens-vol-17-panini-comics-1532765859"
   },
   {
    "loja": "OLX",
