@@ -1,6 +1,6 @@
 {
  "serie": "Spawn (mensal)",
- "quando": "2026-12-22 11:36",
+ "quando": "2026-12-23 11:20",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -74,6 +74,18 @@
    "url": "https://www.comix.com.br/spawn-vol-11.html"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Spawn Vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 33.14,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-vol-11-todd-mcfarlane-9786555167412"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Spawn Vol. 11",
    "volumes": [
@@ -134,18 +146,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB72314547"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Spawn Vol. 11",
-   "volumes": [
-    11
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/spawn-vol-11-todd-mcfarlane-9786555167412"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Spawn Vol. 12",
    "volumes": [
@@ -180,6 +180,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/spawn-vol-12.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Spawn Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 34.32,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-vol-12-todd-mcfarlane-9786525953472"
   },
   {
    "loja": "Loja Panini",
@@ -231,18 +243,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB74365198"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Spawn Vol. 12",
-   "volumes": [
-    12
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/spawn-vol-12-todd-mcfarlane-9786525953472"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Spawn 13",
    "volumes": [
@@ -263,8 +263,20 @@
    "preco": 43.82,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PA/Belem - Grao",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/spawn-vol-13-todd-mcfarlane-9786525952475"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 44.82,
+   "preco_lista": 47.18,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525952476"
   },
   {
    "loja": "Loja Panini",
@@ -277,18 +289,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/spawn-vol-13"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525952476"
   },
   {
    "loja": "Comic Boom",
@@ -304,15 +304,17 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Spawn (1992 series) #13",
+   "titulo": "Coleção Spawn Vol. 14 + Spawn Vol. 13 + Spawn Vol. 15",
    "volumes": [
-    13
+    13,
+    14,
+    15
    ],
-   "preco": 355.26,
-   "preco_lista": 33.15,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B0060MO396"
+   "preco": 131.1,
+   "preco_lista": 138.0,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9VR7CF"
   },
   {
    "loja": "Mercado Livre",
@@ -339,30 +341,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9FG51H"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn Edizione Deluxe 14 (Italian Edition)",
-   "volumes": [
-    14
-   ],
-   "preco": 74.99,
-   "preco_lista": 124.99,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma italiano)",
-   "url": "https://www.amazon.com.br/dp/B0GX32L8CS"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn Edizione Deluxe 15 (Italian Edition)",
-   "volumes": [
-    15
-   ],
-   "preco": 51.06,
-   "preco_lista": 125.99,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma italiano)",
-   "url": "https://www.amazon.com.br/dp/B0HKKJGRL7"
   },
   {
    "loja": "Amazon Brasil",
@@ -430,15 +408,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Spawn Origins, Band 18 (German Edition)",
+   "titulo": "Spawn #18 : Reflections Part Three (Image Comics)",
    "volumes": [
     18
    ],
-   "preco": 189.9,
-   "preco_lista": 1182.0,
+   "preco": 692.0,
+   "preco_lista": 64.58,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma alemao)",
-   "url": "https://www.amazon.com.br/dp/B09BJZNR9F"
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B000VI4K7K"
   },
   {
    "loja": "Amazon Brasil",
@@ -489,6 +467,18 @@
    "url": "https://www.amazon.com.br/dp/B0060MO85A"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "SPAWN N° 22",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B00EWSPCJ0"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Spawn # 23",
    "volumes": [
@@ -537,6 +527,18 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B002YB9U68"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn - Volume 25",
+   "volumes": [
+    25
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/B0DY98XJ36"
   },
   {
    "loja": "Amazon Brasil",
@@ -633,6 +635,18 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma desconhecido)",
    "url": "https://www.amazon.com.br/dp/B003A5GOHA"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn #29 : Father",
+   "volumes": [
+    29
+   ],
+   "preco": 616.0,
+   "preco_lista": 57.49,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B000VO3M6O"
   },
   {
    "loja": "Amazon Brasil",
