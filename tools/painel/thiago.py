@@ -64,7 +64,7 @@ capa = json.load(open(AQUI / 'capas_thiago.json'))
 itens = []
 for i, v, nome in LIVROS:
     k = i + (f"-{v}" if v else "")
-    itens.append(dict(chave=k, grupo=GRUPO[i], nome=nome, capa=capa.get(k, "")))
+    itens.append(dict(chave=k, grupo=GRUPO.get(i, "Basta Ler Clube" if i.startswith("clube-") else "Outros"), nome=nome, capa=capa.get(k, "")))
 chaves = {x["chave"] for x in itens}
 orf = {o["item"] for o in ofertas} - chaves
 assert not orf, orf
