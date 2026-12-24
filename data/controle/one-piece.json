@@ -1,6 +1,6 @@
 {
  "serie": "One Piece",
- "quando": "2026-12-24 07:32",
+ "quando": "2026-12-24 08:05",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,18 +23,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "One Piece Episode A Vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 24.57,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525942470"
-  },
   {
    "loja": "Leitura",
    "titulo": "One piece vol. 1",
@@ -60,30 +48,6 @@
    "url": "https://www.amazon.com.br/dp/8573516976"
   },
   {
-   "loja": "Leitura",
-   "titulo": "One piece: blue deep - 1",
-   "volumes": [
-    1
-   ],
-   "preco": 37.42,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/one-piece-blue-deep-1-oda-eiichiro-9788542624885"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "One Piece: Aventura Escolar 01",
-   "volumes": [
-    1
-   ],
-   "preco": 39.08,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/one-piece-aventura-escolar-01-kouji-souhei-9786525947945"
-  },
-  {
    "loja": "Comic Boom",
    "titulo": "One Piece #01",
    "volumes": [
@@ -106,66 +70,6 @@
    "disponivel": true,
    "motivo": "Nuvemshop variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://miranecomics.com.br/produtos/one-piece-01/"
-  },
-  {
-   "loja": "Ri Happy",
-   "titulo": "One Piece Episode A Vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 44.9,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
-   "url": "https://secure.rihappy.com.br/one-piece-episode-a-vol--01-1003266908/p"
-  },
-  {
-   "loja": "Comic Boom",
-   "titulo": "One Piece Episode A #1",
-   "volumes": [
-    1
-   ],
-   "preco": 44.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://comicboom.com.br/one-piece-episode-a-1"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "One Piece Episode A - Vol.01",
-   "volumes": [
-    1
-   ],
-   "preco": 44.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/one-piece-episode-a-vol-01"
-  },
-  {
-   "loja": "Mirane Comics",
-   "titulo": "One Piece Episode A #02",
-   "volumes": [
-    1
-   ],
-   "preco": 44.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Nuvemshop variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://miranecomics.com.br/produtos/one-piece-episode-a-01/"
-  },
-  {
-   "loja": "Comic Boom",
-   "titulo": "One Piece: Aventura Escolar #01",
-   "volumes": [
-    1
-   ],
-   "preco": 46.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://comicboom.com.br/one-piece-aventura-escolar-01"
   },
   {
    "loja": "Loja Panini",
@@ -232,6 +136,18 @@
    "url": "https://www.livrariascuritiba.com.br/one-piece---monkey-d--luffy--romance-dawn-vol--1----banpresto-in035067/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "One Piece - vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 10.9,
+   "preco_lista": 30.0,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B07S1P3XDZ"
+  },
+  {
    "loja": "Ri Happy",
    "titulo": "One Piece Vol. 01",
    "volumes": [
@@ -242,18 +158,6 @@
    "disponivel": false,
    "motivo": "não entrega em São Paulo (só retirada em loja física)",
    "url": "https://secure.rihappy.com.br/one-piece-vol--01-1003316072/p"
-  },
-  {
-   "loja": "Amora Bookstore",
-   "titulo": "One Piece Aventura Escolar 1",
-   "volumes": [
-    1
-   ],
-   "preco": 46.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Woo API: sem estoque",
-   "url": "https://amorabookstore.com.br/produto/one-piece-aventura-escolar-1/"
   },
   {
    "loja": "Mercado Livre",
@@ -276,7 +180,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555128313"
   },
   {
@@ -324,7 +228,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525914434"
   },
   {
@@ -384,7 +288,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/652592359X"
   },
   {
@@ -724,18 +628,6 @@
    "url": "https://tavernadorei.com.br/products/one-piece-vol-110"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "One Piece Vol. 110",
-   "volumes": [
-    110
-   ],
-   "preco": 27.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0FSJ4PDL6"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "One piece panini 110",
    "volumes": [
@@ -784,6 +676,18 @@
    "url": "https://www.livrariascuritiba.com.br/one-piece-111-lv540155/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "One Piece Vol. 111",
+   "volumes": [
+    111
+   ],
+   "preco": 38.98,
+   "preco_lista": 41.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525939801"
+  },
+  {
    "loja": "Leitura",
    "titulo": "One Piece Vol. 111",
    "volumes": [
@@ -806,18 +710,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/one-piece-vol-111-amaop111r"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "One Piece Vol. 111",
-   "volumes": [
-    111
-   ],
-   "preco": 38.98,
-   "preco_lista": 41.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525939801"
   },
   {
    "loja": "Amazon Brasil",
@@ -994,7 +886,7 @@
     113
    ],
    "preco": 39.6,
-   "preco_lista": null,
+   "preco_lista": 41.68,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525949769"
