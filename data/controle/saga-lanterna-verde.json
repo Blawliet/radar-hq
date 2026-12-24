@@ -1,6 +1,6 @@
 {
  "serie": "A Saga do Lanterna Verde",
- "quando": "2026-12-23 11:41",
+ "quando": "2026-12-24 02:44",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -53,10 +53,10 @@
    "volumes": [
     2
    ],
-   "preco": 43.98,
+   "preco": 47.9,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - R.Espirito Santo",
    "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-02-gibbons-dave-9786525924977"
   },
   {
@@ -156,18 +156,6 @@
    "url": "https://www.amazon.com.br/dp/6525938341"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "A Saga do Lanterna Verde 04",
-   "volumes": [
-    4
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0G334DBVX"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "A Saga do Lanterna Verde 04 - Bianchi, Simone - Panini - Capa Mole",
    "volumes": [
@@ -216,18 +204,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB71511297"
   },
   {
-   "loja": "Mercado Livre",
-   "titulo": "A Saga do Lanterna Verde 05 - Johns, Geoff - Panini - Capa Mole",
-   "volumes": [
-    5
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB62812510"
-  },
-  {
    "loja": "Leitura",
    "titulo": "A Saga do Lanterna Verde 05",
    "volumes": [
@@ -238,6 +214,18 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-05-geoff-johns-9786525940489"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do lanterna verde 06",
+   "volumes": [
+    6
+   ],
+   "preco": 42.31,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-06-sciver-ethan-van-9786525941622"
   },
   {
    "loja": "Comic Boom",
