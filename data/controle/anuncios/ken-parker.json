@@ -1,6 +1,6 @@
 {
  "serie": "Ken Parker",
- "quando": "2026-12-24 17:45",
+ "quando": "2026-12-24 18:15",
  "achados": [
   {
    "loja": "Enjoei",
@@ -15,6 +15,18 @@
    "url": "https://www.enjoei.com.br/p/gibi-ken-parker-boston-numero-01-151228505"
   },
   {
+   "loja": "OLX",
+   "titulo": "Ken Parker vol 1",
+   "preco": 35.0,
+   "volumes": [
+    1
+   ],
+   "volumes_txt": "1",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/ken-parker-vol-1-1533788210"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "revista super club ano 1 nº3 editora canaã - batman 60 anos de guerra - heróis - torpedo ken parker",
    "preco": 60.0,
@@ -26,6 +38,18 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/revista-super-club-ano-1-n-3-editora-canaa-batman-60-anos-de-guerra-herois-torpedo-ken-parker-155948898"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 1 - Rifle Comprido / Mine Town - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    1
+   ],
+   "volumes_txt": "1",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-1-rifle-comprido-mine-town-hq-mythos-1519915982"
   },
   {
    "loja": "Enjoei",
@@ -80,6 +104,20 @@
    "url": "https://www.enjoei.com.br/p/ken-parker-vinganca-n-1-105118023"
   },
   {
+   "loja": "OLX",
+   "titulo": "Hqs Ken Parker edição de luxo Vol.1, Vol.2 e Vol.3",
+   "preco": 450.0,
+   "volumes": [
+    1,
+    2,
+    3
+   ],
+   "volumes_txt": "1 a 3",
+   "novo": false,
+   "uf": "SC",
+   "url": "https://sc.olx.com.br/florianopolis-e-regiao/livros-e-revistas/hqs-ken-parker-edicao-de-luxo-vol-1-vol-2-e-vol-3-1562757456"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "gibi faroeste ken parker - 18 volumes - do nº.01 ao nº.18",
    "preco": 999.0,
@@ -103,6 +141,18 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/gibi-faroeste-ken-parker-42-volumes-do-n-1-ao-42-autor-berardi-amp-milazzo-143537424"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 2 - Os Cavaleiros / Homicídio em Washington - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    2
+   ],
+   "volumes_txt": "2",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-2-os-cavaleiros-homicidio-em-washington-hq-mythos-1519916411"
   },
   {
    "loja": "Enjoei",
@@ -129,6 +179,90 @@
    "url": "https://www.enjoei.com.br/p/livro-ken-parker-3-berardi-e-milazzo-157120173"
   },
   {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 3 - Chemako / Sangue nas Estrelas - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    3
+   ],
+   "volumes_txt": "3",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-3-chemako-sangue-nas-estrelas-hq-mythos-1519916822"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 4 - Sob o Céu do México / Golpe em São Francisco - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    4
+   ],
+   "volumes_txt": "4",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-4-sob-o-ceu-do-mexico-golpe-em-sao-francisco-hq-mythos-1519917178"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 5 - Caçada no Mar / Terras Brancas - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    5
+   ],
+   "volumes_txt": "5",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-5-cacada-no-mar-terras-brancas-hq-mythos-1519917544"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 6 - O Povo dos Homens / A Balada de Pat Oshane - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    6
+   ],
+   "volumes_txt": "6",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-6-o-povo-dos-homens-a-balada-de-pat-oshane-hq-mythos-1519918024"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 7 - A Cidade Quente / Ranchero - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    7
+   ],
+   "volumes_txt": "7",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-7-a-cidade-quente-ranchero-hq-mythos-1519918374"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 8 - Homens, Animais e Herois / Butch, o Implacável - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    8
+   ],
+   "volumes_txt": "8",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-8-homens-animais-e-herois-butch-o-implacavel-hq-mythos-1519918708"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 9 - A Longa Trilha Vermelha / O Expresso de Santa Fé - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    9
+   ],
+   "volumes_txt": "9",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-9-a-longa-trilha-vermelha-o-expresso-de-santa-fe-hq-mythos-1519919007"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "livro ken parker n10 berardi & milazzo",
    "preco": 49.0,
@@ -139,6 +273,18 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/livro-ken-parker-n10-berardi-amp-milazzo-153590782"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 10 - Um Homem Inútil / Armas e Trapaças - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    10
+   ],
+   "volumes_txt": "10",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-10-um-homem-inutil-armas-e-trapacas-hq-mythos-1519919337"
   },
   {
    "loja": "Enjoei",
@@ -153,6 +299,30 @@
    "url": "https://www.enjoei.com.br/p/colecao-com-10-revistas-ken-parker-114479776"
   },
   {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 11 - O Julgamento de Deus / Incêndio em Chattanooga - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    11
+   ],
+   "volumes_txt": "11",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-11-o-julgamento-de-deus-incendio-em-chattanooga-hq-mythos-1519919671"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 12 - A Rainha do Missouri / No Alto Montana - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    12
+   ],
+   "volumes_txt": "12",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-12-a-rainha-do-missouri-no-alto-montana-hq-mythos-1519920001"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "livro ken parker nº 13 berardi & milazzo",
    "preco": 35.0,
@@ -163,6 +333,18 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/livro-ken-parker-n-13-berardi-amp-milazzo-153591035"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 13 - Lily e o Caçador / Pele-Vermelha - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    13
+   ],
+   "volumes_txt": "13",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-13-lily-e-o-cacador-pele-vermelha-hq-mythos-1519920460"
   },
   {
    "loja": "Enjoei",
@@ -177,6 +359,18 @@
    "url": "https://www.enjoei.com.br/p/revista-em-quadrinhos-ken-parker-n-14-143629719"
   },
   {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 14 - Era Uma Vez / O Caso de Oliver Price - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    14
+   ],
+   "volumes_txt": "14",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-14-era-uma-vez-o-caso-de-oliver-price-hq-mythos-1519920750"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "ken parker n15- editora mythos capa dura",
    "preco": 35.0,
@@ -187,6 +381,30 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/ken-parker-n15-editora-mythos-capa-dura-153591306"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 15 - O Magnífico Pistoleiro / Lar Doce Lar - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    15
+   ],
+   "volumes_txt": "15",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-15-o-magnifico-pistoleiro-lar-doce-lar-hq-mythos-1519921339"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 16 - As Colinas Sagradas / A Lenda do General - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    16
+   ],
+   "volumes_txt": "16",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-16-as-colinas-sagradas-a-lenda-do-general-hq-mythos-1520140796"
   },
   {
    "loja": "Enjoei",
@@ -201,6 +419,18 @@
    "url": "https://www.enjoei.com.br/p/livro-ken-parker-n-18-berardi-amp-milazzo-153590917"
   },
   {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 18 - O Caminho dos Gigantes / Direito e Avesso - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    18
+   ],
+   "volumes_txt": "18",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-18-o-caminho-dos-gigantes-direito-e-avesso-hq-mythos-1520151709"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "hq ken parker um homem inútil nº 19",
    "preco": 42.0,
@@ -211,6 +441,78 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/hq-ken-parker-um-homem-inutil-n-19-147861742"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 19 - Crônica / O Poeta - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    19
+   ],
+   "volumes_txt": "19",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-19-cronica-o-poeta-hq-mythos-1520152172"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 21 - Algumas Senhoras de Pouca Virtude / As Sete Cidades de Ouro - Mythos",
+   "preco": 89.0,
+   "volumes": [
+    21
+   ],
+   "volumes_txt": "21",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-21-algumas-senhoras-de-pouca-virtude-as-sete-cidades-de-ouro-mythos-1520153255"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 22 - A Dois Passos do Paraíso / Na Estrada de Yuma - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    22
+   ],
+   "volumes_txt": "22",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-22-a-dois-passos-do-paraiso-na-estrada-de-yuma-hq-mythos-1520159917"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 23 - A Mulher de Cochito / A Vida de Adah - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    23
+   ],
+   "volumes_txt": "23",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-23-a-mulher-de-cochito-a-vida-de-adah-hq-mythos-1520160440"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 24 - A Verdade / Raça Selvagem - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    24
+   ],
+   "volumes_txt": "24",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-24-a-verdade-raca-selvagem-hq-mythos-1520160924"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Ken Parker Vol. 25 - Sangue Vermelho / Histórias de Soldados - HQ Mythos",
+   "preco": 89.0,
+   "volumes": [
+    25
+   ],
+   "volumes_txt": "25",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/ken-parker-vol-25-sangue-vermelho-historias-de-soldados-hq-mythos-1520161363"
   },
   {
    "loja": "Enjoei",
