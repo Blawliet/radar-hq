@@ -1,6 +1,6 @@
 {
  "serie": "Diários de uma Apotecária",
- "quando": "2026-12-24 02:46",
+ "quando": "2026-12-24 11:28",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -41,7 +41,7 @@
    "volumes": [
     1
    ],
-   "preco": 36.49,
+   "preco": 38.59,
    "preco_lista": 44.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -288,18 +288,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB41722414"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 05",
-   "volumes": [
-    5
-   ],
-   "preco": 42.65,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525916011"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária 05",
    "volumes": [
@@ -334,6 +322,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-05"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 05",
+   "volumes": [
+    5
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525916011"
   },
   {
    "loja": "Mercado Livre",
