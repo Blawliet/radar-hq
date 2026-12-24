@@ -1,6 +1,6 @@
 {
  "serie": "Look Back",
- "quando": "2026-12-24 19:42",
+ "quando": "2026-12-24 20:29",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,6 +24,90 @@
  ],
  "achados": [
   {
+   "loja": "Capitão Onigiri",
+   "titulo": "Look Back(Festival de Avulsos #132 + #133 + #134)",
+   "volumes": [
+    1
+   ],
+   "preco": 24.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/look-backfestival-de-avulsos-132-133-134/"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Look Back",
+   "volumes": [
+    1
+   ],
+   "preco": 32.5,
+   "preco_lista": 32.5,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/look-back-14011755/p"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Look Back 1",
+   "volumes": [
+    1
+   ],
+   "preco": 32.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/look-back-1-lv505227/p"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Look Back 01",
+   "volumes": [
+    1
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/look-back-01-alook001r2"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Look back 01",
+   "volumes": [
+    1
+   ],
+   "preco": 37.22,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/look-back-01-fujimoto-tatsuki-9786525906317"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Look back 01",
+   "volumes": [
+    1
+   ],
+   "preco": 38.44,
+   "preco_lista": 40.64,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525906318"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Look Back",
+   "volumes": [
+    1
+   ],
+   "preco": 39.51,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/look-back"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Look Back - Tatsuki Fujimoto",
    "volumes": [
@@ -36,16 +120,16 @@
    "url": "https://tavernadorei.com.br/products/look-back-tatsuki-fujimoto"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Mangá: O cara que estou a fim não é um cara?! + Look back 01 + 1 livro",
+   "loja": "Mirane Comics",
+   "titulo": "Coleção Completa Especial Fujimoto",
    "volumes": [
     1
    ],
-   "preco": null,
+   "preco": 179.6,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9G552N"
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/look-back/"
   },
   {
    "loja": "Mercado Livre",
@@ -58,6 +142,42 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB29909373"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro - Look Back",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB70871701"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro Fisico - Look Back. Català",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71075254"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro Fisico - Look Back Kanzenban Cat",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71953204"
   }
  ]
 }
