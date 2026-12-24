@@ -1,0 +1,1516 @@
+{
+ "serie": "Frieren e a Jornada para o Além",
+ "quando": "2026-12-24 02:58",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Frieren E A Jornada Para O Além 1",
+   "volumes": [
+    1
+   ],
+   "preco": 35.2,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/frieren-e-a-jornada-para-o-alem-1-lv488019/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Frieren e a jornada para o além - 01",
+   "volumes": [
+    1
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-01-kanehito-yamada-9786525903712"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Frieren e a Jornada para o Além #01",
+   "volumes": [
+    1
+   ],
+   "preco": 46.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/frieren-e-a-jornada-para-o-alem-1"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Frieren e a Jornada para o Além - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 46.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/frieren-e-a-jornada-para-o-alem-vol-01"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Frieren e a Jornada Para o Além # 01",
+   "volumes": [
+    1
+   ],
+   "preco": 55.8,
+   "preco_lista": 55.8,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/frieren-e-a-jornada-para-o-alem--01-14008790/p"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Frieren #13",
+   "volumes": [
+    1
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/frieren-01/"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": false,
+   "motivo": "Magento IN_STOCK | JSON-LD diz outofstock",
+   "url": "https://panini.com.br/frieren-e-a-jornada-para-o-alem-vol-1-asfri001r5"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren e a jornada para o além - 01",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525903718"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren: Beyond Journey's End, Vol. 1-5",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B0CZG2SZZ1"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Kit Mangás Frieren E A Jornada Para O Além - Vol. 1 E 2",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72920476"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Kit Mangás Diário Apotecária Vol. 1 + Frieren Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB69712865"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Frieren Supplementary Reader Vol. 1 Official Guide",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB70875593"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Frieren Supplementary Reader Vol. 1 Official Guide (japan)",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72915118"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Frieren: Beyond Journey's End Art Book (vol.1) (japan)",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72430539"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Frieren E A Jornada Para O Além 2",
+   "volumes": [
+    2
+   ],
+   "preco": 35.2,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/frieren-e-a-jornada-para-o-alem-2-lv490091/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Frieren e a jornada para o além - 02",
+   "volumes": [
+    2
+   ],
+   "preco": 38.46,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-02-kanehito-yamada-9786525901404"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    2
+   ],
+   "preco": 42.7,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/frieren-02/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren e a jornada para o além - 03",
+   "volumes": [
+    3
+   ],
+   "preco": 39.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559828255"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Frieren e a jornada para o além - 03",
+   "volumes": [
+    3
+   ],
+   "preco": 46.39,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-03-kanehito-yamada-9786559828258"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 3",
+   "volumes": [
+    3
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/frieren-e-a-jornada-para-o-alem-vol-3"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "volumes": [
+    3
+   ],
+   "preco": 45.5,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/frieren-03-3qzed/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro Frieren E A Jornada Para O Além - 03 - Português",
+   "volumes": [
+    3
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72101959"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Mangá Frieren E A Jornada Para O Além - Volume 3 (panini, La",
+   "volumes": [
+    3
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB21574495"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Frieren e a jornada para o além - 04",
+   "volumes": [
+    4
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Shopping Cidade",
+   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-04-kanehito-yama-9786559825776"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren e a jornada para o além - 04",
+   "volumes": [
+    4
+   ],
+   "preco": 41.97,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559825779"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 4",
+   "volumes": [
+    4
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/frieren-e-a-jornada-para-o-alem-vol-4-asfri004r4"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Frieren e a Jornada para o Além - Vol.04",
+   "volumes": [
+    4
+   ],
+   "preco": 46.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/frieren-e-a-jornada-para-o-alem-vol-04"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Frieren #12",
+   "volumes": [
+    4
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/frieren-e-a-jornada-para-o-alem-04/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Frieren e a jornada para o além - 04 - Yama, Kanehito - Panini - Capa Mole",
+   "volumes": [
+    4
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB25696851"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren e a jornada para o além vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 32.11,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525914612"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Frieren E A Jornada Para O Além 5",
+   "volumes": [
+    5
+   ],
+   "preco": 35.2,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/frieren-e-a-jornada-para-o-alem-5-lv497445/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Frieren e a jornada para o além vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 38.66,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-vol-5-kanehito-yamada-9786525914619"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Frieren E A Jornada Para O Além - 05",
+   "volumes": [
+    5
+   ],
+   "preco": 42.21,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/frieren-e-a-jornada-para-o-alem-05.html"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/frieren-e-a-jornada-para-o-alem-vol-5"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/frieren-e-a-jornada-para-o-alem-vol--5-1003308878/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Frieren e a Jornada para o Além - Vol.05",
+   "volumes": [
+    5
+   ],
+   "preco": 46.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/frieren-e-a-jornada-para-o-alem-vol-05"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Frieren 5",
+   "volumes": [
+    5
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/frieren-5/"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Frieren #13",
+   "volumes": [
+    5
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/frieren-e-a-jornada-para-o-alem-05-1yuh5/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Frieren e a jornada para o além vol. 5 - Yamada, Kanehito - Panini - Capa Mole",
+   "volumes": [
+    5
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB32400677"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Frieren E A Jornada Para O Além 6",
+   "volumes": [
+    6
+   ],
+   "preco": 34.7,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/frieren-e-a-jornada-para-o-alem-6-lv499709/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Frieren e a jornada para o além - vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 39.08,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-vol-6-kanehito-yamada-tsukasa-abe-9786525911793"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren e a jornada para o além - vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 39.83,
+   "preco_lista": 42.11,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525911796"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/frieren-e-a-jornada-para-o-alem-vol-6"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/frieren-e-a-jornada-para-o-alem-vol--6-1003308881/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Frieren e a Jornada para o Além - Vol.06",
+   "volumes": [
+    6
+   ],
+   "preco": 46.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/frieren-e-a-jornada-para-o-alem-vol-06"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Frieren 6",
+   "volumes": [
+    6
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/frieren-6/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 6 - Kanehito Yamada - Panini - Mole",
+   "volumes": [
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB79246300"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren e a jornada para o além vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 22.92,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525909899"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Frieren E A Jornada Para O Além 7",
+   "volumes": [
+    7
+   ],
+   "preco": 35.2,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/frieren-e-a-jornada-para-o-alem-7-lv501781/p"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 37.52,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/frieren-e-a-jornada-para-o-alem-vol-7"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Frieren e a jornada para o além vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 39.08,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-vol-7-kanehito-yamada-9786525909899"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Frieren e a Jornada para o Além - 07",
+   "volumes": [
+    7
+   ],
+   "preco": 42.21,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/frieren-e-a-jornada-para-o-alem-07.html"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/frieren-e-a-jornada-para-o-alem-vol--7-1003308880/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Frieren e a Jornada para o Além - Vol.07",
+   "volumes": [
+    7
+   ],
+   "preco": 46.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/frieren-e-a-jornada-para-o-alem-vol-07"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Frieren: Beyond Journey''S End, Vol. 7: Volume 7",
+   "volumes": [
+    7
+   ],
+   "preco": 96.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma Inglês)",
+   "url": "https://leitura.com.br/produto/frieren-beyond-journeys-end-vol-7-volume-7-kanehito-yamada-9781974736201"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Frieren e a jornada para o além vol. 7 - Yamada, Kanehito - Panini - Capa Mole",
+   "volumes": [
+    7
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB26350443"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren e a jornada para o além vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 24.99,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525907373"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Frieren E A Jornada Para O Além 8",
+   "volumes": [
+    8
+   ],
+   "preco": 35.2,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/frieren-e-a-jornada-para-o-alem-8-lv504179/p"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 37.52,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/frieren-e-a-jornada-para-o-alem-vol-8"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Frieren e a jornada para o além vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 39.08,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-vol-8-kanehito-yamada-9786525907376"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Frieren E A Jornada Para O Além - 08",
+   "volumes": [
+    8
+   ],
+   "preco": 42.21,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/frieren-e-a-jornada-para-o-alem-08.html"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/frieren-e-a-jornada-para-o-alem-vol--8-1003308886/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Frieren e a Jornada para o Além - Vol.08",
+   "volumes": [
+    8
+   ],
+   "preco": 46.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/frieren-e-a-jornada-para-o-alem-vol-08"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Frieren e a jornada para o além vol. 8 - Yamada, Kanehito - Panini - Capa Mole",
+   "volumes": [
+    8
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB30073726"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren e a jornada para o além vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 33.44,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525905052"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Frieren E A Jornada Para O Além 9",
+   "volumes": [
+    9
+   ],
+   "preco": 35.2,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/frieren-e-a-jornada-para-o-alem-9-lv506409/p"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 37.52,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/frieren-e-a-jornada-para-o-alem-vol-9"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Frieren e a jornada para o além vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 39.08,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-vol-9-kanehito-yamada-9786525905051"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Frieren E A Jornada Para O Além - 09",
+   "volumes": [
+    9
+   ],
+   "preco": 42.21,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/frieren-e-a-jornada-para-o-alem-9.html"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/frieren-e-a-jornada-para-o-alem-vol--9-1003308882/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Frieren e a Jornada para o Além - Vol.09",
+   "volumes": [
+    9
+   ],
+   "preco": 46.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/frieren-e-a-jornada-para-o-alem-vol-09"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Frieren #13",
+   "volumes": [
+    9
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/frieren-09-1i1py/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Frieren e a jornada para o além vol. 9 - Yamada, Kanehito - Panini - Capa Mole",
+   "volumes": [
+    9
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB30734788"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Frieren E A Jornada Para O Além 10",
+   "volumes": [
+    10
+   ],
+   "preco": 35.2,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/frieren-e-a-jornada-para-o-alem-10-lv509258/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren e a jornada para o além vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 38.99,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525922518"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Frieren e a jornada para o além vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 38.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-vol-10-kanehito-yamada-9786525922515"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Frieren E A Jornada Para O Além - 10",
+   "volumes": [
+    10
+   ],
+   "preco": 39.51,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/frieren-e-a-jornada-para-o-alem-10.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Frieren e a Jornada para o Além - Vol.10",
+   "volumes": [
+    10
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/frieren-e-a-jornada-para-o-alem-vol-10"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/frieren-e-a-jornada-para-o-alem-vol-10"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Frieren 10",
+   "volumes": [
+    10
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/frieren-10-2/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB77017744"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Frieren E A Jornada Para O Além 11",
+   "volumes": [
+    11
+   ],
+   "preco": 34.7,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/frieren-e-a-jornada-para-o-alem-11-lv511356/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren e a jornada para o além vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 38.46,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525920620"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Frieren e a jornada para o além vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-vol-11-kanehito-yamada-9786525920627"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/frieren-e-a-jornada-para-o-alem-vol-11"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Frieren e a jornada para o além vol. 11 - Yamada, Kanehito - Panini - Capa Mole",
+   "volumes": [
+    11
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB35363444"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Frieren E A Jornada Para O Além 12",
+   "volumes": [
+    12
+   ],
+   "preco": 35.2,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/frieren-e-a-jornada-para-o-alem-12-lv518778/p"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Frieren e a Jornada para o Além #12",
+   "volumes": [
+    12
+   ],
+   "preco": 35.91,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/frieren-e-a-jornada-para-o-alem-12"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Frieren e a jornada para o além vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 37.31,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-vol-12-kanehito-yamada-9786525933795"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Frieren e a Jornada Para o Além - 12 ",
+   "volumes": [
+    12
+   ],
+   "preco": 39.51,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/frieren-e-a-jornada-para-o-alem-12.html"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Frieren 12",
+   "volumes": [
+    12
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/frieren-12/"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/frieren-e-a-jornada-para-o-alem-vol-12"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Frieren e a Jornada Para o Além - Vol.12",
+   "volumes": [
+    12
+   ],
+   "preco": 46.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/frieren-e-a-jornada-para-o-alem-vol-12"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    12
+   ],
+   "preco": 46.5,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/frieren-12-vhom7/"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    12
+   ],
+   "preco": 78.8,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/frieren-12-edicao-especial-com-booklet/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren e a jornada para o além vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/652593379X"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren e a jornada para o além - 12 - ed. especial com booklet",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/652593365X"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Frieren e a jornada para o além vol. 12 - Yamada, Kanehito - Panini - Capa Mole",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB51080675"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Frieren e a jornada para o além - 12 - ed. especial com booklet",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-12-ed-especial-com-booklet-kanehito-yamada-9786525933658"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren e a Jornada para o Além Vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 31.63,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525928974"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Frieren E A Jornada Para O Além 13",
+   "volumes": [
+    13
+   ],
+   "preco": 33.3,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/frieren-e-a-jornada-para-o-alem-13-lv525401/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Frieren e a Jornada para o Além Vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 35.63,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-vol-13-kanehito-yamada-9786525928975"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Frieren E A Jornada Para O Além - 13",
+   "volumes": [
+    13
+   ],
+   "preco": 39.51,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/frieren-e-a-jornada-para-o-alem-13.html"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Frieren e a Jornada para o Além #13",
+   "volumes": [
+    13
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/frieren-e-a-jornada-para-o-alem-13"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    13
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Nuvemshop variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://miranecomics.com.br/produtos/frieren-e-a-jornada-para-o-alem-13/"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Frieren 13",
+   "volumes": [
+    13
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/frieren-13/"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/frieren-e-a-jornada-para-o-alem-vol-13"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Frieren e a Jornada Para o Além - Vol.13",
+   "volumes": [
+    13
+   ],
+   "preco": 46.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/frieren-e-a-jornada-para-o-alem-vol-13"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Frieren e a Jornada para o Além Vol. 13 - Yamada, Kanehito - Panini - Capa Mole",
+   "volumes": [
+    13
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB51451480"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Frieren E A Jornada Para O Além 14",
+   "volumes": [
+    14
+   ],
+   "preco": 35.2,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/frieren-e-a-jornada-para-o-alem-14-lv541833/p"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Frieren e a Jornada para o Além #14",
+   "volumes": [
+    14
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/frieren-e-a-jornada-para-o-alem-14"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren e a jornada para o além vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": 44.55,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/652594094X"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/frieren-e-a-jornada-para-o-alem-vol-14-asfri014r2"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Frieren e a Jornada para o Além - Vol.14",
+   "volumes": [
+    14
+   ],
+   "preco": 46.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/frieren-e-a-jornada-para-o-alem-vol-14"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Frieren #13",
+   "volumes": [
+    14
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/frieren-14-vauu5/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Frieren e a jornada para o além vol. 14 - Yamada, Kanehito - Panini - Capa Mole",
+   "volumes": [
+    14
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB62906371"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Frieren e a jornada para o além vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-vol-14-kanehito-yamada-9786525940946"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Frieren E A Jornada Para O Além 15",
+   "volumes": [
+    15
+   ],
+   "preco": 35.2,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/frieren-e-a-jornada-para-o-alem-15-lv552562/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Frieren e a jornada para o além vol. 15",
+   "volumes": [
+    15
+   ],
+   "preco": 39.08,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-vol-15-kanehito-yamada-9786525949871"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren e a jornada para o além vol. 15",
+   "volumes": [
+    15
+   ],
+   "preco": 43.41,
+   "preco_lista": 45.69,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525949874"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 15",
+   "volumes": [
+    15
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/frieren-e-a-jornada-para-o-alem-vol-15"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Frieren e a Jornada para o Além - Vol.15",
+   "volumes": [
+    15
+   ],
+   "preco": 46.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/frieren-e-a-jornada-para-o-alem-vol-15"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    15
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/frieren-15/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Frieren e a jornada para o além vol. 15 - Yamada, Kanehito - Panini - Capa Mole",
+   "volumes": [
+    15
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB75868877"
+  }
+ ]
+}
