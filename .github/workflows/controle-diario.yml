@@ -13,6 +13,9 @@ on:
         description: "pular a varredura das lojas (só anúncios, capas e CSVs)"
         type: boolean
         default: false
+      so_series:
+        description: "varrer só estas séries, separadas por vírgula (vazio = todas)"
+        default: ""
 
 permissions:
   contents: write
@@ -25,7 +28,7 @@ jobs:
   series:
     if: ${{ !inputs.so_paineis }}
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     strategy:
       fail-fast: false
       max-parallel: 10
@@ -42,24 +45,36 @@ jobs:
     env:
       TZ: America/Sao_Paulo
     steps:
+      - name: Filtrar
+        env:
+          SO: ${{ inputs.so_series }}
+          SERIE: ${{ matrix.serie }}
+        run: |
+          if [ -n "$SO" ] && [[ ",${SO// /}," != *",$SERIE,"* ]]; then echo "PULA=1" >> "$GITHUB_ENV"; fi
       - uses: actions/checkout@v4
+        if: env.PULA != '1'
       - uses: actions/setup-python@v5
+        if: env.PULA != '1'
         with:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+        if: env.PULA != '1'
       - uses: actions/cache@v4
+        if: env.PULA != '1'
         with:
           path: ~/.cache/ms-playwright
           key: pw-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
       - run: python -m playwright install --with-deps chromium
+        if: env.PULA != '1'
       - name: Varrer
+        if: env.PULA != '1'
         env:
           ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
           ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
         run: python tools/controle.py "${{ matrix.serie }}"
       - name: Salvar resultado
-        if: always()
+        if: always() && env.PULA != '1'
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
