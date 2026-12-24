@@ -147,6 +147,8 @@ def pertence(titulo: str, serie: dict) -> bool:
         return False
     if any(f in t for f in serie.get("evitar", [])):
         return False
+    if any(f in titulo.lower() for f in serie.get("evitar_cru", [])):
+        return False
     return not any(f in t for f in FORA)
 
 
@@ -323,6 +325,7 @@ def main():
     SAIDA.mkdir(parents=True, exist_ok=True)
     for chave in pedidas:
         serie = dict(SERIES[chave], id=chave)
+        serie["faltam"] = sorted(set(serie["faltam"]) | {1})   # o volume 1 é a capa da estante
         lojas = [lj for lj in montar_lojas(RAIZ / "config" / "lojas.yaml")
                  if not lj.nome.startswith(LOJAS_FORA)]
         lojas.append(mundos_infinitos())

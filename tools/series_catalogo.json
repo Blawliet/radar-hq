@@ -869,7 +869,9 @@
    "chaves": [
     "citrus"
    ],
-   "exige": [],
+   "exige": [
+    "volume|vol|manga|newpop"
+   ],
    "faltam": [
     1,
     6
@@ -885,7 +887,20 @@
     "pelucia",
     "camiseta",
     "caneca",
-    "chaveiro"
+    "chaveiro",
+    "football",
+    "ameriques",
+    "litro",
+    "latas",
+    "gin",
+    "vodka",
+    "pre treino",
+    "energetico"
+   ],
+   "evitar_cru": [
+    "citrus+",
+    "citrus +",
+    "citrus plus"
    ]
   },
   "ancient-magus-bride": {

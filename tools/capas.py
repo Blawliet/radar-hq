@@ -32,11 +32,10 @@ EXTRAS = {
     "spawn-origens": {n: [f"https://panini.com.br/spawn-origens-vol-{n}", f"https://panini.com.br/spawn-origens-vol-{n:02d}"]
                       for n in range(1, 32)},
     "spawn": {n: [f"https://panini.com.br/spawn-vol-{n}", f"https://panini.com.br/spawn-vol-{n:02d}"] for n in range(1, 14)},
-    "noragami": {1: ["https://mundosinfinitos.com.br/geek/produto/mangas-Noragami-Ed-1.aspx",
-                     "https://miranecomics.com.br/produtos/noragami-01/"],
-                 25: ["https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Vol-25-129914.aspx"],
+    "noragami": {25: ["https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Vol-25-129914.aspx"],
                  27: ["https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Vol-27-138757.aspx",
                       "https://miranecomics.com.br/produtos/noragami-27/"]},
+    "punpun": {1: ["https://www.amazon.com.br/Boa-Noite-Punpun-Inio-Asano/dp/8545709617"]},
 }
 CAB = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
                      "Chrome/131.0 Safari/537.36", "Accept-Language": "pt-BR,pt;q=0.9"}
@@ -88,6 +87,8 @@ def main():
                 for a in achados:
                     if len(a["volumes"]) == 1:          # pacotes não servem de capa
                         por_vol.setdefault(a["volumes"][0], []).append(a["url"])
+                if 1 in por_vol:   # volume 1 é a capa da estante: Amazon primeiro (capa chapada, sem foto do livro)
+                    por_vol[1].sort(key=lambda u: "amazon." not in u)
                 for n, urls in EXTRAS.get(chave, {}).items():
                     por_vol[n] = urls + por_vol.get(n, [])     # página oficial primeiro
                 alvos = {f"{chave}-{n:02d}": por_vol[n] for n in sorted(por_vol)}
