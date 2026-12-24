@@ -1,0 +1,124 @@
+{
+ "serie": "Kaguya-sama: Love is War",
+ "quando": "2026-12-24 10:21",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Leitura",
+   "titulo": "Kaguya sama - love is war vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 36.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/kaguya-sama-love-is-war-vol-1-aka-akasaka-9786555128130"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Kaguya-Sama Pacote 1 ao 14",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "preco": 330.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/kaguya-sama-pacote-1-ao-14/"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Kaguya-Sama 1",
+   "volumes": [
+    1
+   ],
+   "preco": 20.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/kaguya-sama-1/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Kaguya Sama - Love Is War - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 36.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/kaguya-sama-love-is-war-vol-01"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kaguya sama - love is war vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555128135"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Kaguya Sama - Love Is War: Kaguya Sama - Love Is War, De Aka Akasaka. Série Kaguya Sama - Love Is War, Vol. 1. Editora Panini, Capa Mole, Edição 1 Em Português, 2022",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB25523826"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Kaguya-sama: Kaguya Sama - Love Is War, De Aka Akasaka. Série Kaguya Sama - Love Is War, Vol. Kit. Editora Panini, Capa Mole, Edição 1 Em Português, 2021",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB30101285"
+  }
+ ]
+}
