@@ -1,0 +1,181 @@
+{
+ "serie": "Paper Girls",
+ "quando": "2026-12-24 07:04",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Paper Girls # 1",
+   "volumes": [
+    1
+   ],
+   "preco": 27.0,
+   "preco_lista": 27.0,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/paper-girls--1-19005647/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Paper Girls volume 1 - reimpressão",
+   "volumes": [
+    1
+   ],
+   "preco": 42.55,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/paper-girls-volume-1-reimpressao-vaughan-brian-k-9788575327883"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Paper Girls Vol. 1 ",
+   "volumes": [
+    1
+   ],
+   "preco": 61.2,
+   "preco_lista": 68.0,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/paper-girls-vol-1-2-edic-o-com-adesivo-capa-comum.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Paper Girls Vol. 1 a 6",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "preco": 356.71,
+   "preco_lista": 375.48,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM925ZBH"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Coleção Paper Girls (Vol. 01 ao 06)",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "preco": 368.91,
+   "preco_lista": 409.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/combo-paper-girls.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Paper Girls volume 1 - reimpressão (Volume 1)",
+   "volumes": [
+    1
+   ],
+   "preco": 55.75,
+   "preco_lista": 68.0,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8575327887"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Paper Girls volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": 56.9,
+   "preco_lista": 59.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/857532652X"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Paper Girls - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 63.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/paper-girls-vol-01"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Paper Girls volume 1 - reimpressão - Vaughan, Brian K. - Devir Livraria - Capa Mole",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB30169938"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Paper Girls volume 1 - com adesivo - Vaughan, Brian K. - Devir Livraria - Capa Mole",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB78268759"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Paper Girls volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/paper-girls-volume-1-brian-k-vaughan-9788575326527"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Paper Girls volume 1 - com adesivo",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/paper-girls-volume-1-com-adesivo-vaughan-brian-k-9786555140040"
+  }
+ ]
+}
