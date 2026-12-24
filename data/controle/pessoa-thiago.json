@@ -1,6 +1,6 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-23 11:54",
+ "quando": "2026-12-24 02:49",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -502,9 +502,9 @@
   {
    "item": "coringa-o-mundo",
    "loja": "Mirane Comics",
-   "titulo": "Jujutsu Kaisen #01",
+   "titulo": "One Piece 3 em 1 #01",
    "volume": null,
-   "preco": 47.9,
+   "preco": 99.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -556,6 +556,17 @@
   },
   {
    "item": "dylan-dog-omnibus",
+   "loja": "Loja Mythos",
+   "titulo": "DYLAN DOG OMNIBUS VOL. 05",
+   "volume": 5,
+   "preco": 103.94,
+   "preco_lista": 159.9,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-05-fevereiro2026"
+  },
+  {
+   "item": "dylan-dog-omnibus",
    "loja": "Amazon Brasil",
    "titulo": "Dylan Dog omnibus vol. 5: Morgana",
    "volume": 5,
@@ -567,17 +578,6 @@
   },
   {
    "item": "dylan-dog-omnibus",
-   "loja": "Amazon Brasil",
-   "titulo": "Dylan Dog omnibus vol. 4: Memórias do invisível",
-   "volume": 4,
-   "preco": 142.4,
-   "preco_lista": 149.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559517616"
-  },
-  {
-   "item": "dylan-dog-omnibus",
    "loja": "Comix Book Shop",
    "titulo": "Dylan Dog Omnibus Vol. 05",
    "volume": 5,
@@ -586,6 +586,17 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/dylan-dog-omnibus-vol-5.html"
+  },
+  {
+   "item": "dylan-dog-omnibus",
+   "loja": "Amazon Brasil",
+   "titulo": "Dylan Dog omnibus vol. 4: Memórias do invisível",
+   "volume": 4,
+   "preco": 149.9,
+   "preco_lista": 37.49,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559517616"
   },
   {
    "item": "dylan-dog-omnibus",
@@ -608,17 +619,6 @@
    "disponivel": false,
    "motivo": "aviso na página: 'indisponivel'",
    "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-04-novembro2025"
-  },
-  {
-   "item": "dylan-dog-omnibus",
-   "loja": "Loja Mythos",
-   "titulo": "DYLAN DOG OMNIBUS VOL. 05",
-   "volume": 5,
-   "preco": 103.94,
-   "preco_lista": 159.9,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-05-fevereiro2026"
   },
   {
    "item": "dylan-dog-omnibus",
@@ -1491,6 +1491,17 @@
   },
   {
    "item": "tmnt-anos-perdidos",
+   "loja": "Pipoca & Nanquim",
+   "titulo": "Tartarugas Ninja: O Último Ronin – Anos Perdidos",
+   "volume": null,
+   "preco": 119.9,
+   "preco_lista": 119.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://pipocaenanquim.com.br/tartarugas-ninja-o-ultimo-ronin-anos-perdidos.html"
+  },
+  {
+   "item": "tmnt-anos-perdidos",
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: O Último Ronin – Anos Perdidos",
    "volume": null,
@@ -1499,6 +1510,17 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6554481060"
+  },
+  {
+   "item": "tmnt-anos-perdidos",
+   "loja": "Amazon Brasil",
+   "titulo": "Tartarugas Ninja: O Último Ronin– Anos Perdidos",
+   "volume": null,
+   "preco": 24.46,
+   "preco_lista": 69.9,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0DJDFX8G1"
   },
   {
    "item": "tmnt-anos-perdidos",
@@ -1549,7 +1571,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: Preto, Branco e Verde",
    "volume": null,
-   "preco": 54.99,
+   "preco": 55.0,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
