@@ -1,6 +1,6 @@
 {
  "serie": "Blue Lock",
- "quando": "2026-12-24 02:32",
+ "quando": "2026-12-24 11:12",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -85,18 +85,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Blue Lock Season 1 Part 1 Manga Box Set",
-   "volumes": [
-    1
-   ],
-   "preco": 336.38,
-   "preco_lista": 369.76,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B0CZQ5GD57"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Blue Lock Season 1 Part 2 Manga Box Set",
    "volumes": [
     1
@@ -106,6 +94,18 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B0DT3GS3HN"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Lock Season 1 Part 1 Manga Box Set",
+   "volumes": [
+    1
+   ],
+   "preco": 368.15,
+   "preco_lista": 52.61,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B0CZQ5GD57"
   },
   {
    "loja": "Amazon Brasil",
@@ -344,7 +344,7 @@
    "preco": 59.0,
    "preco_lista": 59.0,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/livro-manga---blue-lock---vol--04---panini-1003072969/p"
   },
   {
@@ -454,18 +454,6 @@
    "disponivel": false,
    "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/blue-lock-vol-5-ablck005r4"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Blue Lock - Vol.05",
-   "volumes": [
-    5
-   ],
-   "preco": 46.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/blue-lock-vol-05"
   },
   {
    "loja": "Amazon Brasil",
@@ -1682,7 +1670,7 @@
    "volumes": [
     19
    ],
-   "preco": 43.14,
+   "preco": 43.9,
    "preco_lista": 46.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1951,18 +1939,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/blue-lock-vol-23"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Blue Lock 23",
-   "volumes": [
-    23
-   ],
-   "preco": 69.85,
-   "preco_lista": 62.21,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B0DVBS3HJX"
   },
   {
    "loja": "Leitura",
@@ -3057,18 +3033,6 @@
    "url": "https://miranecomics.com.br/produtos/blue-lock-36/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Blue Lock 36",
-   "volumes": [
-    36
-   ],
-   "preco": 78.01,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B0GNYZKB9G"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Blue Lock Vol. 36 - Nomura, Yusuke - Panini - Capa Mole",
    "volumes": [
@@ -3139,6 +3103,18 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/blue-lock-37/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Lock 37",
+   "volumes": [
+    37
+   ],
+   "preco": 110.1,
+   "preco_lista": 115.89,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B0GXDFGFYB"
   },
   {
    "loja": "Mercado Livre",
