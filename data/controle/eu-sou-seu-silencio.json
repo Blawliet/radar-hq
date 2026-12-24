@@ -1,0 +1,87 @@
+{
+ "serie": "Eu Sou o Seu Silêncio",
+ "quando": "2026-12-24 19:41",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Eu Sou o Seu Silêncio. (Graphic novel - Volume único)",
+   "volumes": [
+    1
+   ],
+   "preco": 78.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/655448082X"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Eu Sou o Seu Silêncio. (Graphic novel - Volume único)",
+   "volumes": [
+    1
+   ],
+   "preco": 78.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/eu-sou-o-seu-silencio-graphic-novel-volume-unico-jordi-lafebre-9786554480826"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Eu Sou O Seu Silêncio",
+   "volumes": [
+    1
+   ],
+   "preco": 82.4,
+   "preco_lista": 109.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/eu-sou-o-seu-silencio-lv530577/p"
+  },
+  {
+   "loja": "Pipoca & Nanquim",
+   "titulo": "Eu Sou o Seu Silêncio.",
+   "volumes": [
+    1
+   ],
+   "preco": 109.9,
+   "preco_lista": 109.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://pipocaenanquim.com.br/eu-sou-o-seu-silencio.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Eu Sou o Seu Silêncio",
+   "volumes": [
+    1
+   ],
+   "preco": 109.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/eu-sou-o-seu-silencio"
+  }
+ ]
+}
