@@ -1,0 +1,428 @@
+{
+ "serie": "Juiz Dredd Omnibus",
+ "quando": "2026-12-24 13:09",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Loja Mythos",
+   "titulo": "JUIZ DREDD OMNIBUS - OS CASOS COMPLETOS VOL. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 97.44,
+   "preco_lista": 149.9,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-juiz-dredd-omnibus-os-casos-completos-vol-01-maio2025"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Juiz Dredd Omnibus Vol. 1: Os casos completos",
+   "volumes": [
+    1
+   ],
+   "preco": 119.47,
+   "preco_lista": 139.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559513165"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Juiz Dredd Omnibus Vol. 1  Os Casos Completos",
+   "volumes": [
+    1
+   ],
+   "preco": 134.91,
+   "preco_lista": 149.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/juiz-dredd-omnibus-vol-1-os-casos-completos.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Juiz dredd omnibus vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 139.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Jundiai - Maxi Shopping",
+   "url": "https://leitura.com.br/produto/juiz-dredd-omnibus-vol-1-john-wagner-pat-mills-robert-flynn-kelvin-gosnell-charl-9786559513161"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Juiz Dredd Omnibus Vol. 1 A 4",
+   "volumes": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "preco": 459.85,
+   "preco_lista": 484.05,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9H3BN1"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Juiz dredd omnibus vol. 1 - Wagner, John - Mythos Editora - Capa Mole",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19260510"
+  },
+  {
+   "loja": "Loja Mythos",
+   "titulo": "JUIZ DREDD OMNIBUS - OS CASOS COMPLETOS VOL. 02",
+   "volumes": [
+    2
+   ],
+   "preco": 97.44,
+   "preco_lista": 149.9,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hq-s/juiz-dredd-omnibus-os-casos-completos-vol-02"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Juiz Dredd Omnibus Vol. 2: Os casos completos",
+   "volumes": [
+    2
+   ],
+   "preco": 108.34,
+   "preco_lista": 149.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559514404"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Juiz dredd omnibus vol. 2",
+   "volumes": [
+    2
+   ],
+   "preco": 129.87,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
+   "url": "https://leitura.com.br/produto/juiz-dredd-omnibus-vol-2-wagner-john-9786559514403"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Juiz Dredd Omnibus Vol. 2  Os Casos Completos",
+   "volumes": [
+    2
+   ],
+   "preco": 134.91,
+   "preco_lista": 149.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/juiz-dredd-omnibus-vol-2-os-casos-completos.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Juiz Dredd Vol. 4 + Juiz Dredd Vol. 2 + Juiz Dredd Omnibus Vol. 3",
+   "volumes": [
+    2,
+    3,
+    4
+   ],
+   "preco": 350.25,
+   "preco_lista": 368.68,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9DBY7Q"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Juiz dredd omnibus vol. 2 - Wagner, John - Mythos Editora - Capa Mole",
+   "volumes": [
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB23840303"
+  },
+  {
+   "loja": "Loja Mythos",
+   "titulo": "JUIZ DREDD OMNIBUS - OS CASOS COMPLETOS VOL. 03",
+   "volumes": [
+    3
+   ],
+   "preco": 71.44,
+   "preco_lista": 109.9,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hq-s/juiz-dredd-omnibus-os-casos-completos-vol-03"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Juiz Dredd Omnibus Vol. 3: Os casos completos",
+   "volumes": [
+    3
+   ],
+   "preco": 87.77,
+   "preco_lista": 99.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559515346"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Juiz Dredd Omnibus Vol. 3  Os Casos Completos",
+   "volumes": [
+    3
+   ],
+   "preco": 98.91,
+   "preco_lista": 109.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/juiz-dredd-omnibus-vol-3-os-casos-completos.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Juiz dredd omnibus vol. 3",
+   "volumes": [
+    3
+   ],
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - BH Shopping",
+   "url": "https://leitura.com.br/produto/juiz-dredd-omnibus-vol-3-wagner-john-9786559515349"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Juiz dredd omnibus vol. 3 - Wagner, John - Mythos Editora - Capa Mole",
+   "volumes": [
+    3
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB34817509"
+  },
+  {
+   "loja": "Loja Mythos",
+   "titulo": "JUIZ DREDD OMNIBUS - OS CASOS COMPLETOS VOL. 04",
+   "volumes": [
+    4
+   ],
+   "preco": 110.44,
+   "preco_lista": 169.9,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hq-s/pre-venda-juiz-dredd-omnibus-os-casos-completos-vol-04-julho2024"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Juiz Dredd Omnibus Vol. 4: Os casos completos",
+   "volumes": [
+    4
+   ],
+   "preco": 139.9,
+   "preco_lista": 34.99,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559516091"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Juiz dredd omnibus vol. 4",
+   "volumes": [
+    4
+   ],
+   "preco": 139.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Sorocaba - Iguatemi Esplanada",
+   "url": "https://leitura.com.br/produto/juiz-dredd-omnibus-vol-4-wagner-john-9786559516094"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Juiz Dredd Omnibus Vol. 4  Os Casos Completos",
+   "volumes": [
+    4
+   ],
+   "preco": 152.91,
+   "preco_lista": 169.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/juiz-dredd-omnibus-vol-4-os-casos-completos.html"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Juiz dredd omnibus vol. 4 - Wagner, John - Mythos Editora - Capa Mole",
+   "volumes": [
+    4
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB43784114"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Juiz Dredd Omnibus Vol. 5: Os casos completos",
+   "volumes": [
+    5
+   ],
+   "preco": 96.25,
+   "preco_lista": 129.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559516407"
+  },
+  {
+   "loja": "Loja Mythos",
+   "titulo": "JUIZ DREDD OMNIBUS - OS CASOS COMPLETOS VOL. 05",
+   "volumes": [
+    5
+   ],
+   "preco": 116.94,
+   "preco_lista": 179.9,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hq-s/pre-venda-juiz-dredd-omnibus-os-casos-completos-vol-05-fevereiro2025"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Juiz dredd omnibus vol. 5 - Wagner, John - Mythos Editora - Capa Mole",
+   "volumes": [
+    5
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB46140209"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Juiz Dredd Omnibus Vol. 6: os Casos Completos (Volume 6)",
+   "volumes": [
+    6
+   ],
+   "preco": 84.43,
+   "preco_lista": 129.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/655951711X"
+  },
+  {
+   "loja": "Loja Mythos",
+   "titulo": "JUIZ DREDD OMNIBUS - OS CASOS COMPLETOS VOL. 06",
+   "volumes": [
+    6
+   ],
+   "preco": 97.44,
+   "preco_lista": 149.9,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-juiz-dredd-omnibus-os-casos-completos-vol-06-agosto2025"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Juiz dredd omnibus vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 146.62,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/juiz-dredd-omnibus-vol-6-wagner-john-9786559517114"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Juiz dredd omnibus vol. 6 - Wagner, John - Mythos Editora - Capa Mole",
+   "volumes": [
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB62100007"
+  },
+  {
+   "loja": "Loja Mythos",
+   "titulo": "JUIZ DREDD OMNIBUS - OS CASOS COMPLETOS VOL. 07",
+   "volumes": [
+    7
+   ],
+   "preco": 107.84,
+   "preco_lista": 165.9,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-juiz-dredd-omnibus-os-casos-completos-vol-07-janeiro2026"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Juiz Dredd omnibus vol. 7: os casos completos (Volume 7)",
+   "volumes": [
+    7
+   ],
+   "preco": 108.33,
+   "preco_lista": 129.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559517837"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Juiz Dredd omnibus vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 162.55,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/juiz-dredd-omnibus-vol-7-wagner-john-9786559517831"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Juiz Dredd omnibus vol. 7 - Wagner, John - Mythos Editora - Capa Mole",
+   "volumes": [
+    7
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB70939188"
+  }
+ ]
+}
