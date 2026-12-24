@@ -1,6 +1,6 @@
 {
  "serie": "Rei Spawn",
- "quando": "2026-12-24 03:04",
+ "quando": "2026-12-24 11:50",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -121,6 +121,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Kit Graphic Novel: Spawn pistoleiro + Rei Spawn + 1 livro",
+   "volumes": [
+    1
+   ],
+   "preco": 113.02,
+   "preco_lista": 118.97,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM964TWG"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Combo Rei Spawn Vol. 1 + Spawn Pistoleiro Vol. 1 + Spawn Apresenta Vol. 1",
    "volumes": [
     1
@@ -130,18 +142,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9SNBLL"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Graphic Novel: Spawn Apresenta + Rei Spawn + 1 livro",
-   "volumes": [
-    1
-   ],
-   "preco": 131.1,
-   "preco_lista": 138.0,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9XQP98"
   },
   {
    "loja": "Amazon Brasil",
@@ -175,17 +175,16 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Coleção Spawn Pistoleiro Vol. 2 + Rei Spawn Vol. 3 + Spawn Vol. 01 + 3",
+   "titulo": "Combo Spawn Pistoleiro Vol. 1 + Rei Vol. 1 + Rei Spawn Vol. 2 + Spawn Vol",
    "volumes": [
     1,
-    2,
-    3
+    2
    ],
-   "preco": 248.33,
-   "preco_lista": 261.4,
+   "preco": 167.16,
+   "preco_lista": 175.96,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9QF4QQ"
+   "url": "https://www.amazon.com.br/dp/B0HLZL1ZK5"
   },
   {
    "loja": "Amazon Brasil",
@@ -236,20 +235,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB45101188"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Spawn Pistoleiro Vol. 2 + Rei Spawn Vol. 3 + Spawn Vol. 10",
-   "volumes": [
-    2,
-    3,
-    10
-   ],
-   "preco": 108.5,
-   "preco_lista": 114.21,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9Q7PLF"
   },
   {
    "loja": "Amazon Brasil",
@@ -337,17 +322,31 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Kit Spawn: origens vol. 23 + Spawn Vol. 3 + Rei spawn Vol. 4 + 2 livros",
+   "titulo": "Coleção Spawn Vol. 24 + Spawn apresenta Vol. 3 + Rei spawn Vol. 4",
    "volumes": [
     3,
     4,
-    23
+    24
    ],
-   "preco": 253.75,
-   "preco_lista": 267.11,
+   "preco": 151.79,
+   "preco_lista": 159.78,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HJR1LBT4"
+   "url": "https://www.amazon.com.br/dp/B0HM9DQJKY"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Spawn Vol. 24 + Spawn apresenta Vol. 3 + Rei spawn Vol. 4",
+   "volumes": [
+    3,
+    4,
+    24
+   ],
+   "preco": 151.79,
+   "preco_lista": 159.78,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HLY6PCDJ"
   },
   {
    "loja": "Mercado Livre",
