@@ -45,7 +45,10 @@ jobs:
                 ataque-titas, bleach, vagabond, slam-dunk, dragon-ball, one-piece, demon-slayer,
                 berserk, fullmetal, haikyu, devilman, akira, paper-girls,
                 monster, ping-pong, blade, kaguya, death-note-black, old-boy, yan,
-                uzumaki, incal, metabaroes, tmnt-classico, thorgal, blueberry]
+                uzumaki, incal, metabaroes, tmnt-classico, thorgal, blueberry,
+                lv-av-absoluta, batman-neal-adams, arqueiro-grell, noites-trevas-metal, flash-johns, aquaman-johns, baltimore,
+                ken-parker, juiz-dredd-omnibus, dylan-dog-omnibus, tex-gigante, gantz, adolf, mw,
+                satsuma, preco-desonra, hokusai, procurador, gatilho, hellsing, era-apocalipse]
     env:
       TZ: America/Sao_Paulo
     steps:

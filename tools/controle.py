@@ -222,6 +222,8 @@ def varrer_loja(loja, serie: dict) -> list[dict]:
     saida = []
     for o in achados.values():
         vols = volumes(o.titulo, teto)
+        if not vols and serie.get("unico"):   # volume único: o título não tem número
+            vols = [1]
         if not vols or not set(vols) & set(serie["faltam"]):
             continue
         if time.time() - t0 > LIMITE_LOJA + 240:
