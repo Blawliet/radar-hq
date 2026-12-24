@@ -1,0 +1,111 @@
+{
+ "serie": "One Piece 3 em 1",
+ "quando": "2026-12-24 17:15",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One piece 3 em 1 vol. 33",
+   "volumes": [
+    33
+   ],
+   "preco": 93.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525925495"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "One piece 3 em 1 vol. 33",
+   "volumes": [
+    33
+   ],
+   "preco": 93.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/one-piece-3-em-1-vol-33-eiichiro-oda-9786525925493"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "One Piece 3 em 1 #01",
+   "volumes": [
+    33
+   ],
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/one-piece-3-em-1-33/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One Piece 3 em 1 Vol. 35",
+   "volumes": [
+    35
+   ],
+   "preco": 93.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525937051"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "One Piece 3 Em 1 Vol. 35",
+   "volumes": [
+    35
+   ],
+   "preco": 99.9,
+   "preco_lista": 99.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/one-piece-3-em-1-vol-35-aoptr035r"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "One Piece 3 em 1 Vol. 35",
+   "volumes": [
+    35
+   ],
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/one-piece-3-em-1-vol-35-oda-eiichiro-9786525937052"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "One Piece Receitas Piratas 01 - Sanji",
+   "volumes": [
+    35
+   ],
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/one-piece-3-em-1-35/"
+  }
+ ]
+}
