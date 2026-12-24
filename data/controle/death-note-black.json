@@ -1,0 +1,169 @@
+{
+ "serie": "Death Note (Black Edition)",
+ "quando": "2026-12-24 10:21",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Death Note - Black Edition # 1",
+   "volumes": [
+    1
+   ],
+   "preco": 42.4,
+   "preco_lista": 42.4,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/death-note---black-edition--114000934/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Death Note - Black Edition - Volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": 42.67,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8577876853"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Death note - black edition - vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 48.29,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/death-note-black-edition-vol-1-tsugumi-ohba-takeshi-obata-9788577876853"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Death Note 1 - Black Edition",
+   "volumes": [
+    1
+   ],
+   "preco": 48.9,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/death-note-1---black-edition-lv364155/p"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Death Note - Black Edition (Reimpressão) # 1",
+   "volumes": [
+    1
+   ],
+   "preco": 61.5,
+   "preco_lista": 61.5,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/death-note-black-edition-reimpressao-01-14011642/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Death Note: Black Edition nº 01 (2025)",
+   "volumes": [
+    1
+   ],
+   "preco": 62.91,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/death-note-black-edition-n-01-2022.html"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Death Note Black Edition 1",
+   "volumes": [
+    1
+   ],
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/death-note-black-edition-1/"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Coleção Death Note Black Edition do 01 ao 06 + How To Read",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "preco": 503.99,
+   "preco_lista": 559.99,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/combo-death-note-black-edition.html"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Coleção Death Note Black Edition",
+   "volumes": [
+    1
+   ],
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "JSON-LD diz outofstock",
+   "url": "https://miranecomics.com.br/produtos/death-note-black-edition-01/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Death Note: Black Edition Nº 01",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB21580704"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "COLECAO DEATH NOTE BLACK EDITION 1 A 6",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/colecao-death-note-black-edition-1-a-6-tsugumi-ohba-takeshi-obata-7898312961118"
+  }
+ ]
+}
