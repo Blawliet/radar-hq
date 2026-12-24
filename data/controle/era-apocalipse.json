@@ -1,0 +1,111 @@
+{
+ "serie": "X-Men: A Era do Apocalipse (Omnibus)",
+ "quando": "2026-12-24 13:10",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "X-Men: A Era do Apocalipse Omnibus",
+   "volumes": [
+    1
+   ],
+   "preco": 397.37,
+   "preco_lista": 480.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525935881"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "X-Men A Era Do Apocalipse Omnibus",
+   "volumes": [
+    1
+   ],
+   "preco": 449.91,
+   "preco_lista": 499.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/x-men-a-era-do-apocalipse-omnibus.html"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "X-Men: A Era Do Apocalipse Omnibus",
+   "volumes": [
+    1
+   ],
+   "preco": 480.9,
+   "preco_lista": 480.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/x-men-a-era-do-apocalipse-omnibus"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "X-Men: A Era Do Apocalipse Omnibus",
+   "volumes": [
+    1
+   ],
+   "preco": 480.9,
+   "preco_lista": 480.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/x-men--a-era-do-apocalipse-omnibus-1003299402/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "X-Men - A Era do Apocalipse (Omnibus)",
+   "volumes": [
+    1
+   ],
+   "preco": 480.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/x-men-a-era-do-apocalipse-omnibus"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "X-Men: A Era do Apocalipse Omnibus - Kubert, Adam - Panini - Capa Dura",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB53293541"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "X-Men: A Era do Apocalipse Omnibus",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/x-men-a-era-do-apocalipse-omnibus-adam-kubert-9786525935881"
+  }
+ ]
+}
