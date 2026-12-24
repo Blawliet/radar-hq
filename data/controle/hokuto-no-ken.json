@@ -1,6 +1,6 @@
 {
  "serie": "Hokuto no Ken",
- "quando": "2026-12-24 03:02",
+ "quando": "2026-12-24 11:47",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -214,7 +214,7 @@
    "volumes": [
     6
    ],
-   "preco": 53.54,
+   "preco": 57.85,
    "preco_lista": 64.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -617,6 +617,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB38976211"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Hokuto no ken - fist of the north star - vol.14",
+   "volumes": [
+    14
+   ],
+   "preco": 30.02,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/SJR - Iguatemi Rio Preto",
+   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol14-buronson-tetsuo-hara-9786555942927"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Hokuto No Ken - Fist of the North Star Vol. 14",
    "volumes": [
@@ -654,18 +666,6 @@
   },
   {
    "loja": "Leitura",
-   "titulo": "Hokuto no ken - fist of the north star - vol.14",
-   "volumes": [
-    14
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol14-buronson-tetsuo-hara-9786555942927"
-  },
-  {
-   "loja": "Leitura",
    "titulo": "Hokuto no ken - fist of the north star - vol.15",
    "volumes": [
     15
@@ -682,7 +682,7 @@
    "volumes": [
     15
    ],
-   "preco": 43.29,
+   "preco": 41.13,
    "preco_lista": 64.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -838,7 +838,7 @@
    "volumes": [
     17
    ],
-   "preco": 45.25,
+   "preco": 46.25,
    "preco_lista": 64.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
