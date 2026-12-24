@@ -1,0 +1,944 @@
+{
+ "serie": "Hokuto no Ken",
+ "quando": "2026-12-24 03:02",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Hokuto no Ken 1",
+   "volumes": [
+    1
+   ],
+   "preco": 30.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/hokuto-no-ken-1/"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Hokuto No Ken #01",
+   "volumes": [
+    1
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/hokuto-no-ken-1"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Hokuto No Ken - Fist of the North Star Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 45.35,
+   "preco_lista": 64.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545712448"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Hokuto no ken - fist of the north star - vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 45.35,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Niteroi - Plaza Niteroi",
+   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol-1-tetsuo-hara-buronson-9788545712442"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Hokuto no Ken – Vol.1 ao 6 (Lote #365)",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "preco": 209.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/hokuto-no-ken-vol-1-ao-6-lote-365/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Hokuto No Ken - Fist of the North Star Vol. 01 - Hara, Tetsuo - Editora JBC - Capa Mole",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19229429"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Hokuto no ken - fist of the north star - vol. 4",
+   "volumes": [
+    4
+   ],
+   "preco": 52.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol-4-tetsuo-hara-buronson-9788545712954"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Hokuto No Ken - Fist of the North Star Vol. 04",
+   "volumes": [
+    4
+   ],
+   "preco": 56.29,
+   "preco_lista": 64.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545712952"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Hokuto no Ken nº 04 A Estrela que chama o caos",
+   "volumes": [
+    4
+   ],
+   "preco": 58.41,
+   "preco_lista": 64.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/hokuto-no-ken-n-04-o-punho-que-destroca-pedras.html"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro - Hokuto No Ken Ultimate T.4",
+   "volumes": [
+    4
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72098180"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Hokuto No Ken - Fist of the North Star Vol. 04 - Hara, Tetsuo - Editora JBC - Capa Mole",
+   "volumes": [
+    4
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19234450"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Hokuto No Ken - Fist of the North Star Vol. 05",
+   "volumes": [
+    5
+   ],
+   "preco": 49.18,
+   "preco_lista": 52.0,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545713665"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Hokuto no ken - fist of the north star - vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 52.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol-5-tetsuo-hara-buronson-9788545713661"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Hokuto no ken - fist of the north star - vol. 5 - Hara, Tetsuo - Companhia das Letras - Capa Mole",
+   "volumes": [
+    5
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19234452"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Hokuto no ken - fist of the north star - vol.06",
+   "volumes": [
+    6
+   ],
+   "preco": 26.78,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol06-tetsuo-hara-buronson-9788545713678"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Hokuto No Ken - Fist of the North Star Vol. 06",
+   "volumes": [
+    6
+   ],
+   "preco": 53.54,
+   "preco_lista": 64.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545713673"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Hokuto no Ken nº 06  destino que clama por sangue",
+   "volumes": [
+    6
+   ],
+   "preco": 58.41,
+   "preco_lista": 64.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/hokuto-no-ken-n-06-destino-que-clama-por-sangue.html"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Hokuto no Ken 6",
+   "volumes": [
+    6
+   ],
+   "preco": 64.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/hokuto-no-ken-6/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Hokuto no ken - fist of the north star - vol.06 - Hara, Tetsuo - Companhia das Letras - Capa Mole",
+   "volumes": [
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19230700"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Hokuto No Ken - Fist of the North Star Vol. 07",
+   "volumes": [
+    7
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/8545714564"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Hokuto no ken - fist of the north star - vol.07 - Buronson - Companhia das Letras - Capa Mole",
+   "volumes": [
+    7
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19231392"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Hokuto no ken - fist of the north star - vol.07",
+   "volumes": [
+    7
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol07-buronson-tetsuo-hara-9788545714569"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Hokuto No Ken - Fist of the North Star Vol. 08",
+   "volumes": [
+    8
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/854571503X"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Hokuto no ken - fist of the north star - vol.08 - Buronson - Companhia das Letras - Capa Mole",
+   "volumes": [
+    8
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19231396"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Hokuto no ken - fist of the north star - vol.08",
+   "volumes": [
+    8
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol08-buronson-tetsuo-hara-9788545715030"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Hokuto No Ken - Fist of the North Star Vol. 09",
+   "volumes": [
+    9
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555940530"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Hokuto no ken - fist of the north star - vol.09 - Buronson - Companhia das Letras - Capa Mole",
+   "volumes": [
+    9
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19231721"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Hokuto no ken - fist of the north star - vol.09",
+   "volumes": [
+    9
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol09-buronson-tetsuo-hara-9786555940534"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Hokuto no Ken 10",
+   "volumes": [
+    10
+   ],
+   "preco": 30.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/hokuto-no-ken-10/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Hokuto no ken - fist of the north star - vol.10",
+   "volumes": [
+    10
+   ],
+   "preco": 33.27,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PI/Teresina - Rio Poty",
+   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol10-buronson-tetsuo-hara-9786555941234"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Hokuto no Ken nº 10",
+   "volumes": [
+    10
+   ],
+   "preco": 44.9,
+   "preco_lista": 64.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/hokuto-no-ken-n-10.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Hokuto No Ken - Fist of the North Star Vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 46.45,
+   "preco_lista": 64.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555941235"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Hokuto No Ken - Fist of the North Star - Vol.10",
+   "volumes": [
+    10
+   ],
+   "preco": 48.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/hokuto-no-ken-fist-of-the-north-star-vol-10"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Hokuto no ken - fist of the north star - vol.10 - Buronson - Companhia das Letras - Capa Mole",
+   "volumes": [
+    10
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19231829"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Hokuto no ken - fist of the north star - vol.11",
+   "volumes": [
+    11
+   ],
+   "preco": 30.02,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol11-buronson-tetsuo-hara-9786555941531"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Hokuto no Ken nº 11",
+   "volumes": [
+    11
+   ],
+   "preco": 44.9,
+   "preco_lista": 64.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/hokuto-no-ken-n-11.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Hokuto No Ken - Fist of the North Star - Vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 48.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/hokuto-no-ken-fist-of-the-north-star-vol-11"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Hokuto no ken - fist of the north star - vol.11 - Buronson - Companhia das Letras - Capa Mole",
+   "volumes": [
+    11
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19231819"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Hokuto no Ken 12",
+   "volumes": [
+    12
+   ],
+   "preco": 30.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/hokuto-no-ken-11/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Hokuto no ken - fist of the north star - vol.12",
+   "volumes": [
+    12
+   ],
+   "preco": 30.02,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol12-buronson-tetsuo-hara-9786555942088"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Hokuto no Ken nº 12",
+   "volumes": [
+    12
+   ],
+   "preco": 44.9,
+   "preco_lista": 64.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/hokuto-no-ken-n-12.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Hokuto No Ken - Fist of the North Star - Vol.12",
+   "volumes": [
+    12
+   ],
+   "preco": 48.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/hokuto-no-ken-fist-of-the-north-star-vol-12"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Hokuto no ken - fist of the north star - vol.12 - Buronson - Companhia das Letras - Capa Mole",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19231854"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Hokuto no ken 13",
+   "volumes": [
+    13
+   ],
+   "preco": 25.0,
+   "preco_lista": 50.0,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/hokuto-no-ken-13/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Hokuto no ken - fist of the north star - vol.13",
+   "volumes": [
+    13
+   ],
+   "preco": 33.27,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de CE/Fortaleza - Kennedy",
+   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol13-buronson-tetsuo-hara-9786555942606"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Hokuto No Ken - Fist of the North Star Vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 44.1,
+   "preco_lista": 64.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555942606"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Hokuto No Ken - Fist of the North Star - Vol.13",
+   "volumes": [
+    13
+   ],
+   "preco": 52.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/hokuto-no-ken-fist-of-the-north-star-vol-13"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Hokuto no ken - fist of the north star - vol.13 - Buronson - Companhia das Letras - Capa Mole",
+   "volumes": [
+    13
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19230630"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Hokuto No Ken - Fist Of The North Star - Vol.13 - Vol. 13, De Okamura, Yoshiyuki., Vol. 13. Editorial Jbc, Tapa Mole En Português",
+   "volumes": [
+    13
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB38976211"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Hokuto No Ken - Fist of the North Star Vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": 42.11,
+   "preco_lista": 64.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555942924"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Hokuto No Ken - Fist of the North Star - Vol.14",
+   "volumes": [
+    14
+   ],
+   "preco": 52.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/hokuto-no-ken-fist-of-the-north-star-vol-14"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Hokuto no ken - fist of the north star - vol.14 - Buronson - Companhia das Letras - Capa Mole",
+   "volumes": [
+    14
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19230622"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Hokuto no ken - fist of the north star - vol.14",
+   "volumes": [
+    14
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol14-buronson-tetsuo-hara-9786555942927"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Hokuto no ken - fist of the north star - vol.15",
+   "volumes": [
+    15
+   ],
+   "preco": 30.02,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/SJR - Iguatemi Rio Preto",
+   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol15-tetsuo-hara-buronson-9786555943245"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Hokuto No Ken - Fist of the North Star Vol. 15",
+   "volumes": [
+    15
+   ],
+   "preco": 43.29,
+   "preco_lista": 64.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555943246"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Hokuto No Ken - Fist of the North Star - Vol.15",
+   "volumes": [
+    15
+   ],
+   "preco": 52.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/hokuto-no-ken-fist-of-the-north-star-vol-15"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Hokuto No Ken - Vol. 15",
+   "volumes": [
+    15
+   ],
+   "preco": 64.9,
+   "preco_lista": 64.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/hokuto-no-ken---vol--15-1003271259/p"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Hokuto no Ken 15",
+   "volumes": [
+    15
+   ],
+   "preco": 30.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/hokuto-no-ken-15/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Hokuto no ken - fist of the north star - vol.15 - Buronson, Tetsuo Hara - Companhia das Letras - Capa Mole",
+   "volumes": [
+    15
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB21798537"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Hokuto no ken - fist of the north star - vol.16",
+   "volumes": [
+    16
+   ],
+   "preco": 33.27,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de CE/Fortaleza - Kennedy",
+   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol16-buronson-tetsuo-hara-9786555943405"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Hokuto No Ken - Fist of the North Star Vol. 16",
+   "volumes": [
+    16
+   ],
+   "preco": 39.0,
+   "preco_lista": 64.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555943408"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Hokuto no Ken nº 16",
+   "volumes": [
+    16
+   ],
+   "preco": 44.9,
+   "preco_lista": 64.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/hokuto-no-ken-n-16.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Hokuto No Ken - Fist of the North Star - Vol.16",
+   "volumes": [
+    16
+   ],
+   "preco": 52.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/hokuto-no-ken-fist-of-the-north-star-vol-16"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Hokuto no ken - fist of the north star - vol.16 - Buronson - Companhia das Letras - Capa Mole",
+   "volumes": [
+    16
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB21798471"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Hokuto No Ken - Fist Of The North Star - Vol.16, De Buronson, Tetsuo Hara. Editora Jbc, Capa Mole Em Português",
+   "volumes": [
+    16
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB26555942"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Hokuto no ken - fist of the north star - vol.17",
+   "volumes": [
+    17
+   ],
+   "preco": 33.27,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol17-buronson-tetsuo-hara-9786555943740"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Hokuto no Ken nº 17",
+   "volumes": [
+    17
+   ],
+   "preco": 44.9,
+   "preco_lista": 64.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/hokuto-no-ken-n-17.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Hokuto No Ken - Fist of the North Star Vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 45.25,
+   "preco_lista": 64.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555943742"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Hokuto no Ken 17",
+   "volumes": [
+    17
+   ],
+   "preco": 52.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/hokuto-no-ken-17/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Hokuto No Ken - Fist of the North Star - Vol.17",
+   "volumes": [
+    17
+   ],
+   "preco": 52.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/hokuto-no-ken-fist-of-the-north-star-vol-17"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Hokuto no ken - fist of the north star - vol.17 - Buronson - Companhia das Letras - Capa Mole",
+   "volumes": [
+    17
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB20799616"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Hokuto No Ken - Fist of the North Star Vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": 26.9,
+   "preco_lista": 64.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555944080"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Hokuto no ken - fist of the north star - vol.18",
+   "volumes": [
+    18
+   ],
+   "preco": 33.27,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
+   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol18-buronson-tetsuo-hara-9786555944082"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Hokuto no Ken - Fist of the North Star - Vol.18",
+   "volumes": [
+    18
+   ],
+   "preco": 52.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/hokuto-no-ken-fist-of-the-north-star-vol-18"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Hokuto no ken 18",
+   "volumes": [
+    18
+   ],
+   "preco": 64.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/hokuto-no-ken-18/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Hokuto no ken - fist of the north star - vol.18 - Buronson - Companhia das Letras - Capa Mole",
+   "volumes": [
+    18
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB22850890"
+  }
+ ]
+}
