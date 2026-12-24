@@ -1,6 +1,6 @@
 {
  "serie": "Paper Girls",
- "quando": "2026-12-24 07:04",
+ "quando": "2026-12-24 11:58",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -48,6 +48,30 @@
    "url": "https://leitura.com.br/produto/paper-girls-volume-1-reimpressao-vaughan-brian-k-9788575327883"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Paper Girls volume 1 - reimpressão (Volume 1)",
+   "volumes": [
+    1
+   ],
+   "preco": 55.75,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8575327887"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Paper Girls volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": 56.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/857532652X"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Paper Girls Vol. 1 ",
    "volumes": [
@@ -92,30 +116,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/combo-paper-girls.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Paper Girls volume 1 - reimpressão (Volume 1)",
-   "volumes": [
-    1
-   ],
-   "preco": 55.75,
-   "preco_lista": 68.0,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8575327887"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Paper Girls volume 1",
-   "volumes": [
-    1
-   ],
-   "preco": 56.9,
-   "preco_lista": 59.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/857532652X"
   },
   {
    "loja": "Taverna do Rei",
