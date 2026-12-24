@@ -1,7 +1,20 @@
 {
  "serie": "Spawn (mensal)",
- "quando": "2026-12-24 07:15",
+ "quando": "2026-12-24 07:46",
  "achados": [
+  {
+   "loja": "OLX",
+   "titulo": "Spawn Especial vol 1 e 2 (visita ao inferno + feudo de sangue)",
+   "preco": 80.0,
+   "volumes": [
+    1,
+    2
+   ],
+   "volumes_txt": "1, 2",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/regiao-de-sao-jose-do-rio-preto/livros-e-revistas/spawn-especial-vol-1-e-2-visita-ao-inferno-feudo-de-sangue-1562594875"
+  },
   {
    "loja": "Enjoei",
    "titulo": "hq rara spawn: the impaler #1",
@@ -13,6 +26,73 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/hq-rara-spawn-the-impaler-1-124118485"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "spawn compendium vol. 1",
+   "preco": 250.0,
+   "volumes": [
+    1
+   ],
+   "volumes_txt": "1",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/vale-do-paraiba-e-litoral-norte/livros-e-revistas/spawn-compendium-vol-1-1492271808"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Spawn vol 1 a 9 (do 5 ao 9 ainda lacrados)",
+   "preco": 250.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "volumes_txt": "1 a 9",
+   "novo": true,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/regiao-de-sao-jose-do-rio-preto/livros-e-revistas/spawn-vol-1-a-9-do-5-ao-9-ainda-lacrados-1562596809"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "SPAWN COLLECTION N°: 01 ao 12 COMPLETO HQ PT-BR 1998",
+   "preco": 330.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "volumes_txt": "1 a 12",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/grande-campinas/livros-e-revistas/spawn-collection-n-01-ao-12-completo-hq-pt-br-1998-1451648894"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Spawn editora abril número 01 ao 125 em perfeito estado e embaladas individualmente.",
+   "preco": 1599.0,
+   "volumes": [
+    1
+   ],
+   "volumes_txt": "1",
+   "novo": true,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/spawn-editora-abril-numero-01-ao-125-em-perfeito-estado-e-embaladas-individualmente-1268774013"
   },
   {
    "loja": "Enjoei",
@@ -28,15 +108,27 @@
   },
   {
    "loja": "Enjoei",
-   "titulo": "tênis under armour spawn 3 vermelho 41-42",
-   "preco": 212.0,
+   "titulo": "tênis under armour spawn 3 cinza 45",
+   "preco": 130.0,
    "volumes": [
     3
    ],
    "volumes_txt": "3",
    "novo": false,
    "uf": "",
-   "url": "https://www.enjoei.com.br/p/tenis-under-armour-spawn-3-vermelho-41-42-155777365"
+   "url": "https://www.enjoei.com.br/p/tenis-under-armour-spawn-3-cinza-45-155240951"
+  },
+  {
+   "loja": "Enjoei",
+   "titulo": "tênis under armour spawn 3 45",
+   "preco": 242.0,
+   "volumes": [
+    3
+   ],
+   "volumes_txt": "3",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/tenis-under-armour-spawn-3-45-157081097"
   },
   {
    "loja": "Enjoei",
@@ -122,6 +214,19 @@
    "url": "https://www.enjoei.com.br/p/kit-7-revistas-spawn-numeros-31-32-33-35-36-41-53-155914019"
   },
   {
+   "loja": "OLX",
+   "titulo": "Spawn Vol.10 e Vol.11",
+   "preco": 80.0,
+   "volumes": [
+    10,
+    11
+   ],
+   "volumes_txt": "10, 11",
+   "novo": false,
+   "uf": "GO",
+   "url": "https://go.olx.com.br/grande-goiania-e-anapolis/livros-e-revistas/spawn-vol-10-e-vol-11-1545045818"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "spawn #017",
    "preco": 15.0,
@@ -142,6 +247,26 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/spawn-feudo-de-sangue-mini-serie-completa-em-2-edicoes-quinzenais-139999251"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Spawn a caçada ao poderoso chefão completo editora abril 2000",
+   "preco": 80.0,
+   "volumes": [],
+   "volumes_txt": "coleção completa",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/spawn-a-cacada-ao-poderoso-chefao-completo-editora-abril-2000-1305755560"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Spawn - Coleção Completa",
+   "preco": 200.0,
+   "volumes": [],
+   "volumes_txt": "coleção completa",
+   "novo": false,
+   "uf": "RJ",
+   "url": "https://rj.olx.com.br/norte-do-estado-do-rio/livros-e-revistas/spawn-colecao-completa-1510244894"
   }
  ]
 }
