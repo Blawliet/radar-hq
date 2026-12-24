@@ -1,6 +1,6 @@
 {
  "serie": "A Casta dos Metabarões",
- "quando": "2026-12-24 10:22",
+ "quando": "2026-12-24 12:02",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,18 +23,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "A Casta dos Metabarões (Vol. 1 de 3 da Coleção Metabarões)",
-   "volumes": [
-    1
-   ],
-   "preco": 24.46,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão usado ativo",
-   "url": "https://www.amazon.com.br/dp/6554480560"
-  },
   {
    "loja": "Rika Comic Shop",
    "titulo": "Casta dos Metabarões - Volume 1",
@@ -84,6 +72,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/a-casta-dos-metabaroes-vol-3.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A Casta dos Metabarões (Vol. 1 de 3 da Coleção Metabarões)",
+   "volumes": [
+    1
+   ],
+   "preco": 24.46,
+   "preco_lista": 69.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6554480560"
   },
   {
    "loja": "Amazon Brasil",
@@ -177,8 +177,8 @@
    ],
    "preco": 737.07,
    "preco_lista": 775.86,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HM3TWTRW"
   },
   {
