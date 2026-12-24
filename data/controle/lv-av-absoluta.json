@@ -1,0 +1,75 @@
+{
+ "serie": "Lanterna Verde e Arqueiro Verde: Edição Absoluta",
+ "quando": "2026-12-24 13:06",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Lanterna verde e arqueiro verde – edição absoluta",
+   "volumes": [
+    1
+   ],
+   "preco": 248.33,
+   "preco_lista": 339.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525911354"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Lanterna Verde e Arqueiro Verde - Edição Absoluta",
+   "volumes": [
+    1
+   ],
+   "preco": 339.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/lanterna-verde-e-arqueiro-verde-edicao-absoluta"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Lanterna verde e arqueiro verde – edição absoluta - O'Neil, Dennis - Panini - Capa Dura",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB25692146"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Lanterna verde e arqueiro verde – edição absoluta",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/lanterna-verde-e-arqueiro-verde-edicao-absoluta-dennis-oneil-9786525911359"
+  }
+ ]
+}
