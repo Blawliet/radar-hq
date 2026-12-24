@@ -22,7 +22,7 @@ SAIDA = RAIZ / "data" / "painel" / "capas_novas"
 
 
 # capas baixadas que vieram erradas (conferidas à mão): nunca subir
-ERRADAS = {"black-clover-16", "black-clover-27", "black-clover-34", "druuna-02", "dr-stone-01", "thorgal-04", "flash-johns-01", "gantz-21", "gantz-26", "gantz-27"}
+ERRADAS = {"black-clover-16", "black-clover-27", "black-clover-34", "druuna-02", "thorgal-04", "gantz-21", "gantz-26", "gantz-27"}
 
 
 # volumes do painel que têm a capa baixada com outro nome (One Piece 3 em 1 dentro do One Piece)
