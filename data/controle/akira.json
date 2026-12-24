@@ -1,0 +1,192 @@
+{
+ "serie": "Akira",
+ "quando": "2026-12-24 07:03",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Akira - Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 73.73,
+   "preco_lista": 109.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545702876"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Akira - vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 74.73,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de CE/Fortaleza - Riomar",
+   "url": "https://leitura.com.br/produto/akira-vol-1-katsuhiro-otomo-9788545702870"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Akira 1",
+   "volumes": [
+    1
+   ],
+   "preco": 76.9,
+   "preco_lista": 109.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/akira-1-lv414746/p"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Akira (JBC) # 1",
+   "volumes": [
+    1
+   ],
+   "preco": 81.2,
+   "preco_lista": 81.2,
+   "disponivel": true,
+   "motivo": "VTEX qtd 100 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/akira-jbc-1-14006256/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Akira - Vol.1",
+   "volumes": [
+    1
+   ],
+   "preco": 94.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/akira-vol-1"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Akira  Vol. 1 (2022)",
+   "volumes": [
+    1
+   ],
+   "preco": 98.91,
+   "preco_lista": 109.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/akira-vol-1.html"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Akira 1",
+   "volumes": [
+    1
+   ],
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/akira-1/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Pack Akira - Vol.01 ao 06",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "preco": 594.4,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/pack-akira-vol-01-ao-06"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Akira Vol 1 No. 22",
+   "volumes": [
+    1,
+    22
+   ],
+   "preco": 790.4,
+   "preco_lista": 832.0,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B000KGAM70"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Akira Vol 1 No. 13",
+   "volumes": [
+    1,
+    13
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B000KGCOZ8"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Akira Vol 1 No. 24",
+   "volumes": [
+    1,
+    24
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B000KGCP02"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Akira Vol 1 No. 26",
+   "volumes": [
+    1,
+    26
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B000KGEW1C"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Akira - Livro 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71645764"
+  }
+ ]
+}
