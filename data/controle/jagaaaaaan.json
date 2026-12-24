@@ -1,6 +1,6 @@
 {
  "serie": "Jagaaaaaan",
- "quando": "2026-12-24 02:55",
+ "quando": "2026-12-24 03:27",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -22,5 +22,736 @@
   "Mirane Comics",
   "Mundos Infinitos"
  ],
- "achados": []
+ "achados": [
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Jagaaan – Vol.1(Festival de Avulsos #132 + #133 + #134)",
+   "volumes": [
+    1
+   ],
+   "preco": 14.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/jagaaan-vol-1festival-de-avulsos-132-133-134/"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Jagaaan – Vol.1 (Festival de Avulsos #130)",
+   "volumes": [
+    1
+   ],
+   "preco": 14.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/jagaaan-vol-1-festival-de-avulsos-130/"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Jagaaan # 01",
+   "volumes": [
+    1
+   ],
+   "preco": 25.6,
+   "preco_lista": 25.6,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/jagaaan--01-14007017/p"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Jagaaan # 01 - COM O BRINDE ORIGINAL",
+   "volumes": [
+    1
+   ],
+   "preco": 55.0,
+   "preco_lista": 55.0,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/jagaaan--01---com-o-brinde-original-14010283/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Kit Jagaaan Vols. 1-5",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/kit-jagaaan-vols-1-5-muneyuki-kaneshiro-9786555124019"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Jagaaan - Vol.1",
+   "volumes": [
+    1
+   ],
+   "preco": 27.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/jagaaan-vol-1"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jagaaan - Volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": 66.4,
+   "preco_lista": 69.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B07YQ2RHV5"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Box Jagaaan - Vols.01 ao 05",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/box-jagaaan-vols-01-ao-05"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Jagaaan Vols. 1-5",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555124016"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Jagaaan - 1- 5, De Kaneshiro, Muneyuki. Editora Panini Em Português",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB30201063"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Kit Jagaaan Vol. 1 ao 11",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/kit-jagaaan-vol-1-ao-11-muneyuki-kaneshiro-7890554202028"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Jagaaan vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 21.24,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de CE/Fortaleza - Riomar",
+   "url": "https://leitura.com.br/produto/jagaaan-vol-6-kaneshiro-muneyuki-9786555121957"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Jagaaan - Vol.6",
+   "volumes": [
+    6
+   ],
+   "preco": 27.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/jagaaan-vol-6"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jagaaan vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555121955"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Jagaaan vol. 6 - Kaneshiro, Muneyuki - Panini - Capa Mole",
+   "volumes": [
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19233332"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Jagaaan Volume 7",
+   "volumes": [
+    7
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/jagaaan-volume-7-muneyuki-kaneshiro-9786555123609"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Jagaaan - Vol.7",
+   "volumes": [
+    7
+   ],
+   "preco": 22.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/jagaaan-vol-7"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jagaaan Volume 7",
+   "volumes": [
+    7
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555123605"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Jagaaan Vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/jagaaan-vol-8-muneyuki-kaneshiro-9786555125214"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Jagaaan - 08",
+   "volumes": [
+    8
+   ],
+   "preco": 62.91,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/jagaaan-n-08.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Jagaaan - Vol.08",
+   "volumes": [
+    8
+   ],
+   "preco": 22.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/jagaaan-vol-08"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jagaaan Vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/6555125217"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Jagaaan vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/jagaaan-vol-9-kaneshiro-muneyuki-9786555129038"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Jagaaan # 09",
+   "volumes": [
+    9
+   ],
+   "preco": 31.7,
+   "preco_lista": 31.7,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/jagaaan--09-14008325/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Jagaaan - 09",
+   "volumes": [
+    9
+   ],
+   "preco": 62.91,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/jagaaan-n-09.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Jagaaan - Vol.09",
+   "volumes": [
+    9
+   ],
+   "preco": 22.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/jagaaan-vol-09"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jagaaan vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555129034"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Jagaaan vol. 9 - Kaneshiro, Muneyuki - Panini - Capa Mole",
+   "volumes": [
+    9
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19233678"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Jagaaan # 10",
+   "volumes": [
+    10
+   ],
+   "preco": 17.6,
+   "preco_lista": 17.6,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/jagaaan--10-14008326/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Jagaaan vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/jagaaan-vol-10-kaneshiro-muneyuki-9786555127300"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jagaaan vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 22.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555127309"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Jagaaan - Vol.10",
+   "volumes": [
+    10
+   ],
+   "preco": 22.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/jagaaan-vol-10"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Jagaaan vol. 10 - Kaneshiro, Muneyuki - Panini - Capa Mole",
+   "volumes": [
+    10
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19233992"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Jagaaan 11",
+   "volumes": [
+    11
+   ],
+   "preco": 15.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/jagaaan-11/"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Jagaaan - 11",
+   "volumes": [
+    11
+   ],
+   "preco": 19.0,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/jagaaan-n-11.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Jagaaan vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/jagaaan-vol-11-kaneshiro-muneyuki-9786559601929"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Jagaaan 11",
+   "volumes": [
+    11
+   ],
+   "preco": 22.1,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/jagaaan-11-lv474190/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Jagaaan - Vol.11",
+   "volumes": [
+    11
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/jagaaan-vol-11"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Jagaaan # 11",
+   "volumes": [
+    11
+   ],
+   "preco": 37.6,
+   "preco_lista": 37.6,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/jagaaan--11-14008327/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jagaaan vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559601927"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Jagaaan vol. 11 - Kaneshiro, Muneyuki - Panini - Capa Mole",
+   "volumes": [
+    11
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19233994"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Jagaaan 12",
+   "volumes": [
+    12
+   ],
+   "preco": 15.3,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/jagaaan-12-lv477606/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Jagaaan vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/jagaaan-vol-12-kaneshiro-muneyuki-9786559609413"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Jagaaan # 12",
+   "volumes": [
+    12
+   ],
+   "preco": 23.0,
+   "preco_lista": 23.0,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/jagaaan--12-14008328/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Jagaaan nº 12",
+   "volumes": [
+    12
+   ],
+   "preco": 26.91,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/jagaaan-n-12.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Jagaaan - Vol.12",
+   "volumes": [
+    12
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/jagaaan-vol-12"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jagaaan vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 19.0,
+   "preco_lista": 33.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559609413"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Jagaaan vol. 12 - Kaneshiro, Muneyuki - Panini - Capa Mole",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19234444"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Jagaaan - 13",
+   "volumes": [
+    13
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/jagaaan-13-kaneshiro-muneyuki-9786525903866"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Jagaaan # 13",
+   "volumes": [
+    13
+   ],
+   "preco": 26.1,
+   "preco_lista": 26.1,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/jagaaan--13-14009438/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Jagaaan nº 13",
+   "volumes": [
+    13
+   ],
+   "preco": 30.51,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/jagaaan-n-13.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Jagaaan - Vol.13",
+   "volumes": [
+    13
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/jagaaan-vol-13"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jagaaan - 13",
+   "volumes": [
+    13
+   ],
+   "preco": 29.9,
+   "preco_lista": 33.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525903866"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Jagaaan - 13 - Kaneshiro, Muneyuki - Panini - Capa Mole",
+   "volumes": [
+    13
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19228240"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Jagaaan - 14",
+   "volumes": [
+    14
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/jagaaan-14-kaneshiro-muneyuki-9786525901374"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Jagaaan 14",
+   "volumes": [
+    14
+   ],
+   "preco": 24.7,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/jagaaan-14-lv490094/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jagaaan - 14",
+   "volumes": [
+    14
+   ],
+   "preco": 29.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525901375"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Jagaaan - Vol.14",
+   "volumes": [
+    14
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/jagaaan-vol-14"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Jagaaan - 14 - Kaneshiro, Muneyuki - Panini - Capa Mole",
+   "volumes": [
+    14
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19228232"
+  }
+ ]
 }
