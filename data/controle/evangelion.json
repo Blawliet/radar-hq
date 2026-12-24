@@ -1,0 +1,191 @@
+{
+ "serie": "Neon Genesis Evangelion",
+ "quando": "2026-12-24 02:46",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Leitura",
+   "titulo": "Neon genesis evangelion collector's edition vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 54.04,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/neon-genesis-evangelion-collectors-edition-vol-01-yoshiyuki-sadamoto-9786555943412"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Neon Genesis Evangelion Collector's Edition Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 55.0,
+   "preco_lista": 84.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555943416"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Neon Genesis Evangelion Collectors Edition 1",
+   "volumes": [
+    1
+   ],
+   "preco": 59.4,
+   "preco_lista": 84.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/neon-genesis-evangelion-collectors-edition-1-lv495779/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Neon Genesis Evangelion Vol 01 (Collector's Edition)",
+   "volumes": [
+    1
+   ],
+   "preco": 76.41,
+   "preco_lista": 84.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/neon-genesis-evangelion-collector-s-edition-01.html"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Neon Genesis Evangelion Collector Edition 1",
+   "volumes": [
+    1
+   ],
+   "preco": 84.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/neon-genesis-evangelion-collector-edition-1/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Neon Genesis Evangelion - Collector's Edition - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 84.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/neon-genesis-evangelion-collectors-edition-vol-01"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit 2 Mangás Neon Genesis Evangelion Collector's Edition Vol. 1 e 2 (JBC)",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": 131.0,
+   "preco_lista": 137.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HS8D31FH"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Coleção Neon Genesis Evangelion (Vol 01 ao Vol 07 -Collector's Edition)",
+   "volumes": [
+    1,
+    7
+   ],
+   "preco": 503.91,
+   "preco_lista": 559.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/neon-genesis-evangelion-collector-s-edition-2.html"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Neon Genesis Evangelion Collector's Edition #07",
+   "volumes": [
+    1
+   ],
+   "preco": 79.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/neon-genesis-evangelion-collectors-edition-01/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Pack Neon Genesis Evangelion - Collector's Edition - Vols. 01 ao 07",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "preco": 559.3,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/pack-neon-genesis-evangelion-collectors-edition-vols-01-ao-07"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Neon Genesis Evangelion - Especial - Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/8577874354"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Neon Genesis Evangelion Collect. Edition - Vol. 01 - Jbc",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71462619"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Neon genesis evangelion - especial - vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/neon-genesis-evangelion-especial-vol-1-sadamoto-yoshiyuki-9788577874354"
+  }
+ ]
+}
