@@ -1,6 +1,6 @@
 {
  "serie": "JoJo Parte 2: Battle Tendency",
- "quando": "2026-12-24 03:06",
+ "quando": "2026-12-24 11:56",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -46,18 +46,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/jojos-bizarre-adventure-parte-2-battle-tendency-vol-1"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Jojo's bizarre adventure - parte 2: battle tendency vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 46.32,
-   "preco_lista": 57.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542615670"
   },
   {
    "loja": "Leitura",
@@ -108,6 +96,18 @@
    "url": "https://tavernadorei.com.br/products/jojos-bizarre-adventure-parte-2-battle-tendency-vol-01"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Jojo's bizarre adventure - parte 2: battle tendency vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 46.32,
+   "preco_lista": 57.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542615670"
+  },
+  {
    "loja": "Mirane Comics",
    "titulo": "Jojo´s Bizarre Adventure: Phantom Blood #01",
    "volumes": [
@@ -145,18 +145,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB22820779"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Jojo's bizarre adventure - parte 2: battle tendency vol. 2",
-   "volumes": [
-    2
-   ],
-   "preco": 43.4,
-   "preco_lista": 57.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542618289"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -229,6 +217,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/combo-jojo-s-bizarre-adventure-com-4-volumes-parte-2-battle-tendency.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jojo's bizarre adventure - parte 2: battle tendency vol. 2",
+   "volumes": [
+    2
+   ],
+   "preco": 43.4,
+   "preco_lista": 57.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542618289"
   },
   {
    "loja": "Taverna do Rei",
@@ -315,6 +315,18 @@
    "url": "https://www.comix.com.br/jojo-s-bizarre-adventure-volume-03-parte-2-battle-tendency.html"
   },
   {
+   "loja": "Ri Happy",
+   "titulo": "Jojo's Bizarre Adventure Parte 2: Battle Tendency Vol. 3",
+   "volumes": [
+    3
+   ],
+   "preco": 57.9,
+   "preco_lista": 57.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/jojo-s-bizarre-adventure-parte-2--battle-tendency-vol--3-1003266795/p"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Jojo's Bizarre Adventure - Parte 2 - Battle Tendency - Vol.03",
    "volumes": [
@@ -327,18 +339,6 @@
    "url": "https://tavernadorei.com.br/products/jojos-bizarre-adventure-parte-2-battle-tendency-vol-03"
   },
   {
-   "loja": "Ri Happy",
-   "titulo": "Jojo's Bizarre Adventure Parte 2: Battle Tendency Vol. 3",
-   "volumes": [
-    3
-   ],
-   "preco": 57.9,
-   "preco_lista": 57.9,
-   "disponivel": false,
-   "motivo": "VTEX qtd 99999 | HTTP 404",
-   "url": "https://secure.rihappy.com.br/jojo-s-bizarre-adventure-parte-2--battle-tendency-vol--3-1003266795/p"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Jojo's Bizarre Adventure Battle Tendency Parte 02 Volume 03",
    "volumes": [
@@ -349,18 +349,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB22844719"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Jojo's bizarre adventure - parte 2: battle tendency vol. 4",
-   "volumes": [
-    4
-   ],
-   "preco": 43.4,
-   "preco_lista": 57.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542622529"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -433,6 +421,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/jojos-bizarre-adventure-parte-2-battle-tendency-vol-04"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jojo's bizarre adventure - parte 2: battle tendency vol. 4",
+   "volumes": [
+    4
+   ],
+   "preco": 43.4,
+   "preco_lista": 57.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542622529"
   },
   {
    "loja": "Mercado Livre",
