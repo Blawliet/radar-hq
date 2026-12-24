@@ -1,6 +1,6 @@
 {
  "serie": "Golden Kamui",
- "quando": "2026-12-24 02:53",
+ "quando": "2026-12-24 03:33",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -32,7 +32,7 @@
    "preco": 102.64,
    "preco_lista": 9.57,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma frances)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
    "url": "https://www.amazon.com.br/dp/B01EUDTXCI"
   },
   {
@@ -61,18 +61,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Golden Kamui 5 (Korean Edition)",
-   "volumes": [
-    5
-   ],
-   "preco": 730.55,
-   "preco_lista": 769.0,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B07WVY1S9M"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Golden kamui - Nº 6",
    "volumes": [
     6
@@ -80,7 +68,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma frances)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
    "url": "https://www.amazon.com.br/dp/B06XF2ZGW6"
   },
   {
@@ -104,7 +92,7 @@
    "preco": 718.0,
    "preco_lista": 67.01,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma frances)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B072ZHBVGZ"
   },
   {
@@ -116,7 +104,7 @@
    "preco": 208.9,
    "preco_lista": 219.89,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma frances)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B073LGMV84"
   },
   {
@@ -140,7 +128,7 @@
    "preco": 102.02,
    "preco_lista": 9.52,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma frances)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
    "url": "https://www.amazon.com.br/dp/B07BN7X7Z8"
   },
   {
@@ -164,7 +152,7 @@
    "preco": 105.12,
    "preco_lista": 9.81,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma frances)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
    "url": "https://www.amazon.com.br/dp/B07P83ZR5Q"
   },
   {
@@ -176,7 +164,7 @@
    "preco": 103.79,
    "preco_lista": 9.68,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma frances)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B07QX71S71"
   },
   {
@@ -188,7 +176,7 @@
    "preco": 743.0,
    "preco_lista": 69.34,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma frances)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B07TMRRPBF"
   },
   {
@@ -202,6 +190,66 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma frances)",
    "url": "https://www.amazon.com.br/dp/B083LRJ8C8"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Golden Kamui T19 (19)",
+   "volumes": [
+    19
+   ],
+   "preco": 769.0,
+   "preco_lista": 71.77,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B0858VHPLG"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Golden Kamui T20 (20)",
+   "volumes": [
+    20
+   ],
+   "preco": 199.88,
+   "preco_lista": 210.4,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B08BDYYQ17"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Golden Kamui T21 (21)",
+   "volumes": [
+    21
+   ],
+   "preco": 103.79,
+   "preco_lista": 9.68,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/B08L3Q6D93"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Golden Kamui T22 (22)",
+   "volumes": [
+    22
+   ],
+   "preco": 103.79,
+   "preco_lista": 9.68,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B08WJRX63B"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Golden Kamui T23 (23)",
+   "volumes": [
+    23
+   ],
+   "preco": 103.79,
+   "preco_lista": 9.68,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B092PG6HKC"
   }
  ]
 }
