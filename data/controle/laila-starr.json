@@ -1,0 +1,147 @@
+{
+ "serie": "As Muitas Mortes de Laila Starr",
+ "quando": "2026-12-24 19:42",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "As muitas mortes de Laila Starr - 2ª edição",
+   "volumes": [
+    1
+   ],
+   "preco": 63.3,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555142057"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "As muitas mortes de Laila Starr - 2ª edição",
+   "volumes": [
+    1
+   ],
+   "preco": 63.3,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/as-muitas-mortes-de-laila-starr-2-edicao-ram-v-9786555142051"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Ram V: As muitas mortes de Laila Starr + Sabores raros",
+   "volumes": [
+    1
+   ],
+   "preco": 143.93,
+   "preco_lista": 162.0,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HWVF6VQF"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Ficção Científica: As muitas mortes de Laila Starr + 2 livros",
+   "volumes": [
+    1
+   ],
+   "preco": 229.71,
+   "preco_lista": 241.8,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9FH5S7"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "As muitas mortes de Laila Starr",
+   "volumes": [
+    1
+   ],
+   "preco": 60.13,
+   "preco_lista": 69.9,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555141271"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "As Muitas Mortes de Laila Starr",
+   "volumes": [
+    1
+   ],
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/as-muitas-mortes-de-laila-starr"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro - As Muitas Mortes De Laila Starr",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71769902"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "As muitas mortes de Laila Starr - Ram V - Devir Livraria - Capa Mole",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB34871720"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "As muitas mortes de Laila Starr - 2ª edição - Ram V - Devir Livraria - Capa Mole",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB44314952"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "As muitas mortes de Laila Starr",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/as-muitas-mortes-de-laila-starr-ram-v-9786555141276"
+  }
+ ]
+}
