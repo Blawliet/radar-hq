@@ -22,7 +22,7 @@ SAIDA = RAIZ / "data" / "painel" / "capas_novas"
 
 
 # capas baixadas que vieram erradas (conferidas à mão): nunca subir
-ERRADAS = {"black-clover-16", "black-clover-27", "black-clover-34", "druuna-02"}
+ERRADAS = {"black-clover-16", "black-clover-27", "black-clover-34", "druuna-02", "dr-stone-01"}
 
 
 def preparar(origem: Path, destino: Path) -> None:
