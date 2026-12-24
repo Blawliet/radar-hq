@@ -1,6 +1,6 @@
 {
  "serie": "Noturnos",
- "quando": "2026-12-24 19:41",
+ "quando": "2026-12-24 20:30",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,6 +24,102 @@
  ],
  "achados": [
   {
+   "loja": "Rika Comic Shop",
+   "titulo": "Sandman - Prelúdios e Noturnos - Volume # 1",
+   "volumes": [
+    1
+   ],
+   "preco": 35.0,
+   "preco_lista": 35.0,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/sandman---preludios-e-noturnos---volume--116000494/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Coleção Sandman - Prelúdios e Noturnos ( Vol01 e Vol02 - PIXEL)",
+   "volumes": [
+    1
+   ],
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/colec-o-sandman-preludios-e-noturnos.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Versos Noturnos",
+   "volumes": [
+    1
+   ],
+   "preco": 36.49,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6526617123"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Os noturnos",
+   "volumes": [
+    1
+   ],
+   "preco": 45.69,
+   "preco_lista": 112.0,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8516036154"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Sandman - Edição Especial de 30 Anos - Vol.01 - Prelúdios e Noturnos",
+   "volumes": [
+    1
+   ],
+   "preco": 57.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/sandman-edicao-especial-de-30-anos-vol-01-preludios-e-noturnos"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Noturnos",
+   "volumes": [
+    1
+   ],
+   "preco": 58.7,
+   "preco_lista": 61.79,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0D9HMDBFD"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Noturnos",
+   "volumes": [
+    1
+   ],
+   "preco": 69.55,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6500687507"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Um artista do mundo flutuante + Noturnos + Cidade da vitória + 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HM9KPCNC"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Noturnos - Laura Pérez - Risco - Dura",
    "volumes": [
@@ -34,6 +130,54 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB79426732"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Recipiente de aveia: potes de vidro noturnos 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB24911488"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Noturnos",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72532864"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Caçadores Noturnos",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB76864764"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Noturnos, Os",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB68561501"
   }
  ]
 }
