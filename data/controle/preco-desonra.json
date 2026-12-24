@@ -1,0 +1,231 @@
+{
+ "serie": "O Preço da Desonra",
+ "quando": "2026-12-24 13:09",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "O Preço da Desonra – SEM MARCADOR (Festival de Avulsos #131)",
+   "volumes": [
+    1
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/o-preco-da-desonra-sem-marcador-festival-de-avulsos-131/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O Novo Preço da Desonra (Mangá - Volume único)",
+   "volumes": [
+    1
+   ],
+   "preco": 72.23,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6554480285"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "O Preço da Desonra: Kubidai Hikiukenin (Mangá Volume Único)",
+   "volumes": [
+    1
+   ],
+   "preco": 72.23,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/o-preco-da-desonra-kubidai-hikiukenin-manga-volume-unico-hiroshi-hirata-9788593695322"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "O Novo Preço da Desonra (Mangá - Volume único)",
+   "volumes": [
+    1
+   ],
+   "preco": 78.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/o-novo-preco-da-desonra-manga-volume-unico-hiroshi-hirata-9786554480284"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "O Preço da Desonra: Kubidai Hikiukenin",
+   "volumes": [
+    1
+   ],
+   "preco": 80.91,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/o-preco-da-desonra-kubidai-hikiukenin.html"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "O Preço da Desonra (Reimpressão)",
+   "volumes": [
+    1
+   ],
+   "preco": 80.91,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/o-preco-da-desonra-reimpressao"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Preço da Desonra",
+   "volumes": [
+    1
+   ],
+   "preco": 88.6,
+   "preco_lista": 88.6,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/preco-da-desonra--14007209/p"
+  },
+  {
+   "loja": "Pipoca & Nanquim",
+   "titulo": "O Preço da Desonra: Kubidai Hikiukenin",
+   "volumes": [
+    1
+   ],
+   "preco": 89.9,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://pipocaenanquim.com.br/o-preco-da-desonra-kubidai-hikiukenin.html"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    1
+   ],
+   "preco": 44.6,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/o-novo-preco-da-desonra/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O Preço da Desonra. Kubidai Hikiukenin (Exclusivo Amazon)",
+   "volumes": [
+    1
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B07WDD9H34"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "O Preço da Desonra - Hiroshi Hirata",
+   "volumes": [
+    1
+   ],
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/o-preco-da-desonra-hiroshi-hirata"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "O Novo Preço da Desonra - Hiroshi Hirata",
+   "volumes": [
+    1
+   ],
+   "preco": 89.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/o-novo-preco-da-desonra-hiroshi-hirata"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "KOGARASHI MONJIROU: O Prenúncio do Inverno",
+   "volumes": [
+    1
+   ],
+   "preco": 89.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/o-preco-da-desonra/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O Preço da desonra",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B08SJRB9H6"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O PREÇO DA DESONRA - CRÓNICAS DE KUBIDAI",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0H912SSL1"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro - O Preço Da Desonra",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB70785144"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "O Preço da Desonra Pipoca e Nanquim capa mole",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB21195010"
+  }
+ ]
+}
