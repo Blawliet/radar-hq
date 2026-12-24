@@ -1,6 +1,6 @@
 {
  "serie": "Minha Adorável Cosplayer",
- "quando": "2026-12-23 11:19",
+ "quando": "2026-12-24 02:31",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -60,6 +60,18 @@
    "url": "https://www.amazon.com.br/dp/652591437X"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "Sono bisque doll 01 - Fukuda, Shinichi - Panini - Capa Mole",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB23313691"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer 02",
    "volumes": [
@@ -70,18 +82,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/sono-bisque-doll-minha-adoravel-cosplayer-2.html"
-  },
-  {
-   "loja": "Mirane Comics",
-   "titulo": "Pack UQ Holder vols. 1 a 2",
-   "volumes": [
-    2
-   ],
-   "preco": 30.0,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/pack-sono-bisque-doll-vols-1-e-2-1dhkz/"
   },
   {
    "loja": "Taverna do Rei",
@@ -97,15 +97,27 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     2
    ],
-   "preco": 44.6,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/sono-bisque-doll-minha-adoravel-cosplayer-02/"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Pack Slam Dunk vols. 1 a 10",
+   "volumes": [
+    2
+   ],
+   "preco": 349.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/pack-sono-bisque-doll-vols-1-e-2-1dhkz/"
   },
   {
    "loja": "Amazon Brasil",
@@ -205,11 +217,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     4
    ],
-   "preco": 78.8,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -421,6 +433,18 @@
   },
   {
    "loja": "Leitura",
+   "titulo": "Sono bisque doll: minha adorável cosplayer 08",
+   "volumes": [
+    8
+   ],
+   "preco": 28.6,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-08-shinichi-fukuda-9786525919577"
+  },
+  {
+   "loja": "Leitura",
    "titulo": "Sono bisque doll: minha adorável cosplayer 08 - edição especial",
    "volumes": [
     8
@@ -517,11 +541,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     8
    ],
-   "preco": 44.6,
+   "preco": 47.4,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -574,18 +598,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB76652848"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Sono bisque doll: minha adorável cosplayer 08",
-   "volumes": [
-    8
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-08-shinichi-fukuda-9786525919577"
   },
   {
    "loja": "Leitura",
@@ -901,18 +913,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB53585850"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer 15",
-   "volumes": [
-    15
-   ],
-   "preco": 35.9,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525954118"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Sono Bisque Doll 15",
    "volumes": [
@@ -937,6 +937,18 @@
    "url": "https://panini.com.br/sono-bisque-doll-minha-adoravel-cosplayer-15"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer 15",
+   "volumes": [
+    15
+   ],
+   "preco": 38.32,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525954118"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer 15",
    "volumes": [
@@ -945,16 +957,16 @@
    "preco": 43.98,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Rio Sul",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Sorocaba - Iguatemi Esplanada",
    "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-15-shinichi-fukuda-9786525954110"
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     15
    ],
-   "preco": 45.5,
+   "preco": 46.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
