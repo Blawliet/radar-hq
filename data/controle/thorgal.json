@@ -1,6 +1,6 @@
 {
  "serie": "Thorgal",
- "quando": "2026-12-24 10:25",
+ "quando": "2026-12-24 12:04",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -36,18 +36,6 @@
    "url": "https://www.rika.com.br/thorgal--1---la-magicienne-trahie-21013607/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Thorgal: Série Clássica (Vol. 1 de 4)",
-   "volumes": [
-    1
-   ],
-   "preco": 175.99,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/655448244X"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Thorgal: Série Clássica (Vol. 1 de 4)",
    "volumes": [
@@ -60,6 +48,18 @@
    "url": "https://leitura.com.br/produto/thorgal-serie-classica-vol-1-de-4-jean-van-hamme-9786554482448"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Thorgal: Série Clássica (Vol. 1 de 4)",
+   "volumes": [
+    1
+   ],
+   "preco": 175.99,
+   "preco_lista": 219.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/655448244X"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Thorgal - Série Clássica - Vol.01 (de 04)",
    "volumes": [
@@ -70,6 +70,32 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/thorgal-serie-classica-vol-01-de-04"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Thorgal Vol. 2 + Sandman Vol. 01 + Descender",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HM9D1X1V"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Thorgal Vol. 2 + Sandman Vol. 01 + Descender",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HM96DJ4W"
   },
   {
    "loja": "Mercado Livre",
@@ -120,18 +146,6 @@
    "url": "https://pipocaenanquim.com.br/thorgal-vol-3.html"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Thorgal: Série Clássica (Vol. 3 de 4)",
-   "volumes": [
-    3
-   ],
-   "preco": 181.71,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6554484973"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Thorgal: Série Clássica (Vol. 3 de 4)",
    "volumes": [
@@ -156,6 +170,30 @@
    "url": "https://www.livrariascuritiba.com.br/thorgal-3---serie-classica-lv559131/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Thorgal: Série Clássica (Vol. 3 de 4)",
+   "volumes": [
+    3
+   ],
+   "preco": 181.71,
+   "preco_lista": 209.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6554484973"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Thorgal 01-03",
+   "volumes": [
+    3
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B003KABCOA"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Thorgal: Série Clássica (Vol. 3 de 4) - Van Hamme, Jean - Pipoca e Nanquim - Capa Dura",
    "volumes": [
@@ -169,18 +207,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Thorgal Vol.4: The Archers (Thorgal (Cinebook)) by Jean van Hamme (2008) Paperback",
-   "volumes": [
-    4
-   ],
-   "preco": 1609.0,
-   "preco_lista": 150.17,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B00JYH9YMK"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Thorgal - Intégrale - T1 à 4 (French Edition)",
    "volumes": [
     4
@@ -188,8 +214,20 @@
    "preco": 18.0,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma frances)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0C1P9SJ39"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Thorgal Vol.4: The Archers (Thorgal (Cinebook)) by Jean van Hamme (2008) Paperback",
+   "volumes": [
+    4
+   ],
+   "preco": 1609.0,
+   "preco_lista": 150.17,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B00JYH9YMK"
   },
   {
    "loja": "Amazon Brasil",
@@ -236,7 +274,7 @@
    "preco": 701.0,
    "preco_lista": 65.42,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B019TM8P06"
   },
   {
