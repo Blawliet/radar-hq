@@ -1,6 +1,6 @@
 {
  "serie": "Naruto Gold",
- "quando": "2026-12-24 07:40",
+ "quando": "2026-12-24 11:43",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -34,6 +34,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
    "url": "https://leitura.com.br/produto/naruto-gold-vol-1-masashi-kishimoto-9788542602418"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto Gold - Volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": 36.86,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542602412"
   },
   {
    "loja": "Loja Panini",
@@ -86,18 +98,6 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/naruto-gold-01/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Naruto Gold - Volume 1",
-   "volumes": [
-    1
-   ],
-   "preco": 36.86,
-   "preco_lista": 43.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542602412"
   },
   {
    "loja": "Amora Bookstore",
@@ -452,18 +452,6 @@
    "url": "https://leitura.com.br/produto/naruto-gold-volume-15-kishimoto-masashi-9788573515008"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Naruto gold vol. 16",
-   "volumes": [
-    16
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/naruto-gold-vol-16-kishimoto-masashi-9788542605044"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Naruto Gold Vol. 16",
    "volumes": [
@@ -476,6 +464,18 @@
    "url": "https://panini.com.br/naruto-gold-vol-16-amaxr016r5"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto Gold - Volume 16",
+   "volumes": [
+    16
+   ],
+   "preco": 36.44,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542605047"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Naruto Gold - 16",
    "volumes": [
@@ -486,6 +486,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/naruto-gold-nova-edic-o-n-16.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 16",
+   "volumes": [
+    16
+   ],
+   "preco": 40.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Salvador Shopping",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-16-kishimoto-masashi-9788542605044"
   },
   {
    "loja": "Rika Comic Shop",
@@ -510,18 +522,6 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/naruto-gold-16/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Naruto Gold - Volume 16",
-   "volumes": [
-    16
-   ],
-   "preco": 36.44,
-   "preco_lista": 43.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542605047"
   },
   {
    "loja": "Mirane Comics",
@@ -656,6 +656,18 @@
    "url": "https://panini.com.br/naruto-gold-vol-18-amaxr018r5"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542605519"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Naruto Gold nº 18",
    "volumes": [
@@ -690,18 +702,6 @@
    "disponivel": false,
    "motivo": "não entrega em São Paulo (só retirada em loja física)",
    "url": "https://www.livrariascuritiba.com.br/naruto-gold-18-lv409932/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Naruto gold vol. 18",
-   "volumes": [
-    18
-   ],
-   "preco": 35.12,
-   "preco_lista": 43.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542605519"
   },
   {
    "loja": "Amora Bookstore",
@@ -1036,7 +1036,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8542606515"
   },
   {
@@ -1100,6 +1100,18 @@
    "url": "https://www.comix.com.br/naruto-gold-nova-edic-o-n-23.html"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 23",
+   "volumes": [
+    23
+   ],
+   "preco": 40.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542606760"
+  },
+  {
    "loja": "Amora Bookstore",
    "titulo": "Naruto Gold 23",
    "volumes": [
@@ -1122,18 +1134,6 @@
    "disponivel": false,
    "motivo": "não entrega em São Paulo (só retirada em loja física)",
    "url": "https://www.livrariascuritiba.com.br/naruto-gold-23-lv415293/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Naruto gold vol. 23",
-   "volumes": [
-    23
-   ],
-   "preco": 40.64,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542606760"
   },
   {
    "loja": "Mercado Livre",
@@ -1244,6 +1244,18 @@
    "url": "https://www.capitaoonigiri.com.br/produto/naruto-gold-vol-25-festival-de-avulsos-131/"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 25",
+   "volumes": [
+    25
+   ],
+   "preco": 36.58,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542606841"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Naruto gold vol. 25",
    "volumes": [
@@ -1278,18 +1290,6 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/naruto-gold-25-2/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Naruto gold vol. 25",
-   "volumes": [
-    25
-   ],
-   "preco": 36.58,
-   "preco_lista": 43.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542606841"
   },
   {
    "loja": "Capitão Onigiri",
@@ -1412,6 +1412,18 @@
    "url": "https://leitura.com.br/produto/naruto-gold-vol-27-kishimoto-masashi-9788542608151"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 27",
+   "volumes": [
+    27
+   ],
+   "preco": 41.08,
+   "preco_lista": 43.24,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542608151"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Naruto Gold # 27",
    "volumes": [
@@ -1422,18 +1434,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/naruto-gold--2714005990/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Naruto gold vol. 27",
-   "volumes": [
-    27
-   ],
-   "preco": 41.08,
-   "preco_lista": 43.24,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542608151"
   },
   {
    "loja": "Amora Bookstore",
@@ -1744,7 +1744,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8542609409"
   },
   {
@@ -1784,6 +1784,18 @@
    "url": "https://leitura.com.br/produto/naruto-gold-vol-32-kishimoto-masashi-9788542609592"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 32",
+   "volumes": [
+    32
+   ],
+   "preco": 42.3,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/854260959X"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Naruto Gold Vol. 32",
    "volumes": [
@@ -1794,18 +1806,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/naruto-gold-vol-32-amaxr032r3"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Naruto gold vol. 32",
-   "volumes": [
-    32
-   ],
-   "preco": 42.3,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/854260959X"
   },
   {
    "loja": "Capitão Onigiri",
@@ -1830,6 +1830,18 @@
    "disponivel": true,
    "motivo": "Woo is_in_stock | botão de compra ativo",
    "url": "https://www.capitaoonigiri.com.br/produto/naruto-gold-vol-33festival-de-avulsos-132-133-134/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 33",
+   "volumes": [
+    33
+   ],
+   "preco": 40.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542610385"
   },
   {
    "loja": "Leitura",
@@ -1866,18 +1878,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/naruto-gold--3314005996/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Naruto gold vol. 33",
-   "volumes": [
-    33
-   ],
-   "preco": 40.64,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542610385"
   },
   {
    "loja": "Mirane Comics",
@@ -1936,7 +1936,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8542610814"
   },
   {
@@ -1964,6 +1964,18 @@
    "url": "https://panini.com.br/naruto-gold-vol-35-amaxr035r3"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 35",
+   "volumes": [
+    35
+   ],
+   "preco": 43.97,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542611292"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Naruto Gold # 35",
    "volumes": [
@@ -1974,18 +1986,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/naruto-gold--3514005998/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Naruto gold vol. 35",
-   "volumes": [
-    35
-   ],
-   "preco": 43.97,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542611292"
   },
   {
    "loja": "Leitura",
@@ -2128,7 +2128,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8542612221"
   },
   {
@@ -2258,7 +2258,7 @@
     41
    ],
    "preco": 41.8,
-   "preco_lista": null,
+   "preco_lista": 20.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542614666"
@@ -2274,6 +2274,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/naruto-gold-vol-41-amaxr041r3"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto Gold vol 41",
+   "volumes": [
+    41
+   ],
+   "preco": 142.5,
+   "preco_lista": 150.0,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HQPQKNB1"
   },
   {
    "loja": "Capitão Onigiri",
@@ -2300,6 +2312,18 @@
    "url": "https://panini.com.br/naruto-gold-vol-42-amaxr042r3"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 42",
+   "volumes": [
+    42
+   ],
+   "preco": 43.9,
+   "preco_lista": 21.95,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542614682"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Naruto gold vol. 42",
    "volumes": [
@@ -2310,18 +2334,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/naruto-gold-vol-42-kishimoto-masashi-9788542614688"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Naruto gold vol. 42",
-   "volumes": [
-    42
-   ],
-   "preco": 43.97,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542614682"
   },
   {
    "loja": "Capitão Onigiri",
@@ -2433,11 +2445,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     44
    ],
-   "preco": 78.8,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -2624,6 +2636,18 @@
    "url": "https://leitura.com.br/produto/naruto-gold-vol-48-kishimoto-masashi-9788542619928"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 48",
+   "volumes": [
+    48
+   ],
+   "preco": 40.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542619927"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Naruto Gold Vol. 48",
    "volumes": [
@@ -2636,24 +2660,12 @@
    "url": "https://panini.com.br/naruto-gold-vol-48"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Naruto gold vol. 48",
-   "volumes": [
-    48
-   ],
-   "preco": 40.64,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542619927"
-  },
-  {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     48
    ],
-   "preco": 45.5,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -2776,7 +2788,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0GXC93M4K"
   },
   {
@@ -2824,7 +2836,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8542627857"
   },
   {
@@ -2872,7 +2884,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8542628861"
   },
   {
@@ -2896,7 +2908,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8542629949"
   },
   {
@@ -2920,7 +2932,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8542631331"
   },
   {
@@ -2944,7 +2956,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555121068"
   },
   {
@@ -2992,7 +3004,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555122838"
   },
   {
@@ -3088,7 +3100,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555125659"
   },
   {
@@ -3136,7 +3148,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555128097"
   },
   {
@@ -3160,7 +3172,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555127228"
   },
   {
@@ -3196,7 +3208,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6559600211"
   },
   {
