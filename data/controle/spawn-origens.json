@@ -1,6 +1,6 @@
 {
  "serie": "Spawn Origens",
- "quando": "2026-12-23 11:20",
+ "quando": "2026-12-24 02:31",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -119,7 +119,7 @@
    "volumes": [
     15
    ],
-   "preco": 35.53,
+   "preco": 37.4,
    "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -182,7 +182,7 @@
    "preco": 49.9,
    "preco_lista": 49.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/spawn--origens-vol--15-1003229977/p"
   },
   {
@@ -687,7 +687,7 @@
    "volumes": [
     22
    ],
-   "preco": 39.71,
+   "preco": 38.28,
    "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
