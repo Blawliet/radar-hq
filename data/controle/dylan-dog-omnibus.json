@@ -1,0 +1,209 @@
+{
+ "serie": "Dylan Dog Omnibus",
+ "quando": "2026-12-24 13:07",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Loja Mythos",
+   "titulo": "DYLAN DOG OMNIBUS VOL. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 97.44,
+   "preco_lista": 149.9,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hq-s/pre-venda-dylan-dog-omnibus-vol-01-julho2024"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dylan Dog Omnibus Vol. 1: O despertar dos mortos",
+   "volumes": [
+    1
+   ],
+   "preco": 103.29,
+   "preco_lista": 149.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559516083"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Dylan Dog Omnibus Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 134.91,
+   "preco_lista": 149.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/dylan-dog-omnibus-vol-01.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dylan Dog omnibus vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 146.62,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/dylan-dog-omnibus-vol-1-sclavi-tiziano-9786559516087"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Dylan Dog omnibus vol. 1 - Sclavi, Tiziano - Mythos Editora - Capa Mole",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB40616505"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Dylan Dog Omnibus Vol. 5 + Dylan Dog Omnibus Vol. 3 + Dylan Dog",
+   "volumes": [
+    3,
+    5
+   ],
+   "preco": 358.3,
+   "preco_lista": 377.16,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9F3BFL"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Tiziano Sclavi: Dylan Dog Omnibus Vol. 3 + Dylan Dog Vol. 07 + 2 livros",
+   "volumes": [
+    3,
+    7
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HXH38QG7"
+  },
+  {
+   "loja": "Loja Mythos",
+   "titulo": "DYLAN DOG OMNIBUS VOL. 05",
+   "volumes": [
+    5
+   ],
+   "preco": 103.94,
+   "preco_lista": 159.9,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-05-fevereiro2026"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dylan Dog omnibus vol. 5: Morgana",
+   "volumes": [
+    5
+   ],
+   "preco": 125.68,
+   "preco_lista": 159.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559517802"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Dylan Dog Omnibus Vol. 05",
+   "volumes": [
+    5
+   ],
+   "preco": 143.91,
+   "preco_lista": 159.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/dylan-dog-omnibus-vol-5.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dylan Dog omnibus vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 159.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (1 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/dylan-dog-omnibus-vol-5-tiziano-sclavi-giuseppe-ferrandino-meda-luigi-mignacco-s-9786559517800"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Dylan Dog omnibus vol. 5 - Sclavi, Tiziano - Mythos Editora - Capa Mole",
+   "volumes": [
+    5
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB70896317"
+  },
+  {
+   "loja": "Loja Mythos",
+   "titulo": "DYLAN DOG OMNIBUS VOL. 06",
+   "volumes": [
+    6
+   ],
+   "preco": 103.94,
+   "preco_lista": 159.9,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-06-novembro2026"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dylan Dog omnibus vol. 6: Pesadelo de uma noite de verão",
+   "volumes": [
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6585739329"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dylan Dog omnibus vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/dylan-dog-omnibus-vol-6-tiziano-sclavi-giuseppe-ferrandino-meda-luigi-mignacco-s-9786585739320"
+  }
+ ]
+}
