@@ -1,6 +1,6 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-24 11:36",
+ "quando": "2026-12-24 19:55",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -221,6 +221,114 @@
     "nossos melhores amigos friends"
    ],
    "editora": "Comix Zone"
+  },
+  {
+   "id": "clube-asterios-polyp",
+   "nome": "Asterios Polyp (Basta Ler Clube)",
+   "volumes": "todos",
+   "buscas": [
+    "asterios polyp"
+   ],
+   "editora": "Quadrinhos na Cia"
+  },
+  {
+   "id": "clube-eu-sou-seu-silencio",
+   "nome": "Eu Sou o Seu Silêncio (Basta Ler Clube)",
+   "volumes": "todos",
+   "buscas": [
+    "eu sou o seu silencio"
+   ],
+   "editora": "Pipoca & Nanquim"
+  },
+  {
+   "id": "clube-muda-de-cha",
+   "nome": "Muda de Chá (Basta Ler Clube)",
+   "volumes": "todos",
+   "buscas": [
+    "muda de cha lark"
+   ],
+   "editora": null
+  },
+  {
+   "id": "clube-noturnos",
+   "nome": "Noturnos (Basta Ler Clube)",
+   "volumes": "todos",
+   "buscas": [
+    "noturnos laura perez"
+   ],
+   "editora": "Risco"
+  },
+  {
+   "id": "clube-helen-wyndhorn",
+   "nome": "Helen de Wyndhorn (Basta Ler Clube)",
+   "volumes": "todos",
+   "buscas": [
+    "helen de wyndhorn"
+   ],
+   "editora": "Suma"
+  },
+  {
+   "id": "clube-decadencia",
+   "nome": "Decadência (Basta Ler Clube)",
+   "volumes": "todos",
+   "buscas": [
+    "decadencia inio asano"
+   ],
+   "editora": "JBC"
+  },
+  {
+   "id": "clube-laila-starr",
+   "nome": "As Muitas Mortes de Laila Starr (Basta Ler Clube)",
+   "volumes": "todos",
+   "buscas": [
+    "as muitas mortes de laila starr"
+   ],
+   "editora": "Devir"
+  },
+  {
+   "id": "clube-look-back",
+   "nome": "Look Back (Basta Ler Clube)",
+   "volumes": "todos",
+   "buscas": [
+    "look back fujimoto"
+   ],
+   "editora": "Panini"
+  },
+  {
+   "id": "clube-we3",
+   "nome": "WE3: Instinto de Sobrevivência (Basta Ler Clube)",
+   "volumes": "todos",
+   "buscas": [
+    "we3 instinto de sobrevivencia"
+   ],
+   "editora": "Panini"
+  },
+  {
+   "id": "clube-diomedes",
+   "nome": "Diomedes (Basta Ler Clube)",
+   "volumes": "todos",
+   "buscas": [
+    "diomedes mutarelli"
+   ],
+   "editora": "Quadrinhos na Cia"
+  },
+  {
+   "id": "clube-milagre-da-vida",
+   "nome": "Biblioteca Eisner: O Milagre da Vida (Basta Ler Clube)",
+   "volumes": "todos",
+   "buscas": [
+    "biblioteca eisner o milagre da vida"
+   ],
+   "editora": "Devir"
+  },
+  {
+   "id": "clube-retalhos",
+   "nome": "Retalhos (Basta Ler Clube)",
+   "volumes": "todos",
+   "buscas": [
+    "retalhos craig thompson"
+   ],
+   "editora": "Quadrinhos na Cia"
   }
  ],
  "achados": [
@@ -248,6 +356,17 @@
   },
   {
    "item": "batman-ano-100",
+   "loja": "Amazon Brasil",
+   "titulo": "Batman:ano 100 e outras histórias: edição de luxo",
+   "volume": null,
+   "preco": 155.99,
+   "preco_lista": 14.55,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542624580"
+  },
+  {
+   "item": "batman-ano-100",
    "loja": "Comix Book Shop",
    "titulo": "Batman: Ano 100 e Outras Histórias ( Marcas Aranhado Contra Capa)",
    "volume": null,
@@ -256,17 +375,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/batman-ano-100-e-outras-historias.html"
-  },
-  {
-   "item": "batman-ano-100",
-   "loja": "Amazon Brasil",
-   "titulo": "Batman:ano 100 e outras histórias: edição de luxo",
-   "volume": null,
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem preço",
-   "url": "https://www.amazon.com.br/dp/8542624580"
   },
   {
    "item": "batman-ano-100",
@@ -390,6 +498,820 @@
    "url": "https://www.mercadolivre.com.br/p/MLB85588658"
   },
   {
+   "item": "clube-asterios-polyp",
+   "loja": "Amazon Brasil",
+   "titulo": "Asterios Polyp",
+   "volume": null,
+   "preco": 107.62,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8535918868"
+  },
+  {
+   "item": "clube-asterios-polyp",
+   "loja": "Livrarias Curitiba",
+   "titulo": "Asterios Polyp",
+   "volume": null,
+   "preco": 122.4,
+   "preco_lista": 174.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/asterios-polyp-lv293665/p"
+  },
+  {
+   "item": "clube-asterios-polyp",
+   "loja": "Leitura",
+   "titulo": "Asterios Polyp",
+   "volume": null,
+   "preco": 155.48,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Jundiai - Maxi Shopping",
+   "url": "https://leitura.com.br/produto/asterios-polyp-david-mazzucchelli-9788535918861"
+  },
+  {
+   "item": "clube-asterios-polyp",
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Berlim 1ª edição + Asterios Polyp + Monstros",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9JB9DG"
+  },
+  {
+   "item": "clube-asterios-polyp",
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Persépolis - Completo + Asterios Polyp + Aqui",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9C3BCF"
+  },
+  {
+   "item": "clube-asterios-polyp",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Berlim 1ª edição + Asterios Polyp + Monstros",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HLYKTVK2"
+  },
+  {
+   "item": "clube-asterios-polyp",
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Persépolis - Completo + Berlim 1ª Edição + Asterios Polyp",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9XYKTH"
+  },
+  {
+   "item": "clube-asterios-polyp",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Graphic Novel: Persépolis + Asterios Polyp + 1 livro",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9GKZFC"
+  },
+  {
+   "item": "clube-asterios-polyp",
+   "loja": "Mercado Livre",
+   "titulo": "Asterios Polyp - Mazzucchelli, David - Companhia das Letras - Capa Mole",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19216747"
+  },
+  {
+   "item": "clube-decadencia",
+   "loja": "Mercado Livre",
+   "titulo": "Decadência - Asano, Inio - Companhia das Letras - Capa Mole",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB30015704"
+  },
+  {
+   "item": "clube-diomedes",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Lourenço Mutarelli: Diomedes + Miguel e os demônios",
+   "volume": null,
+   "preco": 196.13,
+   "preco_lista": 222.8,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HVKJ1VP1"
+  },
+  {
+   "item": "clube-diomedes",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Lourenço Mutarelli: Diomedes + Sequelas",
+   "volume": null,
+   "preco": 246.21,
+   "preco_lista": 274.8,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HVKGKDQB"
+  },
+  {
+   "item": "clube-diomedes",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Lourenço Mutarelli: Diomedes + Sequelas + Miguel e os demônios",
+   "volume": null,
+   "preco": 304.51,
+   "preco_lista": 342.7,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HVKKH2DZ"
+  },
+  {
+   "item": "clube-diomedes",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Lourenço Mutarelli: Diomedes + Sequelas + 2 livros",
+   "volume": null,
+   "preco": 416.05,
+   "preco_lista": 472.6,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HVKB3XQN"
+  },
+  {
+   "item": "clube-diomedes",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Lourenço Mutarelli: Diomedes + 3 livros",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HVK4K7MV"
+  },
+  {
+   "item": "clube-diomedes",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Lourenço Mutarelli: Diomedes + A caixa de areia + 2 livros",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HVK5NPF4"
+  },
+  {
+   "item": "clube-diomedes",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Lourenço Mutarelli: Diomedes + O cheiro do ralo + 2 livros",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HVKDK59J"
+  },
+  {
+   "item": "clube-diomedes",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Lourenço Mutarelli: Diomedes + O cheiro do ralo",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HVKKKCBM"
+  },
+  {
+   "item": "clube-diomedes",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Lourenço Mutarelli: Diomedes + A caixa de areia + 3 livros",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HVKGB4WK"
+  },
+  {
+   "item": "clube-diomedes",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Lourenço Mutarelli: Diomedes + A caixa de areia + O cheiro do ralo",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HVKLJ33C"
+  },
+  {
+   "item": "clube-diomedes",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Lourenço Mutarelli: Diomedes + A caixa de areia",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HVKKS4Q6"
+  },
+  {
+   "item": "clube-diomedes",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Lourenço Mutarelli: Diomedes + Sequelas + 3 livros",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HVKDZZ6Q"
+  },
+  {
+   "item": "clube-diomedes",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Lourenço Mutarelli: Diomedes + O cheiro do ralo + Sequelas + 1 livro",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HVKJHH26"
+  },
+  {
+   "item": "clube-diomedes",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Lourenço Mutarelli: Diomedes + O cheiro do ralo + Sequelas",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HVKB3XQR"
+  },
+  {
+   "item": "clube-diomedes",
+   "loja": "Mercado Livre",
+   "titulo": "Diomedes - Mutarelli, Lourenço - Companhia das Letras - Capa Mole",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19211670"
+  },
+  {
+   "item": "clube-eu-sou-seu-silencio",
+   "loja": "Amazon Brasil",
+   "titulo": "Eu Sou o Seu Silêncio. (Graphic novel - Volume único)",
+   "volume": null,
+   "preco": 78.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/655448082X"
+  },
+  {
+   "item": "clube-eu-sou-seu-silencio",
+   "loja": "Leitura",
+   "titulo": "Eu Sou o Seu Silêncio. (Graphic novel - Volume único)",
+   "volume": null,
+   "preco": 78.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/eu-sou-o-seu-silencio-graphic-novel-volume-unico-jordi-lafebre-9786554480826"
+  },
+  {
+   "item": "clube-eu-sou-seu-silencio",
+   "loja": "Pipoca & Nanquim",
+   "titulo": "Eu Sou o Seu Silêncio.",
+   "volume": null,
+   "preco": 109.9,
+   "preco_lista": 109.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://pipocaenanquim.com.br/eu-sou-o-seu-silencio.html"
+  },
+  {
+   "item": "clube-eu-sou-seu-silencio",
+   "loja": "Taverna do Rei",
+   "titulo": "Eu Sou o Seu Silêncio",
+   "volume": null,
+   "preco": 109.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/eu-sou-o-seu-silencio"
+  },
+  {
+   "item": "clube-helen-wyndhorn",
+   "loja": "Amazon Brasil",
+   "titulo": "Helen de Wyndhorn",
+   "volume": null,
+   "preco": 62.98,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8556512585"
+  },
+  {
+   "item": "clube-helen-wyndhorn",
+   "loja": "Livrarias Curitiba",
+   "titulo": "Helen De Wyndhorn",
+   "volume": null,
+   "preco": 74.9,
+   "preco_lista": 99.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/helen-de-wyndhorn-lv534919/p"
+  },
+  {
+   "item": "clube-helen-wyndhorn",
+   "loja": "Leitura",
+   "titulo": "Helen de wyndhorn",
+   "volume": null,
+   "preco": 74.93,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/helen-de-wyndhorn-king-tom-9788556512581"
+  },
+  {
+   "item": "clube-helen-wyndhorn",
+   "loja": "Comix Book Shop",
+   "titulo": "Helen de Wyndhorn",
+   "volume": null,
+   "preco": 89.91,
+   "preco_lista": 99.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/helen-de-wyndhorn.html"
+  },
+  {
+   "item": "clube-helen-wyndhorn",
+   "loja": "Comic Boom",
+   "titulo": "Helen de Wyndhorn",
+   "volume": null,
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/helen-de-wyndhorn"
+  },
+  {
+   "item": "clube-helen-wyndhorn",
+   "loja": "Taverna do Rei",
+   "titulo": "Helen de Wyndhorn",
+   "volume": null,
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/helen-de-wyndhorn"
+  },
+  {
+   "item": "clube-helen-wyndhorn",
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Helen De Wyndhorn + We3 - Edição De Luxo",
+   "volume": null,
+   "preco": 164.63,
+   "preco_lista": 173.3,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM99G1HV"
+  },
+  {
+   "item": "clube-helen-wyndhorn",
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Tom King: Helen de Wyndhorn + 3 livros",
+   "volume": null,
+   "preco": 236.31,
+   "preco_lista": 248.75,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9BZLPP"
+  },
+  {
+   "item": "clube-helen-wyndhorn",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Tom King: Helen de Wyndhorn + O Abrigo dos Animais + Amor Eterno",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HXJ8D4S1"
+  },
+  {
+   "item": "clube-helen-wyndhorn",
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Helen de Wyndhorn + HÄXAN - A BRUXA",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM1SV3MD"
+  },
+  {
+   "item": "clube-helen-wyndhorn",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Helen de Wyndhorn + HÄXAN - A BRUXA",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HLYL8S28"
+  },
+  {
+   "item": "clube-helen-wyndhorn",
+   "loja": "Mercado Livre",
+   "titulo": "Helen de wyndhorn - King, Tom - Companhia das Letras - Capa Dura",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB49990116"
+  },
+  {
+   "item": "clube-laila-starr",
+   "loja": "Amazon Brasil",
+   "titulo": "As muitas mortes de Laila Starr - 2ª edição",
+   "volume": null,
+   "preco": 63.3,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555142057"
+  },
+  {
+   "item": "clube-laila-starr",
+   "loja": "Leitura",
+   "titulo": "As muitas mortes de Laila Starr - 2ª edição",
+   "volume": null,
+   "preco": 63.3,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/as-muitas-mortes-de-laila-starr-2-edicao-ram-v-9786555142051"
+  },
+  {
+   "item": "clube-laila-starr",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Ram V: As muitas mortes de Laila Starr + Sabores raros",
+   "volume": null,
+   "preco": 143.93,
+   "preco_lista": 162.0,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HWVF6VQF"
+  },
+  {
+   "item": "clube-laila-starr",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Ficção Científica: As muitas mortes de Laila Starr + 2 livros",
+   "volume": null,
+   "preco": 229.71,
+   "preco_lista": 241.8,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9FH5S7"
+  },
+  {
+   "item": "clube-laila-starr",
+   "loja": "Taverna do Rei",
+   "titulo": "As Muitas Mortes de Laila Starr",
+   "volume": null,
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/as-muitas-mortes-de-laila-starr"
+  },
+  {
+   "item": "clube-laila-starr",
+   "loja": "Mercado Livre",
+   "titulo": "Livro - As Muitas Mortes De Laila Starr",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71769902"
+  },
+  {
+   "item": "clube-laila-starr",
+   "loja": "Mercado Livre",
+   "titulo": "As muitas mortes de Laila Starr - Ram V - Devir Livraria - Capa Mole",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB34871720"
+  },
+  {
+   "item": "clube-laila-starr",
+   "loja": "Mercado Livre",
+   "titulo": "As muitas mortes de Laila Starr - 2ª edição - Ram V - Devir Livraria - Capa Mole",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB44314952"
+  },
+  {
+   "item": "clube-laila-starr",
+   "loja": "Leitura",
+   "titulo": "As muitas mortes de Laila Starr",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/as-muitas-mortes-de-laila-starr-ram-v-9786555141276"
+  },
+  {
+   "item": "clube-look-back",
+   "loja": "Taverna do Rei",
+   "titulo": "Look Back - Tatsuki Fujimoto",
+   "volume": null,
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/look-back-tatsuki-fujimoto"
+  },
+  {
+   "item": "clube-look-back",
+   "loja": "Mercado Livre",
+   "titulo": "Look back 01 - Fujimoto, Tatsuki - Panini - Capa Mole",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB29909373"
+  },
+  {
+   "item": "clube-milagre-da-vida",
+   "loja": "Leitura",
+   "titulo": "Biblioteca Eisner: O Milagre da Vida - 2a. Edição",
+   "volume": null,
+   "preco": 116.7,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/biblioteca-eisner-o-milagre-da-vida-2a-edicao-eisner-will-9786555141764"
+  },
+  {
+   "item": "clube-milagre-da-vida",
+   "loja": "Amazon Brasil",
+   "titulo": "Biblioteca Eisner O Milagre da Vida",
+   "volume": null,
+   "preco": 140.6,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8575327895"
+  },
+  {
+   "item": "clube-milagre-da-vida",
+   "loja": "Comix Book Shop",
+   "titulo": "Biblioteca Will Eisner – O Milagre da Vida",
+   "volume": null,
+   "preco": 170.91,
+   "preco_lista": 189.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/biblioteca-eisner-o-milagre-da-vida.html"
+  },
+  {
+   "item": "clube-milagre-da-vida",
+   "loja": "Amazon Brasil",
+   "titulo": "Biblioteca Eisner: O Milagre da Vida - 2a. Edição",
+   "volume": null,
+   "preco": 173.1,
+   "preco_lista": 195.0,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/655514176X"
+  },
+  {
+   "item": "clube-milagre-da-vida",
+   "loja": "Taverna do Rei",
+   "titulo": "Biblioteca Eisner - O Milagre da Vida - Will Eisner",
+   "volume": null,
+   "preco": 175.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/biblioteca-eisner-o-milagre-da-vida-will-eisner"
+  },
+  {
+   "item": "clube-milagre-da-vida",
+   "loja": "Taverna do Rei",
+   "titulo": "Biblioteca Eisner - O Milagre da Vida (2ª Edição)",
+   "volume": null,
+   "preco": 179.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/biblioteca-eisner-o-milagre-da-vida-2ª-edicao"
+  },
+  {
+   "item": "clube-milagre-da-vida",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Will Eisner: O complô + Biblioteca Eisner O Milagre da Vida",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HXMN1ZFV"
+  },
+  {
+   "item": "clube-milagre-da-vida",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Will Eisner: Nova york + Biblioteca Eisner O Milagre da Vida + 1 livro",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HXMJP6H7"
+  },
+  {
+   "item": "clube-milagre-da-vida",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Will Eisner: Biblioteca Eisner O Milagre da Vida + Cânone gráfico",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HXMHFZ7Y"
+  },
+  {
+   "item": "clube-milagre-da-vida",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Will Eisner: Nova york + Biblioteca Eisner O Milagre da Vida",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HXMNSBJV"
+  },
+  {
+   "item": "clube-milagre-da-vida",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Will Eisner: Nova york + O complô + Biblioteca Eisner O Milagre da Vida",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HXMHRV3Q"
+  },
+  {
+   "item": "clube-milagre-da-vida",
+   "loja": "Mercado Livre",
+   "titulo": "Biblioteca Eisner - O Milagre Da Vida, De Will Eisner.",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB31400364"
+  },
+  {
+   "item": "clube-milagre-da-vida",
+   "loja": "Mercado Livre",
+   "titulo": "Biblioteca Eisner O Milagre da Vida - Eisner, Will - Devir Livraria - Capa Dura",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB31213058"
+  },
+  {
+   "item": "clube-noturnos",
+   "loja": "Mercado Livre",
+   "titulo": "Noturnos - Laura Pérez - Risco - Dura",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB79426732"
+  },
+  {
+   "item": "clube-retalhos",
+   "loja": "Loja Panini",
+   "titulo": "retalhos criar thompson",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://panini.com.br/catalogsearch/result/"
+  },
+  {
+   "item": "clube-retalhos",
+   "loja": "Mercado Livre",
+   "titulo": "Retalhos - Thompson, Craig - Companhia das Letras - Capa Mole",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19217485"
+  },
+  {
+   "item": "clube-we3",
+   "loja": "Comix Book Shop",
+   "titulo": "WE3 - Instinto de Sobrevivência (Edição de Luxo- VERTIGO) ",
+   "volume": null,
+   "preco": 73.71,
+   "preco_lista": 81.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/we3-instinto-de-sobrevivencia-edic-o-de-luxo.html"
+  },
+  {
+   "item": "clube-we3",
+   "loja": "Rika Comic Shop",
+   "titulo": "WE3 - Instinto de Sobrevivência - Edição Definitiva",
+   "volume": null,
+   "preco": 74.9,
+   "preco_lista": 74.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/we3---instinto-de-sobrevivencia---edicao-definitiva15004170/p"
+  },
+  {
+   "item": "clube-we3",
+   "loja": "Amazon Brasil",
+   "titulo": "WE3 Instinto de Sobrevivência",
+   "volume": null,
+   "preco": 75.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B07Q16HJK4"
+  },
+  {
+   "item": "clube-we3",
+   "loja": "Taverna do Rei",
+   "titulo": "We3 - Instinto de Sobrevivência - Edição Definitiva",
+   "volume": null,
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/we3-instinto-de-sobrevivencia-edicao-definitiva"
+  },
+  {
+   "item": "clube-we3",
+   "loja": "Mercado Livre",
+   "titulo": "We 3: instinto de sobrevivência – edição definitiva - Morrison, Grant - Panini - Capa Dura",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19216301"
+  },
+  {
+   "item": "clube-we3",
+   "loja": "Leitura",
+   "titulo": "We 3: instinto de sobrevivência – edição definitiva",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/we-3-instinto-de-sobrevivencia-edicao-definitiva-morrison-grant-9788565484077"
+  },
+  {
    "item": "coringa-o-mundo",
    "loja": "Amazon Brasil",
    "titulo": "Coringa: o mundo",
@@ -502,9 +1424,9 @@
   {
    "item": "coringa-o-mundo",
    "loja": "Mirane Comics",
-   "titulo": "One Piece 3 em 1 #01",
+   "titulo": "Death Note - Black Edition #01",
    "volume": null,
-   "preco": 99.9,
+   "preco": 69.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1050,6 +1972,17 @@
    "url": "https://tavernadorei.com.br/products/o-melhor-da-dc-parcerias-perseguicao-ate-o-fim-dos-tempos"
   },
   {
+   "item": "parcerias-perseguicao",
+   "loja": "Mercado Livre",
+   "titulo": "O melhor da DC - Parcerias: perseguição até o fim dos tempos! - Haney, Bob - Panini - Capa Mole",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB75953036"
+  },
+  {
    "item": "sja-geoff-johns",
    "loja": "Amazon Brasil",
    "titulo": "Sociedade da justiça da América por geoff johns vol. 3 (omnibus)",
@@ -1514,9 +2447,9 @@
   {
    "item": "tmnt-anos-perdidos",
    "loja": "Mirane Comics",
-   "titulo": "Mulher Maravilha: Força",
+   "titulo": "Prazer, Stan: A biografia em quadrinhos do lendário Stan Lee",
    "volume": null,
-   "preco": 31.9,
+   "preco": 139.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1637,7 +2570,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: O Último Ronin | Reimpressão",
    "volume": null,
-   "preco": 106.79,
+   "preco": 107.59,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
