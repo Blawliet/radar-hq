@@ -1,0 +1,123 @@
+{
+ "serie": "Berserk (Edição de Luxo)",
+ "quando": "2026-12-24 07:05",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Berserk vol. 1: edição de luxo",
+   "volumes": [
+    1
+   ],
+   "preco": 25.24,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542617096"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Berserk 1 - Edição De Luxo",
+   "volumes": [
+    1
+   ],
+   "preco": 33.7,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/berserk-1---edicao-de-luxo-lv476095/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Berserk - Edição De Luxo - 01",
+   "volumes": [
+    1
+   ],
+   "preco": 40.41,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/berserk-edic-o-de-luxo-01-relancamento.html"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Berserk - Edição De Luxo Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 44.9,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/berserk-edicao-de-luxo-vol-1-amaxs001r8"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Berserk - Edição De Luxo Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 44.9,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/berserk---edicao-de-luxo-vol--1-1003306332/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Berserk - Edição de Luxo - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/berserk-vol-01"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Berserk - Edição de Luxo - Volume 01",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B082DVRX9X"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Berserk - Edição De Luxo Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72947973"
+  }
+ ]
+}
