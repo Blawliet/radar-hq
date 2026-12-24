@@ -1,6 +1,6 @@
 {
  "serie": "Jagaaaaaan",
- "quando": "2026-12-24 03:27",
+ "quando": "2026-12-24 11:38",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -72,6 +72,18 @@
    "url": "https://www.rika.com.br/jagaaan--01---com-o-brinde-original-14010283/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Jagaaan - Volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": 66.4,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B07YQ2RHV5"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Kit Jagaaan Vols. 1-5",
    "volumes": [
@@ -98,18 +110,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/jagaaan-vol-1"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Jagaaan - Volume 1",
-   "volumes": [
-    1
-   ],
-   "preco": 66.4,
-   "preco_lista": 69.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B07YQ2RHV5"
   },
   {
    "loja": "Taverna do Rei",
@@ -251,6 +251,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Jagaaan, Band 7 (German Edition)",
+   "volumes": [
+    7
+   ],
+   "preco": 34.32,
+   "preco_lista": 42.9,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma alemao)",
+   "url": "https://www.amazon.com.br/dp/B09FPTBCP2"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Jagaaan Volume 7",
    "volumes": [
     7
@@ -322,6 +334,18 @@
    "url": "https://leitura.com.br/produto/jagaaan-vol-9-kaneshiro-muneyuki-9786555129038"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Jagaaan vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555129034"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Jagaaan # 09",
    "volumes": [
@@ -356,18 +380,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/jagaaan-vol-09"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Jagaaan vol. 9",
-   "volumes": [
-    9
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6555129034"
   },
   {
    "loja": "Mercado Livre",
@@ -430,6 +442,20 @@
    "url": "https://tavernadorei.com.br/products/jagaaan-vol-10"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Jagaaan - 13 + Jagaaan Vol. 10 + Jagaaan Vol. 11",
+   "volumes": [
+    10,
+    11,
+    13
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM925WSP"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Jagaaan vol. 10 - Kaneshiro, Muneyuki - Panini - Capa Mole",
    "volumes": [
@@ -490,6 +516,18 @@
    "url": "https://www.livrariascuritiba.com.br/jagaaan-11-lv474190/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Jagaaan vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559601927"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Jagaaan - Vol.11",
    "volumes": [
@@ -514,18 +552,6 @@
    "url": "https://www.rika.com.br/jagaaan--11-14008327/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Jagaaan vol. 11",
-   "volumes": [
-    11
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6559601927"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Jagaaan vol. 11 - Kaneshiro, Muneyuki - Panini - Capa Mole",
    "volumes": [
@@ -548,6 +574,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/jagaaan-12-lv477606/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jagaaan vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 19.0,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559609413"
   },
   {
    "loja": "Leitura",
@@ -598,18 +636,6 @@
    "url": "https://tavernadorei.com.br/products/jagaaan-vol-12"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Jagaaan vol. 12",
-   "volumes": [
-    12
-   ],
-   "preco": 19.0,
-   "preco_lista": 33.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6559609413"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Jagaaan vol. 12 - Kaneshiro, Muneyuki - Panini - Capa Mole",
    "volumes": [
@@ -646,6 +672,18 @@
    "url": "https://www.rika.com.br/jagaaan--13-14009438/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Jagaaan - 13",
+   "volumes": [
+    13
+   ],
+   "preco": 29.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525903866"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Jagaaan nº 13",
    "volumes": [
@@ -668,18 +706,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/jagaaan-vol-13"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Jagaaan - 13",
-   "volumes": [
-    13
-   ],
-   "preco": 29.9,
-   "preco_lista": 33.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525903866"
   },
   {
    "loja": "Mercado Livre",
