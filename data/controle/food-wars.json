@@ -1,6 +1,6 @@
 {
  "serie": "Food Wars",
- "quando": "2026-12-23 11:08",
+ "quando": "2026-12-24 02:31",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -34,6 +34,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/food-wars-vol-1-amaez001r"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 16.95,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542620194"
   },
   {
    "loja": "Leitura",
@@ -121,15 +133,17 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 1",
+   "titulo": "Coleção Food Wars! Vol. 4 + Food Wars! Vol. 1 + Food Wars! Vol. 2",
    "volumes": [
-    1
+    1,
+    2,
+    4
    ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/8542620194"
+   "preco": 96.23,
+   "preco_lista": 101.3,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9RWPJF"
   },
   {
    "loja": "Loja Panini",
@@ -563,11 +577,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     7
    ],
-   "preco": 47.4,
+   "preco": 78.8,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -846,7 +860,7 @@
    "preco": 31.7,
    "preco_lista": 31.7,
    "disponivel": true,
-   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/food-wars--12-14007646/p"
   },
   {
@@ -1170,7 +1184,7 @@
    "preco": 17.6,
    "preco_lista": 17.6,
    "disponivel": true,
-   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/food-wars--19-14007653/p"
   },
   {
@@ -1259,6 +1273,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Food Wars! Vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555125721"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Food wars!. Sentimenti congelati (Vol. 20)",
    "volumes": [
     20
@@ -1268,18 +1294,6 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma italiano)",
    "url": "https://www.amazon.com.br/dp/B0DQM2YM7M"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 21",
-   "volumes": [
-    21
-   ],
-   "preco": 19.0,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555129069"
   },
   {
    "loja": "Leitura",
@@ -1328,6 +1342,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/food-wars-vol-21"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555129069"
   },
   {
    "loja": "Rika Comic Shop",
@@ -1642,18 +1668,6 @@
    "url": "https://www.comix.com.br/food-wars-n-732.html"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 27",
-   "volumes": [
-    27
-   ],
-   "preco": 15.85,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559822656"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Food wars! vol. 27",
    "volumes": [
@@ -1688,6 +1702,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/food-wars-vol-27"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 27",
+   "volumes": [
+    27
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6559822656"
   },
   {
    "loja": "Comix Book Shop",
@@ -2086,18 +2112,6 @@
    "url": "https://www.rika.com.br/food-wars--33-14008217/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars!. Il vero valore della mezzanotte (Vol. 33)",
-   "volumes": [
-    33
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma italiano)",
-   "url": "https://www.amazon.com.br/dp/B0FD4ZH5WM"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Food Wars nº 34",
    "volumes": [
@@ -2110,6 +2124,18 @@
    "url": "https://www.comix.com.br/food-wars-n-739.html"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 34",
+   "volumes": [
+    34
+   ],
+   "preco": 19.0,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559605450"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Food wars! vol. 34",
    "volumes": [
@@ -2120,18 +2146,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/food-wars-vol-34-tsukuda-yuto-9786559605453"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 34",
-   "volumes": [
-    34
-   ],
-   "preco": 20.38,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559605450"
   },
   {
    "loja": "Livrarias Curitiba",
