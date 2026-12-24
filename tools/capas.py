@@ -25,6 +25,8 @@ CAPAS = PASTA / "capas"
 PREFERENCIA = ["Loja Panini", "Comix Book Shop", "Amazon", "Comic Boom", "Monstra", "Ri Happy",
                "Livrarias Curitiba", "Taverna do Rei", "Mirane", "Pipoca", "Rika", "Capitão", "Amora"]
 EXTRAS = {
+    "retalhos": {1: ["https://www.companhiadasletras.com.br/9788535914481-retalhos/p", "https://www.companhiadasletras.com.br/livro/9788535914481/retalhos"]},
+    "decadencia": {1: ["https://www.companhiadasletras.com.br/9786555945256-decadencia-8695/p", "https://www.companhiadasletras.com.br/livro/9786555945256/decadencia"]},
     "orbe": {n: [f"https://panini.com.br/orbe-sobre-os-movimentos-da-terra-0{n}"] for n in range(1, 9)},
     "we-never-learn": {n: [f"https://panini.com.br/we-never-learn-vol-{n}"] for n in range(1, 22)},
     "air-gear": {n: [f"https://www.comix.com.br/air-gear-n-{n:02d}.html", f"https://www.comix.com.br/air-gear-n-{n}.html"]
