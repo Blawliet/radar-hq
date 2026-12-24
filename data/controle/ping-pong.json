@@ -1,0 +1,159 @@
+{
+ "serie": "Ping Pong",
+ "quando": "2026-12-24 10:21",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Ping Pong & Drama - Volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": 32.9,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6584852016"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Ping Pong Kids Star Edition 1 Sb",
+   "volumes": [
+    1
+   ],
+   "preco": 40.31,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/ping-pong-kids-star-edition-1-sb-ceres-lobeto-9788574188133"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Ping Pong e Drama # 1",
+   "volumes": [
+    1
+   ],
+   "preco": 44.0,
+   "preco_lista": 44.0,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/ping-pong-e-drama--1-14010684/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Ping Pong & Drama - Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/ping-pong-drama-vol-1-hataoh-9786584852013"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Ping pong vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 54.26,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de CE/Fortaleza - Kennedy",
+   "url": "https://leitura.com.br/produto/ping-pong-vol-1-matsumoto-tayo-9786555942149"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Ping Pong Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 71.42,
+   "preco_lista": 109.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555942142"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Ping Pong - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 89.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/ping-pong-vol-01"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Ping Pong # 1",
+   "volumes": [
+    1
+   ],
+   "preco": 138.4,
+   "preco_lista": 138.4,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/ping-pong--1-14009193/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "PING PONG E DRAMA - VOL.01",
+   "volumes": [
+    1
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/ping-pong-e-drama-vol-01"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Ping Pong Kids Star Edition Student's Pack-1",
+   "volumes": [
+    1
+   ],
+   "preco": 123.59,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (ISBN estrangeiro 9786674189845)",
+   "url": "https://leitura.com.br/produto/ping-pong-kids-star-edition-students-pack-1-wilson-chequi-9786674189845"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Promo-Ping Pong Kids Star Edition Student's Pack-1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/promo-ping-pong-kids-star-edition-students-pack-1-wilson-chequi-9786685726497"
+  }
+ ]
+}
