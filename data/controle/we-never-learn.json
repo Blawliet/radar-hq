@@ -1,6 +1,6 @@
 {
  "serie": "We Never Learn",
- "quando": "2026-12-23 11:02",
+ "quando": "2026-12-24 02:24",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -558,18 +558,6 @@
    "url": "https://panini.com.br/we-never-learn-vol-8-amwnl008r"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn vol. 8",
-   "volumes": [
-    8
-   ],
-   "preco": 16.95,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559820106"
-  },
-  {
    "loja": "Leitura",
    "titulo": "We never learn vol. 8",
    "volumes": [
@@ -594,6 +582,18 @@
    "url": "https://www.rika.com.br/we-never-learn--8-14008572/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "We never learn vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 25.73,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559820106"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "We Never Learn - Vol.08",
    "volumes": [
@@ -614,7 +614,7 @@
    "preco": 33.9,
    "preco_lista": 33.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 99999 | API da loja confirma estoque e página sem avisos",
    "url": "https://secure.rihappy.com.br/we-never-learn-vol--8-1003208028/p"
   },
   {
@@ -1066,18 +1066,6 @@
    "url": "https://www.comix.com.br/we-never-learn-n-13.html"
   },
   {
-   "loja": "Leitura",
-   "titulo": "We never learn vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/we-never-learn-vol-13-tsutsui-taishi-9786559605248"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "We Never Learn # 13",
    "volumes": [
@@ -1124,6 +1112,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB70965728"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "We never learn vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/we-never-learn-vol-13-tsutsui-taishi-9786559605248"
   },
   {
    "loja": "Comix Book Shop",
