@@ -1,6 +1,6 @@
 {
  "serie": "Monster (Kanzenban)",
- "quando": "2026-12-24 10:23",
+ "quando": "2026-12-24 11:58",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -36,16 +36,16 @@
    "url": "https://www.livrariascuritiba.com.br/monster-kanzenban-1-lv458547/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Monster kanzenban vol. 1",
+   "loja": "Loja Panini",
+   "titulo": "Monster Kanzenban Vol. 1",
    "volumes": [
     1
    ],
    "preco": 87.92,
    "preco_lista": 109.9,
    "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542627199"
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/monster-kanzenban-vol-1-ammok001r6"
   },
   {
    "loja": "Leitura",
@@ -82,6 +82,18 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/monster-kanzenban-1/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Monster kanzenban vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 87.92,
+   "preco_lista": 109.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542627199"
   },
   {
    "loja": "Taverna do Rei",
