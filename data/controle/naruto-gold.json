@@ -1,0 +1,1379 @@
+{
+ "serie": "Naruto Gold",
+ "quando": "2026-12-24 02:52",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 36.58,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-1-masashi-kishimoto-9788542602418"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto Gold - Volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": 36.86,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542602412"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Naruto Gold Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/naruto-gold-vol-1-amaxr001r8"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Pack: Naruto Gold Vol. 1 ao 5",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "preco": 219.5,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/pack-naruto-gold-vol-1-ao-5"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Naruto Gold 1",
+   "volumes": [
+    1
+   ],
+   "preco": 15.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/naruto-gold-1/"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Naruto Gold #16 - Reimpressão",
+   "volumes": [
+    1
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/naruto-gold-01/"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Naruto Gold Pacote 1 ao 5",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "preco": 75.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/naruto-gold-pacote-1-ao-5/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Naruto Gold: Naruto Gold, De Masashi Kishimoto. Série Naruto Gold, Vol. 01. PANINI BOOKS, Capa Mole Em Português, 2022",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB23594147"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Naruto Gold (Reimpressão) # 12",
+   "volumes": [
+    12
+   ],
+   "preco": 32.5,
+   "preco_lista": 32.5,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/naruto-gold--12--reimpressao--14010515/p"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Naruto Gold 12",
+   "volumes": [
+    12
+   ],
+   "preco": 32.5,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/naruto-gold-12-lv401364/p"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Naruto Gold Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/naruto-gold-vol-12-amaxr012r8"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 36.58,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-12-kishimoto-masashi-9788542604061"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Naruto Gold - 12",
+   "volumes": [
+    12
+   ],
+   "preco": 39.51,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/naruto-gold-nova-edic-o-n-12.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Naruto Gold - Vol.12 (Relançamento)",
+   "volumes": [
+    12
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/naruto-gold-vol-12-relancamento"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Naruto Gold 12",
+   "volumes": [
+    12
+   ],
+   "preco": 15.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/naruto-gold-12/"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Naruto Gold Vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/naruto-gold-vol-13-amaxr013r7"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Naruto Gold # 13",
+   "volumes": [
+    13
+   ],
+   "preco": 39.4,
+   "preco_lista": 39.4,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/naruto-gold--1314004992/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Naruto Gold - 13",
+   "volumes": [
+    13
+   ],
+   "preco": 39.51,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/naruto-gold-nova-edic-o-n-13.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 40.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-13-kishimoto-masashi-9788542604269"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Naruto Gold 13",
+   "volumes": [
+    13
+   ],
+   "preco": 15.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/naruto-gold-13/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Naruto Gold 13 - Panini",
+   "volumes": [
+    13
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB22221275"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-14-kishimoto-masashi-9788542604498"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Naruto Gold Vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/naruto-gold-vol-14-amaxr014r7"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Naruto Gold # 14",
+   "volumes": [
+    14
+   ],
+   "preco": 39.4,
+   "preco_lista": 39.4,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/naruto-gold--1414004993/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Naruto Gold - 14",
+   "volumes": [
+    14
+   ],
+   "preco": 39.51,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/naruto-gold-nova-edic-o-n-14.html"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Naruto Gold 14",
+   "volumes": [
+    14
+   ],
+   "preco": 15.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/naruto-gold-14/"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Naruto Gold 14",
+   "volumes": [
+    14
+   ],
+   "preco": 32.9,
+   "preco_lista": 43.9,
+   "disponivel": false,
+   "motivo": "não entrega em São Paulo (só retirada em loja física)",
+   "url": "https://www.livrariascuritiba.com.br/naruto-gold-14-lv405225/p"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Naruto Gold #16 - Reimpressão",
+   "volumes": [
+    14
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/naruto-gold-14/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Naruto Gold Vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72931797"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Naruto Gold – Vol.15 (Festival de Avulsos #131)",
+   "volumes": [
+    15
+   ],
+   "preco": 18.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/naruto-gold-vol-15-festival-de-avulsos-131/"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Naruto Gold Vol. 15",
+   "volumes": [
+    15
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/naruto-gold-vol-15-amaxr015r7"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 15",
+   "volumes": [
+    15
+   ],
+   "preco": 36.58,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-15-kishimoto-masashi-9788542604603"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Naruto Gold # 15",
+   "volumes": [
+    15
+   ],
+   "preco": 43.3,
+   "preco_lista": 43.3,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/naruto-gold--1514004994/p"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Naruto Gold 15",
+   "volumes": [
+    15
+   ],
+   "preco": 15.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/naruto-gold-15/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Naruto Gold Volume 15",
+   "volumes": [
+    15
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/naruto-gold-volume-15-kishimoto-masashi-9788573515008"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 16",
+   "volumes": [
+    16
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-16-kishimoto-masashi-9788542605044"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Naruto Gold Vol. 16",
+   "volumes": [
+    16
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/naruto-gold-vol-16-amaxr016r5"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto Gold - Volume 16",
+   "volumes": [
+    16
+   ],
+   "preco": 36.44,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542605047"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Naruto Gold - 16",
+   "volumes": [
+    16
+   ],
+   "preco": 39.51,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/naruto-gold-nova-edic-o-n-16.html"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Naruto Gold # 16",
+   "volumes": [
+    16
+   ],
+   "preco": 43.3,
+   "preco_lista": 43.3,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/naruto-gold--1614004995/p"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Naruto Gold 16",
+   "volumes": [
+    16
+   ],
+   "preco": 15.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/naruto-gold-16/"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Naruto Gold #01",
+   "volumes": [
+    16
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/naruto-gold-16-reimpressao/"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Naruto Gold (Reimpressão) # 17",
+   "volumes": [
+    17
+   ],
+   "preco": 29.8,
+   "preco_lista": 29.8,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/naruto-gold--17--reimpressao--14010519/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-17-kishimoto-masashi-9788542605204"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Naruto Gold Vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/naruto-gold-vol-17-amaxr017r5"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 36.44,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542605209"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Naruto Gold # 17",
+   "volumes": [
+    17
+   ],
+   "preco": 39.4,
+   "preco_lista": 39.4,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/naruto-gold--1714005980/p"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Naruto Gold 17",
+   "volumes": [
+    17
+   ],
+   "preco": 15.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/naruto-gold-17/"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Naruto Gold 17",
+   "volumes": [
+    17
+   ],
+   "preco": 32.9,
+   "preco_lista": 43.9,
+   "disponivel": false,
+   "motivo": "não entrega em São Paulo (só retirada em loja física)",
+   "url": "https://www.livrariascuritiba.com.br/naruto-gold-17-lv408654/p"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Naruto Gold #01",
+   "volumes": [
+    17
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/naruto-gold-17-reimpressao/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": 24.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-18-kishimoto-masashi-9788542605518"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Naruto Gold Vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/naruto-gold-vol-18-amaxr018r5"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542605519"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Naruto Gold nº 18",
+   "volumes": [
+    18
+   ],
+   "preco": 39.51,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/naruto-gold-nova-edic-o-n-18.html"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Naruto Gold 18",
+   "volumes": [
+    18
+   ],
+   "preco": 15.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/naruto-gold-18-2/"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Naruto Gold 18",
+   "volumes": [
+    18
+   ],
+   "preco": 32.9,
+   "preco_lista": 43.9,
+   "disponivel": false,
+   "motivo": "não entrega em São Paulo (só retirada em loja física)",
+   "url": "https://www.livrariascuritiba.com.br/naruto-gold-18-lv409932/p"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Naruto Gold 18",
+   "volumes": [
+    18
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/naruto-gold-18/"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Naruto Gold #01",
+   "volumes": [
+    18
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/naruto-gold-18-reimpressao/"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Naruto Gold Vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/naruto-gold-vol-19-amaxr019r5"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Naruto Gold # 19",
+   "volumes": [
+    19
+   ],
+   "preco": 39.4,
+   "preco_lista": 39.4,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/naruto-gold--1914005982/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": 40.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-19-masashi-kishimoto-9788542605822"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Naruto Gold 19",
+   "volumes": [
+    19
+   ],
+   "preco": 15.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/naruto-gold-19-2/"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Naruto Gold 19",
+   "volumes": [
+    19
+   ],
+   "preco": 32.9,
+   "preco_lista": 43.9,
+   "disponivel": false,
+   "motivo": "não entrega em São Paulo (só retirada em loja física)",
+   "url": "https://www.livrariascuritiba.com.br/naruto-gold-19-lv410984/p"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Naruto Gold #14",
+   "volumes": [
+    19
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/naruto-gold-19-reimpressao/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-20-masashi-kishimoto-9788542605853"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Naruto Gold Vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/naruto-gold-vol-20-amaxr020r5"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Naruto Gold # 20",
+   "volumes": [
+    20
+   ],
+   "preco": 43.3,
+   "preco_lista": 43.3,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/naruto-gold--2014005983/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Naruto Gold - Vol.20 (Relançamento)",
+   "volumes": [
+    20
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/naruto-gold-vol-20-relancamento"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Naruto Gold 20",
+   "volumes": [
+    20
+   ],
+   "preco": 15.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/naruto-gold-20/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Naruto Gold Volume 20 - Mangá Panini",
+   "volumes": [
+    20
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB68129455"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-21-kishimoto-masashi-9788542605952"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Naruto Gold Vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/naruto-gold-vol-21-amaxr021r5"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Naruto Gold - 21",
+   "volumes": [
+    21
+   ],
+   "preco": 39.51,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/naruto-gold-nova-edic-o-n-21.html"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Naruto Gold # 21",
+   "volumes": [
+    21
+   ],
+   "preco": 43.3,
+   "preco_lista": 43.3,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/naruto-gold--2114005984/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 43.97,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542605950"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Naruto Gold 21",
+   "volumes": [
+    21
+   ],
+   "preco": 15.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/naruto-gold-21-2/"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Naruto Gold (Reimpressão) # 22",
+   "volumes": [
+    22
+   ],
+   "preco": 29.8,
+   "preco_lista": 29.8,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/naruto-gold--22--reimpressao--14010524/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-22-kishimoto-masashi-9788542606515"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Naruto Gold Vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/naruto-gold-vol-22-amaxr022r5"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Naruto Gold # 22",
+   "volumes": [
+    22
+   ],
+   "preco": 39.4,
+   "preco_lista": 39.4,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/naruto-gold--2214005985/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Naruto Gold - 22",
+   "volumes": [
+    22
+   ],
+   "preco": 39.51,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/naruto-gold-nova-edic-o-n-22.html"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Naruto Gold 22",
+   "volumes": [
+    22
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/naruto-gold-22/"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Naruto Gold 22",
+   "volumes": [
+    22
+   ],
+   "preco": 15.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/naruto-gold-22-2/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/8542606515"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Naruto Gold (Reimpressão) # 23",
+   "volumes": [
+    23
+   ],
+   "preco": 29.8,
+   "preco_lista": 29.8,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/naruto-gold--23--reimpressao--14010525/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 23",
+   "volumes": [
+    23
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-23-kishimoto-masashi-9788542606768"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Naruto Gold Vol. 23",
+   "volumes": [
+    23
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/naruto-gold-vol-23-amaxr023r5"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Naruto Gold # 23",
+   "volumes": [
+    23
+   ],
+   "preco": 39.4,
+   "preco_lista": 39.4,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/naruto-gold--2314005986/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Naruto Gold - 23",
+   "volumes": [
+    23
+   ],
+   "preco": 39.51,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/naruto-gold-nova-edic-o-n-23.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 23",
+   "volumes": [
+    23
+   ],
+   "preco": 40.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542606760"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Naruto Gold 23",
+   "volumes": [
+    23
+   ],
+   "preco": 15.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/naruto-gold-23/"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Naruto Gold 23",
+   "volumes": [
+    23
+   ],
+   "preco": 31.2,
+   "preco_lista": 43.9,
+   "disponivel": false,
+   "motivo": "não entrega em São Paulo (só retirada em loja física)",
+   "url": "https://www.livrariascuritiba.com.br/naruto-gold-23-lv415293/p"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Naruto Gold Vol. 23",
+   "volumes": [
+    23
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72944372"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Naruto Gold (Reimpressão) # 24",
+   "volumes": [
+    24
+   ],
+   "preco": 27.1,
+   "preco_lista": 27.1,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/naruto-gold--24--reimpressao--14010526/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 24",
+   "volumes": [
+    24
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-24-kishimoto-masashi-9788542606676"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Naruto Gold Vol. 24",
+   "volumes": [
+    24
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/naruto-gold-vol-24-amaxr024r5"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 24",
+   "volumes": [
+    24
+   ],
+   "preco": 38.28,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542606671"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Naruto Gold - 24",
+   "volumes": [
+    24
+   ],
+   "preco": 39.51,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/naruto-gold-nova-edic-o-n-24.html"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Naruto Gold 24",
+   "volumes": [
+    24
+   ],
+   "preco": 15.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/naruto-gold-24/"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Naruto Gold #14",
+   "volumes": [
+    24
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/naruto-gold-24-reimpressao/"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Naruto Gold – Vol.25 (Festival de Avulsos #131)",
+   "volumes": [
+    25
+   ],
+   "preco": 18.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/naruto-gold-vol-25-festival-de-avulsos-131/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 25",
+   "volumes": [
+    25
+   ],
+   "preco": 36.58,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542606841"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 25",
+   "volumes": [
+    25
+   ],
+   "preco": 36.58,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-25-kishimoto-masashi-9788542606843"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Naruto Gold # 25",
+   "volumes": [
+    25
+   ],
+   "preco": 43.3,
+   "preco_lista": 43.3,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/naruto-gold--2514005988/p"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Naruto Gold 25",
+   "volumes": [
+    25
+   ],
+   "preco": 15.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/naruto-gold-25-2/"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Naruto Gold – Vol.26 (Festival de Avulsos #131)",
+   "volumes": [
+    26
+   ],
+   "preco": 18.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/naruto-gold-vol-26-festival-de-avulsos-131/"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Naruto Gold Vol. 26",
+   "volumes": [
+    26
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/naruto-gold-vol-26-amaxr026r4"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 26",
+   "volumes": [
+    26
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542607562"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 26",
+   "volumes": [
+    26
+   ],
+   "preco": 36.58,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-26-kishimoto-masashi-9788542607567"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Naruto Gold # 26",
+   "volumes": [
+    26
+   ],
+   "preco": 43.3,
+   "preco_lista": 43.3,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/naruto-gold--2614005989/p"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Naruto Gold 26",
+   "volumes": [
+    26
+   ],
+   "preco": 15.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/naruto-gold-26/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Naruto Gold Vol. 26",
+   "volumes": [
+    26
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72949662"
+  }
+ ]
+}
