@@ -27,12 +27,12 @@ id,item,loja,titulo,preco,preco_lista,situacao,url
 26,coringa-o-mundo,Mercado Livre,"Coringa: o mundo - Johns, Geoff - Panini - Capa Dura",,,Esgotado,https://www.mercadolivre.com.br/p/MLB42125324
 27,coringa-o-mundo,Mercado Livre,Coringa: O Mundo - Capa Variante Exclusiva Ccxp - Panini - Dura,,,Esgotado,https://www.mercadolivre.com.br/p/MLB79051600
 28,coringa-o-mundo,Mercado Livre,"Coringa: O Mundo, De Dc Panini Comics, Editora Panini (2024)",,,Esgotado,https://www.mercadolivre.com.br/p/MLB59871738
-29,dylan-dog-omnibus-5,Amazon,Dylan Dog omnibus vol. 5: Morgana,125.68,159.9,Em estoque,https://www.amazon.com.br/dp/6559517802
-30,dylan-dog-omnibus-4,Amazon,Dylan Dog omnibus vol. 4: Memórias do invisível,142.4,149.9,Em estoque,https://www.amazon.com.br/dp/6559517616
+29,dylan-dog-omnibus-5,Loja Mythos,DYLAN DOG OMNIBUS VOL. 05,103.94,159.9,Em estoque,https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-05-fevereiro2026
+30,dylan-dog-omnibus-5,Amazon,Dylan Dog omnibus vol. 5: Morgana,125.68,159.9,Em estoque,https://www.amazon.com.br/dp/6559517802
 31,dylan-dog-omnibus-5,Comix Book Shop,Dylan Dog Omnibus Vol. 05,143.91,159.9,Em estoque,https://www.comix.com.br/dylan-dog-omnibus-vol-5.html
-32,dylan-dog-omnibus-5,Amazon,Combo Dylan Dog Omnibus Vol. 5 + Dylan Dog Omnibus Vol. 3 + Dylan Dog,358.3,377.16,Em estoque,https://www.amazon.com.br/dp/B0HM9F3BFL
-33,dylan-dog-omnibus-4,Loja Mythos,DYLAN DOG OMNIBUS VOL. 04,97.44,149.9,Esgotado,https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-04-novembro2025
-34,dylan-dog-omnibus-5,Loja Mythos,DYLAN DOG OMNIBUS VOL. 05,103.94,159.9,Esgotado,https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-05-fevereiro2026
+32,dylan-dog-omnibus-4,Amazon,Dylan Dog omnibus vol. 4: Memórias do invisível,149.9,,Em estoque,https://www.amazon.com.br/dp/6559517616
+33,dylan-dog-omnibus-5,Amazon,Combo Dylan Dog Omnibus Vol. 5 + Dylan Dog Omnibus Vol. 3 + Dylan Dog,358.3,377.16,Em estoque,https://www.amazon.com.br/dp/B0HM9F3BFL
+34,dylan-dog-omnibus-4,Loja Mythos,DYLAN DOG OMNIBUS VOL. 04,97.44,149.9,Esgotado,https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-04-novembro2025
 35,dylan-dog-omnibus-5,Leitura,Dylan Dog omnibus vol. 5,159.9,,Esgotado,https://leitura.com.br/produto/dylan-dog-omnibus-vol-5-tiziano-sclavi-giuseppe-ferrandino-meda-luigi-mignacco-s-9786559517800
 36,dylan-dog-omnibus-5,Mercado Livre,"Dylan Dog omnibus vol. 5 - Sclavi, Tiziano - Mythos Editora - Capa Mole",,,Esgotado,https://www.mercadolivre.com.br/p/MLB70896317
 37,dylan-dog-omnibus-4,Leitura,Dylan Dog omnibus vol. 4,,,Esgotado,https://leitura.com.br/produto/dylan-dog-omnibus-vol-4-sclavi-tiziano-9786559517619
@@ -112,27 +112,29 @@ id,item,loja,titulo,preco,preco_lista,situacao,url
 111,superman-quatro-estacoes-bolso,Mercado Livre,Superman: As Quatro Estações (dc De Bolso),,,Esgotado,https://www.mercadolivre.com.br/p/MLB72922332
 112,superman-quatro-estacoes-bolso,Mercado Livre,"Superman: As Quatro Estações (DC de Bolso) - Sale, Tim - Panini - Capa Mole",,,Esgotado,https://www.mercadolivre.com.br/p/MLB54209612
 113,tmnt-anos-perdidos,Leitura,Tartarugas Ninja: O Último Ronin – Anos Perdidos,109.13,,Em estoque,https://leitura.com.br/produto/tartarugas-ninja-o-ultimo-ronin-anos-perdidos-kevin-eastman-tom-waltz-9786554481069
-114,tmnt-anos-perdidos,Amazon,Tartarugas Ninja: O Último Ronin – Anos Perdidos,24.46,69.9,Esgotado,https://www.amazon.com.br/dp/6554481060
-115,tmnt-classico-6,Amazon,Tartarugas Ninja: Coleção Clássica Vol. 6 | Reimpressão,88.47,,Em estoque,https://www.amazon.com.br/dp/6586672724
-116,tmnt-classico-6,Leitura,Tartarugas Ninja: Coleção Clássica Vol. 6 (Reimpressão),99.9,,Em estoque,https://leitura.com.br/produto/tartarugas-ninja-colecao-classica-vol-6-reimpressao-kevin-eastman-9786586672725
-117,tmnt-classico-6,Pipoca & Nanquim,Tartarugas Ninja: Coleção Clássica Vol. 6 (Reimpressão),104.93,149.9,Em estoque,https://pipocaenanquim.com.br/tartarugas-ninja-colec-o-classica-vol-6.html
-118,tmnt-preto-branco-verde,Amazon,"Tartarugas Ninja: Preto, Branco e Verde",54.99,,Em estoque,https://www.amazon.com.br/dp/6554482075
-119,tmnt-preto-branco-verde,Pipoca & Nanquim,"Tartarugas Ninja: Preto, Branco e Verde",62.93,89.9,Em estoque,https://pipocaenanquim.com.br/tartarugas-ninja-preto-branco-e-verde.html
-120,tmnt-preto-branco-verde,Livrarias Curitiba,"Tartarugas Ninja: Preto, Branco E Verde",68.3,89.9,Em estoque,https://www.livrariascuritiba.com.br/tartarugas-ninja--preto--branco-e-verde-lv548032/p
-121,tmnt-preto-branco-verde,Leitura,"Tartarugas Ninja: Preto, Branco e Verde",72.22,,Em estoque,https://leitura.com.br/produto/tartarugas-ninja-preto-branco-e-verde-declan-shalvey-9786554482073
-122,tmnt-preto-branco-verde,Comix Book Shop,"Tartarugas Ninja: Preto, Branco e Verde",80.91,89.9,Em estoque,https://www.comix.com.br/tartarugas-ninja-preto-branco-e-verde.html
-123,tmnt-preto-branco-verde,Taverna do Rei,"Tartarugas Ninja - Preto, Branco & Verde",89.9,,Em estoque,https://tavernadorei.com.br/products/tartarugas-ninja-preto-branco-verde
-124,tmnt-ultimo-ronin-2,Amazon,Tartarugas Ninja: O Último Ronin II - Re-evolução,106.78,,Em estoque,https://www.amazon.com.br/dp/6554485023
-125,tmnt-ultimo-ronin-1,Amazon,Tartarugas Ninja: O Último Ronin | Reimpressão,107.59,,Em estoque,https://www.amazon.com.br/dp/6554480471
-126,tmnt-ultimo-ronin-2,Livrarias Curitiba,Tartarugas Ninja: O Último Ronin 2 - Re-Evolução,112.4,124.9,Em estoque,https://www.livrariascuritiba.com.br/tartarugas-ninja--o-ultimo-ronin-2---re-evolucao-lv559186/p
-127,tmnt-ultimo-ronin-1,Leitura,Tartarugas Ninja: O Último Ronin | Reimpressão,112.88,,Em estoque,https://leitura.com.br/produto/tartarugas-ninja-o-ultimo-ronin-reimpressao-peter-laird-9786554480475
-128,tmnt-ultimo-ronin-2,Leitura,Tartarugas Ninja: O Último Ronin II - Re-evolução,112.88,,Em estoque,https://leitura.com.br/produto/tartarugas-ninja-o-ultimo-ronin-ii-re-evolucao-kevin-eastman-9786554485029
-129,tmnt-ultimo-ronin-1,Pipoca & Nanquim,Tartarugas Ninja: O Último Ronin (Reimpressão),124.9,124.9,Em estoque,https://pipocaenanquim.com.br/tartarugas-ninja-o-ultimo-ronin.html
-130,tmnt-ultimo-ronin-2,Pipoca & Nanquim,Tartarugas Ninja: O Último Ronin II – Re-evolução,124.9,124.9,Em estoque,https://pipocaenanquim.com.br/tartarugas-ninja-o-ultimo-ronin-2-re-evolucao.html
-131,tmnt-ultimo-ronin-1,Taverna do Rei,Tartarugas Ninja - O Último Ronin - Peter Laird e Kevin Eastman,112.9,,Esgotado,https://tavernadorei.com.br/products/tartarugas-ninja-o-ultimo-ronin-peter-laird-e-kevin-eastman
-132,tmnt-ultimo-ronin-2,Mirane Comics,Tartarugas Ninja: O Último Ronin II: Re-evolução,124.9,,Esgotado,https://miranecomics.com.br/produtos/tartarugas-ninja-o-ultimo-ronin-ii-re-evolucao-19gnl/
-133,tmnt-ultimo-ronin-1,Mirane Comics,Tartarugas Ninja: O Último Ronin,124.9,,Esgotado,https://miranecomics.com.br/produtos/tartarugas-ninja-o-ultimo-ronin/
-134,tmnt-ultimo-ronin-1,Mercado Livre,"Tartarugas Ninja: O Último Ronin | Reimpressão - Laird, Peter - Pipoca e Nanquim - Capa Dura",,,Esgotado,https://www.mercadolivre.com.br/p/MLB22909732
-135,tmnt-ultimo-ronin-2,Mercado Livre,"Tartarugas Ninja: O Último Ronin II - Re-evolução - Eastman, Kevin - Pipoca e Nanquim - Capa Dura",,,Esgotado,https://www.mercadolivre.com.br/p/MLB79475306
-136,tmnt-ultimo-ronin-1,Mercado Livre,Acessório Neca Mutant Teenage Ninja Turtles (o último Ronin),,,Esgotado,https://www.mercadolivre.com.br/p/MLB53438883
-137,tmnt-ultimo-ronin-1,Mercado Livre,Bandai Teenage Mutant Ninja Turtles O último Ronin Michelang,,,Esgotado,https://www.mercadolivre.com.br/p/MLB53052714
+114,tmnt-anos-perdidos,Pipoca & Nanquim,Tartarugas Ninja: O Último Ronin – Anos Perdidos,119.9,119.9,Em estoque,https://pipocaenanquim.com.br/tartarugas-ninja-o-ultimo-ronin-anos-perdidos.html
+115,tmnt-anos-perdidos,Amazon,Tartarugas Ninja: O Último Ronin – Anos Perdidos,24.46,69.9,Esgotado,https://www.amazon.com.br/dp/6554481060
+116,tmnt-anos-perdidos,Amazon,Tartarugas Ninja: O Último Ronin– Anos Perdidos,24.46,69.9,Esgotado,https://www.amazon.com.br/dp/B0DJDFX8G1
+117,tmnt-classico-6,Amazon,Tartarugas Ninja: Coleção Clássica Vol. 6 | Reimpressão,88.47,,Em estoque,https://www.amazon.com.br/dp/6586672724
+118,tmnt-classico-6,Leitura,Tartarugas Ninja: Coleção Clássica Vol. 6 (Reimpressão),99.9,,Em estoque,https://leitura.com.br/produto/tartarugas-ninja-colecao-classica-vol-6-reimpressao-kevin-eastman-9786586672725
+119,tmnt-classico-6,Pipoca & Nanquim,Tartarugas Ninja: Coleção Clássica Vol. 6 (Reimpressão),104.93,149.9,Em estoque,https://pipocaenanquim.com.br/tartarugas-ninja-colec-o-classica-vol-6.html
+120,tmnt-preto-branco-verde,Amazon,"Tartarugas Ninja: Preto, Branco e Verde",55.0,,Em estoque,https://www.amazon.com.br/dp/6554482075
+121,tmnt-preto-branco-verde,Pipoca & Nanquim,"Tartarugas Ninja: Preto, Branco e Verde",62.93,89.9,Em estoque,https://pipocaenanquim.com.br/tartarugas-ninja-preto-branco-e-verde.html
+122,tmnt-preto-branco-verde,Livrarias Curitiba,"Tartarugas Ninja: Preto, Branco E Verde",68.3,89.9,Em estoque,https://www.livrariascuritiba.com.br/tartarugas-ninja--preto--branco-e-verde-lv548032/p
+123,tmnt-preto-branco-verde,Leitura,"Tartarugas Ninja: Preto, Branco e Verde",72.22,,Em estoque,https://leitura.com.br/produto/tartarugas-ninja-preto-branco-e-verde-declan-shalvey-9786554482073
+124,tmnt-preto-branco-verde,Comix Book Shop,"Tartarugas Ninja: Preto, Branco e Verde",80.91,89.9,Em estoque,https://www.comix.com.br/tartarugas-ninja-preto-branco-e-verde.html
+125,tmnt-preto-branco-verde,Taverna do Rei,"Tartarugas Ninja - Preto, Branco & Verde",89.9,,Em estoque,https://tavernadorei.com.br/products/tartarugas-ninja-preto-branco-verde
+126,tmnt-ultimo-ronin-2,Amazon,Tartarugas Ninja: O Último Ronin II - Re-evolução,106.78,,Em estoque,https://www.amazon.com.br/dp/6554485023
+127,tmnt-ultimo-ronin-1,Amazon,Tartarugas Ninja: O Último Ronin | Reimpressão,107.59,,Em estoque,https://www.amazon.com.br/dp/6554480471
+128,tmnt-ultimo-ronin-2,Livrarias Curitiba,Tartarugas Ninja: O Último Ronin 2 - Re-Evolução,112.4,124.9,Em estoque,https://www.livrariascuritiba.com.br/tartarugas-ninja--o-ultimo-ronin-2---re-evolucao-lv559186/p
+129,tmnt-ultimo-ronin-1,Leitura,Tartarugas Ninja: O Último Ronin | Reimpressão,112.88,,Em estoque,https://leitura.com.br/produto/tartarugas-ninja-o-ultimo-ronin-reimpressao-peter-laird-9786554480475
+130,tmnt-ultimo-ronin-2,Leitura,Tartarugas Ninja: O Último Ronin II - Re-evolução,112.88,,Em estoque,https://leitura.com.br/produto/tartarugas-ninja-o-ultimo-ronin-ii-re-evolucao-kevin-eastman-9786554485029
+131,tmnt-ultimo-ronin-1,Pipoca & Nanquim,Tartarugas Ninja: O Último Ronin (Reimpressão),124.9,124.9,Em estoque,https://pipocaenanquim.com.br/tartarugas-ninja-o-ultimo-ronin.html
+132,tmnt-ultimo-ronin-2,Pipoca & Nanquim,Tartarugas Ninja: O Último Ronin II – Re-evolução,124.9,124.9,Em estoque,https://pipocaenanquim.com.br/tartarugas-ninja-o-ultimo-ronin-2-re-evolucao.html
+133,tmnt-ultimo-ronin-1,Taverna do Rei,Tartarugas Ninja - O Último Ronin - Peter Laird e Kevin Eastman,112.9,,Esgotado,https://tavernadorei.com.br/products/tartarugas-ninja-o-ultimo-ronin-peter-laird-e-kevin-eastman
+134,tmnt-ultimo-ronin-2,Mirane Comics,Tartarugas Ninja: O Último Ronin II: Re-evolução,124.9,,Esgotado,https://miranecomics.com.br/produtos/tartarugas-ninja-o-ultimo-ronin-ii-re-evolucao-19gnl/
+135,tmnt-ultimo-ronin-1,Mirane Comics,Tartarugas Ninja: O Último Ronin,124.9,,Esgotado,https://miranecomics.com.br/produtos/tartarugas-ninja-o-ultimo-ronin/
+136,tmnt-ultimo-ronin-1,Mercado Livre,"Tartarugas Ninja: O Último Ronin | Reimpressão - Laird, Peter - Pipoca e Nanquim - Capa Dura",,,Esgotado,https://www.mercadolivre.com.br/p/MLB22909732
+137,tmnt-ultimo-ronin-2,Mercado Livre,"Tartarugas Ninja: O Último Ronin II - Re-evolução - Eastman, Kevin - Pipoca e Nanquim - Capa Dura",,,Esgotado,https://www.mercadolivre.com.br/p/MLB79475306
+138,tmnt-ultimo-ronin-1,Mercado Livre,Acessório Neca Mutant Teenage Ninja Turtles (o último Ronin),,,Esgotado,https://www.mercadolivre.com.br/p/MLB53438883
+139,tmnt-ultimo-ronin-1,Mercado Livre,Bandai Teenage Mutant Ninja Turtles O último Ronin Michelang,,,Esgotado,https://www.mercadolivre.com.br/p/MLB53052714
