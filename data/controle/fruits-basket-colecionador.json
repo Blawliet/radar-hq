@@ -1,0 +1,786 @@
+{
+ "serie": "Fruits Basket (Edição de Colecionador)",
+ "quando": "2026-12-24 03:02",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Leitura",
+   "titulo": "Fruits basket - edição de colecionador - vol.1",
+   "volumes": [
+    1
+   ],
+   "preco": 62.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de CE/Fortaleza - Riomar",
+   "url": "https://leitura.com.br/produto/fruits-basket-edicao-de-colecionador-vol1-natsuki-takaya-9788545711865"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fruits Basket - Edição de colecionador - Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 65.4,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545711867"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Fruits Basket - Edição de Colecionador # 01",
+   "volumes": [
+    1
+   ],
+   "preco": 77.2,
+   "preco_lista": 77.2,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/fruits-basket---edicao-de-colecionador--01-14007639/p"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Fruits Basket Edição de Colecionador 1",
+   "volumes": [
+    1
+   ],
+   "preco": 89.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/fruits-basket-edicao-de-colecionador-1/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 67.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/fruits-basket-edicao-de-colecionador-vol-01"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Fruits Basket - Edição de colecionador - Vol. 01 - Takaya, Natsuki - Editora JBC - Capa Mole",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19232008"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fruits Basket - Edição de colecionador - Vol. 02",
+   "volumes": [
+    2
+   ],
+   "preco": 59.11,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545711875"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Fruits basket - edição de colecionador - vol.2",
+   "volumes": [
+    2
+   ],
+   "preco": 62.02,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/fruits-basket-edicao-de-colecionador-vol2-natsuki-takaya-9788545711872"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Fruits Basket Edição de Colecionador #02 Mais encontros",
+   "volumes": [
+    2
+   ],
+   "preco": 74.61,
+   "preco_lista": 82.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/fruits-basket-edic-o-de-colecionador-n-02.html"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Fruits Basket Edição de Colecionador 2",
+   "volumes": [
+    2
+   ],
+   "preco": 89.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/fruits-basket-edicao-de-colecionador-2/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol.02",
+   "volumes": [
+    2
+   ],
+   "preco": 82.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/fruits-basket-edicao-de-colecionador-vol-02"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Fruits Basket - Edição de colecionador - Vol. 02 - Takaya, Natsuki - Editora JBC - Capa Mole",
+   "volumes": [
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19229343"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Fruits Basket - Edição de Colecionador # 03",
+   "volumes": [
+    3
+   ],
+   "preco": 44.4,
+   "preco_lista": 44.4,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/fruits-basket---edicao-de-colecionador--03-14007641/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 3",
+   "volumes": [
+    3
+   ],
+   "preco": 62.02,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545711921"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Fruits basket - edição de colecionador - vol. 3",
+   "volumes": [
+    3
+   ],
+   "preco": 62.02,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de CE/Fortaleza - Riomar",
+   "url": "https://leitura.com.br/produto/fruits-basket-edicao-de-colecionador-vol-3-natsuki-takaya-9788545711926"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Fruits Basket (Edição de Colecionador) N°03",
+   "volumes": [
+    3
+   ],
+   "preco": 74.61,
+   "preco_lista": 82.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/fruits-basket-edic-o-de-colecionador-n-03.html"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Fruits Basket Edição de Colecionador 3",
+   "volumes": [
+    3
+   ],
+   "preco": 89.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/fruits-basket-edicao-de-colecionador-3/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Fruits Basket - Edição De Colecionador Vol. 3 A 6",
+   "volumes": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "preco": 329.86,
+   "preco_lista": 347.22,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9J1D52"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol.03",
+   "volumes": [
+    3
+   ],
+   "preco": 82.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/fruits-basket-edicao-de-colecionador-vol-03"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 3 - Takaya, Natsuki - Editora JBC - Capa Mole",
+   "volumes": [
+    3
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19233000"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 04",
+   "volumes": [
+    4
+   ],
+   "preco": 60.93,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/854571419X"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Fruits basket - edição de colecionador - vol. 04",
+   "volumes": [
+    4
+   ],
+   "preco": 65.09,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Av.Parana",
+   "url": "https://leitura.com.br/produto/fruits-basket-edicao-de-colecionador-vol-04-natsuki-takaya-9788545714194"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Fruits Basket (Edição de Colecionador) N°04",
+   "volumes": [
+    4
+   ],
+   "preco": 74.61,
+   "preco_lista": 82.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/fruits-basket-edic-o-de-colecionador-n-04.html"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Fruits Basket - Edição de Colecionador # 04",
+   "volumes": [
+    4
+   ],
+   "preco": 77.5,
+   "preco_lista": 77.5,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/fruits-basket---edicao-de-colecionador--04-14007642/p"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Fruits Basket Edição de Colecionador 4",
+   "volumes": [
+    4
+   ],
+   "preco": 89.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/fruits-basket-edicao-de-colecionador-4/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol.04",
+   "volumes": [
+    4
+   ],
+   "preco": 82.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/fruits-basket-edicao-de-colecionador-vol-04"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 04 - Takaya, Natsuki - Editora JBC - Capa Mole",
+   "volumes": [
+    4
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19230496"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 05",
+   "volumes": [
+    5
+   ],
+   "preco": 65.09,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555940158"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Fruits basket - edição de colecionador - vol. 05",
+   "volumes": [
+    5
+   ],
+   "preco": 65.09,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/fruits-basket-edicao-de-colecionador-vol-05-natsuki-takaya-9786555940152"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Fruits Basket Edição de Colecionador 5",
+   "volumes": [
+    5
+   ],
+   "preco": 89.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/fruits-basket-edicao-de-colecionador-5/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Fruits Basket - Edição De Colecionador - Vol.05",
+   "volumes": [
+    5
+   ],
+   "preco": 57.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/fruits-basket-edicao-de-colecionador-vol-05"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 05 - Takaya, Natsuki - Editora JBC - Capa Mole",
+   "volumes": [
+    5
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19230456"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Fruits basket - edição de colecionador - vol. 06",
+   "volumes": [
+    6
+   ],
+   "preco": 65.65,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
+   "url": "https://leitura.com.br/produto/fruits-basket-edicao-de-colecionador-vol-06-natsuki-takaya-9786555940787"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 06",
+   "volumes": [
+    6
+   ],
+   "preco": 67.51,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555940786"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Fruits Basket Edição de Colecionador 6",
+   "volumes": [
+    6
+   ],
+   "preco": 89.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/fruits-basket-edicao-de-colecionador-6/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Fruits Basket - Edição De Colecionador - Vol.06",
+   "volumes": [
+    6
+   ],
+   "preco": 59.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/fruits-basket-edicao-de-colecionador-vol-06"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Fruits basket - edição de colecionador - vol. 06 - Takaya, Natsuki - Companhia das Letras - Capa Mole",
+   "volumes": [
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19233102"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Fruits Basket - Edição De Colecionador - Vol.07",
+   "volumes": [
+    7
+   ],
+   "preco": 59.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/fruits-basket-edicao-de-colecionador-vol-07"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 07",
+   "volumes": [
+    7
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555941286"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Fruits basket - edição de colecionador - vol. 07 - Takaya, Natsuki - Companhia das Letras - Capa Mole",
+   "volumes": [
+    7
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19233096"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Fruits basket - edição de colecionador - vol. 07",
+   "volumes": [
+    7
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/fruits-basket-edicao-de-colecionador-vol-07-natsuki-takaya-9786555941289"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Fruits Basket - Edicao de Colecionador - Vol.08",
+   "volumes": [
+    8
+   ],
+   "preco": 59.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/fruits-basket-edicao-de-colecionador-vol-08"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 08",
+   "volumes": [
+    8
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555941669"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Fruits basket - edição de colecionador - vol. 08 - Takaya, Natsuki - Companhia das Letras - Capa Mole",
+   "volumes": [
+    8
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19233092"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Fruits basket - edição de colecionador - vol. 08",
+   "volumes": [
+    8
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/fruits-basket-edicao-de-colecionador-vol-08-natsuki-takaya-9786555941661"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Fruits Basket (Edição de Colecionador) N°09",
+   "volumes": [
+    9
+   ],
+   "preco": 199.9,
+   "preco_lista": 299.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/fruits-basket-edic-o-de-colecionador-n-09.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol.09",
+   "volumes": [
+    9
+   ],
+   "preco": 59.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/fruits-basket-edicao-de-colecionador-vol-09"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 09",
+   "volumes": [
+    9
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555942223"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Fruits basket - edição de colecionador - vol. 09",
+   "volumes": [
+    9
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/fruits-basket-edicao-de-colecionador-vol-09-natsuki-takaya-9786555942224"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Fruits Basket - Edição de Colecionador # 10",
+   "volumes": [
+    10
+   ],
+   "preco": 46.8,
+   "preco_lista": 46.8,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/fruits-basket---edicao-de-colecionador--10-14008787/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 70.71,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555942975"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Fruits Basket (Edição de Colecionador) N°10",
+   "volumes": [
+    10
+   ],
+   "preco": 134.91,
+   "preco_lista": 149.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/fruits-basket-edic-o-de-colecionador-n-10.html"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Fruits basket - edição de colecionador - vol. 10 - Takaya, Natsuki - Companhia das Letras - Capa Mole",
+   "volumes": [
+    10
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19232530"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Fruits basket - edição de colecionador - vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/fruits-basket-edicao-de-colecionador-vol-10-natsuki-takaya-9786555942972"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 56.6,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555943114"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Fruits Basket Edição de Colecionador – Vol.11 (Festival de Avulsos #130)",
+   "volumes": [
+    11
+   ],
+   "preco": 59.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/fruits-basket-edicao-de-colecionador-vol-11-festival-de-avulsos-130/"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Fruits Basket (Edição de Colecionador) N°11",
+   "volumes": [
+    11
+   ],
+   "preco": 179.91,
+   "preco_lista": 199.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/fruits-basket-edic-o-de-colecionador-n-11.html"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Fruits basket - edição de colecionador - vol. 11 - Takaya, Natsuki - Companhia das Letras - Capa Mole",
+   "volumes": [
+    11
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB21798529"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Fruits basket - edição de colecionador - vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/fruits-basket-edicao-de-colecionador-vol-11-natsuki-takaya-9786555943115"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Fruits Basket Edição de Colecionador – Vol.12 (Festival de Avulsos #130)",
+   "volumes": [
+    12
+   ],
+   "preco": 59.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/fruits-basket-edicao-de-colecionador-vol-12-festival-de-avulsos-130/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555943750"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Fruits basket - edição de colecionador - vol. 12 - Takaya, Natsuki - Companhia das Letras - Capa Mole",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB23756772"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Fruits basket - edição de colecionador - vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/fruits-basket-edicao-de-colecionador-vol-12-natsuki-takaya-9786555943757"
+  }
+ ]
+}
