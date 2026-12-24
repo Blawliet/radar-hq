@@ -1,6 +1,6 @@
 {
  "serie": "Shaman King (Big)",
- "quando": "2026-12-24 03:32",
+ "quando": "2026-12-24 06:43",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -120,7 +120,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555941545"
   },
   {
@@ -206,18 +206,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/shaman-king-big-vol-03"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Shaman King BIG vol. 03",
-   "volumes": [
-    3
-   ],
-   "preco": 32.9,
-   "preco_lista": 69.9,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0CH1VYHSQ"
   },
   {
    "loja": "Mercado Livre",
@@ -400,6 +388,18 @@
    "url": "https://www.rika.com.br/shaman-king-big--06-14010799/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Shaman King Big Vol. 06",
+   "volumes": [
+    6
+   ],
+   "preco": 62.09,
+   "preco_lista": 76.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/655594479X"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Shaman King BIG - Vol.06",
    "volumes": [
@@ -413,18 +413,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Shaman King Big Vol. 06",
-   "volumes": [
-    6
-   ],
-   "preco": 62.09,
-   "preco_lista": 76.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/655594479X"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Coleção Shaman King Big Vol. 6 A 9",
    "volumes": [
     6,
@@ -435,7 +423,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9H3YFQ"
   },
   {
@@ -449,6 +437,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB30780975"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Shaman King Big Vol. 07",
+   "volumes": [
+    7
+   ],
+   "preco": 47.31,
+   "preco_lista": 76.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555945613"
   },
   {
    "loja": "Leitura",
@@ -510,18 +510,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM948XSV"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Shaman King Big Vol. 07",
-   "volumes": [
-    7
-   ],
-   "preco": 47.31,
-   "preco_lista": 76.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6555945613"
   },
   {
    "loja": "Mercado Livre",
@@ -620,6 +608,18 @@
    "url": "https://leitura.com.br/produto/shaman-king-big-vol-09-takei-hiroyuki-9786555946673"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Shaman King Big Vol. 09",
+   "volumes": [
+    9
+   ],
+   "preco": 57.9,
+   "preco_lista": 79.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555946679"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Shaman King Big # 09",
    "volumes": [
@@ -668,18 +668,6 @@
    "url": "https://miranecomics.com.br/produtos/shaman-king-big-09/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Shaman King Big Vol. 09",
-   "volumes": [
-    9
-   ],
-   "preco": 57.9,
-   "preco_lista": 79.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6555946679"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Shaman king big vol. 09 - Takei, Hiroyuki - Companhia das Letras - Capa Mole",
    "volumes": [
@@ -697,11 +685,23 @@
    "volumes": [
     10
    ],
-   "preco": 65.53,
+   "preco": 39.9,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Rio Sul",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/shaman-king-big-vol-10-takei-hiroyuki-9786555948011"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Shaman King Big Vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 48.13,
+   "preco_lista": 87.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555948019"
   },
   {
    "loja": "Rika Comic Shop",
@@ -726,18 +726,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/shaman-king-big-vol-10"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Shaman King Big Vol. 10",
-   "volumes": [
-    10
-   ],
-   "preco": 48.13,
-   "preco_lista": 87.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6555948019"
   },
   {
    "loja": "Amazon Brasil",
@@ -800,6 +788,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB50648852"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Shaman King Big Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 48.19,
+   "preco_lista": 87.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555949295"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Shaman King Big 12",
    "volumes": [
@@ -846,18 +846,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 100 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/shaman-king-big---vol--12-1003271264/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Shaman King Big Vol. 12",
-   "volumes": [
-    12
-   ],
-   "preco": 48.19,
-   "preco_lista": 87.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6555949295"
   },
   {
    "loja": "Mirane Comics",
@@ -942,6 +930,19 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/shaman-king-big-vol-13.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Shaman King Vol. 14 + Shaman King Big Vol. 13 + Shaman King Big",
+   "volumes": [
+    13,
+    14
+   ],
+   "preco": 223.34,
+   "preco_lista": 235.09,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9S9H7L"
   },
   {
    "loja": "Mirane Comics",
