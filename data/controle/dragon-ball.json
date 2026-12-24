@@ -1,0 +1,271 @@
+{
+ "serie": "Dragon Ball",
+ "quando": "2026-12-24 07:02",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Dragon Ball Gaiden 1",
+   "volumes": [
+    1
+   ],
+   "preco": 32.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/dragon-ball-gaiden-1-lv502766/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dragon ball gaiden 01 - aquela vez que reencarnei como yamcha",
+   "volumes": [
+    1
+   ],
+   "preco": 36.58,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/dragon-ball-gaiden-01-aquela-vez-que-reencarnei-como-yamcha-toriyama-akira-9786525908632"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Dragon Ball Gaiden - Vol.01 - Aquela Vez Que Reencarnei Como Yamcha",
+   "volumes": [
+    1
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/dragon-ball-gaiden-vol-01-aquela-vez-que-reencarnei-como-yamcha"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Dragon Ball Super #01",
+   "volumes": [
+    1
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Nuvemshop variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://miranecomics.com.br/produtos/dragon-ball-gaiden-01-aquela-vez-que-reencarnei-como-yamcha/"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Box Dragon Ball Vols. 1 Ao 21",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "preco": 525.0,
+   "preco_lista": 750.0,
+   "disponivel": true,
+   "motivo": "Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/box-dragon-ball-vols-1-ao-21"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Box Dragon Ball - 1 Ao 21",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "preco": 562.5,
+   "preco_lista": 750.0,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/box-dragon-ball---1-ao-21-lv535049/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Box Dragon Ball Vols. 1 Ao 21",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "preco": 675.0,
+   "preco_lista": 750.0,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/box-dragon-ball-vols-1-ao-21.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Box Dragon Ball - (Vols.01 ao 21)",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "preco": 750.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/box-dragon-ball-vols-01-ao-21"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dragon ball gaiden 01 - aquela vez que reencarnei como yamcha",
+   "volumes": [
+    1
+   ],
+   "preco": 31.25,
+   "preco_lista": 43.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525908639"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Dragon Ball Gaiden 01 - Aquela Vez Que Reencarnei Como Yamcha",
+   "volumes": [
+    1
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/dragon-ball-edicao-definitiva-01/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Box Dragon Ball Vols. 1 ao 21",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "preco": 525.0,
+   "preco_lista": 750.0,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525937558"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Divisor de disciplinas da Mooving School 6 folhas Dragon Ball Color Dragon Ball Model 1 Dragon Ball Model 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72863181"
+  }
+ ]
+}
