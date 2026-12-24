@@ -1,6 +1,6 @@
 {
  "serie": "Dragon Ball Super",
- "quando": "2026-12-24 02:57",
+ "quando": "2026-12-24 03:29",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,18 +23,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Dragon Ball Super Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 35.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542612582"
-  },
   {
    "loja": "Livrarias Curitiba",
    "titulo": "Dragon Ball Super 1",
@@ -94,6 +82,30 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/livro-manga---dragon-ball-super---volume-1---panini-1003073054/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dragon Ball Super Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 35.9,
+   "preco_lista": 47.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542612582"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dragon Ball Super Series Vol 1-3 Books Collection Set By Akira Toriyama (Warriors From Universe 6, The Winning Universe Is Decided, Zero Mortal Project)",
+   "volumes": [
+    1
+   ],
+   "preco": 116.87,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma Inglês)",
+   "url": "https://leitura.com.br/produto/dragon-ball-super-series-vol-1-3-books-collection-set-by-akira-toriyama-warriors-9781421592541"
   },
   {
    "loja": "Loja Panini",
@@ -180,6 +192,19 @@
    "url": "https://secure.rihappy.com.br/livro-manga---dragon-ball-super---volume-2---panini-1003073056/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Panini Dragon Ball Super, Kit Mangá Volumes 1, 2 e 3, Autor Akira Toriyama, Arte Toyotaro, Ficção Científica e Super-heróis, Edição em Português",
+   "volumes": [
+    2,
+    3
+   ],
+   "preco": 141.55,
+   "preco_lista": 189.0,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0G3CQ6KBF"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Dragon Ball Super Vol. 3",
    "volumes": [
@@ -212,7 +237,7 @@
    "preco": 27.0,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8542612604"
   },
   {
@@ -289,6 +314,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Dragon Ball Super - Tome 05 (French Edition)",
+   "volumes": [
+    5
+   ],
+   "preco": 24.93,
+   "preco_lista": 31.16,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B07H3635DF"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Dragon Ball Super Series Vol 20-24 Collection 5 Books Set by Akira Toriyama",
    "volumes": [
     5,
@@ -299,6 +336,18 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B0H5C3N9G2"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "DRAGON BALL SUPER GN VOL 05",
+   "volumes": [
+    5
+   ],
+   "preco": 718.0,
+   "preco_lista": 67.01,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B07RFTQ29R"
   },
   {
    "loja": "Mercado Livre",
@@ -325,18 +374,6 @@
    "url": "https://leitura.com.br/produto/dragon-ball-super-vol-6-toriyama-akira-9788542615548"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Dragon ball super vol. 6",
-   "volumes": [
-    6
-   ],
-   "preco": 38.42,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542615549"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Dragon Ball Super - 6",
    "volumes": [
@@ -359,6 +396,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/kit-c-1-album-brochura-6-envelopes-de-figurinhas-dragon-ball-super-panini-9786555165241"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dragon ball super vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 38.42,
+   "preco_lista": 40.62,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542615549"
   },
   {
    "loja": "Amazon Brasil",
@@ -397,18 +446,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB73679864"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Dragon ball super - 8",
-   "volumes": [
-    8
-   ],
-   "preco": 31.25,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542619889"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Dragon Ball Super - 8",
    "volumes": [
@@ -443,6 +480,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/dragon-ball-super-8-akira-toriyama-9788542619881"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dragon ball super - 8",
+   "volumes": [
+    8
+   ],
+   "preco": 31.25,
+   "preco_lista": 43.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542619889"
   },
   {
    "loja": "Mercado Livre",
@@ -517,18 +566,6 @@
    "url": "https://panini.com.br/dragon-ball-super-vol-10-amaej010r4"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Dragon ball super - 10",
-   "volumes": [
-    10
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/8542629299"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Dragon ball super - 10",
    "volumes": [
@@ -561,7 +598,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8542630394"
   },
   {
@@ -609,7 +646,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555123222"
   },
   {
@@ -657,7 +694,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555126477"
   },
   {
@@ -709,18 +746,6 @@
    "url": "https://leitura.com.br/produto/dragon-ball-super-14-akira-toriyama-9786559600281"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Dragon ball super - 15",
-   "volumes": [
-    15
-   ],
-   "preco": 34.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559821390"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Dragon Ball Super Vol. 15",
    "volumes": [
@@ -731,6 +756,18 @@
    "disponivel": true,
    "motivo": "Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/dragon-ball-super-vol-15-amaej015r3"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dragon ball super - 15",
+   "volumes": [
+    15
+   ],
+   "preco": 34.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559821390"
   },
   {
    "loja": "Leitura",
@@ -765,7 +802,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6559607119"
   },
   {
@@ -779,6 +816,438 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/dragon-ball-super-vol-16-akira-toriyama-9786559607112"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Dragon Ball Super – Vol.17 (Festival de Avulsos #130)",
+   "volumes": [
+    17
+   ],
+   "preco": 19.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/dragon-ball-super-vol-17-festival-de-avulsos-130/"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Dragon Ball Super Vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/dragon-ball-super-vol-17-amaej017r2"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dragon ball super - 17",
+   "volumes": [
+    17
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (1 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/dragon-ball-super-17-akira-toriyama-9786559603299"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Dragon Ball Super – Vol.18(Festival de Avulsos #132 + #133 + #134)",
+   "volumes": [
+    18
+   ],
+   "preco": 19.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/dragon-ball-super-vol-18festival-de-avulsos-132-133-134/"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Dragon Ball Super – Vol.18 (Festival de Avulsos #130)",
+   "volumes": [
+    18
+   ],
+   "preco": 19.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/dragon-ball-super-vol-18-festival-de-avulsos-130/"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Dragon Ball Super Vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/dragon-ball-super-vol-18-amaej018r2"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dragon ball super - 18",
+   "volumes": [
+    18
+   ],
+   "preco": 40.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/dragon-ball-super-18-akira-toriyama-9786525902470"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dragon ball super - 18",
+   "volumes": [
+    18
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525902479"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dragon ball super vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": 34.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/dragon-ball-super-vol-19-akira-toriyama-9786559824847"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Dragon Ball Super Vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/dragon-ball-super-vol-19-amaej019r2"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dragon ball super vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": 39.2,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559824845"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Dragon Ball Super Vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/dragon-ball-super-vol-20-amaej020r2"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dragon ball super vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525908450"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dragon ball super vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/dragon-ball-super-vol-20-akira-toriyama-9786525908458"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dragon ball super vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 37.31,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/dragon-ball-super-vol-21-akira-toriyama-9786525920887"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dragon ball super vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 43.03,
+   "preco_lista": 45.29,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525920884"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Livro Mangá - Dragon Ball Super - Volume 21 - Panini",
+   "volumes": [
+    21
+   ],
+   "preco": 51.87,
+   "preco_lista": 51.87,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/livro-manga---dragon-ball-super---volume-21---panini-1003073060/p"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    21
+   ],
+   "preco": 37.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/dragon-ball-super-21/"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Dragon Ball Super Vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "JSON-LD diz outofstock",
+   "url": "https://panini.com.br/dragon-ball-super-vol-21-amaej021r2"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Dragon Ball Super Vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB46843591"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Dragon Ball Super – Vol.22 (Festival de Avulsos #130)",
+   "volumes": [
+    22
+   ],
+   "preco": 19.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/dragon-ball-super-vol-22-festival-de-avulsos-130/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dragon ball super vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": 37.31,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/dragon-ball-super-vol-22-akira-toriyama-9786525916156"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Livro Mangá - Dragon Ball Super - Volume 22 - Panini",
+   "volumes": [
+    22
+   ],
+   "preco": 49.88,
+   "preco_lista": 49.88,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/livro-manga---dragon-ball-super---volume-22---panini-1003115755/p"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Dragon Ball Super Vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "JSON-LD diz outofstock",
+   "url": "https://panini.com.br/dragon-ball-super-vol-22-amaej022r2"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "volumes": [
+    22
+   ],
+   "preco": 45.5,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/dragon-ball-super-22/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dragon ball super vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525916151"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dragon ball super vol. 23",
+   "volumes": [
+    23
+   ],
+   "preco": 38.96,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/dragon-ball-super-vol-23-akira-toriyama-9786525930282"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Dragon Ball Super Vol. 23",
+   "volumes": [
+    23
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/dragon-ball-super-vol-23-amaej023r2"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dragon ball super vol. 23",
+   "volumes": [
+    23
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525930286"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Dragon Ball Edição Definitiva #34 final",
+   "volumes": [
+    23
+   ],
+   "preco": 84.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/dragon-ball-super-23/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Dragon Ball Super Vol. 23",
+   "volumes": [
+    23
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72921043"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dragon Ball Super Vol. 24",
+   "volumes": [
+    24
+   ],
+   "preco": 40.64,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525940540"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dragon Ball Super Vol. 24",
+   "volumes": [
+    24
+   ],
+   "preco": 40.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/dragon-ball-super-vol-24-toriyama-akira-9786525940540"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Dragon Ball Super Vol. 24",
+   "volumes": [
+    24
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/dragon-ball-super-vol-24"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Dragon Ball Gaiden 01 - Aquela Vez Que Reencarnei Como Yamcha",
+   "volumes": [
+    24
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/dragon-ball-super-24/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dragon Ball Super nº 24",
+   "volumes": [
+    24
+   ],
+   "preco": 64.37,
+   "preco_lista": 67.76,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0GKPBXRZ6"
   }
  ]
 }
