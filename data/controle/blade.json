@@ -1,0 +1,87 @@
+{
+ "serie": "Blade: A Lâmina do Imortal",
+ "quando": "2026-12-24 10:22",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Leitura",
+   "titulo": "Blade - a lâmina do imortal - nova edição - vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 46.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Diamond BH",
+   "url": "https://leitura.com.br/produto/blade-a-lamina-do-imortal-nova-edicao-vol-01-hiroaki-samura-9786555946284"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blade - A Lâmina do Imortal - Nova Edição - Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 47.73,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555946288"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Blade - A Lâmina do Imortal nº 01 (Nova Edição)",
+   "volumes": [
+    1
+   ],
+   "preco": 56.61,
+   "preco_lista": 62.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/blade-a-lamina-do-imortal-n-01-nova-edic-o-html.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Blade - A Lâmina do Imortal - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 62.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/blade-a-lamina-do-imortal-vol-01"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Blade - a lâmina do imortal - nova edição - vol. 01 - Samura, Hiroaki - Companhia das Letras - Capa Mole",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB36010921"
+  }
+ ]
+}
