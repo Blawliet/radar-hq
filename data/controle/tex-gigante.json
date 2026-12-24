@@ -1,0 +1,843 @@
+{
+ "serie": "Tex Gigante",
+ "quando": "2026-12-24 13:20",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 01 - A Reedição: Tex, O grande",
+   "volumes": [
+    1
+   ],
+   "preco": 70.78,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559516660"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex história completa - reedição do Tex gigante n1",
+   "volumes": [
+    1
+   ],
+   "preco": 75.99,
+   "preco_lista": 79.99,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0849R25RB"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Tex Gigante nº 01 Republicação",
+   "volumes": [
+    1
+   ],
+   "preco": 80.91,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/tex-gigante-n-01-republicac-o.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Tex gigante 01 - a reedição",
+   "volumes": [
+    1
+   ],
+   "preco": 89.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/tex-gigante-01-a-reedicao-nizzi-claudio-9786559516667"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Tex Gigante 01 + Tex Gigante + Tex Gigante + Tex Gigante 03 + 1",
+   "volumes": [
+    1
+   ],
+   "preco": 380.47,
+   "preco_lista": 400.49,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM54FD8X"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Tex gigante 01 - a reedição - Nizzi, Claudio - Mythos Editora - Capa Mole",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB46140214"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex gigante 06 - A reedição: O grande roubo",
+   "volumes": [
+    6
+   ],
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559518280"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Tex gigante 06 - A reedição - Nizzi, Claudio - Mythos Editora - Capa Mole",
+   "volumes": [
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72926073"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Tex gigante 06 - A reedição",
+   "volumes": [
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/tex-gigante-06-a-reedicao-nizzi-claudio-9786559518289"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante Vol.07 - A Reedição",
+   "volumes": [
+    7
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6559518655"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex gigante 08 - A reedição: O soldado Comanche",
+   "volumes": [
+    8
+   ],
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6585739361"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Tex gigante 08 - A reedição - Nizzi, Claudio - Mythos Editora - Capa Mole",
+   "volumes": [
+    8
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB85323427"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Tex gigante 08 - A reedição",
+   "volumes": [
+    8
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/tex-gigante-08-a-reedicao-claudio-nizzi-9786585739368"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 21 - A marca da serpente, História Completa",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0DLVCDHHS"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 22 - Seminoles, História Completa e Inédita",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0DLVGSDV4"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante n° 23",
+   "volumes": [
+    23
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0851S5R7B"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 24 - Os rebeldes de Cuba - Montales, o mexicano, Tex, Picard, Cuba, Exército Espanhol, Rebeldes, Sequestro, Feiticeiro Rayado",
+   "volumes": [
+    24
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0DB6D4NH4"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Tex Gigante nº 25",
+   "volumes": [
+    25
+   ],
+   "preco": 53.91,
+   "preco_lista": 59.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/tex-gigante-n-25.html"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Tex Gigante nº 26",
+   "volumes": [
+    26
+   ],
+   "preco": 53.91,
+   "preco_lista": 59.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/tex-gigante-n-26.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante n° 31",
+   "volumes": [
+    31
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0851SJQF4"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante n° 32",
+   "volumes": [
+    32
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B083ZH3MQ5"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante n° 32",
+   "volumes": [
+    32
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0851SDYPR"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Gibi Tex Gigante Edição 32 - O Magnífico Fora Da Lei",
+   "volumes": [
+    32
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB21400823"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante. A Lei dos Rangers - Volume 33",
+   "volumes": [
+    33
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/8578673603"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 34: A vingança de Doc Holliday",
+   "volumes": [
+    34
+   ],
+   "preco": 39.97,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8578674928"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Tex Gigante nº 34",
+   "volumes": [
+    34
+   ],
+   "preco": 62.91,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/tex-gigante-n-34.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 34 - Edição Offset",
+   "volumes": [
+    34
+   ],
+   "preco": 71.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559512363"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Tex Gigante 34. A Vingança De Doc Holliday",
+   "volumes": [
+    34
+   ],
+   "preco": 37.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/tex-gigante-34-a-vinganca-de-doc-holliday"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Tex Gigante 34 - Edição Offset, De Boselli, Mauro (autor). Mythos Editora (2020)",
+   "volumes": [
+    34
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB62364524"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Tex gigante 34",
+   "volumes": [
+    34
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/tex-gigante-34-mauro-boselli-9788578674922"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 35 - Edição Offset",
+   "volumes": [
+    35
+   ],
+   "preco": 71.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6587112536"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 35: Tex, o implacável",
+   "volumes": [
+    35
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/6587112528"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Tex Gigante 35 - Vol. 35: Tex, O Implacável, De Boselli, Mauro. Editora Mythos, Capa Mole Em Português",
+   "volumes": [
+    35
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB25689280"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Tex Gigante 35 - Edição Offset, De Boselli, Mauro (autor). Mythos Editora (2020)",
+   "volumes": [
+    35
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB62366423"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Tex gigante 35",
+   "volumes": [
+    35
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/tex-gigante-35-mauro-boselli-9786587112527"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 36: Indian Carnival",
+   "volumes": [
+    36
+   ],
+   "preco": 31.72,
+   "preco_lista": 35.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559510689"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Tex Gigante nº 36",
+   "volumes": [
+    36
+   ],
+   "preco": 44.91,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/tex-gigante-n-36.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 36 - Edição Limitada: Indian Carnival",
+   "volumes": [
+    36
+   ],
+   "preco": 60.0,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559510743"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Tex gigante 36 - Boselli, Mauro - Mythos Editora - Capa Mole",
+   "volumes": [
+    36
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19260354"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Tex gigante 36 - edição limitada",
+   "volumes": [
+    36
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/tex-gigante-36-edicao-limitada-mauro-boselli-9786559510740"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Tex gigante 36",
+   "volumes": [
+    36
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/tex-gigante-36-mauro-boselli-9786559510689"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 37: O tesouro de Old South",
+   "volumes": [
+    37
+   ],
+   "preco": 22.85,
+   "preco_lista": 37.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/655951143X"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Tex Gigante nº 37",
+   "volumes": [
+    37
+   ],
+   "preco": 34.11,
+   "preco_lista": 37.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/tex-gigante-n-37.html"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Tex Gigante nº 37 (Edição Limitada)",
+   "volumes": [
+    37
+   ],
+   "preco": 44.9,
+   "preco_lista": 79.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/tex-gigante-n-37-edic-o-limitada.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Tex gigante 37 - edição limitada",
+   "volumes": [
+    37
+   ],
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (1 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/tex-gigante-37-edicao-limitada-pasquale-ruju-9786559511730"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Tex gigante 37 - Ruju, Pasquale - Mythos Editora - Capa Mole",
+   "volumes": [
+    37
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19260400"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Tex gigante 37",
+   "volumes": [
+    37
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/tex-gigante-37-pasquale-ruju-9786559511433"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Tex Gigante nº 38 (Edição Limitada)",
+   "volumes": [
+    38
+   ],
+   "preco": 44.9,
+   "preco_lista": 79.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/tex-gigante-n-38-edic-o-limitada.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 38: Os dois fugitivos",
+   "volumes": [
+    38
+   ],
+   "preco": 59.2,
+   "preco_lista": 79.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559513750"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Tex gigante 38",
+   "volumes": [
+    38
+   ],
+   "preco": 78.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/tex-gigante-38-gianfranco-manfredi-9786559513758"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Tex gigante 38 - Manfredi, Gianfranco - Mythos Editora - Capa Mole",
+   "volumes": [
+    38
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB21749606"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 39",
+   "volumes": [
+    39
+   ],
+   "preco": 56.9,
+   "preco_lista": 79.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559514978"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Tex gigante 39",
+   "volumes": [
+    39
+   ],
+   "preco": 71.38,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/tex-gigante-39-mauro-boselli-9786559514977"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Tex gigante 39 - Boselli, Mauro - Mythos Editora - Capa Mole",
+   "volumes": [
+    39
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB40020774"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 40: Nas montanhas Sierrita",
+   "volumes": [
+    40
+   ],
+   "preco": 71.38,
+   "preco_lista": 79.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/655951627X"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Tex gigante 40",
+   "volumes": [
+    40
+   ],
+   "preco": 71.38,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/tex-gigante-40-rauch-jacopo-9786559516278"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Tex Gigante 02 + Tex gigante 41 + Tex Gigante 40",
+   "volumes": [
+    40
+   ],
+   "preco": 216.11,
+   "preco_lista": 227.48,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM236TWQ"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Tex gigante 40 - Rauch, Jacopo - Mythos Editora - Capa Mole",
+   "volumes": [
+    40
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB43964783"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex gigante 41: O mentiroso",
+   "volumes": [
+    41
+   ],
+   "preco": 81.39,
+   "preco_lista": 99.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559517470"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Tex gigante 41",
+   "volumes": [
+    41
+   ],
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/tex-gigante-41-ruju-pasquale-9786559517473"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Tex gigante 41 - Ruju, Pasquale - Mythos Editora - Capa Mole",
+   "volumes": [
+    41
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB62191801"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex gigante 42: Inferno em Red Junction",
+   "volumes": [
+    42
+   ],
+   "preco": 69.91,
+   "preco_lista": 99.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559518469"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Tex gigante 42",
+   "volumes": [
+    42
+   ],
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/tex-gigante-42-faraci-tito-9786559518463"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Tex gigante 42 - Faraci, Tito - Mythos Editora - Capa Mole",
+   "volumes": [
+    42
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB79082734"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Tex Gigante nº 43",
+   "volumes": [
+    43
+   ],
+   "preco": 89.91,
+   "preco_lista": 99.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/tex-gigante-n-43.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex gigante 43: Ganância",
+   "volumes": [
+    43
+   ],
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559518760"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Tex gigante 43 - Boselli, Mauro - Mythos Editora - Capa Mole",
+   "volumes": [
+    43
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB81320581"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Tex gigante 43",
+   "volumes": [
+    43
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/tex-gigante-43-mauro-boselli-9786559518760"
+  }
+ ]
+}
