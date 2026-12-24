@@ -1,6 +1,6 @@
 {
  "serie": "Blueberry",
- "quando": "2026-12-24 10:25",
+ "quando": "2026-12-24 12:04",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -169,18 +169,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Blueberry Edição Definitiva - Vol. 3",
-   "volumes": [
-    3
-   ],
-   "preco": 41.97,
-   "preco_lista": 119.9,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0DCQHTC6J"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Blueberry: Edição Definitiva (Vol. 3 de 4)",
    "volumes": [
     3
@@ -188,7 +176,7 @@
    "preco": 41.97,
    "preco_lista": 119.9,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6554481230"
   },
   {
