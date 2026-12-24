@@ -1,0 +1,75 @@
+{
+ "serie": "WE3: Instinto de Sobrevivência",
+ "quando": "2026-12-24 19:42",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "WE3 - Instinto de Sobrevivência - Edição Definitiva",
+   "volumes": [
+    1
+   ],
+   "preco": 74.9,
+   "preco_lista": 74.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/we3---instinto-de-sobrevivencia---edicao-definitiva15004170/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "We3 - Instinto de Sobrevivência - Edição Definitiva",
+   "volumes": [
+    1
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/we3-instinto-de-sobrevivencia-edicao-definitiva"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "We 3: instinto de sobrevivência – edição definitiva - Morrison, Grant - Panini - Capa Dura",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19216301"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "We 3: instinto de sobrevivência – edição definitiva",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/we-3-instinto-de-sobrevivencia-edicao-definitiva-morrison-grant-9788565484077"
+  }
+ ]
+}
