@@ -1,6 +1,6 @@
 {
  "serie": "Noragami",
- "quando": "2026-12-24 02:28",
+ "quando": "2026-12-24 06:29",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -73,11 +73,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Vagabond #01",
+   "titulo": "Fullmetal Alchemist #01",
    "volumes": [
     1
    ],
-   "preco": 47.9,
+   "preco": 44.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -564,7 +564,7 @@
    "preco": 19.7,
    "preco_lista": 19.7,
    "disponivel": true,
-   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--0814006018/p"
   },
   {
