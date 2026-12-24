@@ -222,7 +222,7 @@ def varrer_loja(loja, serie: dict) -> list[dict]:
     saida = []
     for o in achados.values():
         vols = volumes(o.titulo, teto)
-        if not vols and serie.get("unico"):   # volume único: o título não tem número
+        if serie.get("unico") and (not vols or serie.get("clube")):   # volume único: número no título não é volume (WE3)
             vols = [1]
         if not vols or not set(vols) & set(serie["faltam"]):
             continue

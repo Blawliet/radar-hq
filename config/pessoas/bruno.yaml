@@ -315,3 +315,81 @@ promocoes:
     buscas: [jesse james hq, "9788550820733"]
     urls:
       - https://www.amazon.com.br/dp/8550820733
+
+  # ---------- Basta Ler Clube (clube de leitura do Bruno, Thiago e amigos)
+  - id: clube-asterios-polyp
+    nome: "Asterios Polyp (Basta Ler Clube)"
+    editora: Quadrinhos na Cia
+    termos: [asterios polyp]
+    excluir: [ingles, english]
+    volumes: todos
+    formato: Graphic Novel
+    buscas: [asterios polyp]
+
+  - id: clube-eu-sou-seu-silencio
+    nome: "Eu Sou o Seu Silêncio (Basta Ler Clube)"
+    editora: Pipoca & Nanquim
+    termos: [sou o seu silencio]
+    excluir: [ingles, english]
+    volumes: todos
+    formato: Graphic Novel
+    buscas: [eu sou o seu silencio]
+
+  - id: clube-muda-de-cha
+    nome: "Muda de Chá (Basta Ler Clube)"
+    termos: [muda de cha]
+    qualquer: [lark, hq, quadrinho, graphic]
+    excluir: [camellia, sinensis, semente, vaso, planta, cha verde, mudas, ingles, english]
+    volumes: todos
+    formato: Graphic Novel
+    buscas: [muda de cha lark]
+
+  - id: clube-noturnos
+    nome: "Noturnos (Basta Ler Clube)"
+    editora: Risco
+    termos: [noturnos]
+    qualquer: [laura perez, risco, graphic, hq]
+    excluir: [monstros noturnos, ingles, english]
+    volumes: todos
+    formato: Graphic Novel
+    buscas: [noturnos laura perez]
+
+  - id: clube-we3
+    nome: "WE3: Instinto de Sobrevivência (Basta Ler Clube)"
+    editora: Panini
+    termos: [instinto de sobrevivencia]
+    qualquer: [we3, we 3, morrison]
+    excluir: [ingles, english]
+    volumes: todos
+    formato: Graphic Novel
+    buscas: [we3 instinto de sobrevivencia]
+
+  - id: clube-diomedes
+    nome: "Diomedes (Basta Ler Clube)"
+    editora: Quadrinhos na Cia
+    termos: [diomedes]
+    qualquer: [mutarelli, trilogia do acidente]
+    excluir: [ingles, english]
+    volumes: todos
+    formato: Graphic Novel
+    buscas: [diomedes mutarelli]
+
+  - id: clube-milagre-da-vida
+    nome: "Biblioteca Eisner: O Milagre da Vida (Basta Ler Clube)"
+    editora: Devir
+    termos: [milagre da vida]
+    qualquer: [eisner]
+    excluir: [ingles, english]
+    volumes: todos
+    formato: Graphic Novel
+    buscas: [biblioteca eisner o milagre da vida]
+
+  - id: clube-retalhos
+    nome: "Retalhos (Basta Ler Clube)"
+    editora: Quadrinhos na Cia
+    termos: [retalhos]
+    qualquer: [craig thompson, thompson]
+    excluir: [ingles, english]
+    volumes: todos
+    formato: Graphic Novel
+    buscas: [retalhos craig thompson]

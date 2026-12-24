@@ -2644,6 +2644,330 @@
     "chaveiro"
    ],
    "unico": true
+  },
+  "asterios-polyp": {
+   "nome": "Asterios Polyp",
+   "chave": "asterios polyp",
+   "chaves": [
+    "asterios polyp"
+   ],
+   "exige": [],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "asterios polyp"
+   ],
+   "por_volume": "asterios polyp",
+   "evitar": [
+    "funko",
+    "camiseta",
+    "poster",
+    "caneca",
+    "ingles",
+    "english"
+   ],
+   "unico": true,
+   "clube": true
+  },
+  "eu-sou-seu-silencio": {
+   "nome": "Eu Sou o Seu Silêncio",
+   "chave": "sou o seu silencio",
+   "chaves": [
+    "sou o seu silencio"
+   ],
+   "exige": [],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "eu sou o seu silencio"
+   ],
+   "por_volume": "eu sou o seu silencio",
+   "evitar": [
+    "funko",
+    "camiseta",
+    "poster",
+    "caneca",
+    "ingles",
+    "english"
+   ],
+   "unico": true,
+   "clube": true
+  },
+  "muda-de-cha": {
+   "nome": "Muda de Chá",
+   "chave": "muda de cha",
+   "chaves": [
+    "muda de cha"
+   ],
+   "exige": [
+    "lark|hq|quadrinho|graphic"
+   ],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "muda de cha lark"
+   ],
+   "por_volume": "muda de cha lark",
+   "evitar": [
+    "camellia",
+    "sinensis",
+    "semente",
+    "vaso",
+    "planta",
+    "cha verde",
+    "mudas",
+    "funko",
+    "camiseta",
+    "poster",
+    "caneca",
+    "ingles",
+    "english"
+   ],
+   "unico": true,
+   "clube": true
+  },
+  "noturnos": {
+   "nome": "Noturnos",
+   "chave": "noturnos",
+   "chaves": [
+    "noturnos"
+   ],
+   "exige": [
+    "laura perez|risco|graphic|hq"
+   ],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "noturnos laura perez"
+   ],
+   "por_volume": "noturnos laura perez",
+   "evitar": [
+    "monstros noturnos",
+    "funko",
+    "camiseta",
+    "poster",
+    "caneca",
+    "ingles",
+    "english"
+   ],
+   "unico": true,
+   "clube": true
+  },
+  "helen-wyndhorn": {
+   "nome": "Helen de Wyndhorn",
+   "chave": "helen de wyndhorn",
+   "chaves": [
+    "helen de wyndhorn"
+   ],
+   "exige": [],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "helen de wyndhorn"
+   ],
+   "por_volume": "helen de wyndhorn",
+   "evitar": [
+    "funko",
+    "camiseta",
+    "poster",
+    "caneca",
+    "ingles",
+    "english"
+   ],
+   "unico": true,
+   "clube": true
+  },
+  "decadencia": {
+   "nome": "Decadência",
+   "chave": "decadencia",
+   "chaves": [
+    "decadencia"
+   ],
+   "exige": [
+    "asano|jbc"
+   ],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "decadencia inio asano"
+   ],
+   "por_volume": "decadencia inio asano",
+   "evitar": [
+    "funko",
+    "camiseta",
+    "poster",
+    "caneca",
+    "ingles",
+    "english"
+   ],
+   "unico": true,
+   "clube": true
+  },
+  "laila-starr": {
+   "nome": "As Muitas Mortes de Laila Starr",
+   "chave": "laila starr",
+   "chaves": [
+    "laila starr"
+   ],
+   "exige": [],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "as muitas mortes de laila starr"
+   ],
+   "por_volume": "as muitas mortes de laila starr",
+   "evitar": [
+    "funko",
+    "camiseta",
+    "poster",
+    "caneca",
+    "ingles",
+    "english"
+   ],
+   "unico": true,
+   "clube": true
+  },
+  "look-back": {
+   "nome": "Look Back",
+   "chave": "look back",
+   "chaves": [
+    "look back"
+   ],
+   "exige": [
+    "fujimoto|panini|manga"
+   ],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "look back fujimoto"
+   ],
+   "por_volume": "look back fujimoto",
+   "evitar": [
+    "funko",
+    "camiseta",
+    "poster",
+    "caneca",
+    "ingles",
+    "english"
+   ],
+   "unico": true,
+   "clube": true
+  },
+  "we3": {
+   "nome": "WE3: Instinto de Sobrevivência",
+   "chave": "instinto de sobrevivencia",
+   "chaves": [
+    "instinto de sobrevivencia"
+   ],
+   "exige": [
+    "we3|we 3|morrison"
+   ],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "we3 instinto de sobrevivencia"
+   ],
+   "por_volume": "we3 instinto de sobrevivencia",
+   "evitar": [
+    "funko",
+    "camiseta",
+    "poster",
+    "caneca",
+    "ingles",
+    "english"
+   ],
+   "unico": true,
+   "clube": true
+  },
+  "diomedes": {
+   "nome": "Diomedes",
+   "chave": "diomedes",
+   "chaves": [
+    "diomedes"
+   ],
+   "exige": [
+    "mutarelli|trilogia do acidente"
+   ],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "diomedes mutarelli"
+   ],
+   "por_volume": "diomedes mutarelli",
+   "evitar": [
+    "funko",
+    "camiseta",
+    "poster",
+    "caneca",
+    "ingles",
+    "english"
+   ],
+   "unico": true,
+   "clube": true
+  },
+  "milagre-da-vida": {
+   "nome": "Biblioteca Eisner: O Milagre da Vida",
+   "chave": "milagre da vida",
+   "chaves": [
+    "milagre da vida"
+   ],
+   "exige": [
+    "eisner"
+   ],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "biblioteca eisner o milagre da vida"
+   ],
+   "por_volume": "biblioteca eisner o milagre da vida",
+   "evitar": [
+    "funko",
+    "camiseta",
+    "poster",
+    "caneca",
+    "ingles",
+    "english"
+   ],
+   "unico": true,
+   "clube": true
+  },
+  "retalhos": {
+   "nome": "Retalhos",
+   "chave": "retalhos",
+   "chaves": [
+    "retalhos"
+   ],
+   "exige": [
+    "craig thompson|thompson"
+   ],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "retalhos craig thompson"
+   ],
+   "por_volume": "retalhos craig thompson",
+   "evitar": [
+    "funko",
+    "camiseta",
+    "poster",
+    "caneca",
+    "ingles",
+    "english"
+   ],
+   "unico": true,
+   "clube": true
   }
  },
  "titulos": {
@@ -2902,6 +3226,42 @@
   ],
   "era-apocalipse": [
    "X-Men: A Era do Apocalipse Omnibus"
+  ],
+  "asterios-polyp": [
+   "Asterios Polyp"
+  ],
+  "eu-sou-seu-silencio": [
+   "Eu Sou o Seu Silêncio"
+  ],
+  "muda-de-cha": [
+   "Muda de Chá"
+  ],
+  "noturnos": [
+   "Noturnos"
+  ],
+  "helen-wyndhorn": [
+   "Helen de Wyndhorn"
+  ],
+  "decadencia": [
+   "Decadência"
+  ],
+  "laila-starr": [
+   "As Muitas Mortes de Laila Starr"
+  ],
+  "look-back": [
+   "Look Back"
+  ],
+  "we3": [
+   "WE3: Instinto de Sobrevivência"
+  ],
+  "diomedes": [
+   "Diomedes"
+  ],
+  "milagre-da-vida": [
+   "Biblioteca Eisner: O Milagre da Vida"
+  ],
+  "retalhos": [
+   "Retalhos"
   ]
  }
 }
