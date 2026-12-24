@@ -1,6 +1,6 @@
 {
  "serie": "A Noite Além da Janela Triangular",
- "quando": "2026-12-23 11:25",
+ "quando": "2026-12-24 02:33",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -146,6 +146,22 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/a-noite-alem-da-janela-triangular-6/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção A Noite Além Da Janela Triangular Vol. 6 A 10",
+   "volumes": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9H6H9K"
   },
   {
    "loja": "Mercado Livre",
