@@ -1,0 +1,614 @@
+{
+ "serie": "Gantz",
+ "quando": "2026-12-24 13:13",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Gantz # 01",
+   "volumes": [
+    1
+   ],
+   "preco": 30.7,
+   "preco_lista": 30.7,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/gantz--0114001438/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Coleção 2 Box Gantz Parte Um Com Volumes do 1 a 18 - Box Parte Dois Volumes 19 a 36",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "preco": 1529.91,
+   "preco_lista": 1699.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/box-gantz-com-volumes-do-1-a-19.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Box Gantz - Parte Um (Vol.01 ao 18)",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "preco": 599.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/box-gantz-parte-um-vol-01-ao-18"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gantz - Coleção (1 ao 26)",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0FYRF4MGZ"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gantz - Volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0F57F4T7M"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gantz - Manga - Panini - Coleção - Volumes 01 Ao 37 - Panini",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0B64LVB76"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Gantz #1 À 37 Novo Coleção Completa Mangá Panini",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71537853"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Gantz – Vol.20 (Festival de Avulsos #128)",
+   "volumes": [
+    20
+   ],
+   "preco": 12.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/gantz-vol-20-festival-de-avulsos-128/"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Gantz # 20",
+   "volumes": [
+    20
+   ],
+   "preco": 21.9,
+   "preco_lista": 21.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/gantz--2014001457/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gantz - Volume 20",
+   "volumes": [
+    20
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0F5JKJN85"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Gantz – Vol.21 (Festival de Avulsos #128)",
+   "volumes": [
+    21
+   ],
+   "preco": 12.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/gantz-vol-21-festival-de-avulsos-128/"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Gantz # 21",
+   "volumes": [
+    21
+   ],
+   "preco": 21.9,
+   "preco_lista": 21.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/gantz--2114001458/p"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Gantz # 22",
+   "volumes": [
+    22
+   ],
+   "preco": 19.9,
+   "preco_lista": 19.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/gantz--2214001459/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gantz 22 - Hiroya Oku",
+   "volumes": [
+    22
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8573515872"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Gantz nº 22",
+   "volumes": [
+    22
+   ],
+   "preco": 44.91,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/gantz-n-22.html"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Gantz # 23",
+   "volumes": [
+    23
+   ],
+   "preco": 39.4,
+   "preco_lista": 39.4,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/gantz--2314001460/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gantz - Volume 23",
+   "volumes": [
+    23
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/B0F5JYQNH5"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Gantz # 24",
+   "volumes": [
+    24
+   ],
+   "preco": 21.9,
+   "preco_lista": 21.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/gantz--2414001461/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gantz - Volume 24",
+   "volumes": [
+    24
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/B0F5JL4F1F"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Gantz – Vol.25 (Festival de Avulsos #128)",
+   "volumes": [
+    25
+   ],
+   "preco": 12.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/gantz-vol-25-festival-de-avulsos-128/"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Gantz # 25",
+   "volumes": [
+    25
+   ],
+   "preco": 39.4,
+   "preco_lista": 39.4,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/gantz--2514001462/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gantz - Volume 25",
+   "volumes": [
+    25
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/B0F5J8TVL8"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Gantz – Vol.26 (Festival de Avulsos #128)",
+   "volumes": [
+    26
+   ],
+   "preco": 12.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/gantz-vol-26-festival-de-avulsos-128/"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Gantz # 26",
+   "volumes": [
+    26
+   ],
+   "preco": 21.9,
+   "preco_lista": 21.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/gantz--2614001463/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gantz - Volume 26",
+   "volumes": [
+    26
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/B0F5N5YCBP"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Gantz # 27",
+   "volumes": [
+    27
+   ],
+   "preco": 39.4,
+   "preco_lista": 39.4,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/gantz--2714001464/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "The Mabinogion by Jeffrey Gantz (1986-03-27)",
+   "volumes": [
+    27
+   ],
+   "preco": 2298.0,
+   "preco_lista": 214.48,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B01MT4H19Z"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Gantz # 28",
+   "volumes": [
+    28
+   ],
+   "preco": 39.4,
+   "preco_lista": 39.4,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/gantz--2814001465/p"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Gantz # 29",
+   "volumes": [
+    29
+   ],
+   "preco": 35.8,
+   "preco_lista": 35.8,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/gantz--2914001466/p"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Gantz # 30",
+   "volumes": [
+    30
+   ],
+   "preco": 39.4,
+   "preco_lista": 39.4,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/gantz--3014001467/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Rev. Gantz - Vol 30",
+   "volumes": [
+    30
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/B019QHO7VA"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Gantz # 31",
+   "volumes": [
+    31
+   ],
+   "preco": 35.8,
+   "preco_lista": 35.8,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/gantz--3114001468/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Gantz nº 31",
+   "volumes": [
+    31
+   ],
+   "preco": 44.91,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/gantz-n-31.html"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Sanduíches de mangá Gantz #31",
+   "volumes": [
+    31
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB29495294"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Gantz # 32",
+   "volumes": [
+    32
+   ],
+   "preco": 39.4,
+   "preco_lista": 39.4,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/gantz--3214001469/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Gantz nº 35",
+   "volumes": [
+    35
+   ],
+   "preco": 89.91,
+   "preco_lista": 99.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/gantz-n-35.html"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Gantz nº 36",
+   "volumes": [
+    36
+   ],
+   "preco": 89.91,
+   "preco_lista": 99.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/gantz-n-36.html"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Gantz nº 37 (Edição Final)",
+   "volumes": [
+    37
+   ],
+   "preco": 179.91,
+   "preco_lista": 199.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/gantz-n-37-edic-o-final.html"
+  }
+ ]
+}
