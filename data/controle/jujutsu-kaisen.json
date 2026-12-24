@@ -1,6 +1,6 @@
 {
  "serie": "Jujutsu Kaisen",
- "quando": "2026-12-24 06:32",
+ "quando": "2026-12-24 11:19",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -58,6 +58,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/jujutsu-kaisen-batalha-de-feiticeiros-vol-1-amjuk001r10"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Jujutsu Kaisen 1",
+   "volumes": [
+    1
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/jujutsu-kaisen-1/"
   },
   {
    "loja": "Mirane Comics",
@@ -343,6 +355,18 @@
    "url": "https://panini.com.br/jujutsu-kaisen-batalha-de-feiticeiros-vol-5-amjuk005r6"
   },
   {
+   "loja": "Amora Bookstore",
+   "titulo": "Jujutsu Kaisen 5",
+   "volumes": [
+    5
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/jujutsu-kaisen-5/"
+  },
+  {
    "loja": "Mirane Comics",
    "titulo": "Figure Lookup Series - Panda",
    "volumes": [
@@ -450,6 +474,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/jujutsu-kaisen-6"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Jujutsu Kaisen 6",
+   "volumes": [
+    6
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/jujutsu-kaisen-6/"
   },
   {
    "loja": "Ri Happy",
@@ -740,6 +776,18 @@
    "url": "https://comicboom.com.br/jujutsu-kaisen-10"
   },
   {
+   "loja": "Amora Bookstore",
+   "titulo": "Jujutsu Kaisen 10",
+   "volumes": [
+    10
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/jujutsu-kaisen-10/"
+  },
+  {
    "loja": "Ri Happy",
    "titulo": "Livro Mangá - Jujutsu Kaisen - Batalha de Feiticeiros - Volume 10 - Panini",
    "volumes": [
@@ -992,6 +1040,18 @@
    "url": "https://comicboom.com.br/jujutsu-kaisen-12"
   },
   {
+   "loja": "Amora Bookstore",
+   "titulo": "Jujutsu Kaisen 12",
+   "volumes": [
+    12
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/jujutsu-kaisen-12/"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Jujutsu Kaisen - Batalha De Feiticeiros - Vol.12",
    "volumes": [
@@ -1112,6 +1172,18 @@
    "url": "https://comicboom.com.br/jujutsu-kaisen-13"
   },
   {
+   "loja": "Amora Bookstore",
+   "titulo": "Jujutsu Kaisen 13",
+   "volumes": [
+    13
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/jujutsu-kaisen-13/"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Jujutsu Kaisen - Batalha de Feiticeiros - Vol.13",
    "volumes": [
@@ -1208,6 +1280,18 @@
    "url": "https://comicboom.com.br/jujutsu-kaisen-15"
   },
   {
+   "loja": "Amora Bookstore",
+   "titulo": "Jujutsu Kaisen 15",
+   "volumes": [
+    15
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/jujutsu-kaisen-15/"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Jujutsu Kaisen - Batalha De Feiticeiros - Vol.15",
    "volumes": [
@@ -1273,7 +1357,7 @@
    "volumes": [
     16
    ],
-   "preco": 42.11,
+   "preco": 40.51,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -1382,7 +1466,7 @@
     17
    ],
    "preco": 41.08,
-   "preco_lista": 43.24,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559608328"
@@ -2216,6 +2300,18 @@
    "url": "https://www.livrariascuritiba.com.br/jujutsu-kaisen--batalha-de-feiticeiros-28-lv531029/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Jujutsu Kaisen: Batalha de Feiticeiros Vol. 28",
+   "volumes": [
+    28
+   ],
+   "preco": 40.51,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/jujutsu-kaisen-batalha-de-feiticeiros-vol-28-akutami-gege-9786525935041"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Jujutsu Kaisen: Batalha de Feiticeiros Vol. 28",
    "volumes": [
@@ -2226,18 +2322,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525935040"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Jujutsu Kaisen: Batalha de Feiticeiros Vol. 28",
-   "volumes": [
-    28
-   ],
-   "preco": 43.47,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/jujutsu-kaisen-batalha-de-feiticeiros-vol-28-akutami-gege-9786525935041"
   },
   {
    "loja": "Loja Panini",
@@ -2305,7 +2389,7 @@
    "volumes": [
     29
    ],
-   "preco": 40.64,
+   "preco": 40.51,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -2377,7 +2461,7 @@
    "volumes": [
     30
    ],
-   "preco": 40.64,
+   "preco": 40.51,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -2389,8 +2473,8 @@
    "volumes": [
     30
    ],
-   "preco": 43.97,
-   "preco_lista": null,
+   "preco": 41.65,
+   "preco_lista": 43.84,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/652593933X"
