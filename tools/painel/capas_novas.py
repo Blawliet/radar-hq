@@ -25,6 +25,10 @@ SAIDA = RAIZ / "data" / "painel" / "capas_novas"
 ERRADAS = {"black-clover-16", "black-clover-27", "black-clover-34", "druuna-02", "dr-stone-01", "devilman-01", "thorgal-01", "thorgal-04", "ping-pong-01", "aquaman-johns-01", "lv-av-absoluta-01", "flash-johns-01", "gantz-01", "gantz-21", "gantz-26", "gantz-27"}
 
 
+# volumes do painel que têm a capa baixada com outro nome (One Piece 3 em 1 dentro do One Piece)
+APELIDO = {"one-piece-1033": ["one-piece-3em1-33"], "one-piece-1035": ["one-piece-3em1-35"]}
+
+
 def preparar(origem: Path, destino: Path) -> None:
     im = Image.open(origem).convert("RGB")
     fundo = Image.new("RGB", im.size, im.getpixel((0, 0)))
@@ -51,7 +55,7 @@ def main() -> None:
         k = r["chave"]
         if k in mapa or k in ERRADAS:
             continue
-        f = achar(k)
+        f = achar(k, *APELIDO.get(k, []))
         if f:
             preparar(f, SAIDA / "bruno" / f"{k}.jpg")
             total += 1

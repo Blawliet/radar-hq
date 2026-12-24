@@ -1372,6 +1372,56 @@
     "magazine"
    ]
   },
+  "one-piece-3em1": {
+   "nome": "One Piece 3 em 1",
+   "chave": "one piece",
+   "chaves": [
+    "one piece"
+   ],
+   "exige": [
+    "3 em 1|3em1|3 in 1|3-em-1|3 em um"
+   ],
+   "faltam": [
+    33,
+    35
+   ],
+   "consultas": [
+    "one piece 3 em 1",
+    "one piece 3 em 1 panini"
+   ],
+   "por_volume": "one piece 3 em 1 {n}",
+   "evitar": [
+    "film",
+    "novel",
+    "red",
+    "guia",
+    "databook",
+    "funko",
+    "boneco",
+    "figure",
+    "card",
+    "deck",
+    "chopper man",
+    "funko",
+    "pelucia",
+    "camiseta",
+    "caneca",
+    "chaveiro",
+    "episode a",
+    "aventura escolar",
+    "blue deep",
+    "party",
+    "ace",
+    "sanji",
+    "law",
+    "magazine",
+    "kit",
+    "box",
+    "colecao completa"
+   ],
+   "sem_vol1": true,
+   "nota": "Exceção pedida pelo Bruno: só os volumes 33 (tankôs 97-99) e 35 (103-105) do 3 em 1. No painel entram dentro do One Piece como volumes 1033 e 1035."
+  },
   "demon-slayer": {
    "nome": "Demon Slayer: Kimetsu no Yaiba",
    "chave": "demon slayer",
@@ -2716,6 +2766,10 @@
   ],
   "one-piece": [
    "One Piece"
+  ],
+  "one-piece-3em1": [
+   "One Piece 3 em 1",
+   "One Piece (3 em 1)"
   ],
   "demon-slayer": [
    "Demon Slayer - Kimetsu no Yaiba",

@@ -330,7 +330,8 @@ def main():
     SAIDA.mkdir(parents=True, exist_ok=True)
     for chave in pedidas:
         serie = dict(SERIES[chave], id=chave)
-        serie["faltam"] = sorted(set(serie["faltam"]) | {1})   # o volume 1 é a capa da estante
+        if not serie.get("sem_vol1"):
+            serie["faltam"] = sorted(set(serie["faltam"]) | {1})   # o volume 1 é a capa da estante
         lojas = [lj for lj in montar_lojas(RAIZ / "config" / "lojas.yaml")
                  if not lj.nome.startswith(LOJAS_FORA)]
         lojas.append(mundos_infinitos())

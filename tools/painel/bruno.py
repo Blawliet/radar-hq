@@ -71,6 +71,25 @@ for k, (nome, tot, tenho) in SERIES.items():
                          situacao=sit, novo_usado="Usado" if "Festival" in a["titulo"] or loja.startswith("Capitão") else "Novo",
                          fonte="Página do produto no Mercado Livre (preço e vendedores no site)" if m.startswith("ML: página do produto") else VARRE,
                          url=a["url"]))
+# One Piece 3 em 1 (exceção pedida pelo Bruno): só os volumes 33 e 35, que cobrem os tankôs 97-99 e 103-105.
+# Entram dentro do One Piece como volumes 1033 e 1035, ao lado do 111 na grade.
+EXTRA_3EM1 = {33: "97 a 99", 35: "103 a 105"}
+if os.path.exists(R + "one-piece-3em1.json"):
+    d = json.load(open(R + "one-piece-3em1.json"))
+    q = d.get("quando", "")
+    VARRE = f"Radar, {q[8:10]}/{q[5:7]} às {q[11:13]}h{q[14:16]}" if len(q) >= 16 else "Radar"
+    for a in d["achados"]:
+        vols = [v for v in a["volumes"] if v in EXTRA_3EM1]
+        if len(a["volumes"]) != 1 or not vols: continue
+        n = vols[0]; m = a["motivo"] or ""
+        sit = "Em estoque" if a["disponivel"] else "Conferir no site" if ("estrangeira" in m or m.startswith("ML: página do produto")) else "Esgotado"
+        loja = a["loja"].replace("Amazon Brasil", "Amazon")
+        rows.append(dict(serie="one-piece", volume=1000 + n, volumes=f"3 em 1 vol. {n}", tipo="avulso", loja=loja,
+                         titulo=a["titulo"].replace("Mangá | ", ""), preco=a["preco"] or "",
+                         preco_lista=(a["preco_lista"] or "") if (a["preco_lista"] or 0) > (a["preco"] or 0) else "",
+                         situacao=sit, novo_usado="Usado" if loja.startswith("Capitão") else "Novo",
+                         fonte="Página do produto no Mercado Livre (preço e vendedores no site)" if m.startswith("ML: página do produto") else VARRE,
+                         url=a["url"]))
 ML_AG = "https://lista.mercadolivre.com.br/air-gear"
 web = [
  # Air Gear no Mercado Livre (vendedores de usados), preços vistos na busca
@@ -255,6 +274,11 @@ for k, (nome, tot, tenho) in SERIES.items():
         ch = f"{k}-{v:02d}"
         vrows.append(dict(chave=ch, serie=k, nome_serie=nome, volume=v, tenho="sim" if v in tenho else "não", capa=capa.get(ch, ""),
                           **historico.resumo(hist, ch, HOJE or "9999")))
+    if k == "one-piece":
+        for n in EXTRA_3EM1:
+            ch = f"one-piece-{1000 + n}"
+            vrows.append(dict(chave=ch, serie=k, nome_serie=nome, volume=1000 + n, tenho="sim" if 1000 + n in tenho else "não",
+                              capa=capa.get(ch, ""), **historico.resumo(hist, ch, HOJE or "9999")))
 with open(OUT / "volumes.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=list(vrows[0])); w.writeheader(); w.writerows(vrows)
 print(len(vrows), "volumes,", sum(1 for r in vrows if not r["capa"]), "sem capa")

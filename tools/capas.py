@@ -39,6 +39,8 @@ EXTRAS = {
     # capas chapadas do volume 1 (página da Amazon do livro certo)
     "dragon-ball": {1: ["https://www.amazon.com.br/Dragon-Ball-1-Akira-Toriyama/dp/6555124644"]},
     "one-piece": {1: ["https://www.amazon.com.br/One-Piece-Ed-Eiichiro-Oda/dp/8573516976"]},
+    "one-piece-3em1": {33: ["https://www.amazon.com.br/dp/6525925495", "https://panini.com.br/one-piece-3-em-1-vol-33"],
+                       35: ["https://www.amazon.com.br/dp/6525937051", "https://panini.com.br/one-piece-3-em-1-vol-35"]},
     "haikyu": {1: ["https://www.amazon.com.br/Haikyu-Vol-01-haruichi-Furudate/dp/6555941294"]},
     "devilman": {1: ["https://www.amazon.com.br/Devilman-edi%C3%A7%C3%A3o-Hist%C3%B3rica-Go-Nagai/dp/8583622582"]},
     "saga-lanterna-verde": {1: ["https://www.amazon.com.br/Saga-do-Lanterna-Verde/dp/6525928060"]},
