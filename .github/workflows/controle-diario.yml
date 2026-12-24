@@ -41,7 +41,9 @@ jobs:
                 evangelion, one-punch-man, golden-kamui, naruto-gold, jagaaaaaan, yuuna,
                 gigant, jojo-stardust, dragon-ball-super, lost-canvas-especial, terra-formars, ao-no-exorcist,
                 boku-no-hero, hokuto-no-ken, fruits-basket-colecionador, citrus, ancient-magus-bride, saga-bkv,
-                druuna, rei-spawn, spawn-pistoleiro, lji-luxo, hellboy-omnibus, jojo-battle-tendency]
+                druuna, rei-spawn, spawn-pistoleiro, lji-luxo, hellboy-omnibus, jojo-battle-tendency,
+                ataque-titas, bleach, vagabond, slam-dunk, dragon-ball, one-piece, demon-slayer,
+                berserk, fullmetal, haikyu, devilman, akira, paper-girls]
     env:
       TZ: America/Sao_Paulo
     steps:
