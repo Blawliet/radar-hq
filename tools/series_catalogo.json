@@ -1830,7 +1830,9 @@
     "pelucia",
     "camiseta",
     "caneca",
-    "chaveiro"
+    "chaveiro",
+    "devir",
+    "combo"
    ]
   },
   "tmnt-classico": {
@@ -1868,16 +1870,18 @@
    "chaves": [
     "thorgal"
    ],
-   "exige": [],
+   "exige": [
+    "classica"
+   ],
    "faltam": [
     1,
     3,
     4
    ],
    "consultas": [
-    "thorgal"
+    "thorgal serie classica"
    ],
-   "por_volume": "thorgal {n}",
+   "por_volume": "thorgal serie classica {n}",
    "evitar": [
     "saga",
     "mundos de thorgal",
@@ -1888,7 +1892,11 @@
     "pelucia",
     "camiseta",
     "caneca",
-    "chaveiro"
+    "chaveiro",
+    "cinebook",
+    "integrale",
+    "pack",
+    "french"
    ]
   },
   "blueberry": {
@@ -1897,16 +1905,18 @@
    "chaves": [
     "blueberry"
    ],
-   "exige": [],
+   "exige": [
+    "definitiva"
+   ],
    "faltam": [
     1,
     3,
     4
    ],
    "consultas": [
-    "blueberry"
+    "blueberry edicao definitiva"
    ],
-   "por_volume": "blueberry {n}",
+   "por_volume": "blueberry edicao definitiva {n}",
    "evitar": [
     "cha",
     "geleia",
@@ -2106,10 +2116,11 @@
    "Tartarugas Ninja: Coleção Clássica"
   ],
   "thorgal": [
-   "Thorgal"
+   "Thorgal: Série Clássica"
   ],
   "blueberry": [
-   "Blueberry"
+   "Blueberry Edição Definitiva",
+   "Blueberry: Edição Definitiva"
   ]
  }
 }

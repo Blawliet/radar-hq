@@ -24,8 +24,8 @@ INICIO = {k: c["inicio"] for k, c in COLECAO.items()}
 NOVAS = {"noragami", "minha-adoravel-cosplayer", "spawn-origens", "spawn", "jujutsu-kaisen", "black-clover", "dr-stone", "janela-triangular"}
 
 # palavras que o título precisa ter (depois de normalizado), por série
-EXIGE = {"diarios-apotecaria": ["hitorigoto diarios"]}
-EVITA_CRU = {"citrus": ["citrus+", "citrus +", "citrus plus", "football", "amériques", "litro", "latas", "pré-treino", "engov", "unid."]}   # Citrus+ é a continuação
+EXIGE = {"diarios-apotecaria": ["hitorigoto diarios"], "thorgal": ["classica"], "blueberry": ["definitiva"]}   # edições da Pipoca & Nanquim
+EVITA_CRU = {"metabaroes": ["devir", "combo"], "citrus": ["citrus+", "citrus +", "citrus plus", "football", "amériques", "litro", "latas", "pré-treino", "engov", "unid."]}   # Citrus+ é a continuação
 # palavras que tiram a oferta da série (outra edição com nome parecido)
 EVITA = {"homem-aranha-definitiva": [" tiras ", " jornal "],
          "battle-royale": [" deluxe ", " remastered ", " novel ", " collection set ", " angels border "]}
