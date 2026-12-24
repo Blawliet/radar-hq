@@ -1,6 +1,6 @@
 {
  "serie": "One Piece",
- "quando": "2026-12-24 08:05",
+ "quando": "2026-12-24 12:01",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -136,18 +136,6 @@
    "url": "https://www.livrariascuritiba.com.br/one-piece---monkey-d--luffy--romance-dawn-vol--1----banpresto-in035067/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "One Piece - vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 10.9,
-   "preco_lista": 30.0,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B07S1P3XDZ"
-  },
-  {
    "loja": "Ri Happy",
    "titulo": "One Piece Vol. 01",
    "volumes": [
@@ -158,6 +146,30 @@
    "disponivel": false,
    "motivo": "não entrega em São Paulo (só retirada em loja física)",
    "url": "https://secure.rihappy.com.br/one-piece-vol--01-1003316072/p"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "One Piece 1",
+   "volumes": [
+    1
+   ],
+   "preco": 41.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo is_in_stock | HTTP 403",
+   "url": "https://amorabookstore.com.br/produto/one-piece-1/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "MANGA ONE PIECE Vol. 1 (ONE PIECE : Eiichiro Oda) Volume.1 : Romance Dawn",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/B0DH3KJ9LX"
   },
   {
    "loja": "Mercado Livre",
@@ -180,7 +192,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
    "url": "https://www.amazon.com.br/dp/6555128313"
   },
   {
@@ -204,7 +216,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6559600963"
   },
   {
@@ -228,7 +240,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
    "url": "https://www.amazon.com.br/dp/6525914434"
   },
   {
@@ -288,7 +300,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
    "url": "https://www.amazon.com.br/dp/652592359X"
   },
   {
@@ -352,18 +364,6 @@
    "url": "https://secure.rihappy.com.br/one-piece-vol--106-1003266774/p"
   },
   {
-   "loja": "Amora Bookstore",
-   "titulo": "One Piece 106",
-   "volumes": [
-    106
-   ],
-   "preco": 41.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo API: em estoque",
-   "url": "https://amorabookstore.com.br/produto/one-piece-106/"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "One Piece - Vol.106",
    "volumes": [
@@ -377,11 +377,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     106
    ],
-   "preco": 44.6,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -398,18 +398,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB66801556"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "One piece vol. 107",
-   "volumes": [
-    107
-   ],
-   "preco": 18.08,
-   "preco_lista": 41.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/652591891X"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -472,24 +460,36 @@
    "url": "https://secure.rihappy.com.br/one-piece-vol--107-1003266782/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "One piece vol. 107",
+   "volumes": [
+    107
+   ],
+   "preco": 18.08,
+   "preco_lista": 41.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/652591891X"
+  },
+  {
    "loja": "Amora Bookstore",
    "titulo": "One Piece 107",
    "volumes": [
     107
    ],
-   "preco": 42.9,
+   "preco": 41.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo API: em estoque",
-   "url": "https://amorabookstore.com.br/produto/one-piece-107/"
+   "disponivel": false,
+   "motivo": "Woo is_in_stock | HTTP 403",
+   "url": "https://amorabookstore.com.br/produto/one-piece-107-2/"
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     107
    ],
-   "preco": 46.5,
+   "preco": 78.8,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -509,11 +509,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     108
    ],
-   "preco": 37.9,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -528,7 +528,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
    "url": "https://www.amazon.com.br/dp/6525934338"
   },
   {
@@ -554,18 +554,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/one-piece-vol-110"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "One Piece Vol. 110 (Volume 110)",
-   "volumes": [
-    110
-   ],
-   "preco": 29.33,
-   "preco_lista": 41.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525937434"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -628,16 +616,16 @@
    "url": "https://tavernadorei.com.br/products/one-piece-vol-110"
   },
   {
-   "loja": "Amora Bookstore",
-   "titulo": "One piece panini 110",
+   "loja": "Amazon Brasil",
+   "titulo": "One Piece Vol. 110 (Volume 110)",
    "volumes": [
     110
    ],
-   "preco": 30.0,
-   "preco_lista": null,
+   "preco": 29.33,
+   "preco_lista": 41.9,
    "disponivel": false,
-   "motivo": "Woo API: sem estoque",
-   "url": "https://amorabookstore.com.br/produto/one-piece-panini-110/"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/6525937434"
   },
   {
    "loja": "Mirane Comics",
@@ -712,18 +700,6 @@
    "url": "https://panini.com.br/one-piece-vol-111-amaop111r"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "One Piece Vol. 112",
-   "volumes": [
-    112
-   ],
-   "preco": 27.64,
-   "preco_lista": 41.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/652594368X"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "One Piece 112",
    "volumes": [
@@ -796,18 +772,6 @@
    "url": "https://comicboom.com.br/one-piece-112"
   },
   {
-   "loja": "Amora Bookstore",
-   "titulo": "One Piece 112",
-   "volumes": [
-    112
-   ],
-   "preco": 41.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo API: em estoque",
-   "url": "https://amorabookstore.com.br/produto/one-piece-112/"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "One Piece - Vol.112",
    "volumes": [
@@ -830,6 +794,18 @@
    "disponivel": true,
    "motivo": "Nuvemshop variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://miranecomics.com.br/produtos/one-piece-112/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One Piece Vol. 112",
+   "volumes": [
+    112
+   ],
+   "preco": 27.64,
+   "preco_lista": 41.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/652594368X"
   },
   {
    "loja": "Mercado Livre",
@@ -856,18 +832,6 @@
    "url": "https://www.livrariascuritiba.com.br/one-piece-113-lv551262/p"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "One Piece Vol. 113",
-   "volumes": [
-    113
-   ],
-   "preco": 33.52,
-   "preco_lista": 41.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/one-piece-vol-113"
-  },
-  {
    "loja": "Leitura",
    "titulo": "One piece vol. 113",
    "volumes": [
@@ -887,21 +851,9 @@
    ],
    "preco": 39.6,
    "preco_lista": 41.68,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525949769"
-  },
-  {
-   "loja": "Amora Bookstore",
-   "titulo": "One Piece 113",
-   "volumes": [
-    113
-   ],
-   "preco": 41.9,
-   "preco_lista": null,
    "disponivel": false,
-   "motivo": "Woo API: sem estoque",
-   "url": "https://amorabookstore.com.br/produto/one-piece-113/"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/6525949769"
   },
   {
    "loja": "Amazon Brasil",
@@ -952,18 +904,6 @@
    "url": "https://www.comix.com.br/one-piece-nova-edic-o-n-114.html"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "One Piece Vol. 114",
-   "volumes": [
-    114
-   ],
-   "preco": 41.9,
-   "preco_lista": 41.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/one-piece-vol-114"
-  },
-  {
    "loja": "Comic Boom",
    "titulo": "One Piece #114",
    "volumes": [
@@ -986,6 +926,18 @@
    "disponivel": true,
    "motivo": "Nuvemshop variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://miranecomics.com.br/produtos/one-piece-114/"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "One Piece 114",
+   "volumes": [
+    114
+   ],
+   "preco": 41.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo is_in_stock | HTTP 403",
+   "url": "https://amorabookstore.com.br/produto/one-piece-114/"
   }
  ]
 }
