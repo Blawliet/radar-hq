@@ -1,5 +1,34 @@
 {
  "serie": "Saga (Brian K. Vaughan e Fiona Staples)",
- "quando": "2026-12-24 03:14",
- "achados": []
+ "quando": "2026-12-24 04:09",
+ "achados": [
+  {
+   "loja": "OLX",
+   "titulo": "Saga Vols 1 ao 5 Editora Devir",
+   "preco": 220.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "volumes_txt": "1 a 5",
+   "novo": false,
+   "uf": "RJ",
+   "url": "https://rj.olx.com.br/rio-de-janeiro-e-regiao/livros-e-revistas/saga-vols-1-ao-5-editora-devir-1519900177"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Saga vol. 07 - Devir",
+   "preco": 80.0,
+   "volumes": [
+    7
+   ],
+   "volumes_txt": "7",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/regiao-de-ribeirao-preto/livros-e-revistas/saga-vol-07-devir-1453169371"
+  }
+ ]
 }

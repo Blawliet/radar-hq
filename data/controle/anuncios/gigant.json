@@ -1,5 +1,36 @@
 {
  "serie": "Gigant",
- "quando": "2026-12-24 03:13",
- "achados": []
+ "quando": "2026-12-24 04:06",
+ "achados": [
+  {
+   "loja": "OLX",
+   "titulo": "Gigant 1-7 + O cão que guarda a estrela 1-2",
+   "preco": 150.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "volumes_txt": "1 a 7",
+   "novo": false,
+   "uf": "PB",
+   "url": "https://pb.olx.com.br/paraiba/livros-e-revistas/gigant-1-7-o-cao-que-guarda-a-estrela-1-2-1561646955"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Gigant - volume 3",
+   "preco": 20.0,
+   "volumes": [
+    3
+   ],
+   "volumes_txt": "3",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/gigant-volume-3-1376178479"
+  }
+ ]
 }
