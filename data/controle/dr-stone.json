@@ -1,6 +1,6 @@
 {
  "serie": "Dr. Stone",
- "quando": "2026-12-23 11:31",
+ "quando": "2026-12-24 02:39",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -826,7 +826,7 @@
    "preco": 26.1,
    "preco_lista": 26.1,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/dr--stone--21-14008151/p"
   },
   {
@@ -1046,18 +1046,6 @@
    "url": "https://amorabookstore.com.br/produto/dr-stone-23-2/"
   },
   {
-   "loja": "Mercado Livre",
-   "titulo": "Dr. stone - 23 - Inagaki, Riichiro - Panini - Capa Mole",
-   "volumes": [
-    23
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB19230327"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Dr. Stone 24",
    "volumes": [
@@ -1128,6 +1116,18 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/dr-stone-24/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Dr. stone - 24 - Inagaki, Riichiro - Panini - Capa Mole",
+   "volumes": [
+    24
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB21798821"
   },
   {
    "loja": "Amazon Brasil",
@@ -1286,18 +1286,6 @@
    "url": "https://www.livrariascuritiba.com.br/dr-stone-27-lv525441/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Dr. Stone Vol. 27",
-   "volumes": [
-    27
-   ],
-   "preco": 37.18,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/dr-stone-vol-27-riichiro-inagaki-9786525928913"
-  },
-  {
    "loja": "Ri Happy",
    "titulo": "Dr. Stone Vol. 27",
    "volumes": [
@@ -1306,20 +1294,32 @@
    "preco": 39.9,
    "preco_lista": 39.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 99999 | API da loja confirma estoque e página sem avisos",
    "url": "https://secure.rihappy.com.br/dr--stone-vol--27-1003207578/p"
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Capitão Tsubasa #07 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     27
    ],
-   "preco": 63.6,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/dr-stone-27/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dr. Stone Vol. 27",
+   "volumes": [
+    27
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/dr-stone-vol-27-riichiro-inagaki-9786525928913"
   }
  ]
 }
