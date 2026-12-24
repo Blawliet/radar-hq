@@ -1,6 +1,6 @@
 {
  "serie": "Black Clover",
- "quando": "2026-12-24 02:34",
+ "quando": "2026-12-24 06:28",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,6 +23,78 @@
   "Mundos Infinitos"
  ],
  "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Black clover vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 41.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542611268"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Black Clover Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
+   "url": "https://panini.com.br/black-clover-vol-1-amaeb001r6"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Black Clover - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 41.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/black-clover-vol-01"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Dr Stone #01",
+   "volumes": [
+    1
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/black-clover-01/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Black Clover Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72919243"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Black clover vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/black-clover-vol-1-yuki-tabata-9788542611267"
+  },
   {
    "loja": "Taverna do Rei",
    "titulo": "Black Clover - Vol.13",
@@ -406,6 +478,19 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6559608166"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Black Clover Series 10-Book Collection Set III (Vol.21 to Vol.30) - The Battle for the Clover Kingdom Continues",
+   "volumes": [
+    21,
+    30
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B0F2G58FXG"
   },
   {
    "loja": "Leitura",
@@ -1006,6 +1091,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525922828"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Black Clover, Vol. 35: Excelente trabajo",
+   "volumes": [
+    35
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma espanhol)",
+   "url": "https://www.amazon.com.br/dp/B0FSJK4S78"
   },
   {
    "loja": "Leitura",
