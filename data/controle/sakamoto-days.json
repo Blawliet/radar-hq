@@ -1,6 +1,6 @@
 {
  "serie": "Sakamoto Days",
- "quando": "2026-12-24 03:28",
+ "quando": "2026-12-24 11:33",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -236,6 +236,18 @@
    "url": "https://www.rika.com.br/sakamoto-days--02-14009551/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Sakamoto days 2",
+   "volumes": [
+    2
+   ],
+   "preco": 30.7,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559824683"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Sakamoto Days 2",
    "volumes": [
@@ -308,18 +320,6 @@
    "url": "https://tavernadorei.com.br/products/sakamoto-days-vol-02"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Sakamoto days 2",
-   "volumes": [
-    2
-   ],
-   "preco": 30.7,
-   "preco_lista": 43.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6559824683"
-  },
-  {
    "loja": "Mirane Comics",
    "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
@@ -354,6 +354,18 @@
    "disponivel": true,
    "motivo": "Woo is_in_stock | botão de compra ativo",
    "url": "https://www.capitaoonigiri.com.br/produto/sakamoto-days-vol-3-festival-de-avulsos-130/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Sakamoto days - 03",
+   "volumes": [
+    3
+   ],
+   "preco": 29.16,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/652591311X"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -438,18 +450,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/livro-manga---sakamoto-days-vol--03---panini-1003202520/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Sakamoto days - 03",
-   "volumes": [
-    3
-   ],
-   "preco": 29.16,
-   "preco_lista": 43.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/652591311X"
   },
   {
    "loja": "Amazon Brasil",
@@ -560,6 +560,18 @@
    "url": "https://www.capitaoonigiri.com.br/produto/sakamoto-days-vol-5-festival-de-avulsos-130/"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Sakamoto days 05",
+   "volumes": [
+    5
+   ],
+   "preco": 30.7,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525908574"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Sakamoto Days 5",
    "volumes": [
@@ -632,18 +644,6 @@
    "url": "https://tavernadorei.com.br/products/sakamoto-days-vol-05"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Sakamoto days 05",
-   "volumes": [
-    5
-   ],
-   "preco": 30.7,
-   "preco_lista": 43.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525908574"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Sakamoto Days 05 - Yuuto Suzuki - Panini - Mole",
    "volumes": [
@@ -654,6 +654,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB79123117"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Sakamoto days 06",
+   "volumes": [
+    6
+   ],
+   "preco": 30.7,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/652590630X"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -726,18 +738,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/sakamoto-days-vol-06"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Sakamoto days 06",
-   "volumes": [
-    6
-   ],
-   "preco": 30.7,
-   "preco_lista": 43.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/652590630X"
   },
   {
    "loja": "Mercado Livre",
@@ -1244,6 +1244,18 @@
    "url": "https://www.comix.com.br/sakamoto-days-vol-11.html"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Sakamoto days 11",
+   "volumes": [
+    11
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Av.Parana",
+   "url": "https://leitura.com.br/produto/sakamoto-days-11-suzuki-yuuto-9786525914824"
+  },
+  {
    "loja": "Ri Happy",
    "titulo": "Sakamoto Days 11",
    "volumes": [
@@ -1290,18 +1302,6 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/sakamoto-days-11/"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Sakamoto days 11",
-   "volumes": [
-    11
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/sakamoto-days-11-suzuki-yuuto-9786525914824"
   },
   {
    "loja": "Leitura",
@@ -1352,6 +1352,18 @@
    "url": "https://www.comix.com.br/sakamoto-days-vol-12.html"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Sakamoto days 12",
+   "volumes": [
+    12
+   ],
+   "preco": 37.31,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525932998"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Sakamoto Days # 12",
    "volumes": [
@@ -1388,18 +1400,6 @@
    "url": "https://secure.rihappy.com.br/sakamoto-days-12-1003208228/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Sakamoto days 12",
-   "volumes": [
-    12
-   ],
-   "preco": 37.31,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525932998"
-  },
-  {
    "loja": "Mirane Comics",
    "titulo": "Sakamoto Days #11",
    "volumes": [
@@ -1410,6 +1410,18 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/sakamoto-days-12/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Sakamoto Days 13",
+   "volumes": [
+    13
+   ],
+   "preco": 30.7,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525928990"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1496,18 +1508,6 @@
    "url": "https://tavernadorei.com.br/products/sakamoto-days-vol-13"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Sakamoto Days 13",
-   "volumes": [
-    13
-   ],
-   "preco": 30.7,
-   "preco_lista": 43.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525928990"
-  },
-  {
    "loja": "Mirane Comics",
    "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
@@ -1518,23 +1518,6 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/sakamoto-days-13/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Sakamoto Days Vol. 13 A 18",
-   "volumes": [
-    13,
-    14,
-    15,
-    16,
-    17,
-    18
-   ],
-   "preco": 240.92,
-   "preco_lista": 253.6,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HM9VRX1Z"
   },
   {
    "loja": "Mercado Livre",
@@ -1693,6 +1676,18 @@
    "url": "https://panini.com.br/sakamoto-days-15-asakd015r"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Sakamoto Days 15",
+   "volumes": [
+    15
+   ],
+   "preco": 30.73,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525935164"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Sakamoto Days 15",
    "volumes": [
@@ -1778,15 +1773,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Sakamoto Days 15",
+   "titulo": "Sakamoto Days 16",
    "volumes": [
-    15
+    16
    ],
-   "preco": 30.73,
+   "preco": 31.25,
    "preco_lista": 43.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525935164"
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525937701"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1849,18 +1844,6 @@
    "url": "https://tavernadorei.com.br/products/sakamoto-days-vol-16"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Sakamoto Days 16",
-   "volumes": [
-    16
-   ],
-   "preco": 31.25,
-   "preco_lista": 43.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525937701"
-  },
-  {
    "loja": "Mirane Comics",
    "titulo": "Sakamoto Days #01",
    "volumes": [
@@ -1871,6 +1854,18 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/sakamoto-days-16/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Sakamoto Days 17",
+   "volumes": [
+    17
+   ],
+   "preco": 29.61,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525939844"
   },
   {
    "loja": "Loja Panini",
@@ -1931,18 +1926,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/sakamoto-days-17"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Sakamoto Days 17",
-   "volumes": [
-    17
-   ],
-   "preco": 29.61,
-   "preco_lista": 43.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525939844"
   },
   {
    "loja": "Loja Panini",
@@ -2221,6 +2204,18 @@
    "url": "https://leitura.com.br/produto/sakamoto-days-21-yuuto-suzuki-9786562529463"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Sakamoto days 21",
+   "volumes": [
+    21
+   ],
+   "preco": 42.2,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6562529468"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Sakamoto Days 21",
    "volumes": [
@@ -2257,18 +2252,6 @@
    "url": "https://panini.com.br/sakamoto-days-21"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Sakamoto days 21",
-   "volumes": [
-    21
-   ],
-   "preco": 42.2,
-   "preco_lista": 46.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6562529468"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "Sakamoto Days 21",
    "volumes": [
@@ -2293,6 +2276,18 @@
    "url": "https://panini.com.br/sakamoto-days-22"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Sakamoto days 22",
+   "volumes": [
+    22
+   ],
+   "preco": 48.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6562526981"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Sakamoto Days 22",
    "volumes": [
@@ -2303,18 +2298,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/sakamoto-days-22-lv561763/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Sakamoto days 22",
-   "volumes": [
-    22
-   ],
-   "preco": 48.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6562526981"
   },
   {
    "loja": "Leitura",
