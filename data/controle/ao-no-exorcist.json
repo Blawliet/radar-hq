@@ -1,6 +1,6 @@
 {
  "serie": "Blue Exorcist (Ao no Exorcist)",
- "quando": "2026-12-24 03:33",
+ "quando": "2026-12-24 11:54",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -34,6 +34,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/blue-exorcist-vol-01-kazue-kato-9786555948172"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist - Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 34.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555948175"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -114,30 +126,6 @@
    "url": "https://www.capitaoonigiri.com.br/produto/blue-exorcist-vol-1-ao-31-lote-370/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Blue Exorcist vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 12.9,
-   "preco_lista": 49.9,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B07JPJNH4F"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Blue Exorcist - Vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 34.9,
-   "preco_lista": 49.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6555948175"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "Blue Exorcist 1",
    "volumes": [
@@ -182,7 +170,7 @@
    "preco": 12.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8545702558"
   },
   {
@@ -242,7 +230,7 @@
    "preco": 12.9,
    "preco_lista": 364.0,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B07PYXTSX7"
   },
   {
@@ -268,6 +256,18 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/blue-exorcist-vol-18-kato-kazue-9788545703037"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": 12.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B07PZXPGGF"
   },
   {
    "loja": "Mercado Livre",
@@ -314,7 +314,7 @@
    "preco": 12.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B07PYXV4KL"
   },
   {
@@ -494,7 +494,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555940697"
   },
   {
@@ -642,6 +642,18 @@
    "url": "https://leitura.com.br/produto/blue-exorcist-vol-27-kazue-kato-9786555945812"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist - Vol. 27: Edição Brasileira",
+   "volumes": [
+    27
+   ],
+   "preco": 38.03,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555945818"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Blue Exorcist # 27",
    "volumes": [
@@ -664,18 +676,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/blue-exorcist-27/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Blue Exorcist - Vol. 27: Edição Brasileira",
-   "volumes": [
-    27
-   ],
-   "preco": 38.03,
-   "preco_lista": 49.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6555945818"
   },
   {
    "loja": "Taverna do Rei",
@@ -774,6 +774,18 @@
    "url": "https://comicboom.com.br/blue-exorcist-29"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist - Vol. 29: Edição Brasileira",
+   "volumes": [
+    29
+   ],
+   "preco": 34.87,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555947020"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Blue exorcist vol. 29",
    "volumes": [
@@ -808,18 +820,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/blue-exorcist-29/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Blue Exorcist - Vol. 29: Edição Brasileira",
-   "volumes": [
-    29
-   ],
-   "preco": 34.87,
-   "preco_lista": 49.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6555947020"
   },
   {
    "loja": "Amazon Brasil",
@@ -942,6 +942,18 @@
    "url": "https://leitura.com.br/produto/blue-exorcist-vol-32-kazue-kato-9788545718475"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist - Vol. 32: Edição Brasileira",
+   "volumes": [
+    32
+   ],
+   "preco": 43.05,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545718470"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Blue Exorcist 32",
    "volumes": [
@@ -966,18 +978,6 @@
    "url": "https://amorabookstore.com.br/produto/blue-exorcist-32/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Blue Exorcist - Vol. 32: Edição Brasileira",
-   "volumes": [
-    32
-   ],
-   "preco": 41.86,
-   "preco_lista": 49.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8545718470"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Blue Exorcist - Vol. 32 - Kato, Kazue - Editora JBC - Capa Mole",
    "volumes": [
@@ -997,8 +997,8 @@
    ],
    "preco": 49.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8545719302"
   }
  ]
