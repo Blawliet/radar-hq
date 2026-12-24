@@ -1,6 +1,6 @@
 {
  "serie": "Vagabond",
- "quando": "2026-12-24 07:03",
+ "quando": "2026-12-24 11:55",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -34,6 +34,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/vagabond-1-lv393853/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Vagabond Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 35.93,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542603451"
   },
   {
    "loja": "Leitura",
