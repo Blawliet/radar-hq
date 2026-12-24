@@ -1,0 +1,780 @@
+{
+ "serie": "Haikyu!!",
+ "quando": "2026-12-24 07:11",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 01 - Big",
+   "volumes": [
+    1
+   ],
+   "preco": 43.7,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555941294"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Haikyu! vol. 01 - big",
+   "volumes": [
+    1
+   ],
+   "preco": 48.55,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/haikyu-vol-01-big-haruichi-furudate-9786555941296"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Haikyu 1",
+   "volumes": [
+    1
+   ],
+   "preco": 48.9,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/haikyu-1-lv478107/p"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Haikyu!! 1",
+   "volumes": [
+    1
+   ],
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/haikyu-1/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Kit Haikyu Vol. 1 ao 3",
+   "volumes": [
+    1,
+    2,
+    3
+   ],
+   "preco": 149.7,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/kit-haikyu-vol-1-ao-3-7899543576454"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! BIG vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 32.9,
+   "preco_lista": 69.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B099BQPWZM"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Haikyu #22 final",
+   "volumes": [
+    1
+   ],
+   "preco": 94.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/haikyu-01/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Kit Mangás Haikyu!! Big - Vol. 1 Ao 5",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB69554335"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Haikyu!! - Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/haikyu-vol-1-haruichi-furudate-9781421587660"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Kit Mangás Haikyu!! Big Vol. 16 Ao 19",
+   "volumes": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB77140078"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Haikyu!! Vol. 17 - Big",
+   "volumes": [
+    17
+   ],
+   "preco": 46.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/haikyu-vol-17-big-haruichi-furudate-9786555949049"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Haikyu 17",
+   "volumes": [
+    17
+   ],
+   "preco": 48.9,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/haikyu-17-lv537768/p"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Haikyu! #17",
+   "volumes": [
+    17
+   ],
+   "preco": 54.31,
+   "preco_lista": 63.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/haikyu-17"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Haikyu!! Nª 17",
+   "volumes": [
+    17
+   ],
+   "preco": 57.51,
+   "preco_lista": 63.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/haikyu-n-17.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Haikyu - Vol.17",
+   "volumes": [
+    17
+   ],
+   "preco": 63.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/haikyu-big-vol-17"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Haikyu!! 17",
+   "volumes": [
+    17
+   ],
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/haikyu-17/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! BIG vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 32.9,
+   "preco_lista": 69.9,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0GHPD1V81"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 17 - Big",
+   "volumes": [
+    17
+   ],
+   "preco": 46.45,
+   "preco_lista": 69.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/655594904X"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Haikyu #01",
+   "volumes": [
+    17
+   ],
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/haikyu-17/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 18 - Big",
+   "volumes": [
+    18
+   ],
+   "preco": 42.57,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555949686"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Haikyu!! vol. 18 - big",
+   "volumes": [
+    18
+   ],
+   "preco": 48.59,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/haikyu-vol-18-big-haruichi-furudate-9786555949681"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Haikyu 18",
+   "volumes": [
+    18
+   ],
+   "preco": 48.9,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/haikyu-18-lv541155/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Haikyu!! Nª 18",
+   "volumes": [
+    18
+   ],
+   "preco": 62.91,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/haikyu-n-18.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Haikyu - Vol.18",
+   "volumes": [
+    18
+   ],
+   "preco": 63.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/haikyu-vol-18"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Haikyu!! 18",
+   "volumes": [
+    18
+   ],
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/haikyu-18/"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Combo Haikyu!! Com 18 Volumes",
+   "volumes": [
+    18
+   ],
+   "preco": 1034.91,
+   "preco_lista": 1149.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/colecao-haikyu-com-5-volumes.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! BIG vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": 32.9,
+   "preco_lista": 69.9,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0GHPTKCPW"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Haikyu #01",
+   "volumes": [
+    18
+   ],
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/haikyu-18/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 19 - Big",
+   "volumes": [
+    19
+   ],
+   "preco": 46.13,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545715102"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Haikyu 19",
+   "volumes": [
+    19
+   ],
+   "preco": 48.9,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/haikyu-19-lv545620/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Haikyu!! vol. 19 - big",
+   "volumes": [
+    19
+   ],
+   "preco": 51.27,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Ouvidor",
+   "url": "https://leitura.com.br/produto/haikyu-vol-19-big-haruichi-furudate-9788545715108"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Haikyu!! Nª 19",
+   "volumes": [
+    19
+   ],
+   "preco": 62.91,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/haikyu-n-19.html"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Haikyu! #19",
+   "volumes": [
+    19
+   ],
+   "preco": 63.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/haikyu-19"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Haikyu - Vol.19",
+   "volumes": [
+    19
+   ],
+   "preco": 63.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/haikyu-vol-19"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Haikyu!! 19",
+   "volumes": [
+    19
+   ],
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/haikyu-19/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! BIG vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": 32.9,
+   "preco_lista": 69.9,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0GHPRL8CF"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Haikyu #01",
+   "volumes": [
+    19
+   ],
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/haikyu-19-1qycz/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Haikyu!! Vol. 19 - Big - Português",
+   "volumes": [
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71545352"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Haikyu!! vol. 20 - big",
+   "volumes": [
+    20
+   ],
+   "preco": 47.93,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/haikyu-vol-20-big-haruichi-furudate-9788545715542"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Haikyu 20",
+   "volumes": [
+    20
+   ],
+   "preco": 48.9,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/haikyu-20-lv547432/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Haikyu!! Nª 20",
+   "volumes": [
+    20
+   ],
+   "preco": 62.91,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/haikyu-n-20.html"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Haikyu! #20",
+   "volumes": [
+    20
+   ],
+   "preco": 63.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/haikyu-20"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Haikyu!! 20",
+   "volumes": [
+    20
+   ],
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/haikyu-20/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 20 - Big",
+   "volumes": [
+    20
+   ],
+   "preco": 48.56,
+   "preco_lista": 69.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8545715544"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    20
+   ],
+   "preco": 78.8,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/haikyu-20-ma405/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Haikyu!! Vol. 20 - Big - Vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB68668041"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 21 - BIG",
+   "volumes": [
+    21
+   ],
+   "preco": 46.45,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545717164"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Haikyu!! Vol. 21 - BIG",
+   "volumes": [
+    21
+   ],
+   "preco": 48.53,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/haikyu-vol-21-big-haruichi-furudate-9788545717164"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Haikyu 21",
+   "volumes": [
+    21
+   ],
+   "preco": 48.9,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/haikyu-21-lv553684/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 21 - Big",
+   "volumes": [
+    21
+   ],
+   "preco": 55.95,
+   "preco_lista": 58.89,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HNTC1Z7F"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Haikyu!! Nª 21",
+   "volumes": [
+    21
+   ],
+   "preco": 62.91,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/haikyu-n-22.html"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Haikyu! #21",
+   "volumes": [
+    21
+   ],
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/haikyu-21"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Haikyu!! 21",
+   "volumes": [
+    21
+   ],
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/haikyu-21/"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Haikyu #01",
+   "volumes": [
+    21
+   ],
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/haikyu-21/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Haikyu!! Vol. 21 - BIG - Furudate, Haruichi - Editora JBC - Capa Mole",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB69762101"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Haikyu 22",
+   "volumes": [
+    22
+   ],
+   "preco": 66.4,
+   "preco_lista": 94.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/haikyu-22-lv556765/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Haikyu!! vol. 22 - big",
+   "volumes": [
+    22
+   ],
+   "preco": 85.41,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/haikyu-vol-22-big-haruichi-furudate-9788545717904"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 22 - BIG",
+   "volumes": [
+    22
+   ],
+   "preco": 49.9,
+   "preco_lista": 94.9,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HR6JL46V"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 22 - BIG",
+   "volumes": [
+    22
+   ],
+   "preco": 73.82,
+   "preco_lista": 94.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8545717903"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Haikyu!! 22",
+   "volumes": [
+    22
+   ],
+   "preco": 94.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/haikyu-22/"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Haikyu #01",
+   "volumes": [
+    22
+   ],
+   "preco": 94.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "JSON-LD diz outofstock",
+   "url": "https://miranecomics.com.br/produtos/haikyu-22-m1249/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Haikyu!! vol. 22 - big - Furudate, Haruichi - Companhia das Letras - Capa Mole",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB75682995"
+  }
+ ]
+}
