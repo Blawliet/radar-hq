@@ -934,14 +934,14 @@
  },
  "baltimore": {
   "nome": "Baltimore",
-  "total": 3,
+  "total": 2,
   "inicio": 1,
   "tenho": "1-2",
   "planilha": "",
   "editora": "Mythos",
   "tipo": "hq",
   "parada": false,
-  "aprox": true,
+  "aprox": false,
   "catalogo": true
  },
  "ken-parker": {
@@ -996,7 +996,7 @@
   "nome": "Gantz",
   "total": 37,
   "inicio": 1,
-  "tenho": "1-19",
+  "tenho": "1-18",
   "planilha": "",
   "editora": "Panini",
   "tipo": "mangá",

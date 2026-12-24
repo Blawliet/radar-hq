@@ -45,10 +45,26 @@ EXTRAS = {
     "devilman": {1: ["https://www.amazon.com.br/Devilman-edi%C3%A7%C3%A3o-Hist%C3%B3rica-Go-Nagai/dp/8583622582"]},
     "saga-lanterna-verde": {1: ["https://www.amazon.com.br/Saga-do-Lanterna-Verde/dp/6525928060"]},
     "saga-flash": {1: ["https://www.amazon.com.br/Saga-do-Flash-01/dp/6525912024"]},
+    # capas conferidas pelo Bruno em 24/12 (chapadas, edição certa)
+    "aquaman-johns": {1: ["https://www.amazon.com.br/dp/6525906768", "https://capas.leitura.com.br/300/9786525906768.jpg"]},
+    "baltimore": {1: ["https://capas.leitura.com.br/300/9786559517237.jpg", "https://www.amazon.com.br/dp/6559517233"], 2: ["https://capas.leitura.com.br/300/9786585739207.jpg", "https://www.amazon.com.br/dp/6585739205"]},
+    "devilman": {1: ["https://cdn.awsli.com.br/2500x2500/54/54752/produto/42083986/a2d4c298fa.jpg"]},
+    "flash-johns": {1: ["https://www.amazon.com.br/dp/655960666X"]},
+    "gantz": {1: ["https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/67669/GANTZ_A1_1393107976B.jpg"]},
+    "gatilho": {1: ["https://pipocaenanquim.com.br/media/catalog/product/cache/8ba61e6f43935f01927e65d3d5c2ff7a/9/1/91nkde7kyl_wq3lfe038wjx8xqp.jpeg"]},
+    "jujutsu-kaisen": {1: ["https://panini.com.br/jujutsu-kaisen-batalha-de-feiticeiros-vol-1-amjuk001r10", "https://d14d9vp3wdof84.cloudfront.net/image/589816272436/image_ate1a25se53svd0k05soqq1f1d/-S265-FWEBP"]},
+    "lv-av-absoluta": {1: ["https://www.amazon.com.br/dp/6525911354", "https://capas.leitura.com.br/300/9786525911359.jpg"]},
+    "procurador": {1: ["https://pipocaenanquim.com.br/media/catalog/product/cache/8ba61e6f43935f01927e65d3d5c2ff7a/7/1/71zcogjgjll_werugzb439ak3ara_1.jpeg"]},
+    "ping-pong": {1: ["https://static.estantevirtual.com.br/book/00/06Q-2197-000/06Q-2197-000_detail1.jpg", "https://capas.leitura.com.br/300/9786555942149.jpg"]},
+    "saga-bkv": {1: ["https://static.estantevirtual.com.br/book/00/FWJ-8096-000/FWJ-8096-000_detail1.jpg", "https://capas.leitura.com.br/300/9788575326367.jpg"]},
+    "thorgal": {1: ["https://pipocaenanquim.com.br/media/catalog/product/cache/8ba61e6f43935f01927e65d3d5c2ff7a/t/h/thorgal_site_1.jpg"]},
+    "uzumaki": {1: ["https://static.estantevirtual.com.br/book/00/U5G-9144-000/U5G-9144-000_detail1.jpg", "https://capas.leitura.com.br/300/9786555142822.jpg"]},
+    "vagabond": {1: ["https://panini.com.br/vagabond-vol-1-amabp001r6"]},
     "terra-das-gemas": {1: ["https://www.amazon.com.br/Terra-das-Gemas-Houseki-Kuni/dp/6586799872"]},
 }
 CAB = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
                      "Chrome/131.0 Safari/537.36", "Accept-Language": "pt-BR,pt;q=0.9"}
+IMAGEM = re.compile(r"\.(?:jpe?g|png|webp)(?:\?|$)|cloudfront\.net/image/|/remote/\d+/", re.I)
 RUIM = re.compile(r"logo|leitura-og|placeholder|sem-imagem|no-image|banner|favicon|sprite", re.I)
 
 
@@ -109,6 +125,11 @@ def main():
                     continue
                 ok = None
                 for url in urls[:5]:
+                    if IMAGEM.search(url):          # link direto da imagem
+                        if baixar(cliente, url, destino):
+                            ok = url
+                            break
+                        continue
                     r = f.get(url)
                     if r.status != 200 or not r.html:
                         r = f.get_render(url)

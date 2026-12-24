@@ -82,6 +82,7 @@ if os.path.exists(R + "one-piece-3em1.json"):
         vols = [v for v in a["volumes"] if v in EXTRA_3EM1]
         if len(a["volumes"]) != 1 or not vols: continue
         n = vols[0]; m = a["motivo"] or ""
+        if str(n) not in a["titulo"]: continue          # página que virou outro produto
         sit = "Em estoque" if a["disponivel"] else "Conferir no site" if ("estrangeira" in m or m.startswith("ML: página do produto")) else "Esgotado"
         loja = a["loja"].replace("Amazon Brasil", "Amazon")
         rows.append(dict(serie="one-piece", volume=1000 + n, volumes=f"3 em 1 vol. {n}", tipo="avulso", loja=loja,

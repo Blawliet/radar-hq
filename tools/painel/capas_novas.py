@@ -22,7 +22,7 @@ SAIDA = RAIZ / "data" / "painel" / "capas_novas"
 
 
 # capas baixadas que vieram erradas (conferidas à mão): nunca subir
-ERRADAS = {"black-clover-16", "black-clover-27", "black-clover-34", "druuna-02", "dr-stone-01", "devilman-01", "thorgal-01", "thorgal-04", "ping-pong-01", "aquaman-johns-01", "lv-av-absoluta-01", "flash-johns-01", "gantz-01", "gantz-21", "gantz-26", "gantz-27"}
+ERRADAS = {"black-clover-16", "black-clover-27", "black-clover-34", "druuna-02", "dr-stone-01", "thorgal-04", "gantz-21", "gantz-26", "gantz-27"}
 
 
 # volumes do painel que têm a capa baixada com outro nome (One Piece 3 em 1 dentro do One Piece)
@@ -35,6 +35,8 @@ def preparar(origem: Path, destino: Path) -> None:
     caixa = ImageChops.difference(im, fundo).convert("L").point(lambda p: 255 if p > 18 else 0).getbbox()
     if caixa and (caixa[2] - caixa[0]) * (caixa[3] - caixa[1]) > 0.3 * im.size[0] * im.size[1]:
         im = im.crop(caixa)
+    if im.size[0] > im.size[1] * 1.2:
+        im = im.crop((im.size[0] // 2, 0, im.size[0], im.size[1]))
     im = im.resize((240, round(im.size[1] * 240 / im.size[0])), Image.LANCZOS)
     destino.parent.mkdir(parents=True, exist_ok=True)
     im.save(destino, quality=82)
