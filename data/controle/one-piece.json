@@ -1,0 +1,283 @@
+{
+ "serie": "One Piece",
+ "quando": "2026-12-24 07:07",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One Piece Episode A Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 24.57,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525942470"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "One piece vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 34.92,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/one-piece-vol-1-eiichiro-oda-9788573516975"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "One piece: blue deep - 1",
+   "volumes": [
+    1
+   ],
+   "preco": 37.42,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/one-piece-blue-deep-1-oda-eiichiro-9788542624885"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "One Piece: Aventura Escolar 01",
+   "volumes": [
+    1
+   ],
+   "preco": 39.08,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/one-piece-aventura-escolar-01-kouji-souhei-9786525947945"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "One Piece #01",
+   "volumes": [
+    1
+   ],
+   "preco": 41.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/one-piece-1"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "One Piece #112",
+   "volumes": [
+    1
+   ],
+   "preco": 41.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Nuvemshop variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://miranecomics.com.br/produtos/one-piece-01/"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "One Piece Episode A Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 44.9,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/one-piece-episode-a-vol--01-1003266908/p"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "One Piece Episode A #1",
+   "volumes": [
+    1
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/one-piece-episode-a-1"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "One Piece Episode A - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/one-piece-episode-a-vol-01"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "One Piece Episode A #02",
+   "volumes": [
+    1
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Nuvemshop variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://miranecomics.com.br/produtos/one-piece-episode-a-01/"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "One Piece: Aventura Escolar #01",
+   "volumes": [
+    1
+   ],
+   "preco": 46.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/one-piece-aventura-escolar-01"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "One Piece Receitas Piratas 01",
+   "volumes": [
+    1
+   ],
+   "preco": 99.9,
+   "preco_lista": 99.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/one-piece-receitas-piratas-01-aoplr001r3"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Almofada 2 Em 1 Manta Com Zíper One Piece",
+   "volumes": [
+    1
+   ],
+   "preco": 188.9,
+   "preco_lista": 209.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/almofada-2-em-1-manta-com-ziper-one-piece-br005117/p"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Pack: One Piece Vol. 1 ao 5",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "preco": 209.5,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/pack-one-piece-vol-1-ao-5"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Wanted! Nº 01 ( ONE PIECE)",
+   "volumes": [
+    1
+   ],
+   "preco": 299.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/wanted-n-01.html"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "One Piece - Monkey D. Luffy (Romance Dawn Vol. 1) - Banpresto",
+   "volumes": [
+    1
+   ],
+   "preco": 349.9,
+   "preco_lista": 349.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/one-piece---monkey-d--luffy--romance-dawn-vol--1----banpresto-in035067/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One Piece - vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 10.9,
+   "preco_lista": 30.0,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/B07S1P3XDZ"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One piece vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 35.36,
+   "preco_lista": 41.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/8573516976"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "One Piece Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 41.9,
+   "preco_lista": 41.9,
+   "disponivel": false,
+   "motivo": "não entrega em São Paulo (só retirada em loja física)",
+   "url": "https://secure.rihappy.com.br/one-piece-vol--01-1003316072/p"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "One Piece Aventura Escolar 1",
+   "volumes": [
+    1
+   ],
+   "preco": 46.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/one-piece-aventura-escolar-1/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Adesivos de tatuagem temporária hidrotransferíveis One Piece One Piece White One Piece 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB38226668"
+  }
+ ]
+}
