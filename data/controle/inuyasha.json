@@ -1,6 +1,6 @@
 {
  "serie": "Inuyasha (Wideban)",
- "quando": "2026-12-23 11:47",
+ "quando": "2026-12-24 02:46",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -514,7 +514,7 @@
    "volumes": [
     12
    ],
-   "preco": 68.41,
+   "preco": 68.39,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -617,6 +617,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB47058145"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Inuyasha Vol. 15 - Wideban: Edição Brasileira",
+   "volumes": [
+    15
+   ],
+   "preco": 61.64,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555948833"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Inuyasha Vol. 15 - Wideban",
    "volumes": [
@@ -627,18 +639,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de DF - Park Shopping",
    "url": "https://leitura.com.br/produto/inuyasha-vol-15-wideban-rumiko-takahashi-9786555948837"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Inuyasha Vol. 15 - Wideban: Edição Brasileira",
-   "volumes": [
-    15
-   ],
-   "preco": 62.62,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555948833"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1018,7 +1018,7 @@
    "volumes": [
     21
    ],
-   "preco": 74.09,
+   "preco": 80.9,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1095,18 +1095,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/inuyasha-22---wideban-lv561890/p"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Inuyasha Vol. 22 - Wideban",
-   "volumes": [
-    22
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/inuyasha-vol-22-wideban-rumiko-takahashi-9788545719663"
   }
  ]
 }
