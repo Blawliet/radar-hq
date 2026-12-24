@@ -1574,6 +1574,361 @@
     "caneca",
     "chaveiro"
    ]
+  },
+  "monster": {
+   "nome": "Monster (Kanzenban)",
+   "chave": "monster",
+   "chaves": [
+    "monster"
+   ],
+   "exige": [
+    "kanzenban|kanzemban"
+   ],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "monster kanzenban"
+   ],
+   "por_volume": "monster kanzenban {n}",
+   "evitar": [
+    "hunter",
+    "energetico",
+    "high",
+    "musume",
+    "girl",
+    "jam",
+    "funko",
+    "pelucia",
+    "camiseta",
+    "caneca",
+    "chaveiro"
+   ]
+  },
+  "ping-pong": {
+   "nome": "Ping Pong",
+   "chave": "ping pong",
+   "chaves": [
+    "ping pong"
+   ],
+   "exige": [],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "ping pong"
+   ],
+   "por_volume": "ping pong {n}",
+   "evitar": [
+    "mesa",
+    "raquete",
+    "bola",
+    "rede",
+    "funko",
+    "pelucia",
+    "camiseta",
+    "caneca",
+    "chaveiro"
+   ]
+  },
+  "blade": {
+   "nome": "Blade: A Lâmina do Imortal",
+   "chave": "blade",
+   "chaves": [
+    "blade"
+   ],
+   "exige": [
+    "imortal"
+   ],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "blade a lâmina do imortal"
+   ],
+   "por_volume": "blade a lâmina do imortal {n}",
+   "evitar": [
+    "funko",
+    "pelucia",
+    "camiseta",
+    "caneca",
+    "chaveiro"
+   ]
+  },
+  "kaguya": {
+   "nome": "Kaguya-sama: Love is War",
+   "chave": "kaguya",
+   "chaves": [
+    "kaguya"
+   ],
+   "exige": [],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "kaguya sama love is war"
+   ],
+   "por_volume": "kaguya sama love is war {n}",
+   "evitar": [
+    "novel",
+    "doujin",
+    "funko",
+    "pelucia",
+    "camiseta",
+    "caneca",
+    "chaveiro"
+   ]
+  },
+  "death-note-black": {
+   "nome": "Death Note (Black Edition)",
+   "chave": "death note",
+   "chaves": [
+    "death note"
+   ],
+   "exige": [
+    "black"
+   ],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "death note black edition"
+   ],
+   "por_volume": "death note black edition {n}",
+   "evitar": [
+    "short stories",
+    "caderno",
+    "cosplay",
+    "funko",
+    "funko",
+    "pelucia",
+    "camiseta",
+    "caneca",
+    "chaveiro"
+   ]
+  },
+  "old-boy": {
+   "nome": "Old Boy",
+   "chave": "old boy",
+   "chaves": [
+    "old boy",
+    "oldboy"
+   ],
+   "exige": [],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "old boy"
+   ],
+   "por_volume": "old boy {n}",
+   "evitar": [
+    "dvd",
+    "blu",
+    "filme",
+    "funko",
+    "pelucia",
+    "camiseta",
+    "caneca",
+    "chaveiro"
+   ]
+  },
+  "yan": {
+   "nome": "Yan",
+   "chave": "yan ",
+   "chaves": [
+    "yan "
+   ],
+   "exige": [
+    "vol|volume|comix|manhua"
+   ],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "yan"
+   ],
+   "por_volume": "yan {n}",
+   "evitar": [
+    "funko",
+    "pelucia",
+    "camiseta",
+    "caneca",
+    "chaveiro",
+    "lianke",
+    "yang",
+    "china",
+    "cantor"
+   ]
+  },
+  "uzumaki": {
+   "nome": "Uzumaki (volume único)",
+   "chave": "uzumaki",
+   "chaves": [
+    "uzumaki"
+   ],
+   "exige": [],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "uzumaki junji ito"
+   ],
+   "por_volume": "uzumaki junji ito {n}",
+   "evitar": [
+    "naruto",
+    "boruto",
+    "funko",
+    "pelucia",
+    "camiseta",
+    "caneca",
+    "chaveiro"
+   ]
+  },
+  "incal": {
+   "nome": "Todo Incal",
+   "chave": "incal",
+   "chaves": [
+    "incal"
+   ],
+   "exige": [],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "todo incal"
+   ],
+   "por_volume": "todo incal {n}",
+   "evitar": [
+    "antes do incal",
+    "depois do incal",
+    "final incal",
+    "funko",
+    "pelucia",
+    "camiseta",
+    "caneca",
+    "chaveiro"
+   ]
+  },
+  "metabaroes": {
+   "nome": "A Casta dos Metabarões",
+   "chave": "metabaroes",
+   "chaves": [
+    "metabaroes",
+    "metabarões"
+   ],
+   "exige": [],
+   "faltam": [
+    1,
+    3,
+    4,
+    5
+   ],
+   "consultas": [
+    "a casta dos metabarões"
+   ],
+   "por_volume": "a casta dos metabarões {n}",
+   "evitar": [
+    "funko",
+    "pelucia",
+    "camiseta",
+    "caneca",
+    "chaveiro"
+   ]
+  },
+  "tmnt-classico": {
+   "nome": "Tartarugas Ninja: Coleção Clássica",
+   "chave": "tartarugas ninja",
+   "chaves": [
+    "tartarugas ninja"
+   ],
+   "exige": [
+    "classica"
+   ],
+   "faltam": [
+    1
+   ],
+   "consultas": [
+    "tartarugas ninja coleção clássica"
+   ],
+   "por_volume": "tartarugas ninja coleção clássica {n}",
+   "evitar": [
+    "absoluta",
+    "ultimo ronin",
+    "power rangers",
+    "boneco",
+    "funko",
+    "funko",
+    "pelucia",
+    "camiseta",
+    "caneca",
+    "chaveiro"
+   ]
+  },
+  "thorgal": {
+   "nome": "Thorgal",
+   "chave": "thorgal",
+   "chaves": [
+    "thorgal"
+   ],
+   "exige": [],
+   "faltam": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "consultas": [
+    "thorgal"
+   ],
+   "por_volume": "thorgal {n}",
+   "evitar": [
+    "saga",
+    "mundos de thorgal",
+    "kriss",
+    "louve",
+    "jovem",
+    "funko",
+    "pelucia",
+    "camiseta",
+    "caneca",
+    "chaveiro"
+   ]
+  },
+  "blueberry": {
+   "nome": "Blueberry",
+   "chave": "blueberry",
+   "chaves": [
+    "blueberry"
+   ],
+   "exige": [],
+   "faltam": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "consultas": [
+    "blueberry"
+   ],
+   "por_volume": "blueberry {n}",
+   "evitar": [
+    "cha",
+    "geleia",
+    "fruta",
+    "mirtilo",
+    "perfume",
+    "vape",
+    "funko",
+    "pelucia",
+    "camiseta",
+    "caneca",
+    "chaveiro"
+   ]
   }
  },
  "titulos": {
@@ -1721,6 +2076,49 @@
   ],
   "paper-girls": [
    "Paper Girls"
+  ],
+  "monster": [
+   "Monster Kanzenban",
+   "Monster - Kanzenban"
+  ],
+  "ping-pong": [
+   "Ping Pong"
+  ],
+  "blade": [
+   "Blade - A Lâmina do Imortal",
+   "Blade A Lâmina do Imortal"
+  ],
+  "kaguya": [
+   "Kaguya-sama: Love is War",
+   "Kaguya Sama"
+  ],
+  "death-note-black": [
+   "Death Note Black Edition"
+  ],
+  "old-boy": [
+   "Old Boy"
+  ],
+  "yan": [
+   "Yan"
+  ],
+  "uzumaki": [
+   "Uzumaki Junji Ito",
+   "Uzumaki"
+  ],
+  "incal": [
+   "Todo Incal"
+  ],
+  "metabaroes": [
+   "A Casta dos Metabarões"
+  ],
+  "tmnt-classico": [
+   "Tartarugas Ninja: Coleção Clássica"
+  ],
+  "thorgal": [
+   "Thorgal"
+  ],
+  "blueberry": [
+   "Blueberry"
   ]
  }
 }

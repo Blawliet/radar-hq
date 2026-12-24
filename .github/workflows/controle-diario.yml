@@ -43,7 +43,9 @@ jobs:
                 boku-no-hero, hokuto-no-ken, fruits-basket-colecionador, citrus, ancient-magus-bride, saga-bkv,
                 druuna, rei-spawn, spawn-pistoleiro, lji-luxo, hellboy-omnibus, jojo-battle-tendency,
                 ataque-titas, bleach, vagabond, slam-dunk, dragon-ball, one-piece, demon-slayer,
-                berserk, fullmetal, haikyu, devilman, akira, paper-girls]
+                berserk, fullmetal, haikyu, devilman, akira, paper-girls,
+                monster, ping-pong, blade, kaguya, death-note-black, old-boy, yan,
+                uzumaki, incal, metabaroes, tmnt-classico, thorgal, blueberry]
     env:
       TZ: America/Sao_Paulo
     steps:
