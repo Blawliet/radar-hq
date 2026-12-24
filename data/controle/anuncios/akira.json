@@ -1,6 +1,6 @@
 {
  "serie": "Akira",
- "quando": "2026-12-24 12:13",
+ "quando": "2026-12-24 13:29",
  "achados": [
   {
    "loja": "Enjoei",
@@ -49,18 +49,6 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/livro-akira-volume-1-katsuhiro-otomo-154176212"
-  },
-  {
-   "loja": "Enjoei",
-   "titulo": "mangá akira volume 1 katsuhiro otomo",
-   "preco": 62.0,
-   "volumes": [
-    1
-   ],
-   "volumes_txt": "1",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/manga-akira-volume-1-katsuhiro-otomo-156389089"
   },
   {
    "loja": "Enjoei",
@@ -116,6 +104,22 @@
   },
   {
    "loja": "Enjoei",
+   "titulo": "mangá akira original volumes 1 6 7 8 9",
+   "preco": 350.0,
+   "volumes": [
+    1,
+    6,
+    7,
+    8,
+    9
+   ],
+   "volumes_txt": "1, 6, 7, 8, 9",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/manga-akira-original-volumes-1-6-7-8-9-149234597"
+  },
+  {
+   "loja": "Enjoei",
    "titulo": "coleção mangá akira volumes 1 a 6",
    "preco": 498.0,
    "volumes": [
@@ -146,19 +150,6 @@
   },
   {
    "loja": "Enjoei",
-   "titulo": "lote 5 revistas akira katsuhiro otomo editora globo edições 5, 8, 9,11,12",
-   "preco": 174.0,
-   "volumes": [
-    5,
-    8
-   ],
-   "volumes_txt": "5, 8",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/lote-5-revistas-akira-katsuhiro-otomo-editora-globo-edicoes-5-8-9-11-12-156931232"
-  },
-  {
-   "loja": "Enjoei",
    "titulo": "quadrinho akira katsuhiro otomo nº 8",
    "preco": 50.0,
    "volumes": [
@@ -183,15 +174,15 @@
   },
   {
    "loja": "Enjoei",
-   "titulo": "livro akira n.11 katsuhiro otomo",
-   "preco": 122.0,
+   "titulo": "mangá tutor hitman reborn! vol 29 akira amano",
+   "preco": 50.0,
    "volumes": [
-    11
+    29
    ],
-   "volumes_txt": "11",
+   "volumes_txt": "29",
    "novo": false,
    "uf": "",
-   "url": "https://www.enjoei.com.br/p/livro-akira-n-11-katsuhiro-otomo-156676939"
+   "url": "https://www.enjoei.com.br/p/manga-tutor-hitman-reborn-vol-29-akira-amano-157435786"
   }
  ]
 }
