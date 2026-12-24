@@ -1,6 +1,6 @@
 {
  "serie": "Noragami",
- "quando": "2026-12-23 11:14",
+ "quando": "2026-12-24 02:28",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -224,7 +224,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/8542605195"
   },
   {
@@ -556,18 +556,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB30057219"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Noragami vol. 8",
-   "volumes": [
-    8
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/noragami-vol-8-adachitoka-9788542608182"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami # 08",
    "volumes": [
@@ -576,7 +564,7 @@
    "preco": 19.7,
    "preco_lista": 19.7,
    "disponivel": true,
-   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/noragami--0814006018/p"
   },
   {
@@ -602,6 +590,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/noragami-vol-08"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Noragami vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/7 Lagoas - Sete Lagoas",
+   "url": "https://leitura.com.br/produto/noragami-vol-8-adachitoka-9788542608182"
   },
   {
    "loja": "Rika Comic Shop",
@@ -770,6 +770,20 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--10--reimpressao--14009005/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Noragami Vol. 12 + Noragami Vol. 10 + Noragami vol. 11",
+   "volumes": [
+    10,
+    11,
+    12
+   ],
+   "preco": 85.9,
+   "preco_lista": 90.42,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9GRWRL"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1401,7 +1415,7 @@
    "volumes": [
     17
    ],
-   "preco": 28.96,
+   "preco": 28.85,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1586,18 +1600,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB68177851"
-  },
-  {
-   "loja": "Rika Comic Shop",
-   "titulo": "Noragami # 21",
-   "volumes": [
-    21
-   ],
-   "preco": 21.5,
-   "preco_lista": 21.5,
-   "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
-   "url": "https://www.rika.com.br/noragami--21-14007059/p"
   },
   {
    "loja": "Comix Book Shop",
@@ -1841,11 +1843,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Disney Twisted Wonderland - O mangá – Livro de Savanaclaw #01",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     26
    ],
-   "preco": 49.9,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1889,7 +1891,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     27
    ],
