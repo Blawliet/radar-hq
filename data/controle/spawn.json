@@ -1,6 +1,6 @@
 {
  "serie": "Spawn (mensal)",
- "quando": "2026-12-23 11:20",
+ "quando": "2026-12-24 02:28",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -48,6 +48,20 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B000KD30PE"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Spawn Vol. 11 + Spawn Vol. 09 + Spawn Vol. 10",
+   "volumes": [
+    9,
+    10,
+    11
+   ],
+   "preco": 101.27,
+   "preco_lista": 106.6,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9G5QCW"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -255,6 +269,18 @@
    "url": "https://www.livrariascuritiba.com.br/spawn-13-lv556319/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 43.82,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525952476"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Spawn vol. 13",
    "volumes": [
@@ -265,18 +291,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/spawn-vol-13-todd-mcfarlane-9786525952475"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": 44.82,
-   "preco_lista": 47.18,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525952476"
   },
   {
    "loja": "Loja Panini",
@@ -370,18 +384,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Spawn #17 : Reflections Part Two (Image Comics)",
-   "volumes": [
-    17
-   ],
-   "preco": 599.0,
-   "preco_lista": 55.9,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B000VI4JU8"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Spawn Origins Vol 17 TP by McFarlane, Todd, Holguin, Brian (2013) Paperback",
    "volumes": [
     17
@@ -405,18 +407,6 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0HM965Q6P"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn #18 : Reflections Part Three (Image Comics)",
-   "volumes": [
-    18
-   ],
-   "preco": 692.0,
-   "preco_lista": 64.58,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B000VI4K7K"
   },
   {
    "loja": "Amazon Brasil",
@@ -492,20 +482,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Coleção Spawn Vol. 24 + Spawn Vol. 25 + Spawn Vol. 23",
-   "volumes": [
-    23,
-    24,
-    25
-   ],
-   "preco": 154.59,
-   "preco_lista": 162.73,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9N9QCM"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Spawn No. 25",
    "volumes": [
     25
@@ -527,18 +503,6 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B002YB9U68"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn - Volume 25",
-   "volumes": [
-    25
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem preço",
-   "url": "https://www.amazon.com.br/dp/B0DY98XJ36"
   },
   {
    "loja": "Amazon Brasil",
