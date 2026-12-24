@@ -1,6 +1,6 @@
 {
  "serie": "Old Boy",
- "quando": "2026-12-24 10:22",
+ "quando": "2026-12-24 12:00",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -58,6 +58,18 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/650130315X"
+  },
+  {
+   "loja": "Comix Zone",
+   "titulo": "Old Boy vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 129.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo + JSON-LD instock",
+   "url": "https://comixzone.com.br/produto/old-boy-vol-1/"
   },
   {
    "loja": "Comix Book Shop",
