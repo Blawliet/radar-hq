@@ -1,0 +1,99 @@
+{
+ "serie": "Monster (Kanzenban)",
+ "quando": "2026-12-24 10:23",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Monster Kanzenban 1",
+   "volumes": [
+    1
+   ],
+   "preco": 82.4,
+   "preco_lista": 109.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/monster-kanzenban-1-lv458547/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Monster kanzenban vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 87.92,
+   "preco_lista": 109.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542627199"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Monster kanzenban vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 91.58,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/monster-kanzenban-vol-1-urasawa-naoki-9788542627190"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Monster - Kanzenban # 1 (Capa Dura)",
+   "volumes": [
+    1
+   ],
+   "preco": 201.6,
+   "preco_lista": 201.6,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/monster---kanzenban--1-14007744/p"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Monster Kanzenban 1",
+   "volumes": [
+    1
+   ],
+   "preco": 60.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/monster-kanzenban-1/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Monster Kanzenban - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 109.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/monster-kanzenban-vol-01"
+  }
+ ]
+}
