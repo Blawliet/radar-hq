@@ -1,6 +1,6 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-24 02:49",
+ "quando": "2026-12-24 11:36",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -358,17 +358,6 @@
   },
   {
    "item": "batman-padroes-sombrios",
-   "loja": "Amazon Brasil",
-   "titulo": "Batman: padrões sombrios vol. 02",
-   "volume": 2,
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525951577"
-  },
-  {
-   "item": "batman-padroes-sombrios",
    "loja": "Leitura",
    "titulo": "Batman: padrões sombrios vol. 02",
    "volume": 2,
@@ -377,6 +366,17 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/batman-padroes-sombrios-vol-02-hayden-sherman-9786525951577"
+  },
+  {
+   "item": "batman-padroes-sombrios",
+   "loja": "Amazon Brasil",
+   "titulo": "Batman: padrões sombrios vol. 02",
+   "volume": 2,
+   "preco": 49.78,
+   "preco_lista": 52.4,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525951577"
   },
   {
    "item": "batman-padroes-sombrios",
@@ -557,6 +557,17 @@
   {
    "item": "dylan-dog-omnibus",
    "loja": "Loja Mythos",
+   "titulo": "DYLAN DOG OMNIBUS VOL. 04",
+   "volume": 4,
+   "preco": 97.44,
+   "preco_lista": 149.9,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-04-novembro2025"
+  },
+  {
+   "item": "dylan-dog-omnibus",
+   "loja": "Loja Mythos",
    "titulo": "DYLAN DOG OMNIBUS VOL. 05",
    "volume": 5,
    "preco": 103.94,
@@ -564,6 +575,17 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-05-fevereiro2026"
+  },
+  {
+   "item": "dylan-dog-omnibus",
+   "loja": "Amazon Brasil",
+   "titulo": "Dylan Dog omnibus vol. 4: Memórias do invisível",
+   "volume": 4,
+   "preco": 105.29,
+   "preco_lista": 149.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559517616"
   },
   {
    "item": "dylan-dog-omnibus",
@@ -590,17 +612,6 @@
   {
    "item": "dylan-dog-omnibus",
    "loja": "Amazon Brasil",
-   "titulo": "Dylan Dog omnibus vol. 4: Memórias do invisível",
-   "volume": 4,
-   "preco": 149.9,
-   "preco_lista": 37.49,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559517616"
-  },
-  {
-   "item": "dylan-dog-omnibus",
-   "loja": "Amazon Brasil",
    "titulo": "Combo Dylan Dog Omnibus Vol. 5 + Dylan Dog Omnibus Vol. 3 + Dylan Dog",
    "volume": 5,
    "preco": 358.3,
@@ -608,17 +619,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9F3BFL"
-  },
-  {
-   "item": "dylan-dog-omnibus",
-   "loja": "Loja Mythos",
-   "titulo": "DYLAN DOG OMNIBUS VOL. 04",
-   "volume": 4,
-   "preco": 97.44,
-   "preco_lista": 149.9,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-04-novembro2025"
   },
   {
    "item": "dylan-dog-omnibus",
@@ -710,6 +710,17 @@
   },
   {
    "item": "fantasma-fase-dc",
+   "loja": "Loja Mythos",
+   "titulo": "O FANTASMA ? A FASE DC",
+   "volume": null,
+   "preco": 168.94,
+   "preco_lista": 259.9,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-o-fantasma-a-fase-dc-junho2026"
+  },
+  {
+   "item": "fantasma-fase-dc",
    "loja": "Amazon Brasil",
    "titulo": "O Fantasma - A Fase Dc comics Completa",
    "volume": null,
@@ -718,17 +729,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559518477"
-  },
-  {
-   "item": "fantasma-fase-dc",
-   "loja": "Loja Mythos",
-   "titulo": "O FANTASMA ? A FASE DC",
-   "volume": null,
-   "preco": 168.94,
-   "preco_lista": 259.9,
-   "disponivel": false,
-   "motivo": "aviso na página: 'indisponivel'",
-   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-o-fantasma-a-fase-dc-junho2026"
   },
   {
    "item": "fantasma-fase-dc",
@@ -1048,17 +1048,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/o-melhor-da-dc-parcerias-perseguicao-ate-o-fim-dos-tempos"
-  },
-  {
-   "item": "parcerias-perseguicao",
-   "loja": "Mercado Livre",
-   "titulo": "O melhor da DC - Parcerias: perseguição até o fim dos tempos! - Haney, Bob - Panini - Capa Mole",
-   "volume": null,
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB75953036"
   },
   {
    "item": "sja-geoff-johns",
@@ -1538,7 +1527,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 6 | Reimpressão",
    "volume": 6,
-   "preco": 88.47,
+   "preco": 89.13,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1648,7 +1637,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: O Último Ronin | Reimpressão",
    "volume": null,
-   "preco": 107.59,
+   "preco": 106.79,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
