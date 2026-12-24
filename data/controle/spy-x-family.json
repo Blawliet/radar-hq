@@ -1,6 +1,6 @@
 {
  "serie": "Spy x Family",
- "quando": "2026-12-24 06:35",
+ "quando": "2026-12-24 11:32",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -60,6 +60,18 @@
    "url": "https://leitura.com.br/produto/spy-x-family-vol-1-tatsuya-endo-9786555123036"
   },
   {
+   "loja": "Amora Bookstore",
+   "titulo": "Spy x Family 1",
+   "volumes": [
+    1
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/spy-x-family-1/"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Spy X Family - Vol.01",
    "volumes": [
@@ -78,9 +90,9 @@
     1
    ],
    "preco": 47.9,
-   "preco_lista": 47.9,
+   "preco_lista": null,
    "disponivel": false,
-   "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
+   "motivo": "aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/spy-x-family-vol-1-aspfa001r9"
   },
   {
@@ -94,6 +106,24 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/spy-x-family-01/"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Spy x Family Pacote 1 ao 7",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "preco": 140.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/spy-x-family-pacote-1-ao-7/"
   },
   {
    "loja": "Taverna do Rei",
@@ -165,10 +195,22 @@
     4
    ],
    "preco": 47.9,
-   "preco_lista": 47.9,
+   "preco_lista": null,
    "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
+   "motivo": "Magento: stock available + JSON-LD preorder",
    "url": "https://panini.com.br/spy-x-family-vol-4"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Spy x Family 4",
+   "volumes": [
+    4
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/spy-x-family-4/"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -207,18 +249,6 @@
    "url": "https://www.rika.com.br/spy-x-family--05-14008487/p"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Spy X Family Vol. 5",
-   "volumes": [
-    5
-   ],
-   "preco": 31.43,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
-   "url": "https://panini.com.br/spy-x-family-vol-5"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Spy x Family Vol. 5",
    "volumes": [
@@ -249,9 +279,9 @@
     5
    ],
    "preco": 47.9,
-   "preco_lista": 47.9,
+   "preco_lista": null,
    "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
+   "motivo": "Magento: stock available + JSON-LD preorder",
    "url": "https://panini.com.br/spy-x-family-vol-5-aspfa005r5"
   },
   {
@@ -265,6 +295,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/spy-x-family-vol-05"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Spy X Family Vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://panini.com.br/spy-x-family-vol-5"
   },
   {
    "loja": "Mercado Livre",
@@ -309,9 +351,9 @@
     6
    ],
    "preco": 47.9,
-   "preco_lista": 47.9,
+   "preco_lista": null,
    "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
+   "motivo": "Magento: stock available + JSON-LD preorder",
    "url": "https://panini.com.br/spy-x-family-vl-06"
   },
   {
@@ -323,7 +365,7 @@
    "preco": 34.0,
    "preco_lista": 47.9,
    "disponivel": false,
-   "motivo": "VTEX qtd 1 | HTTP 404",
+   "motivo": "não entrega em São Paulo (só retirada em loja física)",
    "url": "https://www.livrariascuritiba.com.br/spy-x-family-6-lv474943/p"
   },
   {
@@ -435,6 +477,18 @@
    "url": "https://www.livrariascuritiba.com.br/spy-x-family-7-lv477619/p"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Spy X Family Vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "JSON-LD diz outofstock",
+   "url": "https://panini.com.br/spy-x-family-vol-7-aspfa007r5"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Spy X Family Vol. 7",
    "volumes": [
@@ -459,18 +513,6 @@
    "url": "https://leitura.com.br/produto/spy-x-family-vol-8-endou-tatsuya-9786559604616"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spy x family vol. 8",
-   "volumes": [
-    8
-   ],
-   "preco": 42.57,
-   "preco_lista": 44.81,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559604616"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Spy X Family # 08",
    "volumes": [
@@ -481,6 +523,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/spy-x-family--08-14008490/p"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Spy x Family 8",
+   "volumes": [
+    8
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/spy-x-family-8-3/"
   },
   {
    "loja": "Ri Happy",
@@ -503,7 +557,7 @@
    "preco": 31.43,
    "preco_lista": 44.9,
    "disponivel": false,
-   "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
+   "motivo": "aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/spy-x-family-vol-8-aspfa008r2"
   },
   {
@@ -529,6 +583,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/spy-x-family-vol-08"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spy x family vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/6559604616"
   },
   {
    "loja": "Mercado Livre",
@@ -565,6 +631,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/spy-x-family-09-endou-tatsuya-9786525902241"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Spy X Family 9",
+   "volumes": [
+    9
+   ],
+   "preco": 45.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/spy-x-family-9-2/"
   },
   {
    "loja": "Ri Happy",
@@ -675,6 +753,18 @@
    "url": "https://leitura.com.br/produto/spy-x-family-vol-10-endou-tatsuya-9786559827565"
   },
   {
+   "loja": "Amora Bookstore",
+   "titulo": "Spy x Family 10",
+   "volumes": [
+    10
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/spy-x-family-10-2/"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Spy X Family Vol. 10",
    "volumes": [
@@ -683,7 +773,7 @@
    "preco": 31.43,
    "preco_lista": 44.9,
    "disponivel": false,
-   "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
+   "motivo": "aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/spy-x-family-vol-10"
   },
   {
@@ -721,6 +811,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB71927468"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Spy x Family 11",
+   "volumes": [
+    11
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/spy-x-family-11/"
   },
   {
    "loja": "Leitura",
@@ -791,7 +893,7 @@
    "preco": 31.43,
    "preco_lista": 44.9,
    "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "motivo": "Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/spy-x-family-vol-12"
   },
   {
@@ -867,6 +969,18 @@
    "url": "https://tavernadorei.com.br/products/spy-x-family-vol-12"
   },
   {
+   "loja": "Amora Bookstore",
+   "titulo": "Spy x Family 12",
+   "volumes": [
+    12
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/spy-x-family-12/"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Spy x family vol. 12",
    "volumes": [
@@ -899,7 +1013,7 @@
    "preco": 31.43,
    "preco_lista": 44.9,
    "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "motivo": "Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/spy-x-family-vol-13-aspfa013r"
   },
   {
@@ -1268,8 +1382,8 @@
    "volumes": [
     17
    ],
-   "preco": 44.82,
-   "preco_lista": 47.18,
+   "preco": 44.79,
+   "preco_lista": 47.15,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525946018"
@@ -1281,9 +1395,9 @@
     17
    ],
    "preco": 47.9,
-   "preco_lista": 47.9,
+   "preco_lista": null,
    "disponivel": false,
-   "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
+   "motivo": "aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/spy-x-family-vol-17"
   },
   {
