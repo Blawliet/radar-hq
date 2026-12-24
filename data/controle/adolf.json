@@ -1,0 +1,75 @@
+{
+ "serie": "Recado a Adolf",
+ "quando": "2026-12-24 13:08",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Leitura",
+   "titulo": "Recado a Adolf (Vol. 1 de 2)",
+   "volumes": [
+    1
+   ],
+   "preco": 78.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/recado-a-adolf-vol-1-de-2-osamu-tezuka-9786586672220"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Recado a Adolf - Vol. 1 de 2 - Osamu Tezuka",
+   "volumes": [
+    1
+   ],
+   "preco": 89.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/recado-a-adolf-vol-1-de-2-osamu-tezuka"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Recado a Adolf Vol. 1 De 2",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6586672228"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Mangá - Recado A Adolf Vol. 1 - Novo/lacrado",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB21082987"
+  }
+ ]
+}
