@@ -1,6 +1,6 @@
 {
  "serie": "O Espetacular Homem-Aranha: Edição Definitiva",
- "quando": "2026-12-24 02:43",
+ "quando": "2026-12-24 06:32",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,6 +23,54 @@
   "Mundos Infinitos"
  ],
  "achados": [
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "O Espetacular Homem-Aranha Edição Definitiva 1",
+   "volumes": [
+    1
+   ],
+   "preco": 215.2,
+   "preco_lista": 286.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/o-espetacular-homem-aranha-edicao-definitiva-1-lv530543/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O espetacular Homem-Aranha vol. 1: Edição definitiva (Volume 1)",
+   "volumes": [
+    1
+   ],
+   "preco": 245.3,
+   "preco_lista": 286.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525930766"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "O Espetacular Homem Aranha: Edição Definitiva Vol 01",
+   "volumes": [
+    1
+   ],
+   "preco": 258.21,
+   "preco_lista": 286.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/o-espetacular-homem-aranha-edic-o-definitiva-vol-01.html"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "O Espetacular Homem-Aranha Edição Definitiva Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 286.9,
+   "preco_lista": 286.9,
+   "disponivel": false,
+   "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
+   "url": "https://panini.com.br/o-espetacular-homem-aranha-edicao-definitiva-vol-1-alizt001r3"
+  },
   {
    "loja": "Amazon Brasil",
    "titulo": "O espetacular Homem-Aranha: Edição definitiva vol. 2",
@@ -108,6 +156,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB72936768"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "O espetacular Homem-Aranha: Edição definitiva vol. 2 - Lee, Stan - Panini - Capa Dura",
+   "volumes": [
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB57422915"
+  },
+  {
    "loja": "Leitura",
    "titulo": "O espetacular homem-aranha: edicao definitiva vol. 2",
    "volumes": [
@@ -138,7 +198,7 @@
     3
    ],
    "preco": 247.9,
-   "preco_lista": 41.35,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525926564"
@@ -570,7 +630,7 @@
     10
    ],
    "preco": 243.9,
-   "preco_lista": 40.65,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525912458"
@@ -642,7 +702,7 @@
     11
    ],
    "preco": 254.9,
-   "preco_lista": 42.5,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525909031"
@@ -726,7 +786,7 @@
     13
    ],
    "preco": 215.9,
-   "preco_lista": 36.0,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525922097"
