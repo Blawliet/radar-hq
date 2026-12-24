@@ -1,0 +1,112 @@
+{
+ "serie": "Satsuma Gishiden",
+ "quando": "2026-12-24 13:09",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Satsuma Gishiden: Crônicas dos Leais Guerreiros de Satsuma - Vol 1 ",
+   "volumes": [
+    1
+   ],
+   "preco": 269.91,
+   "preco_lista": 299.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/satsuma-gishiden-cronicas-dos-leais-guerreiros-de-satsuma-vol-1-capa-comum.html"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Coleção Satsuma Gishiden: Crônicas dos Leais Guerreiros de Satsuma - Vol 1 ao Vol.03",
+   "volumes": [
+    1,
+    3
+   ],
+   "preco": 989.91,
+   "preco_lista": 1099.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/satsuma-gishiden-cronicas-dos-leais-guerreiros-de-satsuma-vol-1-capa-comum-1.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Satsuma Gishiden: Crônicas dos Leais Guerreiros de Satsuma - Vol. 1 de 3",
+   "volumes": [
+    1
+   ],
+   "preco": 54.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B08FVCX8HG"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Satsuma Gishiden - Crônicas dos Leais Guerreiros de Satsuma - Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 74.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/satsuma-gishiden-cronicas-dos-leais-guerreiros-de-satsuma-vol-1"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Satsuma Gishiden - Crônicas Dos Leais Guerreiros De Satsuma - Vol. 1, De Hiroshi Hirata. Editora Pipoca E Nanquim, Capa Mole, Edição 1 Em Português",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB23686873"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Satsuma Gishiden Vol.1, De Hiroshi Hirata., Vol. 1. Editora Pipoca E Nanquim, Capa Mole Em Português",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB23429532"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Satsuma Gishiden: Crônicas dos Leais Guerreiros de Satsuma (Vol. 1 de 3)",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/satsuma-gishiden-cronicas-dos-leais-guerreiros-de-satsuma-vol-1-de-3-hiroshi-hir-9786586672091"
+  }
+ ]
+}
