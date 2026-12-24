@@ -814,14 +814,14 @@
  },
  "metabaroes": {
   "nome": "A Casta dos Metabarões",
-  "total": 2,
+  "total": 3,
   "inicio": 1,
-  "tenho": "1-2",
+  "tenho": "1-3",
   "planilha": "",
   "editora": "Pipoca & Nanquim",
   "tipo": "hq",
   "parada": false,
-  "aprox": true,
+  "aprox": false,
   "catalogo": true
  },
  "tmnt-classico": {
@@ -845,7 +845,7 @@
   "editora": "Pipoca & Nanquim",
   "tipo": "hq",
   "parada": false,
-  "aprox": true,
+  "aprox": false,
   "catalogo": true
  },
  "blueberry": {
@@ -857,7 +857,7 @@
   "editora": "Pipoca & Nanquim",
   "tipo": "hq",
   "parada": false,
-  "aprox": true,
+  "aprox": false,
   "catalogo": true
  }
 }
