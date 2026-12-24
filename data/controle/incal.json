@@ -1,0 +1,63 @@
+{
+ "serie": "Todo Incal",
+ "quando": "2026-12-24 10:21",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Incal (Vol. 1 da série Todo Incal)",
+   "volumes": [
+    1
+   ],
+   "preco": 31.46,
+   "preco_lista": 89.9,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B08SPY2F8S"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Incal - (Vol. 1 da série Todo Incal) - Jodorowsky e Moebius",
+   "volumes": [
+    1
+   ],
+   "preco": 129.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/incal-vol-1-da-serie-todo-incal-jodorowsky-e-moebius"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro: Incal, De Alejandro Jodorowsky. Série Incal (volume 1 Da Série Todo Incal), Vol. 1. Editora Pipoca&nanquim, Capa Mole Em Português, 2020",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB23429521"
+  }
+ ]
+}
