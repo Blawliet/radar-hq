@@ -1,6 +1,6 @@
 {
  "serie": "Haikyu!! (Big)",
- "quando": "2026-12-24 10:00",
+ "quando": "2026-12-24 12:04",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,18 +24,6 @@
  ],
  "achados": [
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Haikyu!! Vol. 01 - Big",
-   "volumes": [
-    1
-   ],
-   "preco": 43.7,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555941294"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Haikyu! vol. 01 - big",
    "volumes": [
@@ -58,6 +46,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B099BQPWZM"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 01 - Big",
+   "volumes": [
+    1
+   ],
+   "preco": 43.7,
+   "preco_lista": 69.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555941294"
   },
   {
    "loja": "Mercado Livre",
@@ -231,7 +231,7 @@
    "preco": 32.9,
    "preco_lista": 69.9,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0GX32H7Q5"
   },
   {
@@ -272,18 +272,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Haikyu!! Vol. 21 - Big",
-   "volumes": [
-    21
-   ],
-   "preco": 55.95,
-   "preco_lista": 58.89,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HNTC1Z7F"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Haikyu!! Vol. 21 - BIG",
    "volumes": [
     21
@@ -291,7 +279,7 @@
    "preco": 32.9,
    "preco_lista": 69.9,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HPGTC5NL"
   },
   {
@@ -327,7 +315,7 @@
    "preco": 49.9,
    "preco_lista": 94.9,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HR6JL46V"
   }
  ]
