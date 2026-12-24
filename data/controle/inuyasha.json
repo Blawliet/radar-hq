@@ -1,6 +1,6 @@
 {
  "serie": "Inuyasha (Wideban)",
- "quando": "2026-12-24 06:32",
+ "quando": "2026-12-24 11:29",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -574,10 +574,10 @@
    "volumes": [
     12
    ],
-   "preco": 62.0,
+   "preco": 58.74,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Sao Paulo - Jardim Sul",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/inuyasha-vol-12-wideban-rumiko-takahashi-9786555947120"
   },
   {
@@ -646,7 +646,7 @@
    "volumes": [
     14
    ],
-   "preco": 55.14,
+   "preco": 54.06,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -797,6 +797,18 @@
    "url": "https://www.amazon.com.br/dp/8545715560"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Inuyasha vol. 17 - wideban",
+   "volumes": [
+    17
+   ],
+   "preco": 62.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Sao Paulo - Marketplace SP",
+   "url": "https://leitura.com.br/produto/inuyasha-vol-17-wideban-rumiko-takahashi-9788545715566"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Inuyasha 17 - Wideban",
    "volumes": [
@@ -843,18 +855,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB76745934"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Inuyasha vol. 17 - wideban",
-   "volumes": [
-    17
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/inuyasha-vol-17-wideban-rumiko-takahashi-9788545715566"
   },
   {
    "loja": "Amazon Brasil",
@@ -1090,7 +1090,7 @@
    "volumes": [
     21
    ],
-   "preco": 80.9,
+   "preco": 74.09,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
