@@ -1,6 +1,6 @@
 {
  "serie": "Shaman King (Big)",
- "quando": "2026-12-24 06:43",
+ "quando": "2026-12-24 11:39",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -726,6 +726,23 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/shaman-king-big-vol-10"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Shaman King BIG Vol. 10 a 15",
+   "volumes": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HLWNHYSQ"
   },
   {
    "loja": "Amazon Brasil",
