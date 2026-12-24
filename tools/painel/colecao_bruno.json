@@ -562,14 +562,14 @@
  },
  "bleach": {
   "nome": "Bleach (nova edição)",
-  "total": 25,
+  "total": 26,
   "inicio": 1,
-  "tenho": "1-25",
+  "tenho": "1-26",
   "planilha": "",
   "editora": "Panini",
   "tipo": "mangá",
   "parada": false,
-  "aprox": true,
+  "aprox": false,
   "catalogo": true
  },
  "vagabond": {
@@ -646,18 +646,18 @@
  },
  "fullmetal": {
   "nome": "Fullmetal Alchemist (JBC)",
-  "total": 18,
+  "total": 27,
   "inicio": 1,
-  "tenho": "1-18",
+  "tenho": "1-27",
   "planilha": "",
   "editora": "JBC",
   "tipo": "mangá",
   "parada": false,
-  "aprox": true,
+  "aprox": false,
   "catalogo": true
  },
  "haikyu": {
-  "nome": "Haikyu!!",
+  "nome": "Haikyu!! (Big)",
   "total": 23,
   "inicio": 1,
   "tenho": "1-16",
@@ -669,15 +669,15 @@
   "catalogo": true
  },
  "devilman": {
-  "nome": "Devilman",
-  "total": 5,
+  "nome": "Devilman (Edição Histórica)",
+  "total": 2,
   "inicio": 1,
-  "tenho": "1-5",
+  "tenho": "1-2",
   "planilha": "",
   "editora": "NewPOP",
   "tipo": "mangá",
   "parada": false,
-  "aprox": true,
+  "aprox": false,
   "catalogo": true
  },
  "akira": {

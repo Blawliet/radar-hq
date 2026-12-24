@@ -65,7 +65,7 @@ orbe-05,orbe,Orbe: Sobre os Movimentos da Terra,5,sim,/_blob/a35456631e5dbdb2685
 orbe-06,orbe,Orbe: Sobre os Movimentos da Terra,6,sim,/_blob/94ba5df69d07a51aefed45cf8c70f56e,39.9,Mundos Infinitos,08/12,39.9,08/12
 orbe-07,orbe,Orbe: Sobre os Movimentos da Terra,7,sim,/_blob/b44322ef64b170dee155b803371eead5,39.9,Mundos Infinitos,08/12,39.9,08/12
 orbe-08,orbe,Orbe: Sobre os Movimentos da Terra,8,sim,/_blob/e81e8756d19956e8e61abcc344bbb140,21.95,Ri Happy,08/12,39.9,08/12
-terra-das-gemas-01,terra-das-gemas,Terra das Gemas,1,sim,/_blob/4d97926528d5c1daa3d2a115130046e0,,,,,
+terra-das-gemas-01,terra-das-gemas,Terra das Gemas,1,sim,,,,,,
 terra-das-gemas-02,terra-das-gemas,Terra das Gemas,2,sim,/_blob/cee0c5c97366f012ac9d6d01923e14f9,,,,,
 terra-das-gemas-03,terra-das-gemas,Terra das Gemas,3,não,/_blob/11bb2aae74785bf0d2e04e2da9e6557a,20.51,Amazon,12/12,24.68,08/12
 terra-das-gemas-04,terra-das-gemas,Terra das Gemas,4,não,/_blob/3c8b64e0170628f17e51a1caac1806bd,24.67,Leitura,20/12,24.67,08/12
@@ -377,7 +377,7 @@ diarios-apotecaria-14,diarios-apotecaria,Diários de uma Apotecária,14,não,/_b
 diarios-apotecaria-15,diarios-apotecaria,Diários de uma Apotecária,15,não,/_blob/6d39dbad8071133894faa614943f18c4,41.48,Leitura,10/12,42.79,10/12
 diarios-apotecaria-16,diarios-apotecaria,Diários de uma Apotecária,16,não,/_blob/9b74b8ff5d5f620ecc3ee81af593e9fb,32.01,Amazon,21/12,32.01,10/12
 diarios-apotecaria-17,diarios-apotecaria,Diários de uma Apotecária,17,não,/_blob/39503526049d5a5f44f1d9a4fafea563,44.9,Loja Panini,10/12,44.9,10/12
-saga-flash-01,saga-flash,A Saga do Flash,1,sim,/_blob/7f50badc65a6c16f798e5b58904d13f2,,,,,
+saga-flash-01,saga-flash,A Saga do Flash,1,sim,,,,,,
 saga-flash-02,saga-flash,A Saga do Flash,2,sim,/_blob/fe73a64dbb0c12198451b779c0f3d50c,,,,,
 saga-flash-03,saga-flash,A Saga do Flash,3,sim,/_blob/d982542ade2f10696ed2dc4a2b1bf1cb,,,,,
 saga-flash-04,saga-flash,A Saga do Flash,4,sim,/_blob/efffec1039984bfed9d4881980a2e07a,,,,,
@@ -1056,6 +1056,7 @@ bleach-22,bleach,Bleach (nova edição),22,sim,,,,,,
 bleach-23,bleach,Bleach (nova edição),23,sim,,,,,,
 bleach-24,bleach,Bleach (nova edição),24,sim,,,,,,
 bleach-25,bleach,Bleach (nova edição),25,sim,,,,,,
+bleach-26,bleach,Bleach (nova edição),26,sim,,48.7,Livrarias Curitiba,24/12,,24/12
 vagabond-01,vagabond,Vagabond,1,sim,/_blob/527bec863f69feb66e2085b19185d740,,,,,
 vagabond-02,vagabond,Vagabond,2,sim,,,,,,
 vagabond-03,vagabond,Vagabond,3,sim,,,,,,
@@ -1117,7 +1118,7 @@ slam-dunk-21,slam-dunk,Slam Dunk,21,sim,,,,,,
 slam-dunk-22,slam-dunk,Slam Dunk,22,sim,,,,,,
 slam-dunk-23,slam-dunk,Slam Dunk,23,sim,,,,,,
 slam-dunk-24,slam-dunk,Slam Dunk,24,sim,,,,,,
-dragon-ball-01,dragon-ball,Dragon Ball,1,sim,/_blob/fcc9e6724d88e2797e1d773058c64788,,,,,
+dragon-ball-01,dragon-ball,Dragon Ball,1,sim,,,,,,
 dragon-ball-02,dragon-ball,Dragon Ball,2,sim,,,,,,
 dragon-ball-03,dragon-ball,Dragon Ball,3,sim,,,,,,
 dragon-ball-04,dragon-ball,Dragon Ball,4,sim,,,,,,
@@ -1159,7 +1160,7 @@ dragon-ball-39,dragon-ball,Dragon Ball,39,sim,,,,,,
 dragon-ball-40,dragon-ball,Dragon Ball,40,sim,,,,,,
 dragon-ball-41,dragon-ball,Dragon Ball,41,sim,,,,,,
 dragon-ball-42,dragon-ball,Dragon Ball,42,sim,,,,,,
-one-piece-01,one-piece,One Piece,1,sim,/_blob/cecf9adee3598251379f00df5d7377a9,,,,,
+one-piece-01,one-piece,One Piece,1,sim,,,,,,
 one-piece-02,one-piece,One Piece,2,sim,,,,,,
 one-piece-03,one-piece,One Piece,3,sim,,,,,,
 one-piece-04,one-piece,One Piece,4,sim,,,,,,
@@ -1353,34 +1354,40 @@ fullmetal-15,fullmetal,Fullmetal Alchemist (JBC),15,sim,,,,,,
 fullmetal-16,fullmetal,Fullmetal Alchemist (JBC),16,sim,,,,,,
 fullmetal-17,fullmetal,Fullmetal Alchemist (JBC),17,sim,,,,,,
 fullmetal-18,fullmetal,Fullmetal Alchemist (JBC),18,sim,,,,,,
-haikyu-01,haikyu,Haikyu!!,1,sim,/_blob/3aa9314f25e935dcae729075c7003219,,,,,
-haikyu-02,haikyu,Haikyu!!,2,sim,,,,,,
-haikyu-03,haikyu,Haikyu!!,3,sim,,,,,,
-haikyu-04,haikyu,Haikyu!!,4,sim,,,,,,
-haikyu-05,haikyu,Haikyu!!,5,sim,,,,,,
-haikyu-06,haikyu,Haikyu!!,6,sim,,,,,,
-haikyu-07,haikyu,Haikyu!!,7,sim,,,,,,
-haikyu-08,haikyu,Haikyu!!,8,sim,,,,,,
-haikyu-09,haikyu,Haikyu!!,9,sim,,,,,,
-haikyu-10,haikyu,Haikyu!!,10,sim,,,,,,
-haikyu-11,haikyu,Haikyu!!,11,sim,,,,,,
-haikyu-12,haikyu,Haikyu!!,12,sim,,,,,,
-haikyu-13,haikyu,Haikyu!!,13,sim,,,,,,
-haikyu-14,haikyu,Haikyu!!,14,sim,,,,,,
-haikyu-15,haikyu,Haikyu!!,15,sim,,,,,,
-haikyu-16,haikyu,Haikyu!!,16,sim,,,,,,
-haikyu-17,haikyu,Haikyu!!,17,não,/_blob/df0f7ed43e6ec29a3aa476db420c70cb,46.99,Leitura,24/12,,24/12
-haikyu-18,haikyu,Haikyu!!,18,não,/_blob/9d904bf57a3548891d7ffdc8d7a84abc,42.57,Amazon,24/12,,24/12
-haikyu-19,haikyu,Haikyu!!,19,não,/_blob/ca303580d6a3a83f701ca840f8f01ab8,46.13,Amazon,24/12,,24/12
-haikyu-20,haikyu,Haikyu!!,20,não,/_blob/f9e0d5d4e416d02becfe76c4c184126a,47.93,Leitura,24/12,,24/12
-haikyu-21,haikyu,Haikyu!!,21,não,/_blob/3339d3cfbac4eccc33820ae02ec3a429,46.45,Amazon,24/12,,24/12
-haikyu-22,haikyu,Haikyu!!,22,não,/_blob/7e63382683a88dc2cfad250354486277,66.4,Livrarias Curitiba,24/12,,24/12
-haikyu-23,haikyu,Haikyu!!,23,não,,,,,,
-devilman-01,devilman,Devilman,1,sim,/_blob/2e63654e5fcaaeaa7a3149a8ecbd4d89,,,,,
-devilman-02,devilman,Devilman,2,sim,,,,,,
-devilman-03,devilman,Devilman,3,sim,,,,,,
-devilman-04,devilman,Devilman,4,sim,,,,,,
-devilman-05,devilman,Devilman,5,sim,,,,,,
+fullmetal-19,fullmetal,Fullmetal Alchemist (JBC),19,sim,,24.26,Leitura,24/12,,24/12
+fullmetal-20,fullmetal,Fullmetal Alchemist (JBC),20,sim,,24.98,Leitura,24/12,,24/12
+fullmetal-21,fullmetal,Fullmetal Alchemist (JBC),21,sim,,25.7,Rika Comic Shop,24/12,,24/12
+fullmetal-22,fullmetal,Fullmetal Alchemist (JBC),22,sim,,,,,,
+fullmetal-23,fullmetal,Fullmetal Alchemist (JBC),23,sim,,,,,,
+fullmetal-24,fullmetal,Fullmetal Alchemist (JBC),24,sim,,,,,,
+fullmetal-25,fullmetal,Fullmetal Alchemist (JBC),25,sim,,,,,,
+fullmetal-26,fullmetal,Fullmetal Alchemist (JBC),26,sim,,,,,,
+fullmetal-27,fullmetal,Fullmetal Alchemist (JBC),27,sim,,,,,,
+haikyu-01,haikyu,Haikyu!! (Big),1,sim,,,,,,
+haikyu-02,haikyu,Haikyu!! (Big),2,sim,,,,,,
+haikyu-03,haikyu,Haikyu!! (Big),3,sim,,,,,,
+haikyu-04,haikyu,Haikyu!! (Big),4,sim,,,,,,
+haikyu-05,haikyu,Haikyu!! (Big),5,sim,,,,,,
+haikyu-06,haikyu,Haikyu!! (Big),6,sim,,,,,,
+haikyu-07,haikyu,Haikyu!! (Big),7,sim,,,,,,
+haikyu-08,haikyu,Haikyu!! (Big),8,sim,,,,,,
+haikyu-09,haikyu,Haikyu!! (Big),9,sim,,,,,,
+haikyu-10,haikyu,Haikyu!! (Big),10,sim,,,,,,
+haikyu-11,haikyu,Haikyu!! (Big),11,sim,,,,,,
+haikyu-12,haikyu,Haikyu!! (Big),12,sim,,,,,,
+haikyu-13,haikyu,Haikyu!! (Big),13,sim,,,,,,
+haikyu-14,haikyu,Haikyu!! (Big),14,sim,,,,,,
+haikyu-15,haikyu,Haikyu!! (Big),15,sim,,,,,,
+haikyu-16,haikyu,Haikyu!! (Big),16,sim,,,,,,
+haikyu-17,haikyu,Haikyu!! (Big),17,não,,46.99,Leitura,24/12,,24/12
+haikyu-18,haikyu,Haikyu!! (Big),18,não,,42.57,Amazon,24/12,,24/12
+haikyu-19,haikyu,Haikyu!! (Big),19,não,,46.13,Amazon,24/12,,24/12
+haikyu-20,haikyu,Haikyu!! (Big),20,não,,47.93,Leitura,24/12,,24/12
+haikyu-21,haikyu,Haikyu!! (Big),21,não,,46.45,Amazon,24/12,,24/12
+haikyu-22,haikyu,Haikyu!! (Big),22,não,,66.4,Livrarias Curitiba,24/12,,24/12
+haikyu-23,haikyu,Haikyu!! (Big),23,não,,,,,,
+devilman-01,devilman,Devilman (Edição Histórica),1,sim,,,,,,
+devilman-02,devilman,Devilman (Edição Histórica),2,sim,,,,,,
 akira-01,akira,Akira,1,sim,/_blob/8cecadd4b1c16ec9bda3be712994f10a,,,,,
 akira-02,akira,Akira,2,sim,,,,,,
 akira-03,akira,Akira,3,sim,,,,,,

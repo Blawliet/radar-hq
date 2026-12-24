@@ -1207,10 +1207,7 @@
     "remix|3 em 1|2 em 1"
    ],
    "faltam": [
-    1,
-    26,
-    27,
-    28
+    1
    ],
    "consultas": [
     "bleach remix"
@@ -1444,10 +1441,7 @@
    ],
    "exige": [],
    "faltam": [
-    1,
-    19,
-    20,
-    21
+    1
    ],
    "consultas": [
     "fullmetal alchemist especial"
@@ -1466,12 +1460,14 @@
    ]
   },
   "haikyu": {
-   "nome": "Haikyu!!",
+   "nome": "Haikyu!! (Big)",
    "chave": "haikyu",
    "chaves": [
     "haikyu"
    ],
-   "exige": [],
+   "exige": [
+    "big"
+   ],
    "faltam": [
     1,
     17,
@@ -1501,17 +1497,14 @@
    ]
   },
   "devilman": {
-   "nome": "Devilman",
+   "nome": "Devilman (Edição Histórica)",
    "chave": "devilman",
    "chaves": [
     "devilman"
    ],
    "exige": [],
    "faltam": [
-    1,
-    6,
-    7,
-    8
+    1
    ],
    "consultas": [
     "devilman"
@@ -1718,7 +1711,7 @@
   ],
   "haikyu": [
    "Haikyu!! Big",
-   "Haikyu!!"
+   "Haikyu Big"
   ],
   "devilman": [
    "Devilman"

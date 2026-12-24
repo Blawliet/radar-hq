@@ -36,6 +36,14 @@ EXTRAS = {
                  27: ["https://mundosinfinitos.com.br/geek/produto/Manga-Noragami-Vol-27-138757.aspx",
                       "https://miranecomics.com.br/produtos/noragami-27/"]},
     "punpun": {1: ["https://www.amazon.com.br/Boa-Noite-Punpun-Inio-Asano/dp/8545709617"]},
+    # capas chapadas do volume 1 (página da Amazon do livro certo)
+    "dragon-ball": {1: ["https://www.amazon.com.br/Dragon-Ball-1-Akira-Toriyama/dp/6555124644"]},
+    "one-piece": {1: ["https://www.amazon.com.br/One-Piece-Ed-Eiichiro-Oda/dp/8573516976"]},
+    "haikyu": {1: ["https://www.amazon.com.br/Haikyu-Vol-01-haruichi-Furudate/dp/6555941294"]},
+    "devilman": {1: ["https://www.amazon.com.br/Devilman-edi%C3%A7%C3%A3o-Hist%C3%B3rica-Go-Nagai/dp/8583622582"]},
+    "saga-lanterna-verde": {1: ["https://www.amazon.com.br/Saga-do-Lanterna-Verde/dp/6525928060"]},
+    "saga-flash": {1: ["https://www.amazon.com.br/Saga-do-Flash-01/dp/6525912024"]},
+    "terra-das-gemas": {1: ["https://www.amazon.com.br/Terra-das-Gemas-Houseki-Kuni/dp/6586799872"]},
 }
 CAB = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
                      "Chrome/131.0 Safari/537.36", "Accept-Language": "pt-BR,pt;q=0.9"}
