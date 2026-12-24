@@ -25,7 +25,7 @@ NOVAS = {"noragami", "minha-adoravel-cosplayer", "spawn-origens", "spawn", "juju
 
 # palavras que o título precisa ter (depois de normalizado), por série
 EXIGE = {"diarios-apotecaria": ["hitorigoto diarios"]}
-EVITA_CRU = {"citrus": ["citrus+", "citrus +", "citrus plus", "football", "litro", "latas"]}   # Citrus+ é a continuação
+EVITA_CRU = {"citrus": ["citrus+", "citrus +", "citrus plus", "football", "amériques", "litro", "latas", "pré-treino", "engov", "unid."]}   # Citrus+ é a continuação
 # palavras que tiram a oferta da série (outra edição com nome parecido)
 EVITA = {"homem-aranha-definitiva": [" tiras ", " jornal "],
          "battle-royale": [" deluxe ", " remastered ", " novel ", " collection set ", " angels border "]}
