@@ -1,6 +1,6 @@
 {
  "serie": "Orbe: Sobre os Movimentos da Terra",
- "quando": "2026-12-24 02:22",
+ "quando": "2026-12-24 11:04",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,6 +23,102 @@
   "Mundos Infinitos"
  ],
  "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Orbe: sobre os movimentos da terra 01",
+   "volumes": [
+    1
+   ],
+   "preco": 19.95,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525917417"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Orbe: sobre os movimentos da terra 01",
+   "volumes": [
+    1
+   ],
+   "preco": 33.25,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/orbe-sobre-os-movimentos-da-terra-01-uoto-uoto-9786525917412"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Orbe - Sobre os Movimentos da Terra # 1",
+   "volumes": [
+    1
+   ],
+   "preco": 35.1,
+   "preco_lista": 35.1,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/orbe-sobre-os-movimentos-da-terra-1-14012046/p"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Orbe: Sobre Os Movimentos Da Terra 01",
+   "volumes": [
+    1
+   ],
+   "preco": 35.91,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/orbe-sobre-os-movimentos-da-terra-01.html"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Orbe: Sobre Os Movimentos Da Terra 01",
+   "volumes": [
+    1
+   ],
+   "preco": 39.9,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/orbe--sobre-os-movimentos-da-terra-01-1003206989/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "O Orbe - Sobre os Movimentos da Terra - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/o-orbe-sobre-os-movimentos-da-terra-vol-01"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Orbe: Sobre Os Movimentos Da Terra 01",
+   "volumes": [
+    1
+   ],
+   "preco": 19.95,
+   "preco_lista": 39.9,
+   "disponivel": false,
+   "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
+   "url": "https://panini.com.br/orbe-sobre-os-movimentos-da-terra-01"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Berserk - Ed. Luxo #01",
+   "volumes": [
+    1
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/orbe-sobre-os-movimentos-da-terra-01/"
+  },
   {
    "loja": "Amora Bookstore",
    "titulo": "Orbe Sobre os Movimentos da Terra Pacote 1 ao 6",
@@ -86,6 +182,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9L68TL"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Orbe: Sobre Os Movimentos Da Terra 01",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72935878"
   },
   {
    "loja": "Livrarias Curitiba",
