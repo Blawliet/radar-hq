@@ -1,6 +1,6 @@
 {
  "serie": "One-Punch Man",
- "quando": "2026-12-24 02:54",
+ "quando": "2026-12-24 03:29",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -126,21 +126,8 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8542603621"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "One One-Punch Man Volume 16-20 Collection 5 Books Set",
-   "volumes": [
-    5,
-    16
-   ],
-   "preco": 341.6,
-   "preco_lista": 56.95,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B0DNGH7HHD"
   },
   {
    "loja": "Leitura",
@@ -467,18 +454,6 @@
    "url": "https://amorabookstore.com.br/produto/one-punch-man-19-2/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "One-punch man - 19",
-   "volumes": [
-    19
-   ],
-   "preco": 22.06,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542624866"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "One-Punch Man Vol. 19",
    "volumes": [
@@ -561,6 +536,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/one-punch-man-vol-19"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One-punch man - 19",
+   "volumes": [
+    19
+   ],
+   "preco": 22.06,
+   "preco_lista": 43.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542624866"
   },
   {
    "loja": "Amora Bookstore",
@@ -971,18 +958,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB79034604"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "One punch man - 23",
-   "volumes": [
-    23
-   ],
-   "preco": 19.76,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559600300"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "One Punch Man 23",
    "volumes": [
@@ -1053,6 +1028,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/one-punch-man-vol-23"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One punch man - 23",
+   "volumes": [
+    23
+   ],
+   "preco": 19.76,
+   "preco_lista": 43.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559600300"
   },
   {
    "loja": "Amora Bookstore",
@@ -1423,7 +1410,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6525911664"
   },
   {
@@ -1437,18 +1424,6 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/one-punch-man-vol-27-murata-yusuke-9786525911663"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "One-punch man vol. 28",
-   "volumes": [
-    28
-   ],
-   "preco": 17.55,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525922429"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1499,6 +1474,18 @@
    "url": "https://leitura.com.br/produto/one-punch-man-vol-28-matsui-yusei-9786525922423"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "One-punch man vol. 28",
+   "volumes": [
+    28
+   ],
+   "preco": 17.55,
+   "preco_lista": 43.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525922429"
+  },
+  {
    "loja": "Mirane Comics",
    "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
@@ -1509,18 +1496,6 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/one-punch-man-28/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "One-punch man vol. 29",
-   "volumes": [
-    29
-   ],
-   "preco": 28.0,
-   "preco_lista": 39.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525917255"
   },
   {
    "loja": "Leitura",
@@ -1569,6 +1544,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/one-punch-man-vol-29"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One-punch man vol. 29",
+   "volumes": [
+    29
+   ],
+   "preco": 28.0,
+   "preco_lista": 39.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525917255"
   },
   {
    "loja": "Mirane Comics",
@@ -1653,6 +1640,282 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB68167998"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "One Punch Man 31",
+   "volumes": [
+    31
+   ],
+   "preco": 32.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/one-punch-man-31-lv527808/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "One-punch man vol. 31",
+   "volumes": [
+    31
+   ],
+   "preco": 40.5,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/one-punch-man-vol-31-yusuke-murata-9786525926063"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    31
+   ],
+   "preco": 37.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/one-punch-man-31/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One-punch man vol. 31",
+   "volumes": [
+    31
+   ],
+   "preco": 43.24,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525926068"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One-Punch Man Vol. 32",
+   "volumes": [
+    32
+   ],
+   "preco": 23.97,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525937043"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "One-Punch Man 32",
+   "volumes": [
+    32
+   ],
+   "preco": 32.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/one-punch-man-32-lv531756/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "One-Punch Man Vol. 32",
+   "volumes": [
+    32
+   ],
+   "preco": 39.67,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/one-punch-man-vol-32-yusuke-murata-9786525937045"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "One Punch Man #01",
+   "volumes": [
+    32
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/one-punch-man-32/"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "One-Punch Man 33",
+   "volumes": [
+    33
+   ],
+   "preco": 32.5,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/one-punch-man-33-lv540164/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One-Punch Man Vol. 33",
+   "volumes": [
+    33
+   ],
+   "preco": 40.64,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525940389"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "One-Punch Man Vol. 33",
+   "volumes": [
+    33
+   ],
+   "preco": 40.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/one-punch-man-vol-33-murata-yusuke-9786525940380"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "One Punch Man #01",
+   "volumes": [
+    33
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/one-punch-man-33/"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "One-Punch Man #34",
+   "volumes": [
+    34
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/one-punch-man-34"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "One Punch Man #01",
+   "volumes": [
+    34
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/one-punch-man-34/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One punch-man 34 (comic)",
+   "volumes": [
+    34
+   ],
+   "preco": 63.97,
+   "preco_lista": 67.34,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0FZTSZZG9"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One-Punch Man Vol. 34",
+   "volumes": [
+    34
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525943701"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "One-Punch Man Vol. 34",
+   "volumes": [
+    34
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/one-punch-man-vol-34-yusuke-murata-9786525943701"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "One-Punch Man 35",
+   "volumes": [
+    35
+   ],
+   "preco": 35.2,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/one-punch-man-35-lv551263/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "One-punch man vol. 35",
+   "volumes": [
+    35
+   ],
+   "preco": 40.41,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/one-punch-man-vol-35-yusuke-murata-9786525949772"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "One-Punch Man 35",
+   "volumes": [
+    35
+   ],
+   "preco": 46.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/one-punch-man-35/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One-punch man vol. 35",
+   "volumes": [
+    35
+   ],
+   "preco": 35.2,
+   "preco_lista": 46.9,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma japones)",
+   "url": "https://www.amazon.com.br/dp/6525949777"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "One-Punch Man Vol. 35",
+   "volumes": [
+    35
+   ],
+   "preco": 37.52,
+   "preco_lista": 46.9,
+   "disponivel": false,
+   "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
+   "url": "https://panini.com.br/one-punch-man-vol-35"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "One Punch Man #01",
+   "volumes": [
+    35
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/one-punch-man-35-1puub/"
   }
  ]
 }
