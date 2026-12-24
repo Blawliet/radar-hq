@@ -1,6 +1,6 @@
 {
  "serie": "Berserk (Edição de Luxo)",
- "quando": "2026-12-24 07:31",
+ "quando": "2026-12-24 11:59",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -92,7 +92,7 @@
    "preco": 25.24,
    "preco_lista": 44.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8542617096"
   },
   {
@@ -104,7 +104,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B082DVRX9X"
   },
   {
@@ -284,7 +284,7 @@
    "preco": 47.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6562529344"
   },
   {
@@ -296,7 +296,7 @@
    "preco": 199.9,
    "preco_lista": 33.35,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6562529336"
   },
   {
