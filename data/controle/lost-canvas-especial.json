@@ -1,6 +1,6 @@
 {
  "serie": "Saint Seiya: The Lost Canvas (Especial)",
- "quando": "2026-12-24 03:07",
+ "quando": "2026-12-24 03:33",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -36,18 +36,6 @@
    "url": "https://leitura.com.br/produto/cavaleiros-do-zodiaco-lost-canvas-especial-vol-1-kurumada-masami-9788545707325"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 35.82,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8545707320"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "CDZ The Lost Canvas ESP. #01",
    "volumes": [
@@ -72,16 +60,16 @@
    "url": "https://www.rika.com.br/cavaleiros-do-zodiaco---the-lost-canvas-especial--01-14006323/p"
   },
   {
-   "loja": "Mercado Livre",
-   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 01 - Kurumada, Masami - Editora JBC - Capa Mole",
+   "loja": "Amazon Brasil",
+   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 01",
    "volumes": [
     1
    ],
-   "preco": null,
-   "preco_lista": null,
+   "preco": 35.82,
+   "preco_lista": 49.9,
    "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB19234346"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/8545707320"
   },
   {
    "loja": "Rika Comic Shop",
@@ -168,18 +156,6 @@
    "url": "https://leitura.com.br/produto/cavaleiros-do-zodiaco-lost-canvas-especial-vol-5-kurumada-masami-9788545707813"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 05",
-   "volumes": [
-    5
-   ],
-   "preco": 39.79,
-   "preco_lista": 46.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8545707819"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Cavaleiros do Zodíaco - The Lost Canvas Especial # 05",
    "volumes": [
@@ -202,6 +178,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/cdz-the-lost-canvas-especial-n-05-tesouro-do-ceu.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 05",
+   "volumes": [
+    5
+   ],
+   "preco": 39.79,
+   "preco_lista": 46.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/8545707819"
   },
   {
    "loja": "Mercado Livre",
@@ -271,21 +259,9 @@
    ],
    "preco": 44.55,
    "preco_lista": 46.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8545709943"
-  },
-  {
-   "loja": "Mercado Livre",
-   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 07 - Kurumada, Masami - Editora JBC - Capa Mole",
-   "volumes": [
-    7
-   ],
-   "preco": null,
-   "preco_lista": null,
    "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB19232658"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/8545709943"
   },
   {
    "loja": "Amazon Brasil",
@@ -432,18 +408,6 @@
    "url": "https://www.rika.com.br/cavaleiros-do-zodiaco---the-lost-canvas-especial--11-14008113/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 11",
-   "volumes": [
-    11
-   ],
-   "preco": 33.09,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8545711530"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Cavaleiros do zodíaco - lost canvas especial - vol. 11",
    "volumes": [
@@ -466,6 +430,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/cdz-the-lost-canvas-especial-n-11-novamente-o-destino.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 33.09,
+   "preco_lista": 49.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/8545711530"
   },
   {
    "loja": "Mercado Livre",
@@ -584,7 +560,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
    "url": "https://www.amazon.com.br/dp/8545713029"
   },
   {
@@ -622,18 +598,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/cdz-the-lost-canvas-especial-n-16-explos-o-da-vida.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 16",
-   "volumes": [
-    16
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/8545714157"
   },
   {
    "loja": "Mercado Livre",
@@ -730,6 +694,282 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/cavaleiros-do-zodiaco-lost-canvas-especial-vol-18-kurumada-masami-9788545715016"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/8545715021"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Cavaleiros do zodíaco - lost canvas especial - vol.19 - Kurumada, Masami - Companhia das Letras - Capa Mole",
+   "volumes": [
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19228811"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Cavaleiros do zodíaco - lost canvas especial - vol.19",
+   "volumes": [
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/cavaleiros-do-zodiaco-lost-canvas-especial-vol-19-kurumada-masami-9788545715023"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555941170"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Cavaleiros do zodíaco - lost canvas especial - vol.20",
+   "volumes": [
+    20
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/cavaleiros-do-zodiaco-lost-canvas-especial-vol-20-kurumada-masami-9786555941173"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "CDZ The Lost Canvas Especial nº 21",
+   "volumes": [
+    21
+   ],
+   "preco": 179.91,
+   "preco_lista": 199.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/cdz-the-lost-canvas-especial-n-21.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555941189"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Cavaleiros do zodíaco - lost canvas especial - vol.21 - Kurumada, Masami - Companhia das Letras - Capa Mole",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19228711"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Cavaleiros do zodíaco - lost canvas especial - vol.21",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/cavaleiros-do-zodiaco-lost-canvas-especial-vol-21-kurumada-masami-9786555941180"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "CDZ The Lost Canvas Especial nº 22",
+   "volumes": [
+    22
+   ],
+   "preco": 359.91,
+   "preco_lista": 399.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/cdz-the-lost-canvas-especial-n-22.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555941677"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Cavaleiros do zodíaco - lost canvas especial - vol.22 - Kurumada, Masami - Companhia das Letras - Capa Mole",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19228717"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Cavaleiros do zodíaco - lost canvas especial - vol.22",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/cavaleiros-do-zodiaco-lost-canvas-especial-vol-22-kurumada-masami-9786555941678"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "CDZ The Lost Canvas Especial nº 23",
+   "volumes": [
+    23
+   ],
+   "preco": 134.91,
+   "preco_lista": 149.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/cdz-the-lost-canvas-especial-n-23.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 23",
+   "volumes": [
+    23
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555941685"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Cavaleiros do zodíaco - lost canvas especial - vol.23 - Kurumada, Masami - Companhia das Letras - Capa Mole",
+   "volumes": [
+    23
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19228725"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Cavaleiros do zodíaco - lost canvas especial - vol.23",
+   "volumes": [
+    23
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/cavaleiros-do-zodiaco-lost-canvas-especial-vol-23-kurumada-masami-9786555941685"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 24",
+   "volumes": [
+    24
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555942290"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Manga: Saint Seiya The Lost Canvas Especial Vol.24",
+   "volumes": [
+    24
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB21352373"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Cavaleiros do zodíaco - lost canvas especial - vol.24",
+   "volumes": [
+    24
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/cavaleiros-do-zodiaco-lost-canvas-especial-vol-24-kurumada-masami-9786555942293"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 25",
+   "volumes": [
+    25
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555942304"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Cavaleiros do zodíaco - lost canvas especial - vol.25 - Kurumada, Masami - Companhia das Letras - Capa Mole",
+   "volumes": [
+    25
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB20806111"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Cavaleiros do zodíaco - lost canvas especial - vol.25",
+   "volumes": [
+    25
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/cavaleiros-do-zodiaco-lost-canvas-especial-vol-25-kurumada-masami-9786555942309"
   }
  ]
 }
