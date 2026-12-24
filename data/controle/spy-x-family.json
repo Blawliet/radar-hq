@@ -1,6 +1,6 @@
 {
  "serie": "Spy x Family",
- "quando": "2026-12-23 11:48",
+ "quando": "2026-12-24 02:45",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -37,21 +37,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/pack-spy-x-family-vols-1-ao-4"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Kit Mangá Spy X Family Vols 1 Ao 4",
-   "volumes": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/kit-manga-spy-x-family-vols-1-ao-4-tatsuya-endo-9783003021227"
   },
   {
    "loja": "Amazon Brasil",
@@ -100,18 +85,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
    "url": "https://panini.com.br/spy-x-family-vol-4"
-  },
-  {
-   "loja": "Comic City Store",
-   "titulo": "Spy X Family, De Tatsuya Endo - Vols. 1 A 4 - Em Português",
-   "volumes": [
-    4
-   ],
-   "preco": 166.71,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo",
-   "url": "https://www.comiccitystore.com.br/spy-x-family-de-tatsuya-endo-vols-1-a-4-em-portugues"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -673,8 +646,8 @@
    ],
    "preco": 44.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (1 loja(s)); nenhuma das mais baratas envia para São Paulo",
    "url": "https://leitura.com.br/produto/spy-x-family-vol-11-endou-tatsuya-9786525907123"
   },
   {
@@ -983,7 +956,7 @@
    "volumes": [
     14
    ],
-   "preco": 31.4,
+   "preco": 32.3,
    "preco_lista": 44.9,
    "disponivel": false,
    "motivo": "não entrega em São Paulo (só retirada em loja física)",
@@ -1223,8 +1196,8 @@
    "volumes": [
     17
    ],
-   "preco": 44.94,
-   "preco_lista": 47.31,
+   "preco": 44.82,
+   "preco_lista": 47.18,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525946018"
