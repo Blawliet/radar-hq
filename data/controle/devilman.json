@@ -1,0 +1,113 @@
+{
+ "serie": "Devilman",
+ "quando": "2026-12-24 07:05",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Devilman vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 449.91,
+   "preco_lista": 499.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/devilman-vol-1.html"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Coleção Devilman (vol. 1 e Vol.2) Capa Dura",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": 799.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/devilman-vol-3.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Devilman (Edição Histórica) - Vol.1",
+   "volumes": [
+    1
+   ],
+   "preco": 96.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/devilman-edicao-historica-vol-1"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Devilman (Edição Histórica) - Volume 01",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/8583622582"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro Devilman (Edição Histórica) - Volume 01, de Nagai, Go. Editorial NewPOP Editora LTDA ME, tapa dura, en português (2021)",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19228260"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Coleção Mangá Livros HQs Devilman - Vol 1 e 2 (02 livros)",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/colecao-manga-livros-hqs-devilman-vol-1-e-2-02-livros-9784742273618"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Devilman (edição histórica) - volume 01",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/devilman-edicao-historica-volume-01-nagai-go-9788583622581"
+  }
+ ]
+}
