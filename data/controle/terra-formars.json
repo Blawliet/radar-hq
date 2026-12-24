@@ -1,0 +1,355 @@
+{
+ "serie": "Terra Formars",
+ "quando": "2026-12-24 02:55",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Terra Formars # 01",
+   "volumes": [
+    1
+   ],
+   "preco": 2.99,
+   "preco_lista": 12.4,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/terra-formars--0114005211/p"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Terra Formars – Vol.1 (Festival de Avulsos #129)",
+   "volumes": [
+    1
+   ],
+   "preco": 12.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/terra-formars-vol-1-festival-de-avulsos-129/"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Terra Formars nº 01",
+   "volumes": [
+    1
+   ],
+   "preco": 26.91,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/terra-formars-n-01.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra Formars - Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 29.97,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545700423"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Box Terra Formars 01 a 10",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "preco": 119.15,
+   "preco_lista": 152.0,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B07YNSYKP2"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Box Terra Formars 01 A 10",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "preco": 126.72,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/box-terra-formars-01-a-10-varios-autores-7898312963020"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra Formars - Volume de 1 à 10. Coleção",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "preco": 152.0,
+   "preco_lista": 30.4,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B079FGRY9V"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Box Terra Formars #01 Vol. 01 a 10",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "preco": 359.91,
+   "preco_lista": 399.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/box-terra-formars-n-01.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Box Terra Formars 1 - Vols.01 a 10",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "preco": 152.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/box-terra-formars-1-vols-01-a-10"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Box Terra Formars - Volume 1 A 10",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB22268628"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Box Terra Formars 01 A 10 - Sasuga, Yu - Jbc",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71566922"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Terra formars - vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/terra-formars-vol-1-sasuga-yu-9788545700425"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Terra Formars Vol. 18 + Terra Formars Vol. 21 + Terra Formars Vol",
+   "volumes": [
+    18,
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9FW3VP"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Terra formars - vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/terra-formars-vol-21-sasuga-9788545711247"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
+   "volumes": [
+    21
+   ],
+   "preco": 19.5,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Nuvemshop variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://miranecomics.com.br/produtos/terra-formars-21/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra Formars - Vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 14.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/8545711247"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Terra formars - vol. 21 - Sasuga - Companhia das Letras - Capa Mole",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19234230"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Terra Formars - Vol.21 Sasuga, Yu E Tachibana, Ken-ichi Jbc",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72138586"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra Formars - Vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": 15.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545711255"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Terra formars - vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": 15.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/terra-formars-vol-22-sasuga-9788545711254"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Capitão Tsubasa #06 (PRÉ-VENDA) DEZEMBRO 2026",
+   "volumes": [
+    22
+   ],
+   "preco": 19.5,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Nuvemshop variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://miranecomics.com.br/produtos/terra-formars-22-pre-venda/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Terra formars - vol. 22 - Sasuga - Companhia das Letras - Capa Mole",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19234222"
+  }
+ ]
+}
