@@ -1,0 +1,87 @@
+{
+ "serie": "Tartarugas Ninja: Coleção Clássica",
+ "quando": "2026-12-24 10:22",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 1 (Reimpressão)",
+   "volumes": [
+    1
+   ],
+   "preco": 77.19,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8593695639"
+  },
+  {
+   "loja": "Pipoca & Nanquim",
+   "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 1 (Reimpressão)",
+   "volumes": [
+    1
+   ],
+   "preco": 83.93,
+   "preco_lista": 119.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://pipocaenanquim.com.br/tartarugas-ninja-colec-o-classica-vol-1.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 1 (Reimpressão)",
+   "volumes": [
+    1
+   ],
+   "preco": 108.35,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
+   "url": "https://leitura.com.br/produto/tartarugas-ninja-colecao-classica-vol-1-reimpressao-kevin-eastman-peter-laird-9788593695636"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Tartarugas Ninja - Coleção Clássica - Vol.1",
+   "volumes": [
+    1
+   ],
+   "preco": 119.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/tartarugas-ninja-colecao-classica-vol-1"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tartarugas Ninja: Coleçao Clássica Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 21.0,
+   "preco_lista": 60.0,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B08KBJBSR5"
+  }
+ ]
+}
