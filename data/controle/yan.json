@@ -1,0 +1,123 @@
+{
+ "serie": "Yan",
+ "quando": "2026-12-24 10:21",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Yan (mangá volume 1 de 3)",
+   "volumes": [
+    1
+   ],
+   "preco": 38.4,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6501086469"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Yan - Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 46.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/yan-vol-1-chang-sheng-9786501086460"
+  },
+  {
+   "loja": "Comix Zone",
+   "titulo": "Yan vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo + JSON-LD instock",
+   "url": "https://comixzone.com.br/produto/yan-vol-1/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Yan (Vol.1 de 3) - Chang Sheng",
+   "volumes": [
+    1
+   ],
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/yan-vol-1-de-3-chang-sheng"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Yan - Vol. 1, De Sheng, Chang. Editorial Comix Zone *, Capa Mole Em Português",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB44342015"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "O Grande Grimório Do Papa Honório: Adaptado Por Mago Sidrak Yan, De Mago Sidrak Yan. Não Aplicável, Vol. 1. Editorial Clube De Autores, Tapa Mole, Edición 1 En Português, 2018",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB34374626"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Yan (mangá Volume 1 De 3, De Chang Sheng., Vol. 1. Editorial Comix Zone, Capa Mole, 2024",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB50276573"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Gamabray: A Va Era, De Yan Anderson., Vol. 1. Editorial Grupo Multifoco, Capa Mole Em Português, 2019",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB41810262"
+  }
+ ]
+}
