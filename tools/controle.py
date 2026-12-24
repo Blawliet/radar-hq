@@ -141,13 +141,19 @@ def pertence(titulo: str, serie: dict) -> bool:
     t = " " + normalizar(titulo) + " "
     if not any(c in t for c in serie.get("chaves", [serie["chave"]])):
         return False
-    if not all(c in t for c in serie.get("exige", [])):
+    if not all(any(x in t for x in c.split("|")) for c in serie.get("exige", [])):   # "a|b": qualquer uma
         return False
     if serie["chave"] == "orbe" and "movimento" not in t:
         return False
     if any(f in t for f in serie.get("evitar", [])):
         return False
     return not any(f in t for f in FORA)
+
+
+# Séries só do painel (catálogo da coleção): ficam em tools/series_catalogo.json, fora do radar do Telegram
+_CAT = json.loads((Path(__file__).resolve().parent / "series_catalogo.json").read_text(encoding="utf-8"))
+for _k, _s in _CAT["series"].items():
+    SERIES.setdefault(_k, _s)
 
 
 TITULOS = {   # nome como a editora escreve, com pontuação, para a 2ª e 3ª tentativa de busca
@@ -165,6 +171,8 @@ TITULOS = {   # nome como a editora escreve, com pontuação, para a 2ª e 3ª t
     "saga-flash": ["A Saga do Flash"], "saga-lanterna-verde": ["A Saga do Lanterna Verde"],
     "homem-aranha-definitiva": ["O Espetacular Homem-Aranha: Edição Definitiva", "Homem-Aranha Edição Definitiva"],
 }
+for _k, _t in _CAT["titulos"].items():
+    TITULOS.setdefault(_k, _t)
 
 
 def variantes(serie: dict, n: int) -> list[str]:

@@ -1,5 +1,5 @@
 # Varredura geral diária dos painéis de controle (Bruno e Thiago).
-# Cada série roda num job separado, cinco por vez; no fim baixa as capas novas e
+# Cada série roda num job separado, dez por vez; no fim baixa as capas novas e
 # remonta os CSVs dos painéis em data/painel/. Quem sobe os CSVs para os painéis é
 # a rotina agendada do Claude, algumas horas depois.
 name: Controle diário
@@ -28,11 +28,17 @@ jobs:
     timeout-minutes: 60
     strategy:
       fail-fast: false
-      max-parallel: 5
+      max-parallel: 10
       matrix:
         serie: [air-gear, we-never-learn, orbe, terra-das-gemas, food-wars, blue-lock, noragami,
                 minha-adoravel-cosplayer, spawn-origens, spawn, jujutsu-kaisen, black-clover, dr-stone,
-                janela-triangular, homem-aranha-definitiva, diarios-apotecaria, saga-flash, saga-lanterna-verde, inuyasha, battle-royale, spy-x-family, "pessoa:thiago"]
+                janela-triangular, homem-aranha-definitiva, diarios-apotecaria, saga-flash, saga-lanterna-verde, inuyasha, battle-royale, spy-x-family, "pessoa:thiago",
+                # catálogo da coleção (só painel, fora do radar do Telegram)
+                frieren, sakamoto-days, hunter-x-hunter, shaman-king-big, soul-eater-perfect, punpun,
+                evangelion, one-punch-man, golden-kamui, naruto-gold, jagaaaaaan, yuuna,
+                gigant, jojo-stardust, dragon-ball-super, lost-canvas-especial, terra-formars, ao-no-exorcist,
+                boku-no-hero, hokuto-no-ken, fruits-basket-colecionador, citrus, ancient-magus-bride, saga-bkv,
+                druuna, rei-spawn, spawn-pistoleiro, lji-luxo, hellboy-omnibus, jojo-battle-tendency]
     env:
       TZ: America/Sao_Paulo
     steps:
