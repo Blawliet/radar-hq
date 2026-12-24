@@ -1,0 +1,135 @@
+{
+ "serie": "Asterios Polyp",
+ "quando": "2026-12-24 19:41",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Asterios Polyp",
+   "volumes": [
+    1
+   ],
+   "preco": 107.62,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8535918868"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Asterios Polyp",
+   "volumes": [
+    1
+   ],
+   "preco": 122.4,
+   "preco_lista": 174.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/asterios-polyp-lv293665/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Asterios Polyp",
+   "volumes": [
+    1
+   ],
+   "preco": 155.48,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Jundiai - Maxi Shopping",
+   "url": "https://leitura.com.br/produto/asterios-polyp-david-mazzucchelli-9788535918861"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Berlim 1ª edição + Asterios Polyp + Monstros",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9JB9DG"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Persépolis - Completo + Asterios Polyp + Aqui",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9C3BCF"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Berlim 1ª edição + Asterios Polyp + Monstros",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HLYKTVK2"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Persépolis - Completo + Berlim 1ª Edição + Asterios Polyp",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9XYKTH"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Graphic Novel: Persépolis + Asterios Polyp + 1 livro",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9GKZFC"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Asterios Polyp - Mazzucchelli, David - Companhia das Letras - Capa Mole",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19216747"
+  }
+ ]
+}
