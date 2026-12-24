@@ -1,6 +1,6 @@
 {
  "serie": "Dragon Ball Super",
- "quando": "2026-12-24 06:42",
+ "quando": "2026-12-24 11:54",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,16 +24,16 @@
  ],
  "achados": [
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Dragon Ball Super Vol. 1",
+   "loja": "Amora Bookstore",
+   "titulo": "Dragon Ball Super 1 Semi-Novo",
    "volumes": [
     1
    ],
-   "preco": 35.9,
+   "preco": 20.0,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542612582"
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/dragon-ball-super-1-semi-novo/"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -46,6 +46,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/dragon-ball-super-1-lv435331/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dragon Ball Super Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 37.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542612582"
   },
   {
    "loja": "Leitura",
@@ -73,7 +85,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Vagabond #01",
+   "titulo": "Death Note - Black Edition #01",
    "volumes": [
     1
    ],
@@ -342,7 +354,7 @@
    "volumes": [
     6
    ],
-   "preco": 38.42,
+   "preco": 38.43,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -697,18 +709,6 @@
    "url": "https://panini.com.br/dragon-ball-super-vol-14-amaej014r3"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Dragon ball super - 14",
-   "volumes": [
-    14
-   ],
-   "preco": 43.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559600289"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Dragon ball super - 14",
    "volumes": [
@@ -719,6 +719,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/dragon-ball-super-14-akira-toriyama-9786559600281"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dragon ball super - 14",
+   "volumes": [
+    14
+   ],
+   "preco": 43.97,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559600289"
   },
   {
    "loja": "Amazon Brasil",
@@ -1009,18 +1021,6 @@
    "url": "https://secure.rihappy.com.br/livro-manga---dragon-ball-super---volume-21---panini-1003073060/p"
   },
   {
-   "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
-   "volumes": [
-    21
-   ],
-   "preco": 37.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/dragon-ball-super-21/"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Dragon Ball Super Vol. 21",
    "volumes": [
@@ -1031,6 +1031,18 @@
    "disponivel": false,
    "motivo": "JSON-LD diz outofstock",
    "url": "https://panini.com.br/dragon-ball-super-vol-21-amaej021r2"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    21
+   ],
+   "preco": 78.8,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/dragon-ball-super-21/"
   },
   {
    "loja": "Mercado Livre",
@@ -1081,6 +1093,18 @@
    "url": "https://secure.rihappy.com.br/livro-manga---dragon-ball-super---volume-22---panini-1003115755/p"
   },
   {
+   "loja": "Mirane Comics",
+   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    22
+   ],
+   "preco": 42.7,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/dragon-ball-super-22/"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Dragon Ball Super Vol. 22",
    "volumes": [
@@ -1091,18 +1115,6 @@
    "disponivel": false,
    "motivo": "JSON-LD diz outofstock",
    "url": "https://panini.com.br/dragon-ball-super-vol-22-amaej022r2"
-  },
-  {
-   "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
-   "volumes": [
-    22
-   ],
-   "preco": 45.5,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/dragon-ball-super-22/"
   },
   {
    "loja": "Amazon Brasil",
@@ -1146,7 +1158,7 @@
    "volumes": [
     23
    ],
-   "preco": 43.9,
+   "preco": 43.97,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1223,18 +1235,6 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/dragon-ball-super-24/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Dragon Ball Super nº 24",
-   "volumes": [
-    24
-   ],
-   "preco": 64.37,
-   "preco_lista": 67.76,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma espanhol)",
-   "url": "https://www.amazon.com.br/dp/B0GKPBXRZ6"
   }
  ]
 }
