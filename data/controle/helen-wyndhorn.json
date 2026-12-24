@@ -1,0 +1,183 @@
+{
+ "serie": "Helen de Wyndhorn",
+ "quando": "2026-12-24 19:41",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Helen de Wyndhorn",
+   "volumes": [
+    1
+   ],
+   "preco": 62.98,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8556512585"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Helen De Wyndhorn",
+   "volumes": [
+    1
+   ],
+   "preco": 74.9,
+   "preco_lista": 99.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/helen-de-wyndhorn-lv534919/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Helen de wyndhorn",
+   "volumes": [
+    1
+   ],
+   "preco": 74.93,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/helen-de-wyndhorn-king-tom-9788556512581"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Helen de Wyndhorn",
+   "volumes": [
+    1
+   ],
+   "preco": 84.89,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0FSJC2JKS"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Helen de Wyndhorn",
+   "volumes": [
+    1
+   ],
+   "preco": 89.91,
+   "preco_lista": 99.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/helen-de-wyndhorn.html"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Helen de Wyndhorn",
+   "volumes": [
+    1
+   ],
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/helen-de-wyndhorn"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Helen de Wyndhorn",
+   "volumes": [
+    1
+   ],
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/helen-de-wyndhorn"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Helen De Wyndhorn + We3 - Edição De Luxo",
+   "volumes": [
+    1
+   ],
+   "preco": 164.63,
+   "preco_lista": 173.3,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM99G1HV"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Tom King: Helen de Wyndhorn + 3 livros",
+   "volumes": [
+    1
+   ],
+   "preco": 236.31,
+   "preco_lista": 248.75,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9BZLPP"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Tom King: Helen de Wyndhorn + O Abrigo dos Animais + Amor Eterno",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HXJ8D4S1"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Helen de Wyndhorn + HÄXAN - A BRUXA",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM1SV3MD"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Helen de Wyndhorn + HÄXAN - A BRUXA",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HLYL8S28"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Helen de wyndhorn - King, Tom - Companhia das Letras - Capa Dura",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB49990116"
+  }
+ ]
+}
