@@ -1,0 +1,255 @@
+{
+ "serie": "Thorgal",
+ "quando": "2026-12-24 10:25",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Thorgal # 1 - La Magicienne Trahie",
+   "volumes": [
+    1
+   ],
+   "preco": 85.0,
+   "preco_lista": 85.0,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/thorgal--1---la-magicienne-trahie-21013607/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Thorgal: Série Clássica (Vol. 1 de 4)",
+   "volumes": [
+    1
+   ],
+   "preco": 175.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/655448244X"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Thorgal: Série Clássica (Vol. 1 de 4)",
+   "volumes": [
+    1
+   ],
+   "preco": 219.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Americas",
+   "url": "https://leitura.com.br/produto/thorgal-serie-classica-vol-1-de-4-jean-van-hamme-9786554482448"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Thorgal - Série Clássica - Vol.01 (de 04)",
+   "volumes": [
+    1
+   ],
+   "preco": 219.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/thorgal-serie-classica-vol-01-de-04"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Thorgal - Volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB68129260"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Thorgal: Série Clássica (vol. 1 De 4)",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB53978353"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro Thorgal: Série Clássica (vol. 1 De 4) - Português",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB76598958"
+  },
+  {
+   "loja": "Pipoca & Nanquim",
+   "titulo": "Thorgal: Série Clássica Vol. 3",
+   "volumes": [
+    3
+   ],
+   "preco": 167.92,
+   "preco_lista": 209.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://pipocaenanquim.com.br/thorgal-vol-3.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Thorgal: Série Clássica (Vol. 3 de 4)",
+   "volumes": [
+    3
+   ],
+   "preco": 181.71,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6554484973"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Thorgal: Série Clássica (Vol. 3 de 4)",
+   "volumes": [
+    3
+   ],
+   "preco": 181.73,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/thorgal-serie-classica-vol-3-de-4-jean-van-hamme-9786554484978"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Thorgal 3 - Série Clássica",
+   "volumes": [
+    3
+   ],
+   "preco": 188.9,
+   "preco_lista": 209.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/thorgal-3---serie-classica-lv559131/p"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Thorgal: Série Clássica (Vol. 3 de 4) - Van Hamme, Jean - Pipoca e Nanquim - Capa Dura",
+   "volumes": [
+    3
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB79279954"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Thorgal Vol.4: The Archers (Thorgal (Cinebook)) by Jean van Hamme (2008) Paperback",
+   "volumes": [
+    4
+   ],
+   "preco": 1609.0,
+   "preco_lista": 150.17,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B00JYH9YMK"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Thorgal - Intégrale - T1 à 4 (French Edition)",
+   "volumes": [
+    4
+   ],
+   "preco": 18.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B0C1P9SJ39"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "PACK 4 THORGAL",
+   "volumes": [
+    4
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B003KABCP4"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "PACK 5 THORGAL",
+   "volumes": [
+    5
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B003KABCPE"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Thorgal 2 (4 à 6)",
+   "volumes": [
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B003KABCOK"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Thorgal Vol.7: The Master of the Mountains (Thorgal (Cinebook)) by Jean Van Hamme (2010-03-23)",
+   "volumes": [
+    7
+   ],
+   "preco": 701.0,
+   "preco_lista": 65.42,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B019TM8P06"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "PACK 7 THORGAL",
+   "volumes": [
+    7
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B003KABCPY"
+  }
+ ]
+}
