@@ -1,6 +1,6 @@
 {
  "serie": "Dr. Stone",
- "quando": "2026-12-24 06:30",
+ "quando": "2026-12-24 11:23",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -301,10 +301,10 @@
    "volumes": [
     13
    ],
-   "preco": 39.98,
+   "preco": 39.99,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PR/Cascavel - Catuai Cascavel",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PR/Foz do Iguaçu - JL Cataratas",
    "url": "https://leitura.com.br/produto/dr-stone-vol-13-riichiro-inagaki-9786555122947"
   },
   {
@@ -505,10 +505,10 @@
    "volumes": [
     15
    ],
-   "preco": 39.99,
+   "preco": 39.98,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PR/Foz do Iguaçu - JL Cataratas",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PR/Cascavel - Catuai Cascavel",
    "url": "https://leitura.com.br/produto/dr-stone-vol-15-riichiro-inagaki-9786555129106"
   },
   {
@@ -728,18 +728,6 @@
    "url": "https://www.rika.com.br/dr--stone--18-14008148/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Dr. stone vol. 18",
-   "volumes": [
-    18
-   ],
-   "preco": 29.9,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559822605"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Dr. Stone Vol. 18",
    "volumes": [
@@ -774,6 +762,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/dr-stone-edic-o-18.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. stone vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": 44.94,
+   "preco_lista": 47.31,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559822605"
   },
   {
    "loja": "Rika Comic Shop",
