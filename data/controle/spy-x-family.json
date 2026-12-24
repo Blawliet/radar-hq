@@ -1,6 +1,6 @@
 {
  "serie": "Spy x Family",
- "quando": "2026-12-24 02:45",
+ "quando": "2026-12-24 06:35",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,6 +24,78 @@
  ],
  "achados": [
   {
+   "loja": "Rika Comic Shop",
+   "titulo": "Spy X Family # 01",
+   "volumes": [
+    1
+   ],
+   "preco": 19.2,
+   "preco_lista": 19.2,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/spy-x-family--01-14008483/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spy X Family Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 40.06,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555123036"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Spy x family vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 43.98,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Taboão da Serra - Shopping Taboão",
+   "url": "https://leitura.com.br/produto/spy-x-family-vol-1-tatsuya-endo-9786555123036"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Spy X Family - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/spy-x-family-vol-01"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Spy X Family Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 47.9,
+   "preco_lista": 47.9,
+   "disponivel": false,
+   "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
+   "url": "https://panini.com.br/spy-x-family-vol-1-aspfa001r9"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Spy X Family Fanbook - Eyes Only #01",
+   "volumes": [
+    1
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/spy-x-family-01/"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Pack Spy X Family - Vols. 1 ao 4",
    "volumes": [
@@ -37,6 +109,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/pack-spy-x-family-vols-1-ao-4"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro Spy X Family, Vol. 1 - Ing",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71209835"
   },
   {
    "loja": "Amazon Brasil",
@@ -239,7 +323,7 @@
    "preco": 34.0,
    "preco_lista": 47.9,
    "disponivel": false,
-   "motivo": "não entrega em São Paulo (só retirada em loja física)",
+   "motivo": "VTEX qtd 1 | HTTP 404",
    "url": "https://www.livrariascuritiba.com.br/spy-x-family-6-lv474943/p"
   },
   {
@@ -913,18 +997,6 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/spy-x-family-13/"
-  },
-  {
-   "loja": "Mercado Livre",
-   "titulo": "Livro - Spy X Family N.º 13",
-   "volumes": [
-    13
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB71055607"
   },
   {
    "loja": "Mercado Livre",
