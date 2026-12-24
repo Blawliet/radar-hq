@@ -1,0 +1,477 @@
+{
+ "serie": "Fullmetal Alchemist (JBC)",
+ "quando": "2026-12-24 07:04",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Fullmetal Alchemist # 01",
+   "volumes": [
+    1
+   ],
+   "preco": 17.0,
+   "preco_lista": 17.0,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/fullmetal-alchemist--0114001300/p"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Fullmetal Alchemist - 2ª Edição # 01",
+   "volumes": [
+    1
+   ],
+   "preco": 25.7,
+   "preco_lista": 25.7,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
+   "url": "https://www.rika.com.br/fullmetal-alchemist---2ª-edicao--0114004834/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Fullmetal alchemist - especial - vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 32.62,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - New York",
+   "url": "https://leitura.com.br/produto/fullmetal-alchemist-especial-vol-1-hiromu-arakawa-9788545701927"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "FullMetal Alchemist Especial (Nova Edição) nº 01",
+   "volumes": [
+    1
+   ],
+   "preco": 40.41,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/fullmetal-alchemist-especial-nova-edic-o-n-01-reimpress-o.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Fullmetal Alchemist - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/fullmetal-alchemist-vol-01"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Livro Mangá - Fullmetal Alchemist - Vol. 01 - Edição Especial - JBC",
+   "volumes": [
+    1
+   ],
+   "preco": 58.0,
+   "preco_lista": 58.0,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/livro-manga---fullmetal-alchemist---vol--01---edicao-especial---jbc-1003309722/p"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Fullmetal Alchemist - 2ª Edição # 01 - COM O BRINDE ORIGINAL",
+   "volumes": [
+    1
+   ],
+   "preco": 68.4,
+   "preco_lista": 68.4,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
+   "url": "https://www.rika.com.br/fullmetal-alchemist---2ª-edicao--01---com-o-brinde-original-14009419/p"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Fullmetal Alchemist – Vol.1 ao 5 (Lotes #368 + #369)",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "preco": 85.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/fullmetal-alchemist-vol-1-ao-5-lotes-368-369/"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Fullmetal Alchemist – Vol.1 ao 12 (Lote #367)",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "preco": 216.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/fullmetal-alchemist-vol-1-ao-12-lote-367/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fullmetal Alchemist - Especial - Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 29.72,
+   "preco_lista": 44.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8545701926"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Fullmetal Alchemist #02",
+   "volumes": [
+    1
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "JSON-LD diz outofstock",
+   "url": "https://miranecomics.com.br/produtos/fullmetal-alchemist-01/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit 2 Mangás Fullmetal Alchemist Especial Vol. 1 e 2 - Hiromu Arakawa (JBC)",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": 67.35,
+   "preco_lista": 70.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HS8ZHG3X"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Fullmetal Alchemist Especial Pacote 1 ao 27",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "preco": 445.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/fullmetal-alchemist-especial-pacote-1-ao-27/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Fullmetal Alchemist: Fullmetal Edition, Vol. 1 - Manga",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72038925"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Fullmetal alchemist - especial - vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": 24.26,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de CE/Fortaleza - Kennedy",
+   "url": "https://leitura.com.br/produto/fullmetal-alchemist-especial-vol-19-hiromu-arakawa-9788545706816"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Fullmetal Alchemist #19",
+   "volumes": [
+    19
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/fullmetal-alchemist-19"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Fullmetal Alchemist - Vol.19",
+   "volumes": [
+    19
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/fullmetal-alchemist-vol-19"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fullmetal Alchemist - Especial - Vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8545706812"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Fullmetal alchemist - especial - vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 24.98,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - R.Espirito Santo",
+   "url": "https://leitura.com.br/produto/fullmetal-alchemist-especial-vol-20-hiromu-arakawa-9788545706823"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Fullmetal Alchemist #20",
+   "volumes": [
+    20
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/fullmetal-alchemist-20"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Fullmetal Alchemist Especial 20",
+   "volumes": [
+    20
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/fullmetal-alchemist-especial-20/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fullmetal Alchemist - Edição Especial de Aniversário de 20 anos",
+   "volumes": [
+    20
+   ],
+   "preco": 51.96,
+   "preco_lista": 84.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555946237"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Fullmetal alchemist - edição especial de aniversário de 20 anos",
+   "volumes": [
+    20
+   ],
+   "preco": 63.45,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Nova America",
+   "url": "https://leitura.com.br/produto/fullmetal-alchemist-edicao-especial-de-aniversario-de-20-anos-arakawa-hiromu-9786555946239"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Fullmetal Alchemist - Edição Especial de Aniversário de 20 anos",
+   "volumes": [
+    20
+   ],
+   "preco": 65.36,
+   "preco_lista": 76.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/fullmetal-alchemist-edicao-especial-de-aniversario-de-20-anos"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Fullmetal Alchemist - Edição Especial de Aniversário - 20 Anos",
+   "volumes": [
+    20
+   ],
+   "preco": 67.7,
+   "preco_lista": 67.7,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/fullmetal-alchemist-edicao-especial-de-aniversario-20-anos-14012238/p"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Fullmetal Alchemist #01",
+   "volumes": [
+    20
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/fullmetal-alchemist-edicao-especial-de-aniversario-20-anos/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Fullmetal Alchemist - Edição Especial de Aniversário de 20 Anos",
+   "volumes": [
+    20
+   ],
+   "preco": 76.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/fullmetal-alchemist-edicao-especial-de-aniversario-de-20-anos"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Fullmetal Alchemist Ed. Especial de Aniversário de 20 anos",
+   "volumes": [
+    20
+   ],
+   "preco": 84.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/fullmetal-alchemist-ed-especial-de-aniversario-de-20-anos/"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Fullmetal Alchemist - 2ª Edição # 21",
+   "volumes": [
+    21
+   ],
+   "preco": 25.7,
+   "preco_lista": 25.7,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/fullmetal-alchemist---2a-edicao--2114005859/p"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Fullmetal Alchemist #21",
+   "volumes": [
+    21
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/fullmetal-alchemist-21"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Fullmetal Alchemist Especial 21",
+   "volumes": [
+    21
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/fullmetal-alchemist-especial-21/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Fullmetal alchemist - especial - vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 32.93,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/fullmetal-alchemist-especial-vol-21-hiromu-arakawa-9788545707295"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fullmetal Alchemist - Especial - Vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 29.71,
+   "preco_lista": 44.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8545707290"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Fullmetal Alchemist - Vol.21",
+   "volumes": [
+    21
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/fullmetal-alchemist-vol-21"
+  }
+ ]
+}
