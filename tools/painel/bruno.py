@@ -25,7 +25,7 @@ NOVAS = {"noragami", "minha-adoravel-cosplayer", "spawn-origens", "spawn", "juju
 
 # palavras que o título precisa ter (depois de normalizado), por série
 EXIGE = {"diarios-apotecaria": ["hitorigoto diarios"], "thorgal": ["classica"], "blueberry": ["definitiva"]}   # edições da Pipoca & Nanquim
-EVITA_CRU = {"metabaroes": ["devir", "combo"], "citrus": ["citrus+", "citrus +", "citrus plus", "football", "amériques", "litro", "latas", "pré-treino", "engov", "unid."]}   # Citrus+ é a continuação
+EVITA_CRU = {"preco-desonra": ["novo preço", "novo preco", "satsuma", "mais forte que a espada"], "metabaroes": ["devir", "combo"], "citrus": ["citrus+", "citrus +", "citrus plus", "football", "amériques", "litro", "latas", "pré-treino", "engov", "unid."]}   # Citrus+ é a continuação
 # palavras que tiram a oferta da série (outra edição com nome parecido)
 EVITA = {"homem-aranha-definitiva": [" tiras ", " jornal "],
          "battle-royale": [" deluxe ", " remastered ", " novel ", " collection set ", " angels border "]}
@@ -244,6 +244,7 @@ for k in SERIES:
     rows = [r for r in rows if not (r["serie"] == k and r["loja"] in lidas)]
     ini = INICIO.get(k, 1); tot = SERIES[k][1]
     for a in d["achados"]:
+        if any(e in a["titulo"].lower() for e in EVITA_CRU.get(k, [])): continue   # outra obra com nome parecido
         vols = [v for v in a["volumes"] if ini <= v <= tot]
         if a["volumes"] and not vols: continue
         vt = a["volumes_txt"] if not a["volumes"] else faixa(vols)
