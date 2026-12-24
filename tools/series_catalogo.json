@@ -2665,7 +2665,11 @@
     "poster",
     "caneca",
     "ingles",
-    "english"
+    "english",
+    "kit",
+    "print",
+    "pôster",
+    "quadro"
    ],
    "unico": true,
    "clube": true
@@ -2690,7 +2694,11 @@
     "poster",
     "caneca",
     "ingles",
-    "english"
+    "english",
+    "kit",
+    "print",
+    "pôster",
+    "quadro"
    ],
    "unico": true,
    "clube": true
@@ -2724,7 +2732,11 @@
     "poster",
     "caneca",
     "ingles",
-    "english"
+    "english",
+    "kit",
+    "print",
+    "pôster",
+    "quadro"
    ],
    "unico": true,
    "clube": true
@@ -2735,9 +2747,7 @@
    "chaves": [
     "noturnos"
    ],
-   "exige": [
-    "laura perez|risco|graphic|hq"
-   ],
+   "exige": [],
    "faltam": [
     1
    ],
@@ -2752,7 +2762,17 @@
     "poster",
     "caneca",
     "ingles",
-    "english"
+    "english",
+    "kit",
+    "print",
+    "pôster",
+    "quadro",
+    "contos noturnos",
+    "seres noturnos",
+    "animais noturnos",
+    "chopin",
+    "piano",
+    "passaros noturnos"
    ],
    "unico": true,
    "clube": true
@@ -2777,7 +2797,11 @@
     "poster",
     "caneca",
     "ingles",
-    "english"
+    "english",
+    "kit",
+    "print",
+    "pôster",
+    "quadro"
    ],
    "unico": true,
    "clube": true
@@ -2788,9 +2812,7 @@
    "chaves": [
     "decadencia"
    ],
-   "exige": [
-    "asano|jbc"
-   ],
+   "exige": [],
    "faltam": [
     1
    ],
@@ -2804,7 +2826,20 @@
     "poster",
     "caneca",
     "ingles",
-    "english"
+    "english",
+    "kit",
+    "print",
+    "pôster",
+    "quadro",
+    "ocidente",
+    "imperio",
+    "roma",
+    "moral",
+    "civilizacao",
+    "decadencia de",
+    "da decadencia",
+    "e decadencia",
+    "decadencia e"
    ],
    "unico": true,
    "clube": true
@@ -2829,7 +2864,11 @@
     "poster",
     "caneca",
     "ingles",
-    "english"
+    "english",
+    "kit",
+    "print",
+    "pôster",
+    "quadro"
    ],
    "unico": true,
    "clube": true
@@ -2840,9 +2879,7 @@
    "chaves": [
     "look back"
    ],
-   "exige": [
-    "fujimoto|panini|manga"
-   ],
+   "exige": [],
    "faltam": [
     1
    ],
@@ -2856,7 +2893,11 @@
     "poster",
     "caneca",
     "ingles",
-    "english"
+    "english",
+    "kit",
+    "print",
+    "pôster",
+    "quadro"
    ],
    "unico": true,
    "clube": true
@@ -2883,7 +2924,11 @@
     "poster",
     "caneca",
     "ingles",
-    "english"
+    "english",
+    "kit",
+    "print",
+    "pôster",
+    "quadro"
    ],
    "unico": true,
    "clube": true
@@ -2910,7 +2955,11 @@
     "poster",
     "caneca",
     "ingles",
-    "english"
+    "english",
+    "kit",
+    "print",
+    "pôster",
+    "quadro"
    ],
    "unico": true,
    "clube": true
@@ -2937,7 +2986,11 @@
     "poster",
     "caneca",
     "ingles",
-    "english"
+    "english",
+    "kit",
+    "print",
+    "pôster",
+    "quadro"
    ],
    "unico": true,
    "clube": true
@@ -2948,9 +3001,7 @@
    "chaves": [
     "retalhos"
    ],
-   "exige": [
-    "craig thompson|thompson"
-   ],
+   "exige": [],
    "faltam": [
     1
    ],
@@ -2964,7 +3015,18 @@
     "poster",
     "caneca",
     "ingles",
-    "english"
+    "english",
+    "kit",
+    "print",
+    "pôster",
+    "quadro",
+    "costura",
+    "patchwork",
+    "tecido",
+    "croche",
+    "colcha",
+    "retalhos de",
+    "de retalhos"
    ],
    "unico": true,
    "clube": true
