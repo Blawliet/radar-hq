@@ -1,6 +1,6 @@
 {
  "serie": "Dr. Stone",
- "quando": "2026-12-24 02:39",
+ "quando": "2026-12-24 06:30",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,6 +23,66 @@
   "Mundos Infinitos"
  ],
  "achados": [
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Dr. Stone (Reimpressão) # 01",
+   "volumes": [
+    1
+   ],
+   "preco": 32.5,
+   "preco_lista": 32.5,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/dr--stone--reimpressao---01-14011256/p"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Dr. Stone Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 38.32,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/dr-stone-vol-1-amaeg001r4"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Dr. Stone - Edição 1 (Reimpressão)",
+   "volumes": [
+    1
+   ],
+   "preco": 43.11,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/dr-stone-edic-o-1-reimpress-o-html.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dr. stone vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 46.77,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/dr-stone-vol-1-inagaki-riichiro-9788542614541"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Dr. Stone # 01",
+   "volumes": [
+    1
+   ],
+   "preco": 53.2,
+   "preco_lista": 53.2,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/dr--stone--01-14006352/p"
+  },
   {
    "loja": "Comix Book Shop",
    "titulo": "Coleção Dr. Stone ( Edição 1 ao 27 )",
@@ -60,6 +120,84 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/dr-stone-edic-o-1.html"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Black Clover #01",
+   "volumes": [
+    1
+   ],
+   "preco": 41.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/dr-stone-01/"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Dr. Stone 1",
+   "volumes": [
+    1
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/dr-stone-1/"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Dr. Stone Pacote 1 ao 7",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "preco": 153.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/dr-stone-pacote-1-ao-7/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. STONE Manga, Vol. 1-8",
+   "volumes": [
+    1
+   ],
+   "preco": 475.98,
+   "preco_lista": 52.94,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B082T3B5LF"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. stone vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/8542614542"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. STONE Series Set I 8-Book (Vol.1-8) – The Epic Sci-Fi Adventure Begins!",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B0DW99VZQ9"
   },
   {
    "loja": "Loja Panini",
@@ -367,10 +505,10 @@
    "volumes": [
     15
    ],
-   "preco": 39.98,
+   "preco": 39.99,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PR/Cascavel - Catuai Cascavel",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PR/Foz do Iguaçu - JL Cataratas",
    "url": "https://leitura.com.br/produto/dr-stone-vol-15-riichiro-inagaki-9786555129106"
   },
   {
@@ -826,7 +964,7 @@
    "preco": 26.1,
    "preco_lista": 26.1,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/dr--stone--21-14008151/p"
   },
   {
@@ -960,18 +1098,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/dr-stone-22/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Dr. Stone - Tome 22: Our stone world (French Edition)",
-   "volumes": [
-    22
-   ],
-   "preco": 24.82,
-   "preco_lista": 31.02,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma frances)",
-   "url": "https://www.amazon.com.br/dp/B0BJ534SJC"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1286,6 +1412,18 @@
    "url": "https://www.livrariascuritiba.com.br/dr-stone-27-lv525441/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Dr. Stone Vol. 27",
+   "volumes": [
+    27
+   ],
+   "preco": 37.18,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/dr-stone-vol-27-riichiro-inagaki-9786525928913"
+  },
+  {
    "loja": "Ri Happy",
    "titulo": "Dr. Stone Vol. 27",
    "volumes": [
@@ -1294,7 +1432,7 @@
    "preco": 39.9,
    "preco_lista": 39.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/dr--stone-vol--27-1003207578/p"
   },
   {
@@ -1308,18 +1446,6 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/dr-stone-27/"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Dr. Stone Vol. 27",
-   "volumes": [
-    27
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/dr-stone-vol-27-riichiro-inagaki-9786525928913"
   }
  ]
 }
