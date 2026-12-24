@@ -1,6 +1,6 @@
 {
  "serie": "Dragon Ball",
- "quando": "2026-12-24 07:02",
+ "quando": "2026-12-24 08:01",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -36,42 +36,6 @@
    "url": "https://www.livrariascuritiba.com.br/dragon-ball-gaiden-1-lv502766/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Dragon ball gaiden 01 - aquela vez que reencarnei como yamcha",
-   "volumes": [
-    1
-   ],
-   "preco": 36.58,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
-   "url": "https://leitura.com.br/produto/dragon-ball-gaiden-01-aquela-vez-que-reencarnei-como-yamcha-toriyama-akira-9786525908632"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Dragon Ball Gaiden - Vol.01 - Aquela Vez Que Reencarnei Como Yamcha",
-   "volumes": [
-    1
-   ],
-   "preco": 43.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/dragon-ball-gaiden-vol-01-aquela-vez-que-reencarnei-como-yamcha"
-  },
-  {
-   "loja": "Mirane Comics",
-   "titulo": "Dragon Ball Super #01",
-   "volumes": [
-    1
-   ],
-   "preco": 43.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Nuvemshop variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://miranecomics.com.br/produtos/dragon-ball-gaiden-01-aquela-vez-que-reencarnei-como-yamcha/"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Box Dragon Ball Vols. 1 Ao 21",
    "volumes": [
@@ -102,6 +66,38 @@
    "disponivel": true,
    "motivo": "Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/box-dragon-ball-vols-1-ao-21"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Box Dragon Ball Vols. 1 ao 21",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "preco": 525.0,
+   "preco_lista": 750.0,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525937558"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -200,18 +196,6 @@
    "url": "https://tavernadorei.com.br/products/box-dragon-ball-vols-01-ao-21"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Dragon ball gaiden 01 - aquela vez que reencarnei como yamcha",
-   "volumes": [
-    1
-   ],
-   "preco": 31.25,
-   "preco_lista": 43.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525908639"
-  },
-  {
    "loja": "Mirane Comics",
    "titulo": "Dragon Ball Gaiden 01 - Aquela Vez Que Reencarnei Como Yamcha",
    "volumes": [
@@ -224,7 +208,19 @@
    "url": "https://miranecomics.com.br/produtos/dragon-ball-edicao-definitiva-01/"
   },
   {
-   "loja": "Amazon Brasil",
+   "loja": "Mercado Livre",
+   "titulo": "Divisor de disciplinas da Mooving School 6 folhas Dragon Ball Color Dragon Ball Model 1 Dragon Ball Model 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72863181"
+  },
+  {
+   "loja": "Leitura",
    "titulo": "Box Dragon Ball Vols. 1 ao 21",
    "volumes": [
     1,
@@ -249,23 +245,48 @@
     20,
     21
    ],
-   "preco": 525.0,
-   "preco_lista": 750.0,
+   "preco": null,
+   "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525937558"
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/box-dragon-ball-vols-1-ao-21-toriyama-akira-9786525937557"
   },
   {
-   "loja": "Mercado Livre",
-   "titulo": "Divisor de disciplinas da Mooving School 6 folhas Dragon Ball Color Dragon Ball Model 1 Dragon Ball Model 1",
+   "loja": "Leitura",
+   "titulo": "Dragon ball edição definitiva vol. 1",
    "volumes": [
     1
    ],
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB72863181"
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/dragon-ball-edicao-definitiva-vol-1-akira-toriyama-9788542618709"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dragon Ball, Vol. 1: Volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/dragon-ball-vol-1-volume-1-akira-toriyama-9781569319208"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Kit Dragon Ball Ed Definitiva Vol 1 e 2",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/kit-dragon-ball-ed-definitiva-vol-1-e-2-akira-toriyama-7895343725108"
   }
  ]
 }
