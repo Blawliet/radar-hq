@@ -121,20 +121,22 @@ SAIDA = RAIZ / "data" / "controle"
 LIMITE_LOJA = 14 * 60
 
 
-def volumes(titulo: str) -> list[int]:
+def volumes(titulo: str, maximo: int = 40) -> list[int]:
+    """Volumes citados no título. maximo: maior volume que a série pode ter (One Piece passa de 100)."""
     t = normalizar(titulo)
+    d = r"\d{1,3}" if maximo >= 100 else r"\d{1,2}"
     pacote = any(p in t for p in ("pacote", "colecao", "kit", "box", " ao ", "lote"))
-    m = re.search(r"(\d{1,2})\s*(?:a|ao|-|~|e)\s*(\d{1,2})\b", t)
+    m = re.search(rf"({d})\s*(?:a|ao|-|~|e)\s*({d})\b", t)
     if not m and pacote:
-        m = re.search(r"\b(\d{1,2}) (\d{1,2})\b", t)     # "26-30" vira "26 30" na normalização
+        m = re.search(rf"\b({d}) ({d})\b", t)     # "26-30" vira "26 30" na normalização
     if m and pacote:
         a, b = int(m.group(1)), int(m.group(2))
-        if 0 < a < b <= 40:
+        if 0 < a < b <= maximo:
             return list(range(a, b + 1))
-    nums = re.findall(r"(?:vol(?:ume)?\.?|n[oº°]?\.?|#|-|–)\s*0*(\d{1,2})\b", t)
+    nums = re.findall(rf"(?:vol(?:ume)?\.?|n[oº°]?\.?|#|-|–)\s*0*({d})\b", t)
     if not nums:
-        nums = re.findall(r"\b0*(\d{1,2})\b(?!.*\b\d{1,2}\b)", t)
-    return sorted({int(n) for n in nums if 0 <= int(n) <= 40})
+        nums = re.findall(rf"\b0*({d})\b(?!.*\b{d}\b)", t)
+    return sorted({int(n) for n in nums if 0 <= int(n) <= maximo})
 
 
 def pertence(titulo: str, serie: dict) -> bool:
@@ -206,7 +208,8 @@ def varrer_loja(loja, serie: dict) -> list[dict]:
 
     for q in serie["consultas"]:
         buscar(q)
-    vistos = {v for o in achados.values() for v in volumes(o.titulo)}
+    teto = max(40, max(serie["faltam"]) + 5)
+    vistos = {v for o in achados.values() for v in volumes(o.titulo, teto)}
     for n in ([] if getattr(loja, "so_series", False) else serie["faltam"]):
         if time.time() - t0 > LIMITE_LOJA:
             log.info("%s: tempo esgotado nas buscas por volume (parou no %s)", loja.nome, n)
@@ -215,10 +218,10 @@ def varrer_loja(loja, serie: dict) -> list[dict]:
             if n in vistos or time.time() - t0 > LIMITE_LOJA:
                 break
             buscar(q)
-            vistos = {v for o in achados.values() for v in volumes(o.titulo)}
+            vistos = {v for o in achados.values() for v in volumes(o.titulo, teto)}
     saida = []
     for o in achados.values():
-        vols = volumes(o.titulo)
+        vols = volumes(o.titulo, teto)
         if not vols or not set(vols) & set(serie["faltam"]):
             continue
         if time.time() - t0 > LIMITE_LOJA + 240:
