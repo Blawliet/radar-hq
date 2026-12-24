@@ -1,6 +1,6 @@
 {
  "serie": "Slam Dunk",
- "quando": "2026-12-24 07:03",
+ "quando": "2026-12-24 11:55",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -34,6 +34,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/slam-dunk-1-2/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Slam dunk vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 29.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542605071"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -108,18 +120,6 @@
    "url": "https://amorabookstore.com.br/produto/slam-dunk-1/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Slam dunk vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 29.9,
-   "preco_lista": 43.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542605071"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "Slam Dunk Pacote 1 ao 21",
    "volumes": [
@@ -153,38 +153,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Slam Dunk Manga Set Vol. 1-16 by Takehiko Inoue",
-   "volumes": [
-    1
-   ],
-   "preco": 808.06,
-   "preco_lista": 80.86,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0B3DB4PYG"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Box Slam Dunk Vol. 01 Ao 9",
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/854261383X"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Slam Dunk - Volumes 1 ao 24 - Panini",
    "volumes": [
     1,
@@ -215,8 +183,28 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem preço",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B09RYS45FD"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Box Slam Dunk Vol. 01 Ao 9",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/854261383X"
   },
   {
    "loja": "Mercado Livre",
@@ -231,16 +219,16 @@
    "url": "https://www.mercadolivre.com.br/p/MLB25520038"
   },
   {
-   "loja": "Rika Comic Shop",
-   "titulo": "Slam Dunk # 25",
+   "loja": "Amazon Brasil",
+   "titulo": "Slam Dunk Original Edition 25 (Korean Edition)",
    "volumes": [
     25
    ],
-   "preco": 7.9,
-   "preco_lista": 7.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
-   "url": "https://www.rika.com.br/slam-dunk--2514003243/p"
+   "preco": 921.0,
+   "preco_lista": 85.96,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B07WR6G98C"
   },
   {
    "loja": "Mercado Livre",
@@ -253,30 +241,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB71310771"
-  },
-  {
-   "loja": "Rika Comic Shop",
-   "titulo": "Slam Dunk # 26",
-   "volumes": [
-    26
-   ],
-   "preco": 8.6,
-   "preco_lista": 8.6,
-   "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
-   "url": "https://www.rika.com.br/slam-dunk--2614003244/p"
-  },
-  {
-   "loja": "Rika Comic Shop",
-   "titulo": "Slam Dunk # 27",
-   "volumes": [
-    27
-   ],
-   "preco": 15.6,
-   "preco_lista": 15.6,
-   "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
-   "url": "https://www.rika.com.br/slam-dunk--2714003245/p"
   }
  ]
 }
