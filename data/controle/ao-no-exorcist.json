@@ -1,6 +1,6 @@
 {
- "serie": "Ao no Exorcist",
- "quando": "2026-12-24 03:01",
+ "serie": "Blue Exorcist (Ao no Exorcist)",
+ "quando": "2026-12-24 03:33",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,6 +24,132 @@
  ],
  "achados": [
   {
+   "loja": "Leitura",
+   "titulo": "Blue exorcist vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 31.93,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/blue-exorcist-vol-01-kazue-kato-9786555948172"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Blue Exorcist 1",
+   "volumes": [
+    1
+   ],
+   "preco": 34.9,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/blue-exorcist-1-lv531538/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Blue Exorcist - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/blue-exorcist-vol-1"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Blue Exorcist nº 01",
+   "volumes": [
+    1
+   ],
+   "preco": 44.91,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/blue-exorcist-n-01.html"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Blue Exorcist – Vol.1 ao 31 (Lote #370)",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "preco": 774.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/blue-exorcist-vol-1-ao-31-lote-370/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 12.9,
+   "preco_lista": 49.9,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B07JPJNH4F"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist - Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 34.9,
+   "preco_lista": 49.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555948175"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Blue Exorcist 1",
+   "volumes": [
+    1
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/blue-exorcist-1/"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Almofada Ao No Exorcist, anime, colorida e durável, cor 001, design de tecido liso",
    "volumes": [
@@ -34,6 +160,846 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB47114803"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Blue Exorcist # 17",
+   "volumes": [
+    17
+   ],
+   "preco": 20.9,
+   "preco_lista": 20.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/blue-exorcist--1714005699/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist - Vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 12.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8545702558"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Blue Exorcist - Vol.17",
+   "volumes": [
+    17
+   ],
+   "preco": 15.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/blue-exorcist-vol-17"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro Fisico - Blue Exorcist 17",
+   "volumes": [
+    17
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71720251"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Blue exorcist - vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/blue-exorcist-vol-17-kato-kazue-9788545702559"
+  },
+  {
+   "loja": "Capitão Onigiri",
+   "titulo": "Blue Exorcist – Vol.18 (Festival de Avulsos #130)",
+   "volumes": [
+    18
+   ],
+   "preco": 14.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo",
+   "url": "https://www.capitaoonigiri.com.br/produto/blue-exorcist-vol-18-festival-de-avulsos-130/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": 12.9,
+   "preco_lista": 364.0,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B07PYXTSX7"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro Fisico - Blue Exorcist 18",
+   "volumes": [
+    18
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72331059"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Blue exorcist - vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/blue-exorcist-vol-18-kato-kazue-9788545703037"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro Fisico - Blue Exorcist 19",
+   "volumes": [
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71026435"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Blue exorcist - vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/blue-exorcist-vol-19-kato-kazue-9788545703280"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Blue Exorcist #20",
+   "volumes": [
+    20
+   ],
+   "preco": 15.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/blue-exorcist-20"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 12.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B07PYXV4KL"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Blue Exorcist - Vol.20",
+   "volumes": [
+    20
+   ],
+   "preco": 19.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/blue-exorcist-vol-20"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro Fisico - Blue Exorcist 20",
+   "volumes": [
+    20
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71746257"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Blue exorcist - vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/blue-exorcist-vol-20-kato-kazue-9788545706939"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist vol.21",
+   "volumes": [
+    21
+   ],
+   "preco": 12.9,
+   "preco_lista": 364.0,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B083VYFSJY"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Blue Exorcist - Vol.21",
+   "volumes": [
+    21
+   ],
+   "preco": 19.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/blue-exorcist-vol-21"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro Fisico - Blue Exorcist 21",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72033703"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Blue exorcist - vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/blue-exorcist-vol-21-kazue-kato-9788545710660"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist vol.22",
+   "volumes": [
+    22
+   ],
+   "preco": 12.9,
+   "preco_lista": 364.0,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B083VXTCDJ"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Blue Exorcist - Vol.22",
+   "volumes": [
+    22
+   ],
+   "preco": 19.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/blue-exorcist-vol-22"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro Fisico - Blue Exorcist 22",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71940906"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Blue exorcist - vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/blue-exorcist-vol-22-kazue-kato-9788545710677"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist - Vol. 23: Edição Brasileira",
+   "volumes": [
+    23
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555940689"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro Fisico - Blue Exorcist 23",
+   "volumes": [
+    23
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71678469"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Blue exorcist - vol. 23",
+   "volumes": [
+    23
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/blue-exorcist-vol-23-kazue-kato-9786555940688"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist - Vol. 24: Edição Brasileira",
+   "volumes": [
+    24
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555940697"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro Fisico - Blue Exorcist 24",
+   "volumes": [
+    24
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71414805"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Blue exorcist - vol. 24",
+   "volumes": [
+    24
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/blue-exorcist-vol-24-kazue-kato-9786555940695"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Blue Exorcist 25",
+   "volumes": [
+    25
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/blue-exorcist-25/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Blue exorcist - vol. 25",
+   "volumes": [
+    25
+   ],
+   "preco": 34.88,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/blue-exorcist-vol-25-kazue-kato-9786555942231"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist - Vol. 25: Edição Brasileira",
+   "volumes": [
+    25
+   ],
+   "preco": 42.08,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555942231"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Blue Exorcist - Vol.25",
+   "volumes": [
+    25
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/blue-exorcist-vol-25"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro - Blue Exorcist 25",
+   "volumes": [
+    25
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB70940447"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Blue Exorcist - Vol.26",
+   "volumes": [
+    26
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/blue-exorcist-vol-26"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist - Vol. 26: Edição Brasileira",
+   "volumes": [
+    26
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/655594224X"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro - Blue Exorcist 26",
+   "volumes": [
+    26
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71892005"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Blue exorcist - vol. 26",
+   "volumes": [
+    26
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/blue-exorcist-vol-26-kazue-kato-9786555942248"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Blue exorcist vol. 27",
+   "volumes": [
+    27
+   ],
+   "preco": 29.94,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/blue-exorcist-vol-27-kazue-kato-9786555945812"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Blue Exorcist # 27",
+   "volumes": [
+    27
+   ],
+   "preco": 38.3,
+   "preco_lista": 38.3,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/blue-exorcist--27-14009800/p"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Blue Exorcist 27",
+   "volumes": [
+    27
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/blue-exorcist-27/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist - Vol. 27: Edição Brasileira",
+   "volumes": [
+    27
+   ],
+   "preco": 38.03,
+   "preco_lista": 49.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555945818"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Blue Exorcist - Vol.27",
+   "volumes": [
+    27
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/blue-exorcist-vol-27"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro - Blue Exorcist 27",
+   "volumes": [
+    27
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71334041"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Blue exorcist vol. 28",
+   "volumes": [
+    28
+   ],
+   "preco": 30.11,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/blue-exorcist-vol-28-kazue-kato-9786555945935"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist - Vol. 28: Edição Brasileira",
+   "volumes": [
+    28
+   ],
+   "preco": 37.5,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555945931"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Blue Exorcist # 28",
+   "volumes": [
+    28
+   ],
+   "preco": 38.3,
+   "preco_lista": 38.3,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/blue-exorcist--28-14009801/p"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Blue Exorcist 28",
+   "volumes": [
+    28
+   ],
+   "preco": 44.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/blue-exorcist-28/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Blue Exorcist, Vol. 28",
+   "volumes": [
+    28
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72004057"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Blue Exorcist #29",
+   "volumes": [
+    29
+   ],
+   "preco": 21.95,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/blue-exorcist-29"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Blue exorcist vol. 29",
+   "volumes": [
+    29
+   ],
+   "preco": 34.87,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/blue-exorcist-vol-29-kazue-kato-9786555947021"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Blue Exorcist - Vol.29",
+   "volumes": [
+    29
+   ],
+   "preco": 43.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/blue-exorcist-vol-29"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Blue Exorcist 29",
+   "volumes": [
+    29
+   ],
+   "preco": 44.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/blue-exorcist-29/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist - Vol. 29: Edição Brasileira",
+   "volumes": [
+    29
+   ],
+   "preco": 34.87,
+   "preco_lista": 49.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555947020"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist - Vol. 30: Edição Brasileira",
+   "volumes": [
+    30
+   ],
+   "preco": 25.58,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/655594773X"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Blue exorcist vol. 30",
+   "volumes": [
+    30
+   ],
+   "preco": 34.87,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/blue-exorcist-vol-30-kazue-kato-9786555947731"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Blue Exorcist #30",
+   "volumes": [
+    30
+   ],
+   "preco": 37.31,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/blue-exorcist-30"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Blue Exorcist nº 30",
+   "volumes": [
+    30
+   ],
+   "preco": 39.51,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/blue-exorcist-n-30.html"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Blue Exorcist 30",
+   "volumes": [
+    30
+   ],
+   "preco": 44.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/blue-exorcist-30/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist - Vol. 31: Edição Brasileira",
+   "volumes": [
+    31
+   ],
+   "preco": 31.95,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0F2HLS5K9"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Blue Exorcist 31",
+   "volumes": [
+    31
+   ],
+   "preco": 34.9,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/blue-exorcist-31-lv536399/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Blue exorcist vol. 31",
+   "volumes": [
+    31
+   ],
+   "preco": 35.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/SBC - São Bernardo Plaza",
+   "url": "https://leitura.com.br/produto/blue-exorcist-vol-31-kazue-kato-9786555948585"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Blue Exorcist 31",
+   "volumes": [
+    31
+   ],
+   "preco": 44.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/blue-exorcist-31/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Blue exorcist - vol. 32",
+   "volumes": [
+    32
+   ],
+   "preco": 35.81,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/blue-exorcist-vol-32-kazue-kato-9788545718475"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Blue Exorcist 32",
+   "volumes": [
+    32
+   ],
+   "preco": 44.9,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/blue-exorcist-32-lv559125/p"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Blue Exorcist 32",
+   "volumes": [
+    32
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/blue-exorcist-32/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist - Vol. 32: Edição Brasileira",
+   "volumes": [
+    32
+   ],
+   "preco": 41.86,
+   "preco_lista": 49.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8545718470"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Blue Exorcist - Vol. 32 - Kato, Kazue - Editora JBC - Capa Mole",
+   "volumes": [
+    32
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB79371002"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist - Vol. 33: Edição Brasileira",
+   "volumes": [
+    33
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8545719302"
   }
  ]
 }
