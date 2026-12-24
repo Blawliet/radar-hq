@@ -1,0 +1,848 @@
+{
+ "serie": "Yuuna e a Pensão Assombrada",
+ "quando": "2026-12-24 02:54",
+ "lojas": [
+  "Loja Panini",
+  "Pipoca & Nanquim",
+  "Amazon Brasil",
+  "Mercado Livre",
+  "Ri Happy",
+  "Rika Comic Shop",
+  "Comix Book Shop",
+  "Monstra",
+  "Comix Zone",
+  "Comic Boom",
+  "Capitão Onigiri",
+  "Amora Bookstore",
+  "Taverna do Rei",
+  "Livrarias Curitiba",
+  "Loja Mythos",
+  "Leitura",
+  "Comic City Store",
+  "Mirane Comics",
+  "Mundos Infinitos"
+ ],
+ "achados": [
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Yuuna e a Pensão Assombrada # 01",
+   "volumes": [
+    1
+   ],
+   "preco": 21.9,
+   "preco_lista": 21.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/yuuna-e-a-pensao-assombrada--01-14007189/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Yuuna e a pensão assombrada vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 32.2,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-1-tadahiro-miura-9788542618358"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Yuuna e a pensão assombrada vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 34.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542618351"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Yuuna e a Pensão Assombrada",
+   "volumes": [
+    1
+   ],
+   "preco": 35.91,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/yuuna-e-a-pens-o-assombrada-n-01.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Yuuna e a Pensão Assombrada - Vol.01",
+   "volumes": [
+    1
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/yuuna-e-a-pensao-assombrada-vol-01"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Yuuna e a pensão assombrada vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-6-miura-tadahiro-9788542627886"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Yuuna E A Pensão Assombrada 6",
+   "volumes": [
+    6
+   ],
+   "preco": 25.4,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/yuuna-e-a-pensao-assombrada-6-lv460382/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Yuuna e a pensão assombrada vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 32.31,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542627881"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Yuuna e a Pensão Assombrada - Vol.06",
+   "volumes": [
+    6
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/yuuna-e-a-pensao-assombrada-vol-06"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Yuuna e a Pensão Assombrada # 06",
+   "volumes": [
+    6
+   ],
+   "preco": 43.3,
+   "preco_lista": 43.3,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/yuuna-e-a-pensao-assombrada--06-14007194/p"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Yuuna E A Pensão Assombrada Edição 06 - Mangá Panini",
+   "volumes": [
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71017596"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Yuuna E A Pensão Assombrada 7",
+   "volumes": [
+    7
+   ],
+   "preco": 25.4,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/yuuna-e-a-pensao-assombrada-7-lv462664/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Yuuna e a pensão assombrada vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 30.33,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-7-tadahiro-miura-9788542628982"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Yuuna e a pensão assombrada vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 32.71,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542628985"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Yuuna e a Pensão Assombrada - 7",
+   "volumes": [
+    7
+   ],
+   "preco": 62.91,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/yuuna-e-a-pens-o-assombrada-n-07.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Yuuna e a Pensão Assombrada - Vol.07",
+   "volumes": [
+    7
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/yuuna-e-a-pensao-assombrada-vol-07"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Yuuna E A Pensão Assombrada 8",
+   "volumes": [
+    8
+   ],
+   "preco": 25.4,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/yuuna-e-a-pensao-assombrada-8-lv463605/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Yuuna e a pensão assombrada vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 30.33,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-8-tadahiro-miura-9788542631364"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Yuuna e a pensão assombrada vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 32.71,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542631366"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Yuuna e a Pensão Assombrada - Vol.08",
+   "volumes": [
+    8
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/yuuna-e-a-pensao-assombrada-vol-08"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Yuuna e a Pensão Assombrada Vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 24.4,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/SJR - Iguatemi Rio Preto",
+   "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-9-tadahiro-miura-9786555122008"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Yuuna E A Pensão Assombrada 9",
+   "volumes": [
+    9
+   ],
+   "preco": 25.4,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/yuuna-e-a-pensao-assombrada-9-lv464401/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Yuuna e a Pensão Assombrada - Vol.09",
+   "volumes": [
+    9
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/yuuna-e-a-pensao-assombrada-vol-09"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Yuuna E A Pensão Assombrada 10",
+   "volumes": [
+    10
+   ],
+   "preco": 14.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/yuuna-e-a-pensao-assombrada-10-lv465513/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Yuuna e a pensão assombrada vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 30.89,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555123052"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Yuuna e a Pensão Assombrada Vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 31.18,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-10-tadahiro-miura-9786555123050"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Yuuna e a Pensão Assombrada - 10",
+   "volumes": [
+    10
+   ],
+   "preco": 35.91,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/yuuna-e-a-pens-o-assombrada-n-10.html"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Yuuna e a Pensão Assombrada # 10",
+   "volumes": [
+    10
+   ],
+   "preco": 38.4,
+   "preco_lista": 38.4,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/yuuna-e-a-pensao-assombrada--10-14007923/p"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Yuuna e a Pensão Assombrada - Vol.10",
+   "volumes": [
+    10
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/yuuna-e-a-pensao-assombrada-vol-10"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Yuuna e a Pensão Assombrada - 11",
+   "volumes": [
+    11
+   ],
+   "preco": 59.9,
+   "preco_lista": 99.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/yuuna-e-a-pens-o-assombrada-n-11.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Yuuna e a Pensão Assombrada - Vol.11",
+   "volumes": [
+    11
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/yuuna-e-a-pensao-assombrada-vol-11"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Yuuna E A Pensão Assombrada Vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555123133"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Yuuna E A Pensao Assombrada Vol 11: Yuuna E A Pensao Assombrada Vol 11, De Tadahiro Miura. Editora Panini, Capa Mole Em Português",
+   "volumes": [
+    11
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB23496252"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Yuuna E A Pensao Assombrada Vol 11",
+   "volumes": [
+    11
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-11-tadahiro-miura-9786555123135"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Yuuna e a Pensão Assombrada - Vol.12",
+   "volumes": [
+    12
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/yuuna-e-a-pensao-assombrada-vol-12"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "volumes": [
+    12
+   ],
+   "preco": 45.5,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/yuuna-e-a-pensao-assombrada-12/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Yuuna e a pensão assombrada vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555128941"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Yuuna e a pensão assombrada vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-12-miura-tadahiro-9786555128949"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Yuuna e a pensão assombrada vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Salvador Shopping",
+   "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-13-miura-tadahiro-9786555128055"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Yuuna e a pensão assombrada vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 33.1,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555128054"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Yuuna e a Pensão Assombrada - Vol.13",
+   "volumes": [
+    13
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/yuuna-e-a-pensao-assombrada-vol-13"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Yuuna e a Pensão Assombrada - 14",
+   "volumes": [
+    14
+   ],
+   "preco": 9.9,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/yuuna-e-a-pens-o-assombrada-n-14.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Yuuna e a pensão assombrada vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-14-miura-tadahiro-9786555127218"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Yuuna e a Pensão Assombrada - Vol.14",
+   "volumes": [
+    14
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/yuuna-e-a-pensao-assombrada-vol-14"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Yuuna e a pensão assombrada vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/655512721X"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Yuuna e a pensão assombrada vol. 15",
+   "volumes": [
+    15
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-15-miura-tadahiro-9786559600199"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Yuuna e a Pensão Assombrada - Vol.15",
+   "volumes": [
+    15
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/yuuna-e-a-pensao-assombrada-vol-15"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Yuuna e a pensão assombrada vol. 15",
+   "volumes": [
+    15
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/655960019X"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Yuuna e a Pensão Assombrada - Vol.16",
+   "volumes": [
+    16
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/yuuna-e-a-pensao-assombrada-vol-16"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Yuuna e a pensão assombrada vol. 16",
+   "volumes": [
+    16
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6559601218"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Yuuna e a pensão assombrada vol. 16",
+   "volumes": [
+    16
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-16-miura-tadahiro-9786559601219"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Yuuna e a Pensão Assombrada - 17",
+   "volumes": [
+    17
+   ],
+   "preco": 9.9,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/yuuna-e-a-pens-o-assombrada-n-17.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Yuuna e a pensão assombrada vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-17-miura-tadahiro-9786559602148"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Yuuna e a pensão assombrada vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 26.9,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559602141"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Yuuna e a Pensão Assombrada - Vol.17",
+   "volumes": [
+    17
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/yuuna-e-a-pensao-assombrada-vol-17"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Yuuna E A Pensão Assombrada Vol. 17, 22, 23, 24",
+   "volumes": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9BKV34"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Yuuna e a pensão assombrada vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-18-miura-tadahiro-9786559822805"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Yuuna e a Pensão Assombrada - 18",
+   "volumes": [
+    18
+   ],
+   "preco": 26.91,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/yuuna-e-a-pens-o-assombrada-n-18.html"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Yuuna e a Pensão Assombrada - Vol.18",
+   "volumes": [
+    18
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/yuuna-e-a-pensao-assombrada-vol-18"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Yuuna e a pensão assombrada vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/655982280X"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Yuuna e a pensão assombrada vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-19-miura-tadahiro-9786559821198"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Yuuna e a Pensão Assombrada nº 19",
+   "volumes": [
+    19
+   ],
+   "preco": 19.9,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/yuuna-e-a-pens-o-assombrada-n-19.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Yuuna e a pensão assombrada vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": 26.9,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559821196"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Yuuna e a Pensão Assombrada - Vol.19",
+   "volumes": [
+    19
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/yuuna-e-a-pensao-assombrada-vol-19"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Yuuna e a pensão assombrada vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-20-miura-tadahiro-9786559820092"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Yuuna e a Pensão Assombrada nº 20",
+   "volumes": [
+    20
+   ],
+   "preco": 19.9,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/yuuna-e-a-pens-o-assombrada-n-20.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Yuuna e a pensão assombrada vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559820092"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Yuuna e a Pensão Assombrada - Vol.20",
+   "volumes": [
+    20
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/yuuna-e-a-pensao-assombrada-vol-20"
+  }
+ ]
+}
