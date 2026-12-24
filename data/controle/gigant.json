@@ -1,6 +1,6 @@
 {
  "serie": "Gigant",
- "quando": "2026-12-24 02:56",
+ "quando": "2026-12-24 11:38",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -375,6 +375,18 @@
    "url": "https://www.amazon.com.br/dp/6555128267"
   },
   {
+   "loja": "Comix Book Shop",
+   "titulo": "Gigant nº 06",
+   "volumes": [
+    6
+   ],
+   "preco": 29.9,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/gigant-n-06.html"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Gigant # 06",
    "volumes": [
@@ -433,6 +445,18 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559601978"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Gigant nº 07",
+   "volumes": [
+    7
+   ],
+   "preco": 29.9,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/gigant-n-07.html"
   },
   {
    "loja": "Taverna do Rei",
@@ -507,6 +531,18 @@
    "url": "https://www.amazon.com.br/dp/655960232X"
   },
   {
+   "loja": "Comix Book Shop",
+   "titulo": "Gigant nº 08",
+   "volumes": [
+    8
+   ],
+   "preco": 35.91,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/gigant-n-08.html"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Gigant # 08",
    "volumes": [
@@ -567,6 +603,18 @@
    "url": "https://leitura.com.br/produto/gigant-09-oku-hiroya-9786525902432"
   },
   {
+   "loja": "Comix Book Shop",
+   "titulo": "Gigant nº 09",
+   "volumes": [
+    9
+   ],
+   "preco": 35.91,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/gigant-n-09.html"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Gigant # 09",
    "volumes": [
@@ -577,6 +625,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/gigant--09-14008821/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gigant, Band 9 (German Edition)",
+   "volumes": [
+    9
+   ],
+   "preco": 30.32,
+   "preco_lista": 37.9,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma alemao)",
+   "url": "https://www.amazon.com.br/dp/B0B834P3WB"
   },
   {
    "loja": "Mercado Livre",
