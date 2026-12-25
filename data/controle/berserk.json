@@ -1,6 +1,6 @@
 {
  "serie": "Berserk (Edição de Luxo)",
- "quando": "2026-12-24 11:59",
+ "quando": "2026-12-25 11:56",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,6 +23,18 @@
   "Mundos Infinitos"
  ],
  "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Berserk vol. 1: edição de luxo",
+   "volumes": [
+    1
+   ],
+   "preco": 25.24,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542617096"
+  },
   {
    "loja": "Livrarias Curitiba",
    "titulo": "Berserk 1 - Edição De Luxo",
@@ -82,18 +94,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/berserk-vol-01"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Berserk vol. 1: edição de luxo",
-   "volumes": [
-    1
-   ],
-   "preco": 25.24,
-   "preco_lista": 44.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542617096"
   },
   {
    "loja": "Amazon Brasil",
@@ -252,16 +252,16 @@
    "url": "https://www.livrariascuritiba.com.br/berserk-43---edicao-de-luxo-lv560524/p"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Berserk - Edição De Luxo Vol. 43 - Box Especial",
+   "loja": "Amazon Brasil",
+   "titulo": "Berserk - edição de luxo vol. 43 - box especial",
    "volumes": [
     43
    ],
    "preco": 199.9,
-   "preco_lista": 199.9,
+   "preco_lista": 33.35,
    "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
-   "url": "https://panini.com.br/berserk-edicao-de-luxo-vol-43-box-especial"
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6562529336"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -288,18 +288,6 @@
    "url": "https://www.amazon.com.br/dp/6562529344"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Berserk - edição de luxo vol. 43 - box especial",
-   "volumes": [
-    43
-   ],
-   "preco": 199.9,
-   "preco_lista": 33.35,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6562529336"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Berserk - edição de luxo vol. 43 - Gaga, Studio - Panini - Capa Mole",
    "volumes": [
@@ -313,18 +301,6 @@
   },
   {
    "loja": "Leitura",
-   "titulo": "Berserk - edição de luxo vol. 43 - box especial",
-   "volumes": [
-    43
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/berserk-edicao-de-luxo-vol-43-box-especial-studio-gaga-9786562529333"
-  },
-  {
-   "loja": "Leitura",
    "titulo": "Berserk - edição de luxo vol. 43",
    "volumes": [
     43
@@ -334,6 +310,18 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/berserk-edicao-de-luxo-vol-43-studio-gaga-9786562529340"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Berserk - edição de luxo vol. 43 - box especial",
+   "volumes": [
+    43
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/berserk-edicao-de-luxo-vol-43-box-especial-studio-gaga-9786562529333"
   }
  ]
 }
