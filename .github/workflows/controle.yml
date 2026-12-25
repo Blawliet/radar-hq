@@ -9,7 +9,7 @@ on:
         description: "séries separadas por vírgula (vazio = todas)"
         default: ""
       etapa:
-        description: "tudo, ou só capas"
+        description: "tudo, só capas, ou catalogo (capas das obras que vieram do Notion)"
         default: "tudo"
       lojas:
         description: "só estas lojas (vazio = todas)"
@@ -41,14 +41,20 @@ jobs:
           key: pw-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
       - run: python -m playwright install --with-deps chromium
       - name: Varrer
-        if: github.event.inputs.etapa != 'capas'
+        if: github.event.inputs.etapa != 'capas' && github.event.inputs.etapa != 'catalogo'
         env:
           CONTROLE_LOJAS: ${{ github.event.inputs.lojas }}
           ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
           ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
         run: python tools/controle.py "${{ github.event.inputs.series }}"
       - name: Capas
+        if: github.event.inputs.etapa != 'catalogo'
         run: python tools/capas.py
+      - name: Capas do catálogo
+        if: github.event.inputs.etapa == 'catalogo'
+        env:
+          CAPAS_SO: ${{ github.event.inputs.series }}
+        run: python tools/capas_catalogo.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
