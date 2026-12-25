@@ -1,6 +1,6 @@
 {
  "serie": "Yan",
- "quando": "2026-12-24 12:01",
+ "quando": "2026-12-25 11:57",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -36,6 +36,18 @@
    "url": "https://leitura.com.br/produto/yan-vol-1-chang-sheng-9786501086460"
   },
   {
+   "loja": "Comix Zone",
+   "titulo": "Yan vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo + JSON-LD instock",
+   "url": "https://comixzone.com.br/produto/yan-vol-1/"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Yan (Vol.1 de 3) - Chang Sheng",
    "volumes": [
@@ -49,15 +61,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Yan (mangá volume 1 de 3)",
+   "titulo": "The Defect of Onmoraki Ghost Kyogoku Natsuhiko-08-Vol.1 (Chinese Edition) by Jing Ji Xia Yan (2012-06-01)",
    "volumes": [
     1
    ],
-   "preco": 38.4,
-   "preco_lista": 69.9,
+   "preco": 1010.8,
+   "preco_lista": 1064.0,
    "disponivel": false,
    "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6501086469"
+   "url": "https://www.amazon.com.br/dp/B01K317QYS"
   },
   {
    "loja": "Mercado Livre",
