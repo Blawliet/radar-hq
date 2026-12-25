@@ -1,6 +1,6 @@
 {
  "serie": "Orbe: Sobre os Movimentos da Terra",
- "quando": "2026-12-24 11:04",
+ "quando": "2026-12-25 11:00",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -109,11 +109,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Berserk - Ed. Luxo #01",
+   "titulo": "Cavaleiros do Zodíaco - The Lost Canvas Gaiden Especial #01",
    "volumes": [
     1
    ],
-   "preco": 44.9,
+   "preco": 46.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -208,6 +208,18 @@
    "url": "https://www.livrariascuritiba.com.br/orbe--sobre-os-movimentos-da-terra-4-lv518838/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Orbe: sobre os movimentos da terra 04",
+   "volumes": [
+    4
+   ],
+   "preco": 28.77,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525934354"
+  },
+  {
    "loja": "Comic Boom",
    "titulo": "Orbe – Sobre Os Movimentos da Terra #4",
    "volumes": [
@@ -296,18 +308,6 @@
    "url": "https://panini.com.br/orbe-sobre-os-movimentos-da-terra-04"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Orbe: sobre os movimentos da terra 04",
-   "volumes": [
-    4
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6525934354"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Orbe: Sobre Os Movimentos Da Terra 04",
    "volumes": [
@@ -332,18 +332,6 @@
    "url": "https://leitura.com.br/produto/orbe-sobre-os-movimentos-da-terra-05-uoto-uoto-9786525933092"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Orbe: sobre os movimentos da terra 05",
-   "volumes": [
-    5
-   ],
-   "preco": 21.9,
-   "preco_lista": 39.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525933099"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Orbe: Sobre Os Movimentos Da Terra 5",
    "volumes": [
@@ -354,6 +342,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/orbe--sobre-os-movimentos-da-terra-5-lv520542/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Orbe: sobre os movimentos da terra 05",
+   "volumes": [
+    5
+   ],
+   "preco": 34.0,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525933099"
   },
   {
    "loja": "Rika Comic Shop",
@@ -464,6 +464,18 @@
    "url": "https://comicboom.com.br/orbe-sobre-os-movimentos-da-terra-7"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Orbe: sobre os movimentos da Terra 07",
+   "volumes": [
+    7
+   ],
+   "preco": 34.0,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525929911"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Orbe - Sobre os Movimentos da Terra # 7",
    "volumes": [
@@ -486,18 +498,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/orbe-sobre-os-movimentos-da-terra-7.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Orbe: sobre os movimentos da Terra 07",
-   "volumes": [
-    7
-   ],
-   "preco": 38.5,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525929911"
   },
   {
    "loja": "Mercado Livre",
