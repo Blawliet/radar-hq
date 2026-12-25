@@ -1,6 +1,6 @@
 {
  "serie": "Food Wars",
- "quando": "2026-12-24 11:12",
+ "quando": "2026-12-25 11:09",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -563,11 +563,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     7
    ],
-   "preco": 78.8,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -623,7 +623,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     8
    ],
@@ -836,6 +836,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/food-wars-vol-11"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Food Wars # 12",
+   "volumes": [
+    12
+   ],
+   "preco": 31.7,
+   "preco_lista": 31.7,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/food-wars--12-14007646/p"
   },
   {
    "loja": "Amazon Brasil",
@@ -2187,8 +2199,8 @@
    "volumes": [
     35
    ],
-   "preco": 38.7,
-   "preco_lista": null,
+   "preco": 38.15,
+   "preco_lista": 40.16,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559604780"
