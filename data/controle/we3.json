@@ -1,6 +1,6 @@
 {
  "serie": "WE3: Instinto de Sobrevivência",
- "quando": "2026-12-24 19:42",
+ "quando": "2026-12-25 11:23",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,6 +24,18 @@
  ],
  "achados": [
   {
+   "loja": "Comix Book Shop",
+   "titulo": "WE3 - Instinto de Sobrevivência (Edição de Luxo- VERTIGO) ",
+   "volumes": [
+    1
+   ],
+   "preco": 73.71,
+   "preco_lista": 81.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/we3-instinto-de-sobrevivencia-edic-o-de-luxo.html"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "WE3 - Instinto de Sobrevivência - Edição Definitiva",
    "volumes": [
@@ -34,6 +46,30 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/we3---instinto-de-sobrevivencia---edicao-definitiva15004170/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "WE3 Instinto de Sobrevivência",
+   "volumes": [
+    1
+   ],
+   "preco": 75.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B07Q16HJK4"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "We 3: instinto de sobrevivência – edição definitiva",
+   "volumes": [
+    1
+   ],
+   "preco": 75.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão usado ativo",
+   "url": "https://www.amazon.com.br/dp/8565484076"
   },
   {
    "loja": "Taverna do Rei",
