@@ -1,6 +1,6 @@
 {
  "serie": "Terra das Gemas",
- "quando": "2026-12-24 11:10",
+ "quando": "2026-12-25 11:06",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -149,7 +149,7 @@
    "volumes": [
     2
    ],
-   "preco": 29.79,
+   "preco": 29.8,
    "preco_lista": 32.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -293,7 +293,7 @@
    "volumes": [
     4
    ],
-   "preco": 29.79,
+   "preco": 30.66,
    "preco_lista": 32.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -504,23 +504,6 @@
    "url": "https://www.rika.com.br/terra-das-gemas--07-14011740/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Terra Das Gemas (Houseki No Kuni) Vol. 7 A 12",
-   "volumes": [
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9N9R5G"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Terra das gemas (houseki no kuni): volume 07 - Ichikawa, Haruko - NewPOP - Capa Mole",
    "volumes": [
@@ -579,6 +562,21 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/terra-das-gemas-8/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Terra Das Gemas (Houseki No Kuni) Vol. 8 A 11",
+   "volumes": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "preco": 123.21,
+   "preco_lista": 129.7,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9Q8ZBM"
   },
   {
    "loja": "Mercado Livre",
@@ -653,6 +651,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB40641489"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 10",
+   "volumes": [
+    10
+   ],
+   "preco": 28.33,
+   "preco_lista": 32.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8583624410"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Terra das Gemas (Houseki no Kuni): Volume 10",
    "volumes": [
@@ -663,18 +673,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/terra-das-gemas-houseki-no-kuni-volume-10-haruko-ichikawa-9788583624417"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 10",
-   "volumes": [
-    10
-   ],
-   "preco": 32.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8583624410"
   },
   {
    "loja": "Amora Bookstore",
