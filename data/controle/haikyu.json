@@ -1,6 +1,6 @@
 {
  "serie": "Haikyu!! (Big)",
- "quando": "2026-12-24 12:04",
+ "quando": "2026-12-25 12:00",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -44,7 +44,7 @@
    "preco": 32.9,
    "preco_lista": 69.9,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B099BQPWZM"
   },
   {
@@ -53,7 +53,7 @@
    "volumes": [
     1
    ],
-   "preco": 43.7,
+   "preco": 46.35,
    "preco_lista": 69.9,
    "disponivel": false,
    "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
@@ -91,18 +91,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB77140078"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Haikyu!! Vol. 17 - Big",
-   "volumes": [
-    17
-   ],
-   "preco": 46.45,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/655594904X"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Haikyu!! Vol. 17 - Big",
    "volumes": [
@@ -125,6 +113,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0GHPD1V81"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 17 - Big",
+   "volumes": [
+    17
+   ],
+   "preco": 46.45,
+   "preco_lista": 69.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/655594904X"
   },
   {
    "loja": "Amazon Brasil",
@@ -159,7 +159,7 @@
    "preco": 32.9,
    "preco_lista": 69.9,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0GHPTKCPW"
   },
   {
@@ -212,18 +212,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Haikyu!! Vol. 20 - Big",
-   "volumes": [
-    20
-   ],
-   "preco": 48.56,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8545715544"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Haikyu!! BIG vol. 20",
    "volumes": [
     20
@@ -233,6 +221,18 @@
    "disponivel": false,
    "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0GX32H7Q5"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 20 - Big",
+   "volumes": [
+    20
+   ],
+   "preco": 48.92,
+   "preco_lista": 69.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8545715544"
   },
   {
    "loja": "Mercado Livre",
@@ -264,7 +264,7 @@
    "volumes": [
     21
    ],
-   "preco": 48.53,
+   "preco": 55.64,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -279,8 +279,20 @@
    "preco": 32.9,
    "preco_lista": 69.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0HPGTC5NL"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 21 - Big",
+   "volumes": [
+    21
+   ],
+   "preco": 55.95,
+   "preco_lista": 58.89,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HNTC1Z7F"
   },
   {
    "loja": "Amazon Brasil",
