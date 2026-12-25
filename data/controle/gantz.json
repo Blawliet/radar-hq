@@ -1,6 +1,6 @@
 {
  "serie": "Gantz",
- "quando": "2026-12-24 13:13",
+ "quando": "2026-12-25 12:08",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -95,6 +95,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Gantz - Volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0F57F4T7M"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Gantz - Coleção (1 ao 26)",
    "volumes": [
     1,
@@ -127,68 +139,8 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0FYRF4MGZ"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Gantz - Volume 1",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0F57F4T7M"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Gantz - Manga - Panini - Coleção - Volumes 01 Ao 37 - Panini",
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22,
-    23,
-    24,
-    25,
-    26,
-    27,
-    28,
-    29,
-    30,
-    31,
-    32,
-    33,
-    34,
-    35,
-    36,
-    37
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0B64LVB76"
   },
   {
    "loja": "Mercado Livre",
@@ -237,6 +189,51 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB71537853"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gantz Kit 11 Ao 20",
+   "volumes": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0DQVBV4TP"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Gantz # 19",
+   "volumes": [
+    19
+   ],
+   "preco": 19.9,
+   "preco_lista": 19.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/gantz--1914001456/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gantz - Volume 19",
+   "volumes": [
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0F5JLH67Q"
   },
   {
    "loja": "Capitão Onigiri",
@@ -297,6 +294,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/gantz--2114001458/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gantz - Volume 21",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8573515678"
   },
   {
    "loja": "Rika Comic Shop",
@@ -379,7 +388,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem preço",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0F5JL4F1F"
   },
   {
@@ -405,18 +414,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/gantz--2514001462/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Gantz - Volume 25",
-   "volumes": [
-    25
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem preço",
-   "url": "https://www.amazon.com.br/dp/B0F5J8TVL8"
   },
   {
    "loja": "Capitão Onigiri",
@@ -475,7 +472,7 @@
    "preco": 2298.0,
    "preco_lista": 214.48,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B01MT4H19Z"
   },
   {
