@@ -24,7 +24,6 @@ sys.path.insert(0, str(RAIZ / "src"))
 sys.path.insert(0, str(RAIZ / "tools"))
 from capas import CAB, CAPAS, IMAGEM, PASTA, baixar, imagem_da_pagina  # noqa: E402
 from stores import montar_lojas  # noqa: E402
-from stores.base import Fetcher  # noqa: E402
 from texto import normalizar  # noqa: E402
 
 COLECAO = RAIZ / "tools" / "painel" / "colecao_bruno.json"
@@ -69,6 +68,40 @@ def consultas(item: dict) -> list[str]:
     return [" ".join(f"{q} {autor}".split()), " ".join(q.split())]
 
 
+def por_isbn(cliente: httpx.Client, item: dict, destino: Path) -> str | None:
+    """Acha o ISBN da edição brasileira no Google Books e baixa a capa da Leitura (ou a do Google)."""
+    nome = re.sub(r"\(.*?\)", " ", item["nome"]).strip()
+    autor = item.get("autor", "")
+    termos = [f'intitle:"{nome}"' + (f' inauthor:"{autor.split(" e ")[0]}"' if autor and "vários" not in autor.lower() else ""),
+              f'intitle:"{nome}"']
+    for q in termos:
+        try:
+            r = cliente.get("https://www.googleapis.com/books/v1/volumes",
+                            params={"q": q, "langRestrict": "pt", "maxResults": 20, "printType": "books"})
+            livros = r.json().get("items", []) if r.status_code == 200 else []
+        except (httpx.HTTPError, ValueError):
+            livros = []
+        for b in livros:
+            v = b.get("volumeInfo", {})
+            titulo = " ".join(x for x in (v.get("title", ""), v.get("subtitle", "")) if x)
+            if not serve(titulo, item["nome"], item["total"]):
+                continue
+            isbns = [i["identifier"] for i in v.get("industryIdentifiers", []) if i.get("type") == "ISBN_13"]
+            for isbn in isbns:
+                if not isbn.startswith(("97865", "97885")):      # só edição brasileira
+                    continue
+                for url in (f"https://capas.leitura.com.br/300/{isbn}.jpg",):
+                    if baixar(cliente, url, destino):
+                        return f"{url} ({titulo[:60]})"
+            img = (v.get("imageLinks") or {}).get("thumbnail")
+            if img and isbns and isbns[0].startswith(("97865", "97885")):
+                img = img.replace("http://", "https://").replace("&edge=curl", "").replace("zoom=1", "zoom=2")
+                if baixar(cliente, img, destino):
+                    return f"{img} ({titulo[:60]})"
+        time.sleep(0.5)
+    return None
+
+
 def main() -> None:
     colecao = json.loads(COLECAO.read_text(encoding="utf-8"))
     mapa = json.loads(MAPA.read_text(encoding="utf-8"))
@@ -85,13 +118,12 @@ def main() -> None:
     lojas = {lj.nome: lj for lj in montar_lojas(RAIZ / "config" / "lojas.yaml") if lj.nome in ORDEM}
     for lj in lojas.values():
         lj.max_resultados = 12
-    f = Fetcher(delay=1.0)
     relatorio = {}
     CAPAS.mkdir(parents=True, exist_ok=True)
     with httpx.Client(headers=CAB, follow_redirects=True, timeout=30) as cliente:
         for chave, nome, item in alvos:
-            ok = None
-            for loja in ORDEM:
+            ok = por_isbn(cliente, item, CAPAS / nome)
+            for loja in ([] if ok else ORDEM):
                 lj = lojas.get(loja)
                 if not lj:
                     continue
@@ -112,10 +144,13 @@ def main() -> None:
                     if IMAGEM.search(url):
                         img = url
                     else:
-                        r = f.get(url)
-                        if r.status != 200 or not r.html:
-                            r = f.get_render(url)
-                        img = imagem_da_pagina(r.html or "", r.url_final or url) if r.status == 200 else None
+                        img = None
+                        try:
+                            r = cliente.get(url)
+                            if r.status_code == 200:
+                                img = imagem_da_pagina(r.text, str(r.url))
+                        except httpx.HTTPError:
+                            pass
                     if img and baixar(cliente, img, CAPAS / nome):
                         ok = f"{url} ({o.titulo[:60]})"
                         break
