@@ -1,6 +1,6 @@
 {
  "serie": "O Procurador",
- "quando": "2026-12-24 13:09",
+ "quando": "2026-12-25 12:04",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -116,7 +116,7 @@
    "preco": 59.0,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6586672708"
   },
   {
@@ -157,18 +157,6 @@
   },
   {
    "loja": "Mercado Livre",
-   "titulo": "O procurador - Pinto, Luís Costa - Geração Editorial - Capa Mole",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB40888798"
-  },
-  {
-   "loja": "Mercado Livre",
    "titulo": "O Procurador (graphic Novel Volume Único - Edição Com Bookplate)",
    "volumes": [
     1
@@ -178,6 +166,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB69672026"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "O procurador - Pinto, Luís Costa - Geração Editorial - Capa Mole",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB40888798"
   },
   {
    "loja": "Mercado Livre",
