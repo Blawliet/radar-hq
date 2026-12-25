@@ -1,6 +1,6 @@
 {
  "serie": "Dragon Ball",
- "quando": "2026-12-24 11:56",
+ "quando": "2026-12-25 11:51",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -66,38 +66,6 @@
    "disponivel": true,
    "motivo": "Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/box-dragon-ball-vols-1-ao-21"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Box Dragon Ball Vols. 1 ao 21",
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21
-   ],
-   "preco": 525.0,
-   "preco_lista": 750.0,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525937558"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -238,6 +206,38 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/dragon-ball-edicao-definitiva-01/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Box Dragon Ball Vols. 1 ao 21",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "preco": 525.0,
+   "preco_lista": 750.0,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525937558"
   },
   {
    "loja": "Mercado Livre",
