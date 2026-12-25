@@ -1,6 +1,6 @@
 {
  "serie": "Boa Noite Punpun",
- "quando": "2026-12-24 11:27",
+ "quando": "2026-12-25 11:25",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -53,7 +53,7 @@
    "volumes": [
     1
    ],
-   "preco": 37.3,
+   "preco": 38.6,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -145,7 +145,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "O cão que guarda as estrelas #volume unico",
+   "titulo": "Chainsaw Man #01",
    "volumes": [
     1
    ],
@@ -168,22 +168,17 @@
    "url": "https://secure.rihappy.com.br/livro-manga---boa-noite-punpun---vol--01---jbc-1003309720/p"
   },
   {
-   "loja": "Livrarias Curitiba",
-   "titulo": "Coleção boa noite PunPun 1-7",
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Boa Noite Punpun - Vol. 1 + Boa Noite Punpun - Vol. 2 + Boa Noite",
    "volumes": [
     1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
+    2
    ],
-   "preco": 332.01,
-   "preco_lista": 368.9,
-   "disponivel": false,
-   "motivo": "não entrega em São Paulo (só retirada em loja física)",
-   "url": "https://www.livrariascuritiba.com.br/colecao-boa-noite-punpun-1-7-kt000500/p"
+   "preco": 181.73,
+   "preco_lista": 191.29,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9D36BK"
   },
   {
    "loja": "Mercado Livre",
