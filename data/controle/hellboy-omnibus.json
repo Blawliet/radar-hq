@@ -1,6 +1,6 @@
 {
  "serie": "Hellboy Omnibus",
- "quando": "2026-12-24 11:52",
+ "quando": "2026-12-25 11:47",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -30,34 +30,10 @@
     1
    ],
    "preco": 109.9,
-   "preco_lista": null,
+   "preco_lista": 36.64,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559510549"
-  },
-  {
-   "loja": "Loja Mythos",
-   "titulo": "HELLBOY OMNIBUS - HISTÓRIAS CURTAS VOL. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 123.44,
-   "preco_lista": 189.9,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-hellboy-omnibus-historias-curtas-vol-1-dezembro2025"
-  },
-  {
-   "loja": "Loja Mythos",
-   "titulo": "HELLBOY OMNIBUS VOL. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 123.44,
-   "preco_lista": 189.9,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://www.lojamythos.com.br/hq-s/hellboy-omnibus-vol-1"
   },
   {
    "loja": "Comix Book Shop",
@@ -72,6 +48,30 @@
    "url": "https://www.comix.com.br/hellboy-omnibus-historias-curtas-pacote-do-capeta-vol-1.html"
   },
   {
+   "loja": "Loja Mythos",
+   "titulo": "HELLBOY OMNIBUS - HISTÓRIAS CURTAS VOL. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 189.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-hellboy-omnibus-historias-curtas-vol-1-dezembro2025"
+  },
+  {
+   "loja": "Loja Mythos",
+   "titulo": "HELLBOY OMNIBUS VOL. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 189.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hq-s/hellboy-omnibus-vol-1"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Hellboy omnibus - histórias curtas volume 1",
    "volumes": [
@@ -82,18 +82,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/hellboy-omnibus-historias-curtas-volume-1-mike-mignola-9786559510542"
-  },
-  {
-   "loja": "Loja Mythos",
-   "titulo": "UNIVERSO HELLBOY OMNIBUS VOL. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 90.94,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "JSON-LD diz outofstock",
-   "url": "https://www.lojamythos.com.br/hq-s/universo-hellboy-omnibus-vol-1-1710447"
   },
   {
    "loja": "Taverna do Rei",
@@ -118,6 +106,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/hellboy-omnibus-historias-curtas-vol-01"
+  },
+  {
+   "loja": "Loja Mythos",
+   "titulo": "UNIVERSO HELLBOY OMNIBUS VOL. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 139.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "JSON-LD diz outofstock",
+   "url": "https://www.lojamythos.com.br/hq-s/universo-hellboy-omnibus-vol-1-1710447"
   },
   {
    "loja": "Amazon Brasil",
