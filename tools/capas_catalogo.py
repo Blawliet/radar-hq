@@ -75,7 +75,7 @@ def consultas(item: dict) -> list[str]:
     q = re.sub(r"\(.*?\)", " ", item["nome"])
     if item["total"] > 1:
         q += " vol 1"
-    return [" ".join(f"{q} {autor}".split()), " ".join(q.split())]
+    return [" ".join(q.split()), " ".join(f"{q} {autor}".split())]
 
 
 def por_isbn(cliente: httpx.Client, item: dict, destino: Path) -> str | None:
