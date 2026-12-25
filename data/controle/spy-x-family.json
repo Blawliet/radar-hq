@@ -1,6 +1,6 @@
 {
  "serie": "Spy x Family",
- "quando": "2026-12-24 11:32",
+ "quando": "2026-12-25 11:24",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -90,9 +90,9 @@
     1
    ],
    "preco": 47.9,
-   "preco_lista": null,
+   "preco_lista": 47.9,
    "disponivel": false,
-   "motivo": "aviso na página: 'fora de estoque'",
+   "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/spy-x-family-vol-1-aspfa001r9"
   },
   {
@@ -195,9 +195,9 @@
     4
    ],
    "preco": 47.9,
-   "preco_lista": null,
+   "preco_lista": 47.9,
    "disponivel": true,
-   "motivo": "Magento: stock available + JSON-LD preorder",
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
    "url": "https://panini.com.br/spy-x-family-vol-4"
   },
   {
@@ -249,12 +249,24 @@
    "url": "https://www.rika.com.br/spy-x-family--05-14008487/p"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Spy X Family Vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 31.43,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
+   "url": "https://panini.com.br/spy-x-family-vol-5"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Spy x Family Vol. 5",
    "volumes": [
     5
    ],
-   "preco": 42.65,
+   "preco": 44.9,
    "preco_lista": 47.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -279,9 +291,9 @@
     5
    ],
    "preco": 47.9,
-   "preco_lista": null,
+   "preco_lista": 47.9,
    "disponivel": true,
-   "motivo": "Magento: stock available + JSON-LD preorder",
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
    "url": "https://panini.com.br/spy-x-family-vol-5-aspfa005r5"
   },
   {
@@ -295,18 +307,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/spy-x-family-vol-05"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Spy X Family Vol. 5",
-   "volumes": [
-    5
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://panini.com.br/spy-x-family-vol-5"
   },
   {
    "loja": "Mercado Livre",
@@ -351,22 +351,10 @@
     6
    ],
    "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Magento: stock available + JSON-LD preorder",
-   "url": "https://panini.com.br/spy-x-family-vl-06"
-  },
-  {
-   "loja": "Livrarias Curitiba",
-   "titulo": "Spy X Family 6",
-   "volumes": [
-    6
-   ],
-   "preco": 34.0,
    "preco_lista": 47.9,
-   "disponivel": false,
-   "motivo": "não entrega em São Paulo (só retirada em loja física)",
-   "url": "https://www.livrariascuritiba.com.br/spy-x-family-6-lv474943/p"
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
+   "url": "https://panini.com.br/spy-x-family-vl-06"
   },
   {
    "loja": "Taverna do Rei",
@@ -477,18 +465,6 @@
    "url": "https://www.livrariascuritiba.com.br/spy-x-family-7-lv477619/p"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Spy X Family Vol. 7",
-   "volumes": [
-    7
-   ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "JSON-LD diz outofstock",
-   "url": "https://panini.com.br/spy-x-family-vol-7-aspfa007r5"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Spy X Family Vol. 7",
    "volumes": [
@@ -557,7 +533,7 @@
    "preco": 31.43,
    "preco_lista": 44.9,
    "disponivel": false,
-   "motivo": "aviso na página: 'fora de estoque'",
+   "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/spy-x-family-vol-8-aspfa008r2"
   },
   {
@@ -593,7 +569,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem preço",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6559604616"
   },
   {
@@ -773,7 +749,7 @@
    "preco": 31.43,
    "preco_lista": 44.9,
    "disponivel": false,
-   "motivo": "aviso na página: 'fora de estoque'",
+   "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/spy-x-family-vol-10"
   },
   {
@@ -893,7 +869,7 @@
    "preco": 31.43,
    "preco_lista": 44.9,
    "disponivel": true,
-   "motivo": "Magento: stock available + JSON-LD instock",
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/spy-x-family-vol-12"
   },
   {
@@ -1013,7 +989,7 @@
    "preco": 31.43,
    "preco_lista": 44.9,
    "disponivel": true,
-   "motivo": "Magento: stock available + JSON-LD instock",
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/spy-x-family-vol-13-aspfa013r"
   },
   {
@@ -1142,7 +1118,7 @@
    "volumes": [
     14
    ],
-   "preco": 32.3,
+   "preco": 33.7,
    "preco_lista": 44.9,
    "disponivel": false,
    "motivo": "não entrega em São Paulo (só retirada em loja física)",
@@ -1395,9 +1371,9 @@
     17
    ],
    "preco": 47.9,
-   "preco_lista": null,
+   "preco_lista": 47.9,
    "disponivel": false,
-   "motivo": "aviso na página: 'fora de estoque'",
+   "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/spy-x-family-vol-17"
   },
   {
