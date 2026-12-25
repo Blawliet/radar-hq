@@ -1,6 +1,6 @@
 {
  "serie": "The Ancient Magus Bride",
- "quando": "2026-12-24 11:52",
+ "quando": "2026-12-25 11:48",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -92,7 +92,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/8575326597"
   },
   {
@@ -130,22 +130,6 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-volume-1-yamazaki-kore-9788575326596"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção The Ancient Magus Bride Vol. 2 A 6",
-   "volumes": [
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "preco": 216.65,
-   "preco_lista": 228.05,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM97ZHRL"
   },
   {
    "loja": "Rika Comic Shop",
@@ -254,6 +238,18 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8575326929"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "The Ancient Magus Bride 4",
+   "volumes": [
+    4
+   ],
+   "preco": 20.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/the-ancient-magus-bride-4/"
   },
   {
    "loja": "Taverna do Rei",
@@ -477,7 +473,7 @@
    "volumes": [
     9
    ],
-   "preco": 25.6,
+   "preco": 32.2,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -756,7 +752,7 @@
    "volumes": [
     14
    ],
-   "preco": 21.69,
+   "preco": 22.38,
    "preco_lista": 46.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -787,18 +783,6 @@
    "url": "https://www.comix.com.br/the-ancient-magus-bride-volume-14.html"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "The Ancient Magus Bride vol. 15",
-   "volumes": [
-    15
-   ],
-   "preco": 32.64,
-   "preco_lista": 46.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555141654"
-  },
-  {
    "loja": "Leitura",
    "titulo": "The Ancient Magus Bride vol. 15",
    "volumes": [
@@ -809,6 +793,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-vol-15-yamazaki-kore-9786555141658"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "The Ancient Magus Bride vol. 15",
+   "volumes": [
+    15
+   ],
+   "preco": 37.92,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555141654"
   },
   {
    "loja": "Amazon Brasil",
@@ -852,7 +848,7 @@
    "volumes": [
     17
    ],
-   "preco": 33.43,
+   "preco": 35.2,
    "preco_lista": 46.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
