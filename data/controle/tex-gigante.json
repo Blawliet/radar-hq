@@ -1,6 +1,6 @@
 {
  "serie": "Tex Gigante",
- "quando": "2026-12-24 13:20",
+ "quando": "2026-12-25 12:14",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -29,23 +29,11 @@
    "volumes": [
     1
    ],
-   "preco": 70.78,
+   "preco": 74.39,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559516660"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Tex história completa - reedição do Tex gigante n1",
-   "volumes": [
-    1
-   ],
-   "preco": 75.99,
-   "preco_lista": 79.99,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0849R25RB"
   },
   {
    "loja": "Comix Book Shop",
@@ -79,8 +67,8 @@
    ],
    "preco": 380.47,
    "preco_lista": 400.49,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HM54FD8X"
   },
   {
@@ -188,7 +176,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0DLVCDHHS"
   },
   {
@@ -200,7 +188,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0DLVGSDV4"
   },
   {
@@ -214,18 +202,6 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0851S5R7B"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Tex Gigante 24 - Os rebeldes de Cuba - Montales, o mexicano, Tex, Picard, Cuba, Exército Espanhol, Rebeldes, Sequestro, Feiticeiro Rayado",
-   "volumes": [
-    24
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0DB6D4NH4"
   },
   {
    "loja": "Comix Book Shop",
@@ -260,7 +236,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0851SJQF4"
   },
   {
@@ -271,8 +247,8 @@
    ],
    "preco": 29.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B083ZH3MQ5"
   },
   {
@@ -308,20 +284,8 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem preço",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8578673603"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Tex Gigante 34: A vingança de Doc Holliday",
-   "volumes": [
-    34
-   ],
-   "preco": 39.97,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8578674928"
   },
   {
    "loja": "Comix Book Shop",
@@ -336,18 +300,6 @@
    "url": "https://www.comix.com.br/tex-gigante-n-34.html"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Tex Gigante 34 - Edição Offset",
-   "volumes": [
-    34
-   ],
-   "preco": 71.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559512363"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Tex Gigante 34. A Vingança De Doc Holliday",
    "volumes": [
@@ -358,6 +310,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/tex-gigante-34-a-vinganca-de-doc-holliday"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 34: A vingança de Doc Holliday",
+   "volumes": [
+    34
+   ],
+   "preco": 39.97,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8578674928"
   },
   {
    "loja": "Mercado Livre",
@@ -404,7 +368,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem preço",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6587112528"
   },
   {
@@ -444,18 +408,6 @@
    "url": "https://leitura.com.br/produto/tex-gigante-35-mauro-boselli-9786587112527"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Tex Gigante 36: Indian Carnival",
-   "volumes": [
-    36
-   ],
-   "preco": 31.72,
-   "preco_lista": 35.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559510689"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Tex Gigante nº 36",
    "volumes": [
@@ -469,14 +421,26 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 36: Indian Carnival",
+   "volumes": [
+    36
+   ],
+   "preco": 31.72,
+   "preco_lista": 35.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559510689"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Tex Gigante 36 - Edição Limitada: Indian Carnival",
    "volumes": [
     36
    ],
    "preco": 60.0,
    "preco_lista": 69.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6559510743"
   },
   {
@@ -516,18 +480,6 @@
    "url": "https://leitura.com.br/produto/tex-gigante-36-mauro-boselli-9786559510689"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Tex Gigante 37: O tesouro de Old South",
-   "volumes": [
-    37
-   ],
-   "preco": 22.85,
-   "preco_lista": 37.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/655951143X"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Tex Gigante nº 37",
    "volumes": [
@@ -550,6 +502,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/tex-gigante-n-37-edic-o-limitada.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 37: O tesouro de Old South",
+   "volumes": [
+    37
+   ],
+   "preco": 22.85,
+   "preco_lista": 37.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/655951143X"
   },
   {
    "loja": "Leitura",
@@ -600,18 +564,6 @@
    "url": "https://www.comix.com.br/tex-gigante-n-38-edic-o-limitada.html"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Tex Gigante 38: Os dois fugitivos",
-   "volumes": [
-    38
-   ],
-   "preco": 59.2,
-   "preco_lista": 79.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559513750"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Tex gigante 38",
    "volumes": [
@@ -622,6 +574,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/tex-gigante-38-gianfranco-manfredi-9786559513758"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 38: Os dois fugitivos",
+   "volumes": [
+    38
+   ],
+   "preco": 59.2,
+   "preco_lista": 79.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559513750"
   },
   {
    "loja": "Mercado Livre",
@@ -636,18 +600,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB21749606"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Tex Gigante 39",
-   "volumes": [
-    39
-   ],
-   "preco": 56.9,
-   "preco_lista": 79.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559514978"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Tex gigante 39",
    "volumes": [
@@ -660,6 +612,18 @@
    "url": "https://leitura.com.br/produto/tex-gigante-39-mauro-boselli-9786559514977"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 39",
+   "volumes": [
+    39
+   ],
+   "preco": 56.9,
+   "preco_lista": 79.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559514978"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Tex gigante 39 - Boselli, Mauro - Mythos Editora - Capa Mole",
    "volumes": [
@@ -670,18 +634,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB40020774"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Tex Gigante 40: Nas montanhas Sierrita",
-   "volumes": [
-    40
-   ],
-   "preco": 71.38,
-   "preco_lista": 79.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/655951627X"
   },
   {
    "loja": "Leitura",
@@ -720,18 +672,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB43964783"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Tex gigante 41: O mentiroso",
-   "volumes": [
-    41
-   ],
-   "preco": 81.39,
-   "preco_lista": 99.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559517470"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Tex gigante 41",
    "volumes": [
@@ -744,6 +684,18 @@
    "url": "https://leitura.com.br/produto/tex-gigante-41-ruju-pasquale-9786559517473"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex gigante 41: O mentiroso",
+   "volumes": [
+    41
+   ],
+   "preco": 91.32,
+   "preco_lista": 99.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559517470"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Tex gigante 41 - Ruju, Pasquale - Mythos Editora - Capa Mole",
    "volumes": [
@@ -754,18 +706,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB62191801"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Tex gigante 42: Inferno em Red Junction",
-   "volumes": [
-    42
-   ],
-   "preco": 69.91,
-   "preco_lista": 99.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559518469"
   },
   {
    "loja": "Leitura",
