@@ -1,6 +1,6 @@
 {
  "serie": "Hellsing",
- "quando": "2026-12-24 13:10",
+ "quando": "2026-12-25 12:05",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -84,18 +84,6 @@
    "url": "https://leitura.com.br/produto/hellsing-vol-01-hirano-kohta-9786555949070"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Hellsing Especial Vol. 01: 1",
-   "volumes": [
-    1
-   ],
-   "preco": 35.99,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555949074"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Hellsing Especial - Vol. 01",
    "volumes": [
@@ -153,6 +141,18 @@
    "url": "https://www.comix.com.br/colec-o-hellsing-nova-edic-o-01-a-10.html"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Hellsing Especial Vol. 01: 1",
+   "volumes": [
+    1
+   ],
+   "preco": 35.99,
+   "preco_lista": 43.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555949074"
+  },
+  {
    "loja": "Mirane Comics",
    "titulo": "Hellsing #02",
    "volumes": [
@@ -163,6 +163,39 @@
    "disponivel": false,
    "motivo": "JSON-LD diz outofstock",
    "url": "https://miranecomics.com.br/produtos/hellsing-01/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Hellsing - V. 01",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8577870006"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Hellsing - Volume 1 a 10",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B01GZWZ81C"
   },
   {
    "loja": "Mercado Livre",
