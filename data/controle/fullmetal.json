@@ -1,6 +1,6 @@
 {
  "serie": "Fullmetal Alchemist (JBC)",
- "quando": "2026-12-24 12:00",
+ "quando": "2026-12-25 11:53",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -46,6 +46,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/fullmetal-alchemist---2ª-edicao--0114004834/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fullmetal Alchemist - Especial - Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 29.72,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545701926"
   },
   {
    "loja": "Leitura",
@@ -147,18 +159,6 @@
    "url": "https://www.capitaoonigiri.com.br/produto/fullmetal-alchemist-vol-1-ao-12-lote-367/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Fullmetal Alchemist - Especial - Vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 29.72,
-   "preco_lista": 44.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8545701926"
-  },
-  {
    "loja": "Mirane Comics",
    "titulo": "Fullmetal Alchemist #02",
    "volumes": [
@@ -169,19 +169,6 @@
    "disponivel": false,
    "motivo": "JSON-LD diz outofstock",
    "url": "https://miranecomics.com.br/produtos/fullmetal-alchemist-01/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit 2 Mangás Fullmetal Alchemist Especial Vol. 1 e 2 - Hiromu Arakawa (JBC)",
-   "volumes": [
-    1,
-    2
-   ],
-   "preco": 67.35,
-   "preco_lista": 70.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HS8ZHG3X"
   },
   {
    "loja": "Amora Bookstore",
