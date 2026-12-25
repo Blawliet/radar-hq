@@ -1,6 +1,6 @@
 {
  "serie": "Inuyasha (Wideban)",
- "quando": "2026-12-24 11:29",
+ "quando": "2026-12-25 11:24",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -185,18 +185,6 @@
    "url": "https://www.rika.com.br/inuyasha-wideban--04-14009137/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Inuyasha Vol. 04 - Wideban: Edição Brasileira",
-   "volumes": [
-    4
-   ],
-   "preco": 64.57,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555943335"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "Inuyasha Inu-yasha Wideban 4",
    "volumes": [
@@ -207,6 +195,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/inuyasha-inu-yasha-wideban-4/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Inuyasha Vol. 04 - Wideban: Edição Brasileira",
+   "volumes": [
+    4
+   ],
+   "preco": 65.68,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555943335"
   },
   {
    "loja": "Mercado Livre",
@@ -233,6 +233,18 @@
    "url": "https://leitura.com.br/produto/inuyasha-vol-05-wideban-rumiko-takahashi-9786555943665"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Inuyasha Vol. 05 - Wideban: Edição Brasileira",
+   "volumes": [
+    5
+   ],
+   "preco": 64.71,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555943661"
+  },
+  {
    "loja": "Amora Bookstore",
    "titulo": "Inuyasha Inu-yasha Wideban 5",
    "volumes": [
@@ -245,18 +257,6 @@
    "url": "https://amorabookstore.com.br/produto/inuyasha-inu-yasha-wideban-5/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Inuyasha Vol. 05 - Wideban: Edição Brasileira",
-   "volumes": [
-    5
-   ],
-   "preco": 65.33,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555943661"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Inuyasha Wideban # 05",
    "volumes": [
@@ -265,7 +265,7 @@
    "preco": 112.1,
    "preco_lista": 112.1,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/inuyasha-wideban--05-14009138/p"
   },
   {
@@ -286,7 +286,7 @@
    "volumes": [
     6
    ],
-   "preco": 57.35,
+   "preco": 57.74,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -514,7 +514,7 @@
    "volumes": [
     10
    ],
-   "preco": 65.5,
+   "preco": 68.95,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -586,7 +586,7 @@
    "volumes": [
     12
    ],
-   "preco": 68.39,
+   "preco": 70.18,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -653,6 +653,18 @@
    "url": "https://www.amazon.com.br/dp/6555947993"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Inuyasha vol. 14 - wideban",
+   "volumes": [
+    14
+   ],
+   "preco": 61.64,
+   "preco_lista": 64.88,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0FSJ82ZMG"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Inuyasha vol. 14 - wideban",
    "volumes": [
@@ -663,18 +675,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/inuyasha-vol-14-wideban-rumiko-takahashi-9786555947991"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Inuyasha vol. 14 - wideban",
-   "volumes": [
-    14
-   ],
-   "preco": 64.88,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0FSJ82ZMG"
   },
   {
    "loja": "Mercado Livre",
@@ -694,7 +694,7 @@
    "volumes": [
     15
    ],
-   "preco": 61.64,
+   "preco": 58.5,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -742,7 +742,7 @@
    "volumes": [
     16
    ],
-   "preco": 56.9,
+   "preco": 60.35,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -790,7 +790,7 @@
    "volumes": [
     17
    ],
-   "preco": 53.06,
+   "preco": 54.16,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -862,7 +862,7 @@
    "volumes": [
     18
    ],
-   "preco": 52.24,
+   "preco": 55.24,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1150,8 +1150,8 @@
    "volumes": [
     22
    ],
-   "preco": 89.9,
-   "preco_lista": null,
+   "preco": 81.14,
+   "preco_lista": 85.41,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8545719663"
