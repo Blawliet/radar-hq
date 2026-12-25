@@ -1,6 +1,6 @@
 {
  "serie": "Aquaman por Geoff Johns (Omnibus)",
- "quando": "2026-12-24 13:06",
+ "quando": "2026-12-25 11:59",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,18 +24,6 @@
  ],
  "achados": [
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Aquaman por geoff johns (omnibus)",
-   "volumes": [
-    1
-   ],
-   "preco": 243.65,
-   "preco_lista": 304.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525906768"
-  },
-  {
    "loja": "Comic Boom",
    "titulo": "Aquaman por Geoff Johns (Omnibus) - REEMBALADO",
    "volumes": [
@@ -58,6 +46,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/aquaman-por-geoff-johns-omnibus-johns-geoff-9786525906768"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Aquaman por geoff johns (omnibus)",
+   "volumes": [
+    1
+   ],
+   "preco": 243.65,
+   "preco_lista": 304.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525906768"
   },
   {
    "loja": "Taverna do Rei",
