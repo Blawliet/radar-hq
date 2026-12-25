@@ -22,7 +22,7 @@ SAIDA = RAIZ / "data" / "painel" / "capas_novas"
 
 
 # capas baixadas que vieram erradas (conferidas à mão): nunca subir
-ERRADAS = {"black-clover-16", "black-clover-27", "black-clover-34", "druuna-02", "thorgal-04", "gantz-21", "gantz-26", "gantz-27"}
+ERRADAS = {"noturnos-01", "cavaleiros-do-zodiaco-01", "crise-de-identidade-01", "fairy-tail-01", "fragmentos-do-horror-01", "helter-skelter-01", "invasao-01", "mob-psycho-100-01", "monstro-do-pantano-por-alan-moore-01", "o-reino-01", "sailor-moon-eternal-edition-01", "silvestre-01", "superman-entre-a-foice-e-o-martelo-01", "black-clover-16", "black-clover-27", "black-clover-34", "druuna-02", "thorgal-04", "gantz-21", "gantz-26", "gantz-27"}
 
 
 # volumes do painel que têm a capa baixada com outro nome (One Piece 3 em 1 dentro do One Piece)
