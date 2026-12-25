@@ -1,6 +1,6 @@
 {
  "serie": "Blue Exorcist (Ao no Exorcist)",
- "quando": "2026-12-24 11:54",
+ "quando": "2026-12-25 11:52",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -827,7 +827,7 @@
    "volumes": [
     30
    ],
-   "preco": 25.58,
+   "preco": 23.64,
    "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -887,7 +887,7 @@
    "volumes": [
     31
    ],
-   "preco": 31.95,
+   "preco": 32.21,
    "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -947,7 +947,7 @@
    "volumes": [
     32
    ],
-   "preco": 43.05,
+   "preco": 43.1,
    "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1000,6 +1000,18 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8545719302"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Blue Exorcist - Vol 33",
+   "volumes": [
+    33
+   ],
+   "preco": 49.9,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/blue-exorcist---vol-33-lv562865/p"
   }
  ]
 }
