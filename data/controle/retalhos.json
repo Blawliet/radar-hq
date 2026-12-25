@@ -1,6 +1,6 @@
 {
  "serie": "Retalhos",
- "quando": "2026-12-24 20:30",
+ "quando": "2026-12-25 11:23",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,6 +23,18 @@
   "Mundos Infinitos"
  ],
  "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Retalhos",
+   "volumes": [
+    1
+   ],
+   "preco": 93.02,
+   "preco_lista": 114.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/853591448X"
+  },
   {
    "loja": "Leitura",
    "titulo": "Retalhos",
