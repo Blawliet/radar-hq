@@ -1,6 +1,6 @@
 {
  "serie": "JoJo Parte 3: Stardust Crusaders",
- "quando": "2026-12-24 11:43",
+ "quando": "2026-12-25 11:42",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -48,16 +48,16 @@
    "url": "https://panini.com.br/jojos-bizarre-adventure-parte-3-stardust-crusaders-vol-1"
   },
   {
-   "loja": "Amazon Brasil",
+   "loja": "Leitura",
    "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 1",
    "volumes": [
     1
    ],
-   "preco": 52.79,
-   "preco_lista": 119.0,
+   "preco": 53.05,
+   "preco_lista": null,
    "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/854262405X"
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/jojo-s-bizarre-adventure-parte-3-stardust-crusaders-vol-1-araki-hirohiko-9788542624052"
   },
   {
    "loja": "Ri Happy",
@@ -82,18 +82,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/jojos-3-stardust-crusaders-volume-1/"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 57.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Barreiro",
-   "url": "https://leitura.com.br/produto/jojo-s-bizarre-adventure-parte-3-stardust-crusaders-vol-1-araki-hirohiko-9788542624052"
   },
   {
    "loja": "Taverna do Rei",
@@ -127,6 +115,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/pack-jojos-bizarre-adventure-parte-3-stardust-crusaders-vols-01-ao-10"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/854262405X"
   },
   {
    "loja": "Amazon Brasil",
@@ -494,10 +494,10 @@
    "volumes": [
     5
    ],
-   "preco": 47.49,
+   "preco": 47.48,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PR/Foz do Iguaçu - JL Cataratas",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/jojos-bizarre-adventure-parte-3-stardust-crusaders-vol-5-hirohiko-araki-9788542631302"
   },
   {
@@ -737,7 +737,7 @@
    "preco": 57.9,
    "preco_lista": 57.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 99999 | API da loja confirma estoque e página sem avisos",
    "url": "https://secure.rihappy.com.br/jojo-s-bizarre-adventure-parte-3--stardust-crusaders-vol--7-1003303820/p"
   },
   {
