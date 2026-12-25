@@ -1,6 +1,6 @@
 {
  "serie": "Ataque dos Titãs (Edição 2 em 1)",
- "quando": "2026-12-24 11:58",
+ "quando": "2026-12-25 11:51",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -197,10 +197,10 @@
    "volumes": [
     1
    ],
-   "preco": 78.9,
+   "preco": 69.52,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Shopping da Bahia",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/ataque-dos-titas-2-em-1-vol-01-hajime-isayama-9786525905266"
   },
   {
@@ -259,6 +259,18 @@
    "disponivel": false,
    "motivo": "não entrega em São Paulo (só retirada em loja física)",
    "url": "https://www.livrariascuritiba.com.br/ataque-dos-titas-16---2-em-1-lv528727/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Ataque dos titãs (2 em 1) vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6525905265"
   },
   {
    "loja": "Mercado Livre",
