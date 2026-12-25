@@ -28,7 +28,7 @@ from texto import normalizar  # noqa: E402
 
 COLECAO = RAIZ / "tools" / "painel" / "colecao_bruno.json"
 MAPA = RAIZ / "tools" / "painel" / "capas_bruno.json"
-ORDEM = ("Leitura", "Amazon Brasil", "Loja Panini", "Pipoca & Nanquim", "Amora Bookstore")
+ORDEM = ("Leitura", "Amazon Brasil", "Pipoca & Nanquim")
 FORA = re.compile(r"\b(box|kit|colecao|combo|pack|lote|poster|print|camiseta|caneca|ingles|english|spanish|"
                   r"edition|chaveiro|funko|card|marcador|study|guide|tale|survivor|the|of|and|paperback|hardcover|usado|seminovo)\b")
 NUM = re.compile(r"(?:vol(?:ume)?\.?\s*|#|n[ºo°]\s*|\s)0*(\d{1,3})\b")
@@ -45,6 +45,16 @@ def serve(titulo: str, nome: str, total: int) -> bool:
     if FORA.search(t):
         return False
     if not all(f" {p} " in t for p in palavras(nome)):
+        return False
+    # o título tem de começar pelo nome da obra (fora artigo e "livro"): "Maus", não "Maus pedidos" nem "Homens maus"
+    inicio = re.sub(r"^\s*(livro|manga|hq)?\s*(o|a|os|as)?\s+", " ", t).split()
+    nomes = re.sub(r"^\s*(o|a|os|as)\s+", " ", " " + normalizar(re.sub(r"\(.*?\)", " ", nome))).split()
+    if inicio[:len(nomes)] != nomes:
+        return False
+    resto = inicio[len(nomes):len(nomes) + 2]
+    if total == 1 and resto and resto[0] not in ("edicao", "vol", "volume", "01", "1", "unico", "capa", "graphic",
+                                                "por", "de", "hq", "manga", "nova", "definitiva", "especial",
+                                                "a", "o", "historia", "uma", "um", "com", "colecao"):
         return False
     if total == 1:    # obra única: não pode ser o volume 2 de alguma coisa
         if any(int(n) > 1 for n in re.findall(r"vol(?:ume)?\.?\s*0*(\d{1,3})\b", t)):
@@ -141,6 +151,9 @@ def main() -> None:
                         break
                 for o in achados[:2]:
                     url = o.url
+                    isbn = re.search(r"97[89]\d{10}", url)
+                    if loja == "Leitura" and isbn:
+                        url = f"https://capas.leitura.com.br/300/{isbn.group(0)}.jpg"
                     if IMAGEM.search(url):
                         img = url
                     else:
