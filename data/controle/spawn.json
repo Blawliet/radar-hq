@@ -1,6 +1,6 @@
 {
  "serie": "Spawn (mensal)",
- "quando": "2026-12-24 11:10",
+ "quando": "2026-12-25 11:06",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -208,6 +208,20 @@
    "url": "https://www.mercadolivre.com.br/p/MLB88706233"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Spawn Vol. 11 + Spawn Vol. 09 + Spawn Vol. 10",
+   "volumes": [
+    9,
+    10,
+    11
+   ],
+   "preco": 101.27,
+   "preco_lista": 106.6,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9G5QCW"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Spawn 11",
    "volumes": [
@@ -290,18 +304,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0060MO2P6"
-  },
-  {
-   "loja": "Mercado Livre",
-   "titulo": "Spawn Vol. 11 - McFarlane, Todd - Panini - Capa Mole",
-   "volumes": [
-    11
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB72137114"
   },
   {
    "loja": "Mercado Livre",
@@ -394,8 +396,8 @@
     12,
     23
    ],
-   "preco": 354.95,
-   "preco_lista": 33.12,
+   "preco": 337.2,
+   "preco_lista": 354.95,
    "disponivel": false,
    "motivo": "edição estrangeira (idioma frances)",
    "url": "https://www.amazon.com.br/dp/B003A5JQHU"
@@ -471,6 +473,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/spawn-13-desafio-a-deus"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn (1992 series) #13",
+   "volumes": [
+    13
+   ],
+   "preco": 337.5,
+   "preco_lista": 355.26,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B0060MO396"
   },
   {
    "loja": "Mercado Livre",
@@ -550,18 +564,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Spawn #17 : Reflections Part Two (Image Comics)",
-   "volumes": [
-    17
-   ],
-   "preco": 599.0,
-   "preco_lista": 55.9,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B000VI4JU8"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Spawn Origins Vol 17 TP by McFarlane, Todd, Holguin, Brian (2013) Paperback",
    "volumes": [
     17
@@ -609,18 +611,6 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B0060MO6NY"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn n°21 - spawn 41 et 42",
-   "volumes": [
-    21
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma frances)",
-   "url": "https://www.amazon.com.br/dp/B003A5K0NO"
   },
   {
    "loja": "Amazon Brasil",
