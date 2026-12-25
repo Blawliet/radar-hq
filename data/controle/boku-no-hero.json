@@ -1,6 +1,6 @@
 {
  "serie": "My Hero Academia (Boku no Hero)",
- "quando": "2026-12-24 11:54",
+ "quando": "2026-12-25 11:52",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -210,8 +210,8 @@
    "volumes": [
     17
    ],
-   "preco": 89.93,
-   "preco_lista": 94.66,
+   "preco": 89.34,
+   "preco_lista": 94.04,
    "disponivel": false,
    "motivo": "edição estrangeira (idioma frances)",
    "url": "https://www.amazon.com.br/dp/B07J3GTXV7"
@@ -330,8 +330,8 @@
    "volumes": [
     19
    ],
-   "preco": 89.58,
-   "preco_lista": 94.3,
+   "preco": 89.01,
+   "preco_lista": 93.69,
    "disponivel": false,
    "motivo": "edição estrangeira (idioma frances)",
    "url": "https://www.amazon.com.br/dp/B07P87XMMP"
@@ -481,6 +481,18 @@
    "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-21-kohei-horikoshi-9788545711902"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "My Hero Academia - Boku no Hero - Vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": 12.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão usado ativo",
+   "url": "https://www.amazon.com.br/dp/8545711913"
+  },
+  {
    "loja": "Amora Bookstore",
    "titulo": "My Hero Academia 22",
    "volumes": [
@@ -491,18 +503,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/my-hero-academia-22/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia - Boku no Hero - Vol. 22",
-   "volumes": [
-    22
-   ],
-   "preco": 40.61,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8545711913"
   },
   {
    "loja": "Amazon Brasil",
@@ -705,7 +705,7 @@
    "preco": 22.02,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Av.Parana",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Shopping Cidade",
    "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-26-kohei-horikoshi-9786555940084"
   },
   {
@@ -1086,7 +1086,7 @@
    "volumes": [
     33
    ],
-   "preco": 31.31,
+   "preco": 28.65,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1484,8 +1484,8 @@
    ],
    "preco": 44.0,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo API: em estoque",
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/my-hero-academia-40/"
   },
   {
@@ -1506,7 +1506,7 @@
    "volumes": [
     41
    ],
-   "preco": 30.28,
+   "preco": 30.51,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1585,18 +1585,6 @@
    "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-42-kohei-horikoshi-9786555949452"
   },
   {
-   "loja": "Livrarias Curitiba",
-   "titulo": "My Hero Academia 42",
-   "volumes": [
-    42
-   ],
-   "preco": 31.4,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
-   "url": "https://www.livrariascuritiba.com.br/my-hero-academia-42-lv539126/p"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "My Hero Academia 42",
    "volumes": [
@@ -1609,6 +1597,18 @@
    "url": "https://amorabookstore.com.br/produto/my-hero-academia-42/"
   },
   {
+   "loja": "Mirane Comics",
+   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "volumes": [
+    42
+   ],
+   "preco": 45.5,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/my-hero-academia-42-final/"
+  },
+  {
    "loja": "Amora Bookstore",
    "titulo": "My Hero Academia Completo 42 volumes",
    "volumes": [
@@ -1616,21 +1616,9 @@
    ],
    "preco": 850.0,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo API: em estoque",
-   "url": "https://amorabookstore.com.br/produto/my-hero-academia-completo-42-volumes/"
-  },
-  {
-   "loja": "Mirane Comics",
-   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
-   "volumes": [
-    42
-   ],
-   "preco": 47.4,
-   "preco_lista": null,
    "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/my-hero-academia-42-final/"
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/my-hero-academia-completo-42-volumes/"
   },
   {
    "loja": "Mercado Livre",
