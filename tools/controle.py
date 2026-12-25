@@ -139,8 +139,29 @@ def volumes(titulo: str, maximo: int = 40) -> list[int]:
     return sorted({int(n) for n in nums if 0 <= int(n) <= maximo})
 
 
-def pertence(titulo: str, serie: dict) -> bool:
+LOJAS_HQ = ("taverna", "rika", "comix", "panini", "amora", "onigiri", "comic boom", "mirane", "mythos", "pipoca", "devir")
+
+
+def titulo_exato(titulo: str, serie: dict, url: str = "", loja: str = "") -> bool:
+    """Obras de título comum (Retalhos, Noturnos): o título tem de ser só o nome da obra, e o autor,
+    o ISBN ou uma loja de quadrinhos tem de confirmar que é o livro certo."""
+    base = re.split(r"\s[-–|]\s|[:(]", titulo, maxsplit=1)[0]
+    base = normalizar(base)
+    base = re.sub(r"^(livro( fisico)?|hq|manga)\s+", "", base)
+    base = re.sub(r"\s+(vol(ume)?\s*)?0*1$", "", base).strip()
+    if base not in serie["exato"]:
+        return False
+    conf = serie.get("confirma", [])
+    if not conf or any(x in loja.lower() for x in LOJAS_HQ):
+        return True
+    alvo = " " + normalizar(titulo) + " " + url.lower()
+    return any(c in alvo for c in conf)
+
+
+def pertence(titulo: str, serie: dict, url: str = "", loja: str = "") -> bool:
     t = " " + normalizar(titulo) + " "
+    if serie.get("exato") and not titulo_exato(titulo, serie, url, loja):
+        return False
     if not any(c in t for c in serie.get("chaves", [serie["chave"]])):
         return False
     if not all(any(x in t for x in c.split("|")) for c in serie.get("exige", [])):   # "a|b": qualquer uma
@@ -201,7 +222,7 @@ def varrer_loja(loja, serie: dict) -> list[dict]:
     def buscar(q):
         try:
             for o in loja.buscar(q) or []:
-                if pertence(o.titulo, serie):
+                if pertence(o.titulo, serie, getattr(o, "url", "") or "", getattr(loja, "nome", "") or ""):
                     achados.setdefault(o.url, o)
         except Exception as e:  # noqa: BLE001
             log.info("%s: busca %r falhou: %s", loja.nome, q, e)

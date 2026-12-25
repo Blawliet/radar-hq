@@ -2775,7 +2775,14 @@
     "passaros noturnos"
    ],
    "unico": true,
-   "clube": true
+   "clube": true,
+   "exato": [
+    "noturnos"
+   ],
+   "confirma": [
+    "perez",
+    "risco"
+   ]
   },
   "helen-wyndhorn": {
    "nome": "Helen de Wyndhorn",
@@ -2842,7 +2849,15 @@
     "decadencia e"
    ],
    "unico": true,
-   "clube": true
+   "clube": true,
+   "exato": [
+    "decadencia"
+   ],
+   "confirma": [
+    "asano",
+    "9786555945256",
+    "6555945257"
+   ]
   },
   "laila-starr": {
    "nome": "As Muitas Mortes de Laila Starr",
@@ -2897,10 +2912,19 @@
     "kit",
     "print",
     "pôster",
-    "quadro"
+    "quadro",
+    "festival",
+    "avulsos",
+    "colecao completa",
+    "catala",
+    "kanzenban"
    ],
    "unico": true,
-   "clube": true
+   "clube": true,
+   "exato": [
+    "look back"
+   ],
+   "confirma": []
   },
   "we3": {
    "nome": "WE3: Instinto de Sobrevivência",
@@ -3029,7 +3053,16 @@
     "de retalhos"
    ],
    "unico": true,
-   "clube": true
+   "clube": true,
+   "exato": [
+    "retalhos"
+   ],
+   "confirma": [
+    "thompson",
+    "craig",
+    "9788535914481",
+    "853591448x"
+   ]
   }
  },
  "titulos": {
