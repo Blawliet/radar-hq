@@ -1,6 +1,6 @@
 {
  "serie": "Gigant",
- "quando": "2026-12-24 11:38",
+ "quando": "2026-12-25 11:35",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -44,7 +44,7 @@
    "preco": 55.0,
    "preco_lista": 55.0,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/gigant--01---com-o-brinde-original-14010179/p"
   },
   {
@@ -625,18 +625,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/gigant--09-14008821/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Gigant, Band 9 (German Edition)",
-   "volumes": [
-    9
-   ],
-   "preco": 30.32,
-   "preco_lista": 37.9,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma alemao)",
-   "url": "https://www.amazon.com.br/dp/B0B834P3WB"
   },
   {
    "loja": "Mercado Livre",
