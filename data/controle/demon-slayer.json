@@ -1,6 +1,6 @@
 {
  "serie": "Demon Slayer: Kimetsu no Yaiba",
- "quando": "2026-12-24 11:56",
+ "quando": "2026-12-25 11:52",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -36,6 +36,18 @@
    "url": "https://www.capitaoonigiri.com.br/produto/demon-slayer-vol-1-sem-marcador-festival-de-avulsos-131/"
   },
   {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Demon Slayer - Kimetsu No Yaiba 1",
+   "volumes": [
+    1
+   ],
+   "preco": 35.9,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/demon-slayer---kimetsu-no-yaiba-1-lv461017/p"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Demon slayer - kimetsu no yaiba vol. 1",
    "volumes": [
@@ -58,6 +70,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/demon-slayer-kimetsu-no-yaiba-vol-1-amkiy001r11"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Demon slayer - kimetsu no yaiba vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 55.0,
+   "preco_lista": 479.0,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0CQ5J4KMD"
   },
   {
    "loja": "Amora Bookstore",
@@ -159,18 +183,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/box-demon-slayer-vols-01-ao-23"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Demon slayer - kimetsu no yaiba vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 49.98,
-   "preco_lista": 479.0,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0CQ5J4KMD"
   },
   {
    "loja": "Leitura",
