@@ -1,6 +1,6 @@
 {
  "serie": "Ping Pong",
- "quando": "2026-12-24 11:59",
+ "quando": "2026-12-25 11:55",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,18 +23,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Ping Pong & Drama - Volume 1",
-   "volumes": [
-    1
-   ],
-   "preco": 32.9,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6584852016"
-  },
   {
    "loja": "Leitura",
    "titulo": "Ping Pong Kids Star Edition 1 Sb",
@@ -118,6 +106,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/ping-pong--1-14009193/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Ping Pong & Drama - Volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": 32.9,
+   "preco_lista": 49.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6584852016"
   },
   {
    "loja": "Taverna do Rei",
