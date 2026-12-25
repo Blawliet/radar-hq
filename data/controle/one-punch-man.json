@@ -1,6 +1,6 @@
 {
  "serie": "One-Punch Man",
- "quando": "2026-12-24 11:39",
+ "quando": "2026-12-25 11:37",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -29,7 +29,7 @@
    "volumes": [
     1
    ],
-   "preco": 43.9,
+   "preco": 43.14,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -58,6 +58,40 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/saitama-e-1974-mazda-rx-3---one-punch-man---1-24---jada-1003206039/p"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "PACK: One-Punch Man Vol. 1 ao 23 (REEMBALADO)",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "preco": 641.7,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/pack-one-punch-man-vol-1-ao-23-reembalado"
   },
   {
    "loja": "Mirane Comics",
@@ -1322,7 +1356,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     28
    ],
@@ -1394,11 +1428,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     29
    ],
-   "preco": 37.9,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1514,11 +1548,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     31
    ],
-   "preco": 37.9,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1585,18 +1619,6 @@
    "url": "https://www.livrariascuritiba.com.br/one-punch-man-33-lv540164/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "One-Punch Man Vol. 33",
-   "volumes": [
-    33
-   ],
-   "preco": 40.64,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525940389"
-  },
-  {
    "loja": "Leitura",
    "titulo": "One-Punch Man Vol. 33",
    "volumes": [
@@ -1607,6 +1629,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/one-punch-man-vol-33-murata-yusuke-9786525940380"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One-Punch Man Vol. 33",
+   "volumes": [
+    33
+   ],
+   "preco": 41.08,
+   "preco_lista": 43.24,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525940389"
   },
   {
    "loja": "Mirane Comics",
