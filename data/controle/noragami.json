@@ -1,6 +1,6 @@
 {
  "serie": "Noragami",
- "quando": "2026-12-24 11:09",
+ "quando": "2026-12-25 11:06",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -73,11 +73,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Fullmetal Alchemist #01",
+   "titulo": "Death Note - Black Edition #01",
    "volumes": [
     1
    ],
-   "preco": 44.9,
+   "preco": 69.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -648,7 +648,7 @@
    "preco": 19.0,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de CE/Fortaleza - Kennedy",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PI/Teresina - Rio Poty",
    "url": "https://leitura.com.br/produto/noragami-vol-9-adachitoka-9788542608694"
   },
   {
@@ -657,8 +657,8 @@
    "volumes": [
     9
    ],
-   "preco": 28.29,
-   "preco_lista": 29.9,
+   "preco": 28.9,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542608690"
@@ -772,32 +772,6 @@
    "url": "https://www.rika.com.br/noragami--10--reimpressao--14009005/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Noragami Vol. 12 + Noragami Vol. 10 + Noragami vol. 11",
-   "volumes": [
-    10,
-    11,
-    12
-   ],
-   "preco": 85.9,
-   "preco_lista": 90.42,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9GRWRL"
-  },
-  {
-   "loja": "Livrarias Curitiba",
-   "titulo": "Noragami 11",
-   "volumes": [
-    11
-   ],
-   "preco": 14.7,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
-   "url": "https://www.livrariascuritiba.com.br/noragami-11-lv428836/p"
-  },
-  {
    "loja": "Capitão Onigiri",
    "titulo": "Noragami – Vol.11 (Festival de Avulsos #131)",
    "volumes": [
@@ -844,6 +818,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/noragami-reimpressao-11/"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Noragami 11",
+   "volumes": [
+    11
+   ],
+   "preco": 22.1,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/noragami-11-lv428836/p"
   },
   {
    "loja": "Comix Book Shop",
@@ -971,7 +957,7 @@
    "volumes": [
     12
    ],
-   "preco": 28.21,
+   "preco": 28.0,
    "preco_lista": 29.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1843,11 +1829,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     26
    ],
-   "preco": 44.6,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1891,11 +1877,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     27
    ],
-   "preco": 44.6,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1907,7 +1893,7 @@
    "volumes": [
     27
    ],
-   "preco": 66.6,
+   "preco": 70.03,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
