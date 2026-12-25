@@ -1,6 +1,6 @@
 {
  "serie": "Dragon Ball Super",
- "quando": "2026-12-24 11:54",
+ "quando": "2026-12-25 11:45",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -85,7 +85,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Death Note - Black Edition #01",
+   "titulo": "Berserk - Ed. Luxo #01",
    "volumes": [
     1
    ],
@@ -202,6 +202,19 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/livro-manga---dragon-ball-super---volume-2---panini-1003073056/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Panini Dragon Ball Super, Kit Mangá Volumes 1, 2 e 3, Autor Akira Toriyama, Arte Toyotaro, Ficção Científica e Super-heróis, Edição em Português",
+   "volumes": [
+    2,
+    3
+   ],
+   "preco": 141.55,
+   "preco_lista": 189.0,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0G3CQ6KBF"
   },
   {
    "loja": "Loja Panini",
@@ -666,7 +679,7 @@
    "volumes": [
     13
    ],
-   "preco": 43.9,
+   "preco": 40.64,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -714,7 +727,7 @@
    "volumes": [
     14
    ],
-   "preco": 43.9,
+   "preco": 40.64,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -1021,6 +1034,18 @@
    "url": "https://secure.rihappy.com.br/livro-manga---dragon-ball-super---volume-21---panini-1003073060/p"
   },
   {
+   "loja": "Mirane Comics",
+   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
+   "volumes": [
+    21
+   ],
+   "preco": 37.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/dragon-ball-super-21/"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Dragon Ball Super Vol. 21",
    "volumes": [
@@ -1031,18 +1056,6 @@
    "disponivel": false,
    "motivo": "JSON-LD diz outofstock",
    "url": "https://panini.com.br/dragon-ball-super-vol-21-amaej021r2"
-  },
-  {
-   "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
-   "volumes": [
-    21
-   ],
-   "preco": 78.8,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/dragon-ball-super-21/"
   },
   {
    "loja": "Mercado Livre",
@@ -1094,11 +1107,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     22
    ],
-   "preco": 42.7,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1235,6 +1248,18 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/dragon-ball-super-24/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dragon Ball Super nº 24",
+   "volumes": [
+    24
+   ],
+   "preco": 64.37,
+   "preco_lista": 67.76,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma espanhol)",
+   "url": "https://www.amazon.com.br/dp/B0GKPBXRZ6"
   }
  ]
 }
