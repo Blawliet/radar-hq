@@ -1,6 +1,6 @@
 {
  "serie": "Slam Dunk",
- "quando": "2026-12-24 11:55",
+ "quando": "2026-12-25 11:55",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -34,18 +34,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/slam-dunk-1-2/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Slam dunk vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 29.9,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542605071"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -120,6 +108,18 @@
    "url": "https://amorabookstore.com.br/produto/slam-dunk-1/"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Slam dunk vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 29.9,
+   "preco_lista": 43.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542605071"
+  },
+  {
    "loja": "Amora Bookstore",
    "titulo": "Slam Dunk Pacote 1 ao 21",
    "volumes": [
@@ -150,6 +150,18 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/slam-dunk-pacote-1-ao-21/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Slam Dunk Manga Set Vol. 1-16 by Takehiko Inoue",
+   "volumes": [
+    1
+   ],
+   "preco": 808.06,
+   "preco_lista": 80.86,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0B3DB4PYG"
   },
   {
    "loja": "Amazon Brasil",
