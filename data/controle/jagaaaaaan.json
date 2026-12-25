@@ -1,6 +1,6 @@
 {
  "serie": "Jagaaaaaan",
- "quando": "2026-12-24 11:38",
+ "quando": "2026-12-25 11:35",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -251,18 +251,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Jagaaan, Band 7 (German Edition)",
-   "volumes": [
-    7
-   ],
-   "preco": 34.32,
-   "preco_lista": 42.9,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma alemao)",
-   "url": "https://www.amazon.com.br/dp/B09FPTBCP2"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Jagaaan Volume 7",
    "volumes": [
     7
@@ -440,20 +428,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/jagaaan-vol-10"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Jagaaan - 13 + Jagaaan Vol. 10 + Jagaaan Vol. 11",
-   "volumes": [
-    10,
-    11,
-    13
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM925WSP"
   },
   {
    "loja": "Mercado Livre",
@@ -754,6 +728,18 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525901375"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Coleção Jagaaan (14 Volumes)",
+   "volumes": [
+    14
+   ],
+   "preco": 584.91,
+   "preco_lista": 649.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/colecao-jagaaan-com-14-volumes.html"
   },
   {
    "loja": "Taverna do Rei",
