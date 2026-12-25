@@ -1,6 +1,6 @@
 {
  "serie": "Uzumaki (volume único)",
- "quando": "2026-12-24 12:01",
+ "quando": "2026-12-25 11:57",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -36,16 +36,112 @@
    "url": "https://www.rika.com.br/uzumaki--0114003532/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Uzumaki (3-in-1 Deluxe Edition): Junji Ito Horror Manga Includes vols. 1, 2 & 3",
+   "loja": "Amora Bookstore",
+   "titulo": "Uzumaki",
+   "volumes": [
+    1
+   ],
+   "preco": 100.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/uzumaki/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Uzumaki - Junji Ito",
+   "volumes": [
+    1
+   ],
+   "preco": 156.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/uzumaki-junji-ito"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Uzumaki - Spiral Into Horror",
+   "volumes": [
+    1
+   ],
+   "preco": 315.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma Inglês)",
+   "url": "https://leitura.com.br/produto/uzumaki-spiral-into-horror-junji-ito-9781421561325"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Boneco de vinil Azami Uzumaki Junji Ito Culturefly 11cm",
    "volumes": [
     1
    ],
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0FL16RHFL"
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB65011337"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Uzumaki - 1a edição - Ito, Junji - Devir Livraria - Capa Mole",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71560665"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Uzumaki 3a edição - reimpressão - Ito, Junji - Devir Livraria - Capa Mole",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB32175021"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Uzumaki",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71765969"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Livro - Uzumaki (catala)",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB70804381"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Uzumaki - 1a edição",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/uzumaki-1a-edicao-junji-ito-9788575326909"
   }
  ]
 }
