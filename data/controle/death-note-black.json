@@ -1,6 +1,6 @@
 {
  "serie": "Death Note (Black Edition)",
- "quando": "2026-12-24 12:00",
+ "quando": "2026-12-25 11:57",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -34,18 +34,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/death-note---black-edition--114000934/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Death Note - Black Edition - Volume 1",
-   "volumes": [
-    1
-   ],
-   "preco": 42.67,
-   "preco_lista": 69.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8577876853"
   },
   {
    "loja": "Leitura",
@@ -84,18 +72,6 @@
    "url": "https://www.rika.com.br/death-note-black-edition-reimpressao-01-14011642/p"
   },
   {
-   "loja": "Comix Book Shop",
-   "titulo": "Death Note: Black Edition nº 01 (2025)",
-   "volumes": [
-    1
-   ],
-   "preco": 62.91,
-   "preco_lista": 69.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/death-note-black-edition-n-01-2022.html"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "Death Note Black Edition 1",
    "volumes": [
@@ -108,21 +84,16 @@
    "url": "https://amorabookstore.com.br/produto/death-note-black-edition-1/"
   },
   {
-   "loja": "Comix Book Shop",
-   "titulo": "Coleção Death Note Black Edition do 01 ao 06 + How To Read",
+   "loja": "Amazon Brasil",
+   "titulo": "Death Note - Black Edition - Volume 1",
    "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+    1
    ],
-   "preco": 503.99,
-   "preco_lista": 559.99,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/combo-death-note-black-edition.html"
+   "preco": 42.99,
+   "preco_lista": 69.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/8577876853"
   },
   {
    "loja": "Mirane Comics",
