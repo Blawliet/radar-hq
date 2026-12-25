@@ -1,6 +1,6 @@
 {
  "serie": "Dylan Dog Omnibus",
- "quando": "2026-12-24 13:07",
+ "quando": "2026-12-25 12:02",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,18 +23,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Loja Mythos",
-   "titulo": "DYLAN DOG OMNIBUS VOL. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 97.44,
-   "preco_lista": 149.9,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://www.lojamythos.com.br/hq-s/pre-venda-dylan-dog-omnibus-vol-01-julho2024"
-  },
   {
    "loja": "Amazon Brasil",
    "titulo": "Dylan Dog Omnibus Vol. 1: O despertar dos mortos",
@@ -72,6 +60,18 @@
    "url": "https://leitura.com.br/produto/dylan-dog-omnibus-vol-1-sclavi-tiziano-9786559516087"
   },
   {
+   "loja": "Loja Mythos",
+   "titulo": "DYLAN DOG OMNIBUS VOL. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 149.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hq-s/pre-venda-dylan-dog-omnibus-vol-01-julho2024"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Dylan Dog omnibus vol. 1 - Sclavi, Tiziano - Mythos Editora - Capa Mole",
    "volumes": [
@@ -106,32 +106,8 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HXH38QG7"
-  },
-  {
-   "loja": "Loja Mythos",
-   "titulo": "DYLAN DOG OMNIBUS VOL. 05",
-   "volumes": [
-    5
-   ],
-   "preco": 103.94,
-   "preco_lista": 159.9,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-05-fevereiro2026"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Dylan Dog omnibus vol. 5: Morgana",
-   "volumes": [
-    5
-   ],
-   "preco": 125.68,
-   "preco_lista": 159.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559517802"
   },
   {
    "loja": "Comix Book Shop",
@@ -144,6 +120,30 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/dylan-dog-omnibus-vol-5.html"
+  },
+  {
+   "loja": "Loja Mythos",
+   "titulo": "DYLAN DOG OMNIBUS VOL. 05",
+   "volumes": [
+    5
+   ],
+   "preco": 159.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-05-fevereiro2026"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dylan Dog omnibus vol. 5: Morgana",
+   "volumes": [
+    5
+   ],
+   "preco": 117.99,
+   "preco_lista": 159.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559517802"
   },
   {
    "loja": "Leitura",
@@ -175,8 +175,8 @@
    "volumes": [
     6
    ],
-   "preco": 103.94,
-   "preco_lista": 159.9,
+   "preco": 159.9,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-06-novembro2026"
