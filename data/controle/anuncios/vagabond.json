@@ -1,6 +1,6 @@
 {
  "serie": "Vagabond",
- "quando": "2026-12-24 21:09",
+ "quando": "2026-12-25 12:22",
  "achados": [
   {
    "loja": "Enjoei",
@@ -28,6 +28,18 @@
   },
   {
    "loja": "Enjoei",
+   "titulo": "livro vagabond volume 1 takehiko inoue",
+   "preco": 27.0,
+   "volumes": [
+    1
+   ],
+   "volumes_txt": "1",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/livro-vagabond-volume-1-takehiko-inoue-156601810"
+  },
+  {
+   "loja": "Enjoei",
    "titulo": "mangá vagabond volume 1 takehiko inoue",
    "preco": 36.0,
    "volumes": [
@@ -37,6 +49,20 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/manga-vagabond-volume-1-takehiko-inoue-144630930"
+  },
+  {
+   "loja": "Enjoei",
+   "titulo": "vagabond - volumes 1, 2 e 3 (usados)",
+   "preco": 80.0,
+   "volumes": [
+    1,
+    2,
+    3
+   ],
+   "volumes_txt": "1 a 3",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/vagabond-volumes-1-2-e-3-usados-157442964"
   },
   {
    "loja": "Enjoei",
@@ -66,20 +92,6 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/mangas-vagabond-volumes-1-2-4-6-146378656"
-  },
-  {
-   "loja": "Enjoei",
-   "titulo": "vagabond - volumes 1, 2 e 3 (usados)",
-   "preco": 100.0,
-   "volumes": [
-    1,
-    2,
-    3
-   ],
-   "volumes_txt": "1 a 3",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/vagabond-volumes-1-2-e-3-usados-157442964"
   },
   {
    "loja": "Enjoei",

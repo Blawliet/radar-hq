@@ -1,6 +1,6 @@
 {
  "serie": "Fullmetal Alchemist (JBC)",
- "quando": "2026-12-24 21:10",
+ "quando": "2026-12-25 12:23",
  "achados": [
   {
    "loja": "Enjoei",
@@ -41,7 +41,7 @@
   {
    "loja": "Enjoei",
    "titulo": "mangá fullmetal alchemist volume 1 hiromu arakawa",
-   "preco": 21.0,
+   "preco": 20.0,
    "volumes": [
     1
    ],
@@ -53,7 +53,7 @@
   {
    "loja": "Enjoei",
    "titulo": "manga fullmetal alchemist volume 1",
-   "preco": 22.0,
+   "preco": 21.0,
    "volumes": [
     1
    ],
@@ -138,6 +138,18 @@
   },
   {
    "loja": "Enjoei",
+   "titulo": "mangá fullmetal alchemist volume 1 hiromu arakawa",
+   "preco": 40.0,
+   "volumes": [
+    1
+   ],
+   "volumes_txt": "1",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/manga-fullmetal-alchemist-volume-1-hiromu-arakawa-156600065"
+  },
+  {
+   "loja": "Enjoei",
    "titulo": "mangá fullmetal alchemist vol 01 edição especial jbc novo",
    "preco": 42.0,
    "volumes": [
@@ -147,18 +159,6 @@
    "novo": true,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/manga-fullmetal-alchemist-vol-01-edicao-especial-jbc-novo-156183639"
-  },
-  {
-   "loja": "Enjoei",
-   "titulo": "mangá fullmetal alchemist volume 1 hiromu arakawa",
-   "preco": 42.0,
-   "volumes": [
-    1
-   ],
-   "volumes_txt": "1",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/manga-fullmetal-alchemist-volume-1-hiromu-arakawa-156600065"
   },
   {
    "loja": "Enjoei",
@@ -203,6 +203,26 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/manga-fullmetal-alchemist-volumes-1-a-6-hiromu-arakawa-editora-jbc-156514627"
+  },
+  {
+   "loja": "Enjoei",
+   "titulo": "mangás fullmetal alchemist volumes 1 ao 9",
+   "preco": 199.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "volumes_txt": "1 a 9",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/mangas-fullmetal-alchemist-volumes-1-ao-9-153002828"
   },
   {
    "loja": "Enjoei",
@@ -462,7 +482,7 @@
   {
    "loja": "Enjoei",
    "titulo": "coleção completa fullmetal alchemist jbc",
-   "preco": 742.0,
+   "preco": 719.0,
    "volumes": [],
    "volumes_txt": "coleção completa",
    "novo": false,
