@@ -47,7 +47,10 @@ def serve(titulo: str, nome: str, total: int) -> bool:
         return False
     if not all(f" {p} " in t for p in palavras(nome)):
         return False
-    if total > 1:     # série: só o volume 1 (ou sem número nenhum)
+    if total == 1:    # obra única: não pode ser o volume 2 de alguma coisa
+        if any(int(n) > 1 for n in re.findall(r"vol(?:ume)?\.?\s*0*(\d{1,3})\b", t)):
+            return False
+    else:             # série: só o volume 1 (ou sem número nenhum)
         nums = {int(n) for n in NUM.findall(t)} - {int(x) for x in re.findall(r"\d+", normalizar(nome))}
         nums = {n for n in nums if n < 200}
         if nums and nums != {1}:
@@ -95,7 +98,11 @@ def main() -> None:
                 achados = []
                 for q in consultas(item):
                     try:
-                        achados = [o for o in (lj.buscar(q) or []) if serve(o.titulo, item["nome"], item["total"])]
+                        brutos = lj.buscar(q) or []
+                        achados = [o for o in brutos if serve(o.titulo, item["nome"], item["total"])]
+                        if os.getenv("CAPAS_DEBUG"):
+                            print(f"  {loja} [{q}]: {len(brutos)} -> {len(achados)} | "
+                                  + " ; ".join(o.titulo[:50] for o in brutos[:4]), flush=True)
                     except Exception as e:  # noqa: BLE001
                         print(f"  {loja}: busca falhou ({e})", flush=True)
                     if achados:
