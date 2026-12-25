@@ -1,6 +1,6 @@
 {
  "serie": "Frieren e a Jornada para o Além",
- "quando": "2026-12-24 11:59",
+ "quando": "2026-12-25 11:37",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -121,15 +121,16 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Frieren: Beyond Journey's End, Vol. 1-5",
+   "titulo": "Frieren: Beyond Journey’s End Series 12-Book Collection Set (Vol.1 to Vol.12)",
    "volumes": [
-    1
+    1,
+    12
    ],
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B0CZG2SZZ1"
+   "url": "https://www.amazon.com.br/dp/B0DZTCS4CW"
   },
   {
    "loja": "Mercado Livre",
@@ -230,11 +231,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     2
    ],
-   "preco": 44.6,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -258,10 +259,10 @@
    "volumes": [
     3
    ],
-   "preco": 46.86,
+   "preco": 46.39,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Salvador Shopping",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-03-kanehito-yamada-9786559828258"
   },
   {
@@ -278,11 +279,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     3
    ],
-   "preco": 45.5,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -606,7 +607,7 @@
    "volumes": [
     7
    ],
-   "preco": 22.92,
+   "preco": 33.44,
    "preco_lista": 46.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -714,7 +715,7 @@
    "volumes": [
     8
    ],
-   "preco": 24.99,
+   "preco": 26.63,
    "preco_lista": 46.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -805,18 +806,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB30073726"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Frieren e a jornada para o além vol. 9",
-   "volumes": [
-    9
-   ],
-   "preco": 33.44,
-   "preco_lista": 46.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525905052"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Frieren E A Jornada Para O Além 9",
    "volumes": [
@@ -851,6 +840,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-vol-9-kanehito-yamada-9786525905051"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren e a jornada para o além vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 39.9,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525905052"
   },
   {
    "loja": "Comix Book Shop",
@@ -1038,7 +1039,7 @@
    "volumes": [
     11
    ],
-   "preco": 39.9,
+   "preco": 41.35,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -1154,11 +1155,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     12
    ],
-   "preco": 47.4,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1286,7 +1287,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     13
    ],
@@ -1381,6 +1382,18 @@
    "url": "https://www.amazon.com.br/dp/652594094X"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Frieren e a jornada para o além vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": 45.76,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-vol-14-kanehito-yamada-9786525940946"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Frieren E A Jornada Para O Além Vol. 14",
    "volumes": [
@@ -1427,18 +1440,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB62906371"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Frieren e a jornada para o além vol. 14",
-   "volumes": [
-    14
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-vol-14-kanehito-yamada-9786525940946"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1502,11 +1503,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     15
    ],
-   "preco": 44.6,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
