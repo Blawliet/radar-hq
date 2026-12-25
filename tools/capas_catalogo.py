@@ -29,9 +29,9 @@ from texto import normalizar  # noqa: E402
 
 COLECAO = RAIZ / "tools" / "painel" / "colecao_bruno.json"
 MAPA = RAIZ / "tools" / "painel" / "capas_bruno.json"
-ORDEM = ("Amazon Brasil", "Leitura", "Loja Panini", "Pipoca & Nanquim", "Amora Bookstore")
+ORDEM = ("Leitura", "Amazon Brasil", "Loja Panini", "Pipoca & Nanquim", "Amora Bookstore")
 FORA = re.compile(r"\b(box|kit|colecao|combo|pack|lote|poster|print|camiseta|caneca|ingles|english|spanish|"
-                  r"edition|chaveiro|funko|card|marcador)\b")
+                  r"edition|chaveiro|funko|card|marcador|study|guide|tale|survivor|the|of|and|paperback|hardcover|usado|seminovo)\b")
 NUM = re.compile(r"(?:vol(?:ume)?\.?\s*|#|n[ºo°]\s*|\s)0*(\d{1,3})\b")
 PALAVRAS_VAZIAS = {"a", "o", "as", "os", "de", "da", "do", "das", "dos", "e", "em", "por", "um", "uma", "the"}
 
@@ -55,7 +55,7 @@ def serve(titulo: str, nome: str, total: int) -> bool:
     return True
 
 
-def consulta(item: dict) -> str:
+def consultas(item: dict) -> list[str]:
     autor = item.get("autor", "")
     if not autor or "vários" in autor.lower():
         autor = item.get("editora", "")
@@ -63,7 +63,7 @@ def consulta(item: dict) -> str:
     q = re.sub(r"\(.*?\)", " ", item["nome"])
     if item["total"] > 1:
         q += " vol 1"
-    return " ".join(f"{q} {autor}".split())
+    return [" ".join(f"{q} {autor}".split()), " ".join(q.split())]
 
 
 def main() -> None:
@@ -87,17 +87,19 @@ def main() -> None:
     CAPAS.mkdir(parents=True, exist_ok=True)
     with httpx.Client(headers=CAB, follow_redirects=True, timeout=30) as cliente:
         for chave, nome, item in alvos:
-            q = consulta(item)
             ok = None
             for loja in ORDEM:
                 lj = lojas.get(loja)
                 if not lj:
                     continue
-                try:
-                    achados = [o for o in (lj.buscar(q) or []) if serve(o.titulo, item["nome"], item["total"])]
-                except Exception as e:  # noqa: BLE001
-                    print(f"  {loja}: busca falhou ({e})", flush=True)
-                    continue
+                achados = []
+                for q in consultas(item):
+                    try:
+                        achados = [o for o in (lj.buscar(q) or []) if serve(o.titulo, item["nome"], item["total"])]
+                    except Exception as e:  # noqa: BLE001
+                        print(f"  {loja}: busca falhou ({e})", flush=True)
+                    if achados:
+                        break
                 for o in achados[:2]:
                     url = o.url
                     if IMAGEM.search(url):
