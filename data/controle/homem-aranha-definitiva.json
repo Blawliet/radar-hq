@@ -1,6 +1,6 @@
 {
  "serie": "O Espetacular Homem-Aranha: Edição Definitiva",
- "quando": "2026-12-25 11:21",
+ "quando": "2026-12-26 10:40",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -353,7 +353,7 @@
    "volumes": [
     6
    ],
-   "preco": 194.85,
+   "preco": 184.26,
    "preco_lista": 227.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -984,18 +984,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB77511676"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "O espetacular homem-aranha edição definitiva vol. 18",
-   "volumes": [
-    18
-   ],
-   "preco": 189.25,
-   "preco_lista": 227.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525950082"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "O Espetacular Homem-Aranha Edição Definitiva 18",
    "volumes": [
@@ -1006,6 +994,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/o-espetacular-homem-aranha-edicao-definitiva-18-lv558285/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O espetacular homem-aranha edição definitiva vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": 206.83,
+   "preco_lista": 217.7,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525950082"
   },
   {
    "loja": "Leitura",
