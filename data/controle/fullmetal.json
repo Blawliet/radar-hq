@@ -1,6 +1,6 @@
 {
  "serie": "Fullmetal Alchemist (JBC)",
- "quando": "2026-12-25 11:53",
+ "quando": "2026-12-26 11:11",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -46,18 +46,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/fullmetal-alchemist---2ª-edicao--0114004834/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Fullmetal Alchemist - Especial - Vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 29.72,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8545701926"
   },
   {
    "loja": "Leitura",
@@ -157,6 +145,18 @@
    "disponivel": true,
    "motivo": "Woo is_in_stock | botão de compra ativo",
    "url": "https://www.capitaoonigiri.com.br/produto/fullmetal-alchemist-vol-1-ao-12-lote-367/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fullmetal Alchemist - Especial - Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 29.72,
+   "preco_lista": 44.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8545701926"
   },
   {
    "loja": "Mirane Comics",
