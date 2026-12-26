@@ -1,6 +1,6 @@
 {
  "serie": "Dylan Dog Omnibus",
- "quando": "2026-12-25 12:02",
+ "quando": "2026-12-26 11:19",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -92,8 +92,8 @@
    ],
    "preco": 358.3,
    "preco_lista": 377.16,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HM9F3BFL"
   },
   {
@@ -108,6 +108,18 @@
    "disponivel": false,
    "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HXH38QG7"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dylan Dog omnibus vol. 5: Morgana",
+   "volumes": [
+    5
+   ],
+   "preco": 117.99,
+   "preco_lista": 159.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559517802"
   },
   {
    "loja": "Comix Book Shop",
@@ -132,18 +144,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-dylan-dog-omnibus-vol-05-fevereiro2026"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Dylan Dog omnibus vol. 5: Morgana",
-   "volumes": [
-    5
-   ],
-   "preco": 117.99,
-   "preco_lista": 159.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6559517802"
   },
   {
    "loja": "Leitura",
@@ -190,7 +190,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6585739329"
   },
   {
