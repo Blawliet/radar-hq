@@ -1,6 +1,6 @@
 {
  "serie": "Batman por Neal Adams: Edição Absoluta",
- "quando": "2026-12-24 13:06",
+ "quando": "2026-12-26 11:16",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,18 +23,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Batman por neal adams - edição absoluta vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 187.4,
-   "preco_lista": 249.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525918170"
-  },
   {
    "loja": "Leitura",
    "titulo": "Batman por neal adams - edição absoluta vol. 1",
@@ -71,6 +59,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/batman-por-neal-adams-edic-o-absoluta-vol-1.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Batman por neal adams - edição absoluta vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 187.4,
+   "preco_lista": 249.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525918170"
   },
   {
    "loja": "Mercado Livre",
