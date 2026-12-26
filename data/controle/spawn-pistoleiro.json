@@ -1,6 +1,6 @@
 {
  "serie": "Spawn Pistoleiro",
- "quando": "2026-12-25 11:56",
+ "quando": "2026-12-26 11:09",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -121,6 +121,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Kit Graphic Novel: Spawn pistoleiro + Rei Spawn + 1 livro",
+   "volumes": [
+    1
+   ],
+   "preco": 113.02,
+   "preco_lista": 118.97,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM964TWG"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Combo Spawn Pistoleiro Vol. 1 + Spawn Apresenta Vol. 1 + Rei Spawn Vol. 2",
    "volumes": [
     1,
@@ -134,6 +146,19 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Combo Spawn Pistoleiro Vol. 1 + Rei Spawn, Volume 1 + Rei Spawn Vol. 2",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": 126.58,
+   "preco_lista": 133.24,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM96Q11F"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Combo Rei Spawn Vol. 1 + Spawn Pistoleiro Vol. 1 + Spawn Apresenta Vol. 1",
    "volumes": [
     1
@@ -143,6 +168,21 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9SNBLL"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Spawn Pistoleiro Vol. 1 A 4",
+   "volumes": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "preco": 167.16,
+   "preco_lista": 175.96,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9MLSG3"
   },
   {
    "loja": "Amazon Brasil",
@@ -170,34 +210,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9QF4QQ"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Combo Spawn Pistoleiro Vol. 1 + Rei Spawn, Volume 1 + Rei Spawn Vol. 2",
-   "volumes": [
-    1,
-    2
-   ],
-   "preco": 126.58,
-   "preco_lista": 133.24,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HM96Q11F"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Spawn Pistoleiro Vol. 1 A 4",
-   "volumes": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "preco": 167.16,
-   "preco_lista": 175.96,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HM9MLSG3"
   },
   {
    "loja": "Mercado Livre",
@@ -434,6 +446,18 @@
    "url": "https://panini.com.br/spawn-pistoleiro-vol-3"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Graphic Novel: Spawn pistoleiro + 3 livros",
+   "volumes": [
+    3
+   ],
+   "preco": 144.56,
+   "preco_lista": 152.17,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM91VGHB"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Spawn pistoleiro vol. 3 - McFarlane, Todd - Panini - Capa Mole",
    "volumes": [
@@ -475,7 +499,7 @@
    "volumes": [
     4
    ],
-   "preco": 39.07,
+   "preco": 39.27,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -518,6 +542,18 @@
    "url": "https://panini.com.br/spawn-pistoleiro-vol-5"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn pistoleiro vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 47.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6562526264"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Spawn Pistoleiro 5",
    "volumes": [
@@ -528,18 +564,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/spawn-pistoleiro-5-lv560478/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn pistoleiro vol. 5",
-   "volumes": [
-    5
-   ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6562526264"
   },
   {
    "loja": "Mercado Livre",
