@@ -1,6 +1,6 @@
 {
  "serie": "Terra das Gemas",
- "quando": "2026-12-25 11:06",
+ "quando": "2026-12-26 10:25",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -34,18 +34,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/terra-das-gemas-1/"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Terra das gemas (houseki no kuni): volume 01",
-   "volumes": [
-    1
-   ],
-   "preco": 29.92,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/terra-das-gemas-houseki-no-kuni-volume-01-ichikawa-haruko-9786586799873"
   },
   {
    "loja": "Amazon Brasil",
@@ -106,6 +94,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB21188909"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Terra das gemas (houseki no kuni): volume 01",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/terra-das-gemas-houseki-no-kuni-volume-01-ichikawa-haruko-9786586799873"
   },
   {
    "loja": "Rika Comic Shop",
@@ -504,6 +504,23 @@
    "url": "https://www.rika.com.br/terra-das-gemas--07-14011740/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Terra Das Gemas (Houseki No Kuni) Vol. 7 A 12",
+   "volumes": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9N9R5G"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Terra das gemas (houseki no kuni): volume 07 - Ichikawa, Haruko - NewPOP - Capa Mole",
    "volumes": [
@@ -545,7 +562,7 @@
    "volumes": [
     8
    ],
-   "preco": 29.8,
+   "preco": 31.06,
    "preco_lista": 32.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
