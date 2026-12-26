@@ -1,6 +1,6 @@
 {
  "serie": "Noragami",
- "quando": "2026-12-25 11:06",
+ "quando": "2026-12-26 10:25",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -73,11 +73,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Death Note - Black Edition #01",
+   "titulo": "Dragon Ball Super #01",
    "volumes": [
     1
    ],
-   "preco": 69.9,
+   "preco": 47.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -176,7 +176,7 @@
    "preco": 14.3,
    "preco_lista": 14.3,
    "disponivel": true,
-   "motivo": "VTEX qtd 100 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 100 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/noragami--0314006013/p"
   },
   {
@@ -365,7 +365,7 @@
    "volumes": [
     5
    ],
-   "preco": 28.85,
+   "preco": 29.9,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -449,7 +449,7 @@
    "volumes": [
     6
    ],
-   "preco": 28.85,
+   "preco": 28.96,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -513,7 +513,7 @@
    "volumes": [
     7
    ],
-   "preco": 28.85,
+   "preco": 29.9,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -573,7 +573,7 @@
    "volumes": [
     8
    ],
-   "preco": 28.85,
+   "preco": 29.9,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -612,7 +612,7 @@
    "preco": 40.2,
    "preco_lista": 40.2,
    "disponivel": true,
-   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/noragami--08--reimpressao--14009003/p"
   },
   {
@@ -724,18 +724,6 @@
    "url": "https://www.livrariascuritiba.com.br/noragami-10-lv426418/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 10",
-   "volumes": [
-    10
-   ],
-   "preco": 28.85,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542609425"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Noragami vol. 10",
    "volumes": [
@@ -746,6 +734,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/noragami-vol-10-adachitoka-9788542609424"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542609425"
   },
   {
    "loja": "Taverna do Rei",
@@ -1401,7 +1401,7 @@
    "volumes": [
     17
    ],
-   "preco": 28.85,
+   "preco": 29.9,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1829,11 +1829,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     26
    ],
-   "preco": 45.5,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1877,11 +1877,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     27
    ],
-   "preco": 45.5,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
