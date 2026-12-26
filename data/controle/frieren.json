@@ -1,6 +1,6 @@
 {
  "serie": "Frieren e a Jornada para o Além",
- "quando": "2026-12-25 11:37",
+ "quando": "2026-12-26 10:57",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -46,6 +46,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-01-kanehito-yamada-9786525903712"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren A Jornada Ao Alem N.01",
+   "volumes": [
+    1
+   ],
+   "preco": 46.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0F1G7R27D"
   },
   {
    "loja": "Comic Boom",
@@ -133,6 +145,18 @@
    "url": "https://www.amazon.com.br/dp/B0DZTCS4CW"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren: Beyond Journey's End, Vol. 1-5",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B0CZG2SZZ1"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Kit Mangás Frieren E A Jornada Para O Além - Vol. 1 E 2",
    "volumes": [
@@ -206,6 +230,18 @@
    "url": "https://www.livrariascuritiba.com.br/frieren-e-a-jornada-para-o-alem-2-lv490091/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren e a jornada para o além - 02",
+   "volumes": [
+    2
+   ],
+   "preco": 38.46,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525901405"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Frieren e a jornada para o além - 02",
    "volumes": [
@@ -231,11 +267,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     2
    ],
-   "preco": 45.5,
+   "preco": 78.8,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -279,11 +315,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     3
    ],
-   "preco": 37.9,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -950,18 +986,6 @@
    "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-vol-10-kanehito-yamada-9786525922515"
   },
   {
-   "loja": "Comix Book Shop",
-   "titulo": "Frieren E A Jornada Para O Além - 10",
-   "volumes": [
-    10
-   ],
-   "preco": 39.51,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/frieren-e-a-jornada-para-o-alem-10.html"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Frieren e a Jornada para o Além - Vol.10",
    "volumes": [
@@ -1155,27 +1179,27 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     12
    ],
-   "preco": 37.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/frieren-12-edicao-especial-com-booklet/"
-  },
-  {
-   "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
-   "volumes": [
-    12
-   ],
-   "preco": 78.8,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/frieren-12-vhom7/"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
+   "volumes": [
+    12
+   ],
+   "preco": 44.6,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/frieren-12-edicao-especial-com-booklet/"
   },
   {
    "loja": "Amazon Brasil",
@@ -1287,7 +1311,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     13
    ],
@@ -1382,18 +1406,6 @@
    "url": "https://www.amazon.com.br/dp/652594094X"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Frieren e a jornada para o além vol. 14",
-   "volumes": [
-    14
-   ],
-   "preco": 45.76,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-vol-14-kanehito-yamada-9786525940946"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Frieren E A Jornada Para O Além Vol. 14",
    "volumes": [
@@ -1416,6 +1428,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/frieren-e-a-jornada-para-o-alem-vol-14"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Frieren e a jornada para o além vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": 46.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/frieren-e-a-jornada-para-o-alem-vol-14-kanehito-yamada-9786525940946"
   },
   {
    "loja": "Mirane Comics",
@@ -1471,8 +1495,8 @@
    "volumes": [
     15
    ],
-   "preco": 44.15,
-   "preco_lista": 46.47,
+   "preco": 44.55,
+   "preco_lista": 46.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525949874"
@@ -1503,11 +1527,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     15
    ],
-   "preco": 45.5,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
