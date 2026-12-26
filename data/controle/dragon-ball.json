@@ -1,6 +1,6 @@
 {
  "serie": "Dragon Ball",
- "quando": "2026-12-25 11:51",
+ "quando": "2026-12-26 11:09",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -194,6 +194,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/box-dragon-ball-vols-01-ao-21"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dragon Ball - vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 10.9,
+   "preco_lista": 27.0,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B088FWMG7L"
   },
   {
    "loja": "Mirane Comics",
