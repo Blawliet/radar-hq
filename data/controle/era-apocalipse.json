@@ -1,6 +1,6 @@
 {
  "serie": "X-Men: A Era do Apocalipse (Omnibus)",
- "quando": "2026-12-25 12:05",
+ "quando": "2026-12-26 11:21",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,18 +23,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "X-Men: A Era do Apocalipse Omnibus",
-   "volumes": [
-    1
-   ],
-   "preco": 428.58,
-   "preco_lista": 480.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525935881"
-  },
   {
    "loja": "Comix Book Shop",
    "titulo": "X-Men A Era Do Apocalipse Omnibus",
@@ -70,6 +58,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/x-men--a-era-do-apocalipse-omnibus-1003299402/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "X-Men: A Era do Apocalipse Omnibus",
+   "volumes": [
+    1
+   ],
+   "preco": 428.58,
+   "preco_lista": 480.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525935881"
   },
   {
    "loja": "Taverna do Rei",
