@@ -1,6 +1,6 @@
 {
  "serie": "Haikyu!! (Big)",
- "quando": "2026-12-25 12:00",
+ "quando": "2026-12-26 11:18",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -44,7 +44,7 @@
    "preco": 32.9,
    "preco_lista": 69.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B099BQPWZM"
   },
   {
@@ -53,11 +53,11 @@
    "volumes": [
     1
    ],
-   "preco": 46.35,
-   "preco_lista": 69.9,
+   "preco": null,
+   "preco_lista": null,
    "disponivel": false,
    "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6555941294"
+   "url": "https://www.amazon.com.br/dp/B0HNTCMPNJ"
   },
   {
    "loja": "Mercado Livre",
@@ -111,7 +111,7 @@
    "preco": 32.9,
    "preco_lista": 69.9,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0GHPD1V81"
   },
   {
@@ -120,7 +120,7 @@
    "volumes": [
     17
    ],
-   "preco": 46.45,
+   "preco": 48.9,
    "preco_lista": 69.9,
    "disponivel": false,
    "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
@@ -159,7 +159,7 @@
    "preco": 32.9,
    "preco_lista": 69.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0GHPTKCPW"
   },
   {
@@ -219,7 +219,7 @@
    "preco": 32.9,
    "preco_lista": 69.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0GX32H7Q5"
   },
   {
@@ -228,7 +228,7 @@
    "volumes": [
     20
    ],
-   "preco": 48.92,
+   "preco": 49.29,
    "preco_lista": 69.9,
    "disponivel": false,
    "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
@@ -247,18 +247,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB68668041"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Haikyu!! Vol. 21 - BIG",
-   "volumes": [
-    21
-   ],
-   "preco": 46.45,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8545717164"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Haikyu!! Vol. 21 - BIG",
    "volumes": [
@@ -272,6 +260,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 21 - Big",
+   "volumes": [
+    21
+   ],
+   "preco": 55.95,
+   "preco_lista": 58.89,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HNTC1Z7F"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Haikyu!! Vol. 21 - BIG",
    "volumes": [
     21
@@ -279,20 +279,20 @@
    "preco": 32.9,
    "preco_lista": 69.9,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HPGTC5NL"
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Haikyu!! Vol. 21 - Big",
+   "titulo": "Haikyu!! Vol. 21 - BIG",
    "volumes": [
     21
    ],
-   "preco": 55.95,
-   "preco_lista": 58.89,
+   "preco": 46.45,
+   "preco_lista": 69.9,
    "disponivel": false,
    "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HNTC1Z7F"
+   "url": "https://www.amazon.com.br/dp/8545717164"
   },
   {
    "loja": "Amazon Brasil",
@@ -300,7 +300,7 @@
    "volumes": [
     22
    ],
-   "preco": 73.82,
+   "preco": 66.4,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -317,18 +317,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/haikyu-vol-22-big-haruichi-furudate-9788545717904"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Haikyu!! Vol. 22 - BIG",
-   "volumes": [
-    22
-   ],
-   "preco": 49.9,
-   "preco_lista": 94.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HR6JL46V"
   }
  ]
 }
