@@ -1,6 +1,6 @@
 {
  "serie": "Tex Gigante",
- "quando": "2026-12-25 12:14",
+ "quando": "2026-12-26 11:31",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -61,6 +61,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Tex história completa - reedição do Tex gigante n1",
+   "volumes": [
+    1
+   ],
+   "preco": 75.99,
+   "preco_lista": 79.99,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0849R25RB"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Combo Tex Gigante 01 + Tex Gigante + Tex Gigante + Tex Gigante 03 + 1",
    "volumes": [
     1
@@ -91,8 +103,8 @@
    ],
    "preco": 99.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6559518280"
   },
   {
@@ -128,7 +140,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6559518655"
   },
   {
@@ -139,8 +151,8 @@
    ],
    "preco": 99.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6585739361"
   },
   {
@@ -200,7 +212,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0851S5R7B"
   },
   {
@@ -236,7 +248,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0851SJQF4"
   },
   {
@@ -247,8 +259,8 @@
    ],
    "preco": 29.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B083ZH3MQ5"
   },
   {
@@ -284,7 +296,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/8578673603"
   },
   {
@@ -300,6 +312,18 @@
    "url": "https://www.comix.com.br/tex-gigante-n-34.html"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 34 - Edição Offset",
+   "volumes": [
+    34
+   ],
+   "preco": 71.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559512363"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Tex Gigante 34. A Vingança De Doc Holliday",
    "volumes": [
@@ -310,18 +334,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/tex-gigante-34-a-vinganca-de-doc-holliday"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Tex Gigante 34: A vingança de Doc Holliday",
-   "volumes": [
-    34
-   ],
-   "preco": 39.97,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8578674928"
   },
   {
    "loja": "Mercado Livre",
@@ -368,7 +380,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/6587112528"
   },
   {
@@ -564,6 +576,18 @@
    "url": "https://www.comix.com.br/tex-gigante-n-38-edic-o-limitada.html"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex Gigante 38: Os dois fugitivos",
+   "volumes": [
+    38
+   ],
+   "preco": 59.2,
+   "preco_lista": 79.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559513750"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Tex gigante 38",
    "volumes": [
@@ -574,18 +598,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/tex-gigante-38-gianfranco-manfredi-9786559513758"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Tex Gigante 38: Os dois fugitivos",
-   "volumes": [
-    38
-   ],
-   "preco": 59.2,
-   "preco_lista": 79.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6559513750"
   },
   {
    "loja": "Mercado Livre",
@@ -648,18 +660,6 @@
    "url": "https://leitura.com.br/produto/tex-gigante-40-rauch-jacopo-9786559516278"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Combo Tex Gigante 02 + Tex gigante 41 + Tex Gigante 40",
-   "volumes": [
-    40
-   ],
-   "preco": 216.11,
-   "preco_lista": 227.48,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM236TWQ"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Tex gigante 40 - Rauch, Jacopo - Mythos Editora - Capa Mole",
    "volumes": [
@@ -718,6 +718,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/tex-gigante-42-faraci-tito-9786559518463"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tex gigante 42: Inferno em Red Junction",
+   "volumes": [
+    42
+   ],
+   "preco": 69.91,
+   "preco_lista": 99.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559518469"
   },
   {
    "loja": "Mercado Livre",
