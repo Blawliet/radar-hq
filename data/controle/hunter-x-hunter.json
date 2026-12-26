@@ -1,6 +1,6 @@
 {
  "serie": "Hunter x Hunter",
- "quando": "2026-12-25 11:26",
+ "quando": "2026-12-26 10:45",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,6 +23,18 @@
   "Mundos Infinitos"
  ],
  "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Hunter X Hunter - Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 27.05,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8577870405"
+  },
   {
    "loja": "Livrarias Curitiba",
    "titulo": "Hunter X Hunter 1",
@@ -60,6 +72,18 @@
    "url": "https://tavernadorei.com.br/products/hunter-x-hunter-vol-01"
   },
   {
+   "loja": "Comix Book Shop",
+   "titulo": "Hunter X Hunter nº 01 (Nova Edição)",
+   "volumes": [
+    1
+   ],
+   "preco": 44.91,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/hunter-x-hunter-n-01-relancamento.html"
+  },
+  {
    "loja": "Ri Happy",
    "titulo": "Livro Mangá - Hunter X Hunter - Vol. 1 - JBC",
    "volumes": [
@@ -72,16 +96,16 @@
    "url": "https://secure.rihappy.com.br/livro-manga---hunter-x-hunter---vol--1---jbc-1003309881/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Hunter X Hunter - Vol. 01",
+   "loja": "Comix Book Shop",
+   "titulo": "Hunter X Hunter nº 01",
    "volumes": [
     1
    ],
-   "preco": 27.05,
-   "preco_lista": 44.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
-   "url": "https://www.amazon.com.br/dp/8577870405"
+   "preco": 134.91,
+   "preco_lista": 149.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/hunter-x-hunter-n-01.html"
   },
   {
    "loja": "Amora Bookstore",
@@ -161,16 +185,28 @@
    "url": "https://www.mercadolivre.com.br/p/MLB33505105"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Hunter x hunter vol. 38",
+   "loja": "Amazon Brasil",
+   "titulo": "Hunter X Hunter - Vol. 38",
    "volumes": [
     38
    ],
-   "preco": 30.33,
+   "preco": 27.7,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/hunter-x-hunter-vol-38-togashi-yoshihiro-9786555948424"
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555948426"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Hunter X Hunter nº 38 (Nova Edição)",
+   "volumes": [
+    38
+   ],
+   "preco": 39.51,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/hunter-x-hunter-n-38-nova-edic-o.html"
   },
   {
    "loja": "Comic Boom",
@@ -197,24 +233,12 @@
    "url": "https://amorabookstore.com.br/produto/hunter-x-hunter-38/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Hunter X Hunter - Vol. 38",
-   "volumes": [
-    38
-   ],
-   "preco": 27.7,
-   "preco_lista": 43.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
-   "url": "https://www.amazon.com.br/dp/6555948426"
-  },
-  {
    "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     38
    ],
-   "preco": 37.9,
+   "preco": 42.7,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -243,6 +267,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB49974087"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Hunter x hunter vol. 38",
+   "volumes": [
+    38
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/hunter-x-hunter-vol-38-togashi-yoshihiro-9786555948424"
   }
  ]
 }
