@@ -1,6 +1,6 @@
 {
  "serie": "A Noite Além da Janela Triangular",
- "quando": "2026-12-25 11:11",
+ "quando": "2026-12-26 10:30",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -109,23 +109,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Kit A Noite Além da Janela Triangular Vol. 2 a 7",
-   "volumes": [
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-   ],
-   "preco": 188.35,
-   "preco_lista": 198.26,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HLYK8VJP"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Coleção A Noite Além da Janela Triangular Vol. 2 a 7",
    "volumes": [
     2,
@@ -140,6 +123,23 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9GK9S6"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit A Noite Além da Janela Triangular Vol. 2 a 7",
+   "volumes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "preco": 188.35,
+   "preco_lista": 198.26,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HLYK8VJP"
   },
   {
    "loja": "Amazon Brasil",
