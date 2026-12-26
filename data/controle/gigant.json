@@ -1,6 +1,6 @@
 {
  "serie": "Gigant",
- "quando": "2026-12-25 11:35",
+ "quando": "2026-12-26 10:53",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -44,7 +44,7 @@
    "preco": 55.0,
    "preco_lista": 55.0,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/gigant--01---com-o-brinde-original-14010179/p"
   },
   {
@@ -184,6 +184,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Gigant, Band 3: Bd. 3 (German Edition)",
+   "volumes": [
+    3
+   ],
+   "preco": 30.32,
+   "preco_lista": 37.9,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma alemao)",
+   "url": "https://www.amazon.com.br/dp/B08JQL9GJX"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Gigant vol. 3",
    "volumes": [
     3
@@ -239,7 +251,7 @@
    "preco": 35.6,
    "preco_lista": 35.6,
    "disponivel": true,
-   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/gigant--04-14007660/p"
   },
   {
@@ -253,6 +265,30 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/gigant-vol-04"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gigant, Band 4: Bd. 4 (German Edition)",
+   "volumes": [
+    4
+   ],
+   "preco": 31.92,
+   "preco_lista": 39.9,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma alemao)",
+   "url": "https://www.amazon.com.br/dp/B08QD2BJ9G"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gigant T04 (4)",
+   "volumes": [
+    4
+   ],
+   "preco": 103.98,
+   "preco_lista": 9.7,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B084QMDD6K"
   },
   {
    "loja": "Amazon Brasil",
@@ -316,15 +352,27 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Gigant Vol. 5",
+   "titulo": "Gigant, Band 5: Bd. 5 (German Edition)",
    "volumes": [
     5
    ],
-   "preco": null,
-   "preco_lista": null,
+   "preco": 44.9,
+   "preco_lista": 641.0,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6555123656"
+   "motivo": "edição estrangeira (idioma alemao)",
+   "url": "https://www.amazon.com.br/dp/B093Y1V89S"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gigant T05 (5)",
+   "volumes": [
+    5
+   ],
+   "preco": 202.08,
+   "preco_lista": 212.72,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B087638QDQ"
   },
   {
    "loja": "Mercado Livre",
@@ -625,6 +673,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/gigant--09-14008821/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gigant, Band 9 (German Edition)",
+   "volumes": [
+    9
+   ],
+   "preco": 30.32,
+   "preco_lista": 37.9,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma alemao)",
+   "url": "https://www.amazon.com.br/dp/B0B834P3WB"
   },
   {
    "loja": "Mercado Livre",
