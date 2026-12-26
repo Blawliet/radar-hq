@@ -1,6 +1,6 @@
 {
  "serie": "Paper Girls",
- "quando": "2026-12-25 11:54",
+ "quando": "2026-12-26 11:13",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -61,19 +61,7 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Paper Girls Volume 1",
-   "volumes": [
-    1
-   ],
-   "preco": 345.8,
-   "preco_lista": 364.0,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B07FKBLJ77"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Paper Girls Vol. 1 a 6",
+   "titulo": "Coleção Paper Girls Vol. 1 a 6",
    "volumes": [
     1,
     2,
@@ -86,7 +74,7 @@
    "preco_lista": 375.48,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HLYFH4X9"
+   "url": "https://www.amazon.com.br/dp/B0HM925ZBH"
   },
   {
    "loja": "Comix Book Shop",
@@ -114,8 +102,20 @@
    "preco": 55.75,
    "preco_lista": 68.0,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
    "url": "https://www.amazon.com.br/dp/8575327887"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Paper Girls volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": 56.9,
+   "preco_lista": 59.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/857532652X"
   },
   {
    "loja": "Taverna do Rei",
@@ -128,88 +128,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/paper-girls-vol-01"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Paper Girls Vol. 2 + Paper Girls Vol. 1 + Paper Girls Vol. 3",
-   "volumes": [
-    1,
-    2,
-    3
-   ],
-   "preco": 180.0,
-   "preco_lista": 189.47,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HM9QDFSP"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Paper Girls Vol. 1 A 4",
-   "volumes": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "preco": 239.92,
-   "preco_lista": 252.55,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HM9512PP"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Paper Girls Vol. 1 a 6",
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "preco": 356.71,
-   "preco_lista": 375.48,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HM925ZBH"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Paper Girls #1 Image Firsts",
-   "volumes": [
-    1
-   ],
-   "preco": 699.96,
-   "preco_lista": 736.8,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B01MTR377J"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Paper Girls 01",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B01FLOC4LC"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Paper Girls #1",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B0B919S5RR"
   },
   {
    "loja": "Mercado Livre",
