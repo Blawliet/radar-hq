@@ -1,6 +1,6 @@
 {
  "serie": "Naruto Gold",
- "quando": "2026-12-25 11:41",
+ "quando": "2026-12-26 10:59",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -925,8 +925,8 @@
    "volumes": [
     21
    ],
-   "preco": 43.97,
-   "preco_lista": null,
+   "preco": 45.98,
+   "preco_lista": 48.4,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542605950"
@@ -1598,7 +1598,7 @@
     29
    ],
    "preco": 39.6,
-   "preco_lista": 41.8,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542608674"
@@ -2017,8 +2017,8 @@
    "volumes": [
     36
    ],
-   "preco": 43.97,
-   "preco_lista": null,
+   "preco": 45.98,
+   "preco_lista": 48.4,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542611527"
@@ -2257,8 +2257,8 @@
    "volumes": [
     41
    ],
-   "preco": 39.6,
-   "preco_lista": 41.8,
+   "preco": 41.8,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542614666"
@@ -2370,18 +2370,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/naruto-gold-vol-43-amaxr043r3"
-  },
-  {
-   "loja": "Rika Comic Shop",
-   "titulo": "Naruto Gold # 43",
-   "volumes": [
-    43
-   ],
-   "preco": 47.3,
-   "preco_lista": 47.3,
-   "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
-   "url": "https://www.rika.com.br/naruto-gold--43-14006563/p"
   },
   {
    "loja": "Amazon Brasil",
@@ -2509,8 +2497,8 @@
    "volumes": [
     45
    ],
-   "preco": 43.97,
-   "preco_lista": null,
+   "preco": 45.98,
+   "preco_lista": 48.4,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542614739"
@@ -2685,11 +2673,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     48
    ],
-   "preco": 44.6,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -3246,6 +3234,18 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/naruto-gold-vol-66-kishimoto-masashi-9786555125658"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Naruto Gold - Vol.67",
+   "volumes": [
+    67
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/naruto-gold-vol-67"
   },
   {
    "loja": "Amazon Brasil",
