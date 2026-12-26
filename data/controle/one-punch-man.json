@@ -1,6 +1,6 @@
 {
  "serie": "One-Punch Man",
- "quando": "2026-12-25 11:37",
+ "quando": "2026-12-26 10:55",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -116,19 +116,6 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8542603621"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "One One-Punch Man Volume 16-20 Collection 5 Books Set",
-   "volumes": [
-    5,
-    16
-   ],
-   "preco": 341.6,
-   "preco_lista": 56.95,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B0DNGH7HHD"
   },
   {
    "loja": "Leitura",
@@ -415,7 +402,7 @@
    "preco": 43.9,
    "preco_lista": 43.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 99999 | API da loja confirma estoque e página sem avisos",
    "url": "https://secure.rihappy.com.br/one-punch-man-vol--18-1003266707/p"
   },
   {
@@ -1356,11 +1343,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     28
    ],
-   "preco": 37.9,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1428,7 +1415,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     29
    ],
