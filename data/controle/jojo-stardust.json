@@ -1,6 +1,6 @@
 {
  "serie": "JoJo Parte 3: Stardust Crusaders",
- "quando": "2026-12-25 11:42",
+ "quando": "2026-12-26 10:58",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -723,7 +723,7 @@
     7
    ],
    "preco": 52.4,
-   "preco_lista": 55.16,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6555122994"
@@ -737,7 +737,7 @@
    "preco": 57.9,
    "preco_lista": 57.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/jojo-s-bizarre-adventure-parte-3--stardust-crusaders-vol--7-1003303820/p"
   },
   {
@@ -825,18 +825,6 @@
    "url": "https://secure.rihappy.com.br/jojo-s-bizarre-adventure-parte-3--stardust-crusaders-vol--8-1003303816/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 9",
-   "volumes": [
-    9
-   ],
-   "preco": 41.23,
-   "preco_lista": 57.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555129042"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Jojo's Bizarre Adventure - Parte 3 - Stardust Crusaders # 09",
    "volumes": [
@@ -883,6 +871,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/jojo-s-bizarre-adventure-volume-09-parte-3-stardust-crusaders.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 52.53,
+   "preco_lista": 55.29,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555129042"
   },
   {
    "loja": "Ri Happy",
