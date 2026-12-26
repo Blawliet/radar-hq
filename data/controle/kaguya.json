@@ -1,6 +1,6 @@
 {
  "serie": "Kaguya-sama: Love is War",
- "quando": "2026-12-25 11:56",
+ "quando": "2026-12-26 11:13",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,18 +23,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Leitura",
-   "titulo": "Kaguya sama - love is war vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 36.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/kaguya-sama-love-is-war-vol-1-aka-akasaka-9786555128130"
-  },
   {
    "loja": "Amora Bookstore",
    "titulo": "Kaguya-Sama Pacote 1 ao 14",
@@ -83,6 +71,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/kaguya-sama-love-is-war-vol-01"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Kaguya sama - love is war vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 36.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (1 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/kaguya-sama-love-is-war-vol-1-aka-akasaka-9786555128130"
   },
   {
    "loja": "Amazon Brasil",
