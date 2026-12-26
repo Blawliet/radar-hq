@@ -1,6 +1,6 @@
 {
  "serie": "Yan",
- "quando": "2026-12-25 11:57",
+ "quando": "2026-12-26 11:14",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,6 +23,18 @@
   "Mundos Infinitos"
  ],
  "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Yan (mangá volume 1 de 3)",
+   "volumes": [
+    1
+   ],
+   "preco": 38.4,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6501086469"
+  },
   {
    "loja": "Leitura",
    "titulo": "Yan - Vol. 1",
@@ -58,18 +70,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/yan-vol-1-de-3-chang-sheng"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "The Defect of Onmoraki Ghost Kyogoku Natsuhiko-08-Vol.1 (Chinese Edition) by Jing Ji Xia Yan (2012-06-01)",
-   "volumes": [
-    1
-   ],
-   "preco": 1010.8,
-   "preco_lista": 1064.0,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B01K317QYS"
   },
   {
    "loja": "Mercado Livre",
