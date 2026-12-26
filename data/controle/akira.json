@@ -1,6 +1,6 @@
 {
  "serie": "Akira",
- "quando": "2026-12-25 11:54",
+ "quando": "2026-12-26 11:12",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -126,19 +126,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Akira Vol. 1, No. 20",
-   "volumes": [
-    1,
-    20
-   ],
-   "preco": 988.76,
-   "preco_lista": 1040.8,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B000RQ7E3S"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Akira Vol 1 No. 22",
    "volumes": [
     1,
@@ -147,8 +134,21 @@
    "preco": 790.4,
    "preco_lista": 832.0,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B000KGAM70"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Akira Vol 1 No. 24",
+   "volumes": [
+    1,
+    24
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B000KGCP02"
   },
   {
    "loja": "Amazon Brasil",
@@ -165,19 +165,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Akira Vol 1 No. 24",
-   "volumes": [
-    1,
-    24
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B000KGCP02"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Akira Vol 1 No. 13",
    "volumes": [
     1,
@@ -186,7 +173,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B000KGCOZ8"
   },
   {
