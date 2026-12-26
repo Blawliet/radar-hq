@@ -1,6 +1,6 @@
 {
  "serie": "Blue Exorcist (Ao no Exorcist)",
- "quando": "2026-12-25 11:52",
+ "quando": "2026-12-26 11:08",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -551,7 +551,7 @@
    "volumes": [
     25
    ],
-   "preco": 42.08,
+   "preco": 35.44,
    "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -714,18 +714,6 @@
    "url": "https://leitura.com.br/produto/blue-exorcist-vol-28-kazue-kato-9786555945935"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Blue Exorcist - Vol. 28: Edição Brasileira",
-   "volumes": [
-    28
-   ],
-   "preco": 37.5,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555945931"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Blue Exorcist # 28",
    "volumes": [
@@ -736,6 +724,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/blue-exorcist--28-14009801/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Blue Exorcist - Vol. 28: Edição Brasileira",
+   "volumes": [
+    28
+   ],
+   "preco": 38.52,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555945931"
   },
   {
    "loja": "Amora Bookstore",
