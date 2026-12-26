@@ -1,6 +1,6 @@
 {
  "serie": "Soul Eater Perfect Edition",
- "quando": "2026-12-25 11:33",
+ "quando": "2026-12-26 10:48",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -85,11 +85,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Bleach Remix #01",
+   "titulo": "Cavaleiros do Zodíaco - The Lost Canvas Gaiden Especial #01",
    "volumes": [
     1
    ],
-   "preco": 69.9,
+   "preco": 46.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -132,18 +132,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19230293"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Soul Eater Perfect Edition Vol. 07",
-   "volumes": [
-    7
-   ],
-   "preco": 66.3,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555945230"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Soul eater perfect edition vol. 7",
    "volumes": [
@@ -178,6 +166,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/soul-eater-perfect-edition-vol-7.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Soul Eater Perfect Edition Vol. 07",
+   "volumes": [
+    7
+   ],
+   "preco": 69.79,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555945230"
   },
   {
    "loja": "Taverna do Rei",
@@ -497,7 +497,7 @@
    "volumes": [
     13
    ],
-   "preco": 54.7,
+   "preco": 54.9,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
