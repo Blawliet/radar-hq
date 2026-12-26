@@ -1,6 +1,6 @@
 {
  "serie": "A Casta dos Metabarões",
- "quando": "2026-12-25 11:57",
+ "quando": "2026-12-26 11:14",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -60,18 +60,6 @@
    "url": "https://www.amazon.com.br/dp/6554480560"
   },
   {
-   "loja": "Pipoca & Nanquim",
-   "titulo": "A Casta dos Metabarões Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 139.9,
-   "preco_lista": 139.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://pipocaenanquim.com.br/a-casta-dos-metabaroes-vol-1.html"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "A Casta dos Metabarões - Alejandro Jodorowsky e Juan Giménez - Vol.01 de 03",
    "volumes": [
@@ -106,7 +94,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/8575323512"
   }
  ]
