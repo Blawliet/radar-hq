@@ -1,6 +1,6 @@
 {
  "serie": "Spawn Origens",
- "quando": "2026-12-25 11:09",
+ "quando": "2026-12-26 10:28",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -48,18 +48,6 @@
    "url": "https://www.livrariascuritiba.com.br/spawn-origens-1-lv513960/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn: origens vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525918596"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Spawn: origens vol. 01",
    "volumes": [
@@ -82,6 +70,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/spawn-origens-vol-01-hbrsp001r2"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn: origens vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 19.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525918596"
   },
   {
    "loja": "Ri Happy",
@@ -109,11 +109,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Vagabond #01",
+   "titulo": "Cavaleiros do Zodíaco - The Lost Canvas Gaiden Especial #01",
    "volumes": [
     1
    ],
-   "preco": 47.9,
+   "preco": 46.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -130,6 +130,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB71505856"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Spawn: origens vol. 01 - McFarlane, Todd - Panini - Capa Mole",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB37213693"
   },
   {
    "loja": "Amazon Brasil",
@@ -157,8 +169,20 @@
    "preco": 33.7,
    "preco_lista": 44.9,
    "disponivel": true,
-   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/spawn--origens-12-lv534395/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn: Origens Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 36.82,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525924820"
   },
   {
    "loja": "Leitura",
@@ -173,30 +197,6 @@
    "url": "https://leitura.com.br/produto/spawn-origens-vol-12-todd-mcfarlane-9786525924823"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn: Origens Vol. 12",
-   "volumes": [
-    12
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6525924820"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn: Origens Vol. 12",
-   "volumes": [
-    12
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0FSJL3VN6"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Spawn: Origens Vol. 12 - McFarlane, Todd - Panini - Capa Mole",
    "volumes": [
@@ -207,6 +207,20 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB53567597"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Spawn: Origens Vol. 26 + Spawn Vol. 13 + Spawn: Origens Vol. 24",
+   "volumes": [
+    13,
+    24,
+    26
+   ],
+   "preco": 136.15,
+   "preco_lista": 143.32,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9CGWFS"
   },
   {
    "loja": "Amazon Brasil",
@@ -303,6 +317,21 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB61760069"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Spawn: Origens Vol. 16 a 19",
+   "volumes": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HLWN5ZBD"
   },
   {
    "loja": "Amazon Brasil",
@@ -782,7 +811,7 @@
    "volumes": [
     22
    ],
-   "preco": 38.28,
+   "preco": 39.71,
    "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -811,6 +840,19 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/spawn-origens-vol-22"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Spawn: Origens Vol. 22 + Spawn: Origens Vol. 23 + Spawn Apresenta",
+   "volumes": [
+    22,
+    23
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9JFNQ6"
   },
   {
    "loja": "Mercado Livre",
@@ -842,7 +884,7 @@
    "volumes": [
     23
    ],
-   "preco": 59.5,
+   "preco": 58.85,
    "preco_lista": 65.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1022,7 +1064,7 @@
    "volumes": [
     26
    ],
-   "preco": 44.9,
+   "preco": 37.4,
    "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
@@ -1046,7 +1088,7 @@
    "volumes": [
     26
    ],
-   "preco": 49.9,
+   "preco": 48.28,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
