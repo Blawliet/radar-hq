@@ -1,6 +1,6 @@
 {
  "serie": "Jagaaaaaan",
- "quando": "2026-12-25 11:35",
+ "quando": "2026-12-26 10:53",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -251,6 +251,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Jagaaan, Band 7 (German Edition)",
+   "volumes": [
+    7
+   ],
+   "preco": 34.32,
+   "preco_lista": 42.9,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma alemao)",
+   "url": "https://www.amazon.com.br/dp/B09FPTBCP2"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Jagaaan Volume 7",
    "volumes": [
     7
@@ -428,6 +440,20 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/jagaaan-vol-10"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Jagaaan - 13 + Jagaaan Vol. 10 + Jagaaan Vol. 11",
+   "volumes": [
+    10,
+    11,
+    13
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM925WSP"
   },
   {
    "loja": "Mercado Livre",
