@@ -1,6 +1,6 @@
 {
  "serie": "My Hero Academia (Boku no Hero)",
- "quando": "2026-12-25 11:52",
+ "quando": "2026-12-26 11:11",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -203,18 +203,6 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/my-hero-academia-semi-novo-17/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia T17 (17)",
-   "volumes": [
-    17
-   ],
-   "preco": 89.34,
-   "preco_lista": 94.04,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma frances)",
-   "url": "https://www.amazon.com.br/dp/B07J3GTXV7"
   },
   {
    "loja": "Mercado Livre",
@@ -511,7 +499,7 @@
     22
    ],
    "preco": 12.9,
-   "preco_lista": 44.9,
+   "preco_lista": null,
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B07WZQ7B4B"
@@ -757,6 +745,18 @@
    "url": "https://www.comix.com.br/my-hero-academia-n-27.html"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "My Hero Academia - Boku No Hero - Vol. 27",
+   "volumes": [
+    27
+   ],
+   "preco": 22.02,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555940751"
+  },
+  {
    "loja": "Leitura",
    "titulo": "My hero academia - boku no hero - vol. 27",
    "volumes": [
@@ -767,18 +767,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-27-kohei-horikoshi-9786555940756"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia - Boku No Hero - Vol. 27",
-   "volumes": [
-    27
-   ],
-   "preco": 23.08,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555940751"
   },
   {
    "loja": "Amora Bookstore",
@@ -1598,11 +1586,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     42
    ],
-   "preco": 45.5,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
