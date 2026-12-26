@@ -1,6 +1,6 @@
 {
  "serie": "The Ancient Magus Bride",
- "quando": "2026-12-25 11:48",
+ "quando": "2026-12-26 11:08",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -132,6 +132,22 @@
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-volume-1-yamazaki-kore-9788575326596"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção The Ancient Magus Bride Vol. 2 A 6",
+   "volumes": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "preco": 216.65,
+   "preco_lista": 228.05,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM97ZHRL"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "The Ancient Magus Bride # 03",
    "volumes": [
@@ -209,7 +225,7 @@
    "volumes": [
     4
    ],
-   "preco": 38.58,
+   "preco": 40.09,
    "preco_lista": 46.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -425,8 +441,8 @@
    "volumes": [
     7
    ],
-   "preco": 43.89,
-   "preco_lista": 46.2,
+   "preco": 46.9,
+   "preco_lista": null,
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/8575327399"
@@ -908,7 +924,7 @@
    "volumes": [
     19
    ],
-   "preco": 72.79,
+   "preco": 75.01,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
