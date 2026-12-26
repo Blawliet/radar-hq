@@ -1,6 +1,6 @@
 {
  "serie": "Slam Dunk",
- "quando": "2026-12-25 11:55",
+ "quando": "2026-12-26 11:10",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -165,6 +165,26 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Box Slam Dunk Vol. 01 Ao 9",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/854261383X"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Slam Dunk - Volumes 1 ao 24 - Panini",
    "volumes": [
     1,
@@ -195,28 +215,8 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/B09RYS45FD"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Box Slam Dunk Vol. 01 Ao 9",
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/854261383X"
   },
   {
    "loja": "Mercado Livre",
@@ -229,18 +229,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB25520038"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Slam Dunk Original Edition 25 (Korean Edition)",
-   "volumes": [
-    25
-   ],
-   "preco": 921.0,
-   "preco_lista": 85.96,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B07WR6G98C"
   },
   {
    "loja": "Mercado Livre",
