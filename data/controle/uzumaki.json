@@ -1,6 +1,6 @@
 {
  "serie": "Uzumaki (volume único)",
- "quando": "2026-12-25 11:57",
+ "quando": "2026-12-26 11:14",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -46,6 +46,18 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/uzumaki/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Uzumaki (nova edição com onomatopeias originais)",
+   "volumes": [
+    1
+   ],
+   "preco": 140.98,
+   "preco_lista": 160.0,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555142820"
   },
   {
    "loja": "Taverna do Rei",
