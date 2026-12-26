@@ -1,6 +1,6 @@
 {
  "serie": "Blueberry",
- "quando": "2026-12-25 12:00",
+ "quando": "2026-12-26 11:17",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -32,7 +32,7 @@
    "preco": 52.47,
    "preco_lista": 149.9,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0CB4VL2X2"
   },
   {
@@ -56,7 +56,7 @@
    "preco": 41.97,
    "preco_lista": 119.9,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0DCQHTC6J"
   },
   {
@@ -106,18 +106,6 @@
    "disponivel": false,
    "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0DS6GQWH9"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Marshal Blueberry (Edição definitiva) + Blueberry Vol. 4 + 2 livros",
-   "volumes": [
-    4
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B008GFOSDG"
   }
  ]
 }
