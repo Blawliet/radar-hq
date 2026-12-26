@@ -1,6 +1,6 @@
 {
  "serie": "Death Note (Black Edition)",
- "quando": "2026-12-25 11:57",
+ "quando": "2026-12-26 11:13",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -72,6 +72,18 @@
    "url": "https://www.rika.com.br/death-note-black-edition-reimpressao-01-14011642/p"
   },
   {
+   "loja": "Comix Book Shop",
+   "titulo": "Death Note: Black Edition nº 01 (2025)",
+   "volumes": [
+    1
+   ],
+   "preco": 62.91,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/death-note-black-edition-n-01-2022.html"
+  },
+  {
    "loja": "Amora Bookstore",
    "titulo": "Death Note Black Edition 1",
    "volumes": [
@@ -84,16 +96,21 @@
    "url": "https://amorabookstore.com.br/produto/death-note-black-edition-1/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Death Note - Black Edition - Volume 1",
+   "loja": "Comix Book Shop",
+   "titulo": "Coleção Death Note Black Edition do 01 ao 06 + How To Read",
    "volumes": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
    ],
-   "preco": 42.99,
-   "preco_lista": 69.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
-   "url": "https://www.amazon.com.br/dp/8577876853"
+   "preco": 503.99,
+   "preco_lista": 559.99,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/combo-death-note-black-edition.html"
   },
   {
    "loja": "Mirane Comics",
