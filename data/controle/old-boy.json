@@ -1,6 +1,6 @@
 {
  "serie": "Old Boy",
- "quando": "2026-12-25 11:56",
+ "quando": "2026-12-26 11:14",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,18 +24,6 @@
  ],
  "achados": [
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Old Boy (mangá volume 1 de 3)",
-   "volumes": [
-    1
-   ],
-   "preco": 107.9,
-   "preco_lista": 129.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/650130315X"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Old Boy 1",
    "volumes": [
@@ -58,18 +46,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/old-boy-manga-volume-1-de-3.html"
-  },
-  {
-   "loja": "Comix Zone",
-   "titulo": "Old Boy vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 129.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo is_in_stock | botão de compra ativo + JSON-LD instock",
-   "url": "https://comixzone.com.br/produto/old-boy-vol-1/"
   },
   {
    "loja": "Comix Book Shop",
@@ -99,30 +75,6 @@
    "url": "https://tavernadorei.com.br/products/pack-old-boy-vols-1-ao-4"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "I Am One – Scribble Book for 1-Year-Old Boy: Cute Baby Astronaut Space-Themed Doodle Pad | First Birthday Gift Idea for Toddlers | Fun Drawing & Memory Keepsake Book",
-   "volumes": [
-    1
-   ],
-   "preco": 93.31,
-   "preco_lista": 35.59,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B0FM3PWJZ2"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "I Am One My First Scribble Book for Boys: Gifts for a 1 year old boy - 1 Year Old Boy Gifts - One Year Old Books For Boys - Happy Birthday Book For 1 Year Old -Books For 1 Year Old",
-   "volumes": [
-    1
-   ],
-   "preco": 116.57,
-   "preco_lista": 38.87,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0C2SFPQ9F"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Old Boy - Vol.01",
    "volumes": [
@@ -133,18 +85,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/old-boy-vol-01"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Old Boy 1 - Mangá",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B07WKKD7NY"
   },
   {
    "loja": "Amazon Brasil",
@@ -159,6 +99,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0HM986X4Z"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Old Boy 1 - Mangá",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/B07WKKD7NY"
   },
   {
    "loja": "Mercado Livre",
