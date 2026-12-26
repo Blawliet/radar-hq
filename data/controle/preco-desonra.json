@@ -1,6 +1,6 @@
 {
  "serie": "O Preço da Desonra",
- "quando": "2026-12-25 12:03",
+ "quando": "2026-12-26 11:21",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -104,7 +104,7 @@
    "preco": 49.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
    "url": "https://www.amazon.com.br/dp/B07WDD9H34"
   },
   {
@@ -152,7 +152,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0H912SSL1"
   },
   {
