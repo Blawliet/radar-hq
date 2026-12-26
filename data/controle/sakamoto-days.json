@@ -1,6 +1,6 @@
 {
  "serie": "Sakamoto Days",
- "quando": "2026-12-25 11:34",
+ "quando": "2026-12-26 10:52",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -72,16 +72,16 @@
    "url": "https://www.livrariascuritiba.com.br/sakamoto-days-1-lv493657/p"
   },
   {
-   "loja": "Leitura",
+   "loja": "Amazon Brasil",
    "titulo": "Sakamoto days 01",
    "volumes": [
     1
    ],
-   "preco": 40.64,
-   "preco_lista": null,
+   "preco": 41.7,
+   "preco_lista": 43.9,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/sakamoto-days-01-yuto-suzuki-9786559826483"
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559826481"
   },
   {
    "loja": "Ri Happy",
@@ -201,18 +201,18 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Bleach Remix #01",
+   "titulo": "Cavaleiros do Zodíaco - The Lost Canvas Gaiden Especial #01",
    "volumes": [
     1
    ],
-   "preco": 69.9,
+   "preco": 46.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/sakamoto-days-01/"
   },
   {
-   "loja": "Amazon Brasil",
+   "loja": "Leitura",
    "titulo": "Sakamoto days 01",
    "volumes": [
     1
@@ -220,8 +220,8 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6559826481"
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/sakamoto-days-01-yuto-suzuki-9786559826483"
   },
   {
    "loja": "Rika Comic Shop",
@@ -321,11 +321,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     2
    ],
-   "preco": 78.8,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -889,7 +889,7 @@
    "volumes": [
     8
    ],
-   "preco": 30.21,
+   "preco": 30.7,
    "preco_lista": 43.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1213,8 +1213,8 @@
    "volumes": [
     11
    ],
-   "preco": 36.0,
-   "preco_lista": 43.9,
+   "preco": 37.45,
+   "preco_lista": 39.61,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525914825"
@@ -1293,11 +1293,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     11
    ],
-   "preco": 78.8,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1352,18 +1352,6 @@
    "url": "https://www.comix.com.br/sakamoto-days-vol-12.html"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Sakamoto days 12",
-   "volumes": [
-    12
-   ],
-   "preco": 37.31,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525932998"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Sakamoto Days # 12",
    "volumes": [
@@ -1374,6 +1362,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/sakamoto-days-12-14012147/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Sakamoto days 12",
+   "volumes": [
+    12
+   ],
+   "preco": 39.34,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525932998"
   },
   {
    "loja": "Amora Bookstore",
@@ -1509,11 +1509,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     13
    ],
-   "preco": 37.9,
+   "preco": 46.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1653,11 +1653,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     14
    ],
-   "preco": 44.6,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
