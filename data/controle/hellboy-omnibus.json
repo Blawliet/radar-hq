@@ -1,6 +1,6 @@
 {
  "serie": "Hellboy Omnibus",
- "quando": "2026-12-26 11:05",
+ "quando": "2026-12-27 11:16",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,18 +23,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Hellboy Omnibus - Histórias Curtas Volume 1",
-   "volumes": [
-    1
-   ],
-   "preco": 109.9,
-   "preco_lista": 36.64,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559510549"
-  },
   {
    "loja": "Comix Book Shop",
    "titulo": "HellBoy Omnibus - Histórias Curtas Vol. 1",
@@ -96,6 +84,18 @@
    "url": "https://tavernadorei.com.br/products/hellboy-omnibus-vol-1"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Hellboy Omnibus - Histórias Curtas Volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": 109.9,
+   "preco_lista": 36.64,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559510549"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Hellboy - Omnibus - Histórias Curtas - Vol.01",
    "volumes": [
@@ -128,7 +128,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem preço",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8578674359"
   },
   {
