@@ -1,6 +1,6 @@
 {
  "serie": "Haikyu!! (Big)",
- "quando": "2026-12-26 11:18",
+ "quando": "2026-12-27 11:28",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -49,6 +49,19 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Kit 2 Mangás Haikyu!! Big Vol. 1 e 2 - Haruichi Furudate (JBC)",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": 111.05,
+   "preco_lista": 116.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HS91DJLT"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Haikyu!! Vol. 01 - Big",
    "volumes": [
     1
@@ -91,15 +104,27 @@
    "url": "https://www.mercadolivre.com.br/p/MLB77140078"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 17 - Big",
+   "volumes": [
+    17
+   ],
+   "preco": 48.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/655594904X"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Haikyu!! Vol. 17 - Big",
    "volumes": [
     17
    ],
-   "preco": 46.99,
+   "preco": 51.27,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/SBC - São Bernardo Plaza",
    "url": "https://leitura.com.br/produto/haikyu-vol-17-big-haruichi-furudate-9786555949049"
   },
   {
@@ -113,30 +138,6 @@
    "disponivel": false,
    "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0GHPD1V81"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Haikyu!! Vol. 17 - Big",
-   "volumes": [
-    17
-   ],
-   "preco": 48.9,
-   "preco_lista": 69.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/655594904X"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Haikyu!! Vol. 18 - Big",
-   "volumes": [
-    18
-   ],
-   "preco": 42.57,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555949686"
   },
   {
    "loja": "Leitura",
@@ -161,6 +162,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0GHPTKCPW"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 18 - Big",
+   "volumes": [
+    18
+   ],
+   "preco": 42.57,
+   "preco_lista": 69.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555949686"
   },
   {
    "loja": "Amazon Brasil",
@@ -212,6 +225,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 20 - Big",
+   "volumes": [
+    20
+   ],
+   "preco": 49.29,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545715544"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Haikyu!! BIG vol. 20",
    "volumes": [
     20
@@ -221,18 +246,6 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0GX32H7Q5"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Haikyu!! Vol. 20 - Big",
-   "volumes": [
-    20
-   ],
-   "preco": 49.29,
-   "preco_lista": 69.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8545715544"
   },
   {
    "loja": "Mercado Livre",
@@ -279,7 +292,7 @@
    "preco": 32.9,
    "preco_lista": 69.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0HPGTC5NL"
   },
   {
@@ -317,6 +330,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/haikyu-vol-22-big-haruichi-furudate-9788545717904"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 22 - BIG",
+   "volumes": [
+    22
+   ],
+   "preco": 49.9,
+   "preco_lista": 94.9,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HR6JL46V"
   }
  ]
 }
