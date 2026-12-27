@@ -1,6 +1,6 @@
 {
  "serie": "Frieren e a Jornada para o Além",
- "quando": "2026-12-26 10:57",
+ "quando": "2026-12-27 11:07",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -49,15 +49,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Frieren A Jornada Ao Alem N.01",
+   "titulo": "Frieren e a jornada para o além - 01",
    "volumes": [
     1
    ],
-   "preco": 46.9,
-   "preco_lista": null,
+   "preco": 40.79,
+   "preco_lista": 43.14,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0F1G7R27D"
+   "url": "https://www.amazon.com.br/dp/6525903718"
   },
   {
    "loja": "Comic Boom",
@@ -118,31 +118,6 @@
    "disponivel": false,
    "motivo": "Magento IN_STOCK | JSON-LD diz outofstock",
    "url": "https://panini.com.br/frieren-e-a-jornada-para-o-alem-vol-1-asfri001r5"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Frieren e a jornada para o além - 01",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6525903718"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Frieren: Beyond Journey’s End Series 12-Book Collection Set (Vol.1 to Vol.12)",
-   "volumes": [
-    1,
-    12
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B0DZTCS4CW"
   },
   {
    "loja": "Amazon Brasil",
@@ -230,24 +205,12 @@
    "url": "https://www.livrariascuritiba.com.br/frieren-e-a-jornada-para-o-alem-2-lv490091/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Frieren e a jornada para o além - 02",
-   "volumes": [
-    2
-   ],
-   "preco": 38.46,
-   "preco_lista": 46.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525901405"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Frieren e a jornada para o além - 02",
    "volumes": [
     2
    ],
-   "preco": 38.46,
+   "preco": 41.75,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -267,11 +230,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     2
    ],
-   "preco": 78.8,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -315,11 +278,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     3
    ],
-   "preco": 44.6,
+   "preco": 47.4,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -427,7 +390,7 @@
    "volumes": [
     5
    ],
-   "preco": 32.11,
+   "preco": 33.44,
    "preco_lista": 46.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -698,18 +661,6 @@
    "url": "https://www.comix.com.br/frieren-e-a-jornada-para-o-alem-07.html"
   },
   {
-   "loja": "Ri Happy",
-   "titulo": "Frieren E A Jornada Para O Além Vol. 7",
-   "volumes": [
-    7
-   ],
-   "preco": 46.9,
-   "preco_lista": 46.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
-   "url": "https://secure.rihappy.com.br/frieren-e-a-jornada-para-o-alem-vol--7-1003308880/p"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Frieren e a Jornada para o Além - Vol.07",
    "volumes": [
@@ -720,6 +671,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/frieren-e-a-jornada-para-o-alem-vol-07"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Frieren E A Jornada Para O Além Vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 46.9,
+   "preco_lista": 46.9,
+   "disponivel": false,
+   "motivo": "não entrega em São Paulo (só retirada em loja física)",
+   "url": "https://secure.rihappy.com.br/frieren-e-a-jornada-para-o-alem-vol--7-1003308880/p"
   },
   {
    "loja": "Leitura",
@@ -1154,6 +1117,18 @@
    "url": "https://amorabookstore.com.br/produto/frieren-12/"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Frieren e a jornada para o além vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 43.89,
+   "preco_lista": 46.2,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/652593379X"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Frieren E A Jornada Para O Além Vol. 12",
    "volumes": [
@@ -1166,20 +1141,8 @@
    "url": "https://panini.com.br/frieren-e-a-jornada-para-o-alem-vol-12"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Frieren e a Jornada Para o Além - Vol.12",
-   "volumes": [
-    12
-   ],
-   "preco": 46.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/frieren-e-a-jornada-para-o-alem-vol-12"
-  },
-  {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     12
    ],
@@ -1191,7 +1154,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     12
    ],
@@ -1200,18 +1163,6 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/frieren-12-edicao-especial-com-booklet/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Frieren e a jornada para o além vol. 12",
-   "volumes": [
-    12
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/652593379X"
   },
   {
    "loja": "Amazon Brasil",
@@ -1311,7 +1262,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     13
    ],
@@ -1495,8 +1446,8 @@
    "volumes": [
     15
    ],
-   "preco": 44.55,
-   "preco_lista": 46.9,
+   "preco": 43.41,
+   "preco_lista": 45.69,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525949874"
@@ -1527,11 +1478,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     15
    ],
-   "preco": 37.9,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
