@@ -1,6 +1,6 @@
 {
  "serie": "A Casta dos Metabarões",
- "quando": "2026-12-26 11:14",
+ "quando": "2026-12-27 11:27",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -48,18 +48,6 @@
    "url": "https://leitura.com.br/produto/a-casta-dos-metabaroes-vol-1-de-3-da-colecao-metabaroes-alejandro-jodorowsky-jua-9786554480567"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "A Casta dos Metabarões (Vol. 1 de 3 da Coleção Metabarões)",
-   "volumes": [
-    1
-   ],
-   "preco": 94.33,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6554480560"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "A Casta dos Metabarões - Alejandro Jodorowsky e Juan Giménez - Vol.01 de 03",
    "volumes": [
@@ -84,6 +72,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/a-casta-dos-metabaroes-vol-3.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A Casta dos Metabarões (Vol. 1 de 3 da Coleção Metabarões)",
+   "volumes": [
+    1
+   ],
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/6554480560"
   },
   {
    "loja": "Amazon Brasil",
