@@ -1,6 +1,6 @@
 {
  "serie": "Gigant",
- "quando": "2026-12-26 10:53",
+ "quando": "2026-12-27 11:05",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -34,18 +34,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/gigant--01-14007657/p"
-  },
-  {
-   "loja": "Rika Comic Shop",
-   "titulo": "Gigant # 01 - COM O BRINDE ORIGINAL",
-   "volumes": [
-    1
-   ],
-   "preco": 55.0,
-   "preco_lista": 55.0,
-   "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
-   "url": "https://www.rika.com.br/gigant--01---com-o-brinde-original-14010179/p"
   },
   {
    "loja": "Taverna do Rei",
@@ -251,7 +239,7 @@
    "preco": 35.6,
    "preco_lista": 35.6,
    "disponivel": true,
-   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/gigant--04-14007660/p"
   },
   {
@@ -416,7 +404,7 @@
    "volumes": [
     6
    ],
-   "preco": 28.85,
+   "preco": 29.9,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
