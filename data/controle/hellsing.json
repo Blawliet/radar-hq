@@ -1,6 +1,6 @@
 {
  "serie": "Hellsing",
- "quando": "2026-12-26 11:21",
+ "quando": "2026-12-27 11:32",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -149,7 +149,7 @@
    "preco": 35.99,
    "preco_lista": 43.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555949074"
   },
   {
@@ -166,15 +166,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Hellsing - V. 01",
+   "titulo": "Hellsing Deluxe Set Vol 1-3 by Kohta Hirano",
    "volumes": [
     1
    ],
-   "preco": null,
-   "preco_lista": null,
+   "preco": 812.94,
+   "preco_lista": 81.33,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
-   "url": "https://www.amazon.com.br/dp/8577870006"
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B07XLKLY19"
   },
   {
    "loja": "Mercado Livre",
