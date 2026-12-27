@@ -1,6 +1,6 @@
 {
  "serie": "Blueberry",
- "quando": "2026-12-26 11:17",
+ "quando": "2026-12-27 11:29",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -29,8 +29,8 @@
    "volumes": [
     1
    ],
-   "preco": 52.47,
-   "preco_lista": 149.9,
+   "preco": 149.9,
+   "preco_lista": null,
    "disponivel": false,
    "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0CB4VL2X2"
@@ -53,10 +53,10 @@
    "volumes": [
     3
    ],
-   "preco": 41.97,
-   "preco_lista": 119.9,
+   "preco": 119.9,
+   "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0DCQHTC6J"
   },
   {
