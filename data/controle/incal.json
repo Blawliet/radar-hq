@@ -1,6 +1,6 @@
 {
  "serie": "Todo Incal",
- "quando": "2026-12-26 11:14",
+ "quando": "2026-12-27 11:25",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,6 +23,18 @@
   "Mundos Infinitos"
  ],
  "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Incal (Vol. 1 da série Todo Incal)",
+   "volumes": [
+    1
+   ],
+   "preco": 89.9,
+   "preco_lista": 169.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B08SPY2F8S"
+  },
   {
    "loja": "Taverna do Rei",
    "titulo": "Incal - (Vol. 1 da série Todo Incal) - Jodorowsky e Moebius",
