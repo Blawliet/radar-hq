@@ -1,6 +1,6 @@
 {
  "serie": "Spawn (mensal)",
- "quando": "2026-12-26 10:25",
+ "quando": "2026-12-27 10:37",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -476,15 +476,17 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Spawn (1992 series) #13",
+   "titulo": "Coleção Spawn Vol. 14 + Spawn Vol. 13 + Spawn Vol. 15",
    "volumes": [
-    13
+    13,
+    14,
+    15
    ],
-   "preco": 337.5,
-   "preco_lista": 355.26,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B0060MO396"
+   "preco": 131.1,
+   "preco_lista": 138.0,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9VR7CF"
   },
   {
    "loja": "Mercado Livre",
@@ -511,30 +513,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9FG51H"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn Edizione Deluxe 14 (Italian Edition)",
-   "volumes": [
-    14
-   ],
-   "preco": 74.99,
-   "preco_lista": 124.99,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma italiano)",
-   "url": "https://www.amazon.com.br/dp/B0GX32L8CS"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn Edizione Deluxe 15 (Italian Edition)",
-   "volumes": [
-    15
-   ],
-   "preco": 51.06,
-   "preco_lista": 125.99,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma italiano)",
-   "url": "https://www.amazon.com.br/dp/B0HKKJGRL7"
   },
   {
    "loja": "Amazon Brasil",
@@ -602,6 +580,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Spawn Origins, Band 18 (German Edition)",
+   "volumes": [
+    18
+   ],
+   "preco": 189.9,
+   "preco_lista": 1182.0,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma alemao)",
+   "url": "https://www.amazon.com.br/dp/B09BJZNR9F"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Spawn #18 : Reflections Part Three (Image Comics)",
    "volumes": [
     18
@@ -611,6 +601,18 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B000VI4K7K"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn: Origins Volume 18 (Spawn Origins Collection) by Todd McFarlane Brian Holguin(2013-05-28)",
+   "volumes": [
+    18
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B00NPOYCDO"
   },
   {
    "loja": "Amazon Brasil",
@@ -698,6 +700,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Spawn No. 25",
+   "volumes": [
+    25
+   ],
+   "preco": 545.68,
+   "preco_lista": 574.4,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B002USXQT2"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Spawn #25",
    "volumes": [
     25
@@ -755,18 +769,6 @@
    "disponivel": false,
    "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/B0DY9K9RP3"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn No. 27",
-   "volumes": [
-    27
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B002UT18S2"
   },
   {
    "loja": "Amazon Brasil",
