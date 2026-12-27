@@ -1,6 +1,6 @@
 {
  "serie": "Shaman King (Big)",
- "quando": "2026-12-26 10:57",
+ "quando": "2026-12-27 11:08",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -345,7 +345,7 @@
    "volumes": [
     5
    ],
-   "preco": 55.64,
+   "preco": 57.23,
    "preco_lista": 69.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -405,7 +405,7 @@
    "volumes": [
     6
    ],
-   "preco": 62.09,
+   "preco": 65.13,
    "preco_lista": 76.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -422,21 +422,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/shaman-king-big-vol-06"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Shaman King Big Vol. 6 A 9",
-   "volumes": [
-    6,
-    7,
-    8,
-    9
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9H3YFQ"
   },
   {
    "loja": "Mercado Livre",
@@ -669,11 +654,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     9
    ],
-   "preco": 46.5,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -741,11 +726,28 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Kit Shaman King BIG Vol. 10 a 15",
+   "volumes": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HLWNHYSQ"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Shaman King Big Vol. 11",
    "volumes": [
     11
    ],
-   "preco": 59.95,
+   "preco": 56.58,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -789,11 +791,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     11
    ],
-   "preco": 45.5,
+   "preco": 47.4,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -873,11 +875,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     12
    ],
-   "preco": 46.5,
+   "preco": 42.7,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -920,6 +922,18 @@
    "url": "https://www.livrariascuritiba.com.br/shaman-king-big-13-lv542824/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Shaman King BIG Vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 65.53,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Sao Paulo - Jardim Sul",
+   "url": "https://leitura.com.br/produto/shaman-king-big-vol-13-takei-hiroyuki-9788545715306"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Shaman King Big # 13",
    "volumes": [
@@ -958,11 +972,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     13
    ],
-   "preco": 42.7,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -981,24 +995,12 @@
    "url": "https://www.mercadolivre.com.br/p/MLB60507735"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Shaman King BIG Vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/shaman-king-big-vol-13-takei-hiroyuki-9788545715306"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Shaman King BIG Vol. 14",
    "volumes": [
     14
    ],
-   "preco": 54.06,
+   "preco": 54.47,
    "preco_lista": 87.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1042,11 +1044,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     14
    ],
-   "preco": 42.7,
+   "preco": 47.4,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1102,11 +1104,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     15
    ],
-   "preco": 37.9,
+   "preco": 47.4,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1210,7 +1212,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     17
    ],
