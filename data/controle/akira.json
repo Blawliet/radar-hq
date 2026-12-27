@@ -1,6 +1,6 @@
 {
  "serie": "Akira",
- "quando": "2026-12-26 11:12",
+ "quando": "2026-12-27 11:23",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -34,30 +34,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de CE/Fortaleza - Riomar",
    "url": "https://leitura.com.br/produto/akira-vol-1-katsuhiro-otomo-9788545702870"
-  },
-  {
-   "loja": "Livrarias Curitiba",
-   "titulo": "Akira 1",
-   "volumes": [
-    1
-   ],
-   "preco": 76.9,
-   "preco_lista": 109.9,
-   "disponivel": true,
-   "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
-   "url": "https://www.livrariascuritiba.com.br/akira-1-lv414746/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Akira - Vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 78.99,
-   "preco_lista": 109.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8545702876"
   },
   {
    "loja": "Rika Comic Shop",
@@ -126,55 +102,44 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Akira Vol 1 No. 22",
+   "titulo": "Coleção Akira Vol. 1 A 6",
    "volumes": [
     1,
-    22
+    2,
+    3,
+    4,
+    5,
+    6
    ],
-   "preco": 790.4,
-   "preco_lista": 832.0,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B000KGAM70"
+   "preco": 600.86,
+   "preco_lista": 632.48,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9XLTJH"
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Akira Vol 1 No. 24",
+   "titulo": "Akira - Vol. 01",
    "volumes": [
-    1,
-    24
+    1
    ],
-   "preco": null,
-   "preco_lista": null,
+   "preco": 78.99,
+   "preco_lista": 109.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B000KGCP02"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/8545702876"
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Akira Vol 1 No. 26",
+   "titulo": "Akira Manga Complete Set, Vol. 1-6",
    "volumes": [
-    1,
-    26
+    1
    ],
-   "preco": null,
-   "preco_lista": null,
+   "preco": 988.17,
+   "preco_lista": 98.88,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B000KGEW1C"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Akira Vol 1 No. 13",
-   "volumes": [
-    1,
-    13
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B000KGCOZ8"
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B088KTXSVY"
   },
   {
    "loja": "Mercado Livre",
