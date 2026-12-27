@@ -1,6 +1,6 @@
 {
  "serie": "Gantz",
- "quando": "2026-12-26 11:25",
+ "quando": "2026-12-27 11:36",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -92,6 +92,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/box-gantz-parte-um-vol-01-ao-18"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gantz Vol 1 (v. 1)",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B005DI7QII"
   },
   {
    "loja": "Amazon Brasil",
@@ -355,7 +367,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem preço",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0F5JYQNH5"
   },
   {
@@ -369,6 +381,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/gantz--2414001461/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gantz - Volume 24",
+   "volumes": [
+    24
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/B0F5JL4F1F"
   },
   {
    "loja": "Capitão Onigiri",
@@ -393,18 +417,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/gantz--2514001462/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Gantz - Volume 25",
-   "volumes": [
-    25
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0F5J8TVL8"
   },
   {
    "loja": "Capitão Onigiri",
