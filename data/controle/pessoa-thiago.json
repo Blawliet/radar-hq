@@ -1,6 +1,6 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-26 10:47",
+ "quando": "2026-12-27 10:59",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -645,7 +645,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Helen de Wyndhorn",
    "volume": null,
-   "preco": 71.15,
+   "preco": 71.68,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1137,6 +1137,17 @@
   },
   {
    "item": "coringa-o-mundo",
+   "loja": "Mirane Comics",
+   "titulo": "Boa Noite Punpun #01",
+   "volume": null,
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/coringa-o-mundo/"
+  },
+  {
+   "item": "coringa-o-mundo",
    "loja": "Mercado Livre",
    "titulo": "Coringa: O Mundo",
    "volume": null,
@@ -1280,17 +1291,6 @@
   },
   {
    "item": "eternauta-segunda-parte",
-   "loja": "Amazon Brasil",
-   "titulo": "O Eternauta - Segunda Parte (Edição definitiva)",
-   "volume": null,
-   "preco": 134.55,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6554482539"
-  },
-  {
-   "item": "eternauta-segunda-parte",
    "loja": "Leitura",
    "titulo": "O Eternauta - Segunda Parte (Edição definitiva)",
    "volume": null,
@@ -1310,6 +1310,17 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/o-eternauta-segunda-parte-edic-o-definitiva.html"
+  },
+  {
+   "item": "eternauta-segunda-parte",
+   "loja": "Amazon Brasil",
+   "titulo": "O Eternauta - Segunda Parte (Edição definitiva)",
+   "volume": null,
+   "preco": 89.9,
+   "preco_lista": 159.9,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6554482539"
   },
   {
    "item": "eternauta-segunda-parte",
@@ -2128,24 +2139,24 @@
   {
    "item": "tmnt-anos-perdidos",
    "loja": "Amazon Brasil",
-   "titulo": "Tartarugas Ninja: O Último Ronin – Anos Perdidos",
-   "volume": null,
-   "preco": 24.46,
-   "preco_lista": 69.9,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6554481060"
-  },
-  {
-   "item": "tmnt-anos-perdidos",
-   "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: O Último Ronin– Anos Perdidos",
    "volume": null,
-   "preco": 24.46,
-   "preco_lista": 69.9,
+   "preco": 69.9,
+   "preco_lista": null,
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0DJDFX8G1"
+  },
+  {
+   "item": "tmnt-anos-perdidos",
+   "loja": "Mirane Comics",
+   "titulo": "Tartarugas Ninja: O Último Ronin II - Re-evolução",
+   "volume": null,
+   "preco": 124.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/tartarugas-ninja-o-ultimo-ronin-anos-perdidos-1vhtl/"
   },
   {
    "item": "tmnt-classico",
@@ -2333,6 +2344,28 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/tartarugas-ninja-o-ultimo-ronin-peter-laird-e-kevin-eastman"
+  },
+  {
+   "item": "tmnt-ultimo-ronin",
+   "loja": "Mirane Comics",
+   "titulo": "Tartarugas Ninja: O Último Ronin",
+   "volume": null,
+   "preco": 124.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "JSON-LD diz outofstock",
+   "url": "https://miranecomics.com.br/produtos/tartarugas-ninja-o-ultimo-ronin-ii-re-evolucao-19gnl/"
+  },
+  {
+   "item": "tmnt-ultimo-ronin",
+   "loja": "Mirane Comics",
+   "titulo": "Tartarugas Ninja: O Último Ronin II - Re-evolução",
+   "volume": null,
+   "preco": 124.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/tartarugas-ninja-o-ultimo-ronin/"
   },
   {
    "item": "tmnt-ultimo-ronin",
