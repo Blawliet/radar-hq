@@ -1,6 +1,6 @@
 {
  "serie": "Yuuna e a Pensão Assombrada",
- "quando": "2026-12-26 10:54",
+ "quando": "2026-12-27 11:05",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -32,7 +32,7 @@
    "preco": 21.9,
    "preco_lista": 21.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/yuuna-e-a-pensao-assombrada--01-14007189/p"
   },
   {
@@ -198,7 +198,7 @@
    "volumes": [
     7
    ],
-   "preco": 32.71,
+   "preco": 33.66,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -458,11 +458,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     12
    ],
-   "preco": 42.7,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
