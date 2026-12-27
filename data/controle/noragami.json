@@ -1,6 +1,6 @@
 {
  "serie": "Noragami",
- "quando": "2026-12-26 10:25",
+ "quando": "2026-12-27 10:37",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -120,18 +120,6 @@
    "url": "https://www.rika.com.br/noragami--0214005032/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Noragami vol. 2",
-   "volumes": [
-    2
-   ],
-   "preco": 26.48,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/noragami-vol-2-adachitoka-9788542604597"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Noragami - Vol.02",
    "volumes": [
@@ -168,6 +156,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19232198"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Noragami vol. 2",
+   "volumes": [
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/noragami-vol-2-adachitoka-9788542604597"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami # 03",
    "volumes": [
@@ -176,7 +176,7 @@
    "preco": 14.3,
    "preco_lista": 14.3,
    "disponivel": true,
-   "motivo": "VTEX qtd 100 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 100 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--0314006013/p"
   },
   {
@@ -573,7 +573,7 @@
    "volumes": [
     8
    ],
-   "preco": 29.9,
+   "preco": 28.96,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -612,7 +612,7 @@
    "preco": 40.2,
    "preco_lista": 40.2,
    "disponivel": true,
-   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--08--reimpressao--14009003/p"
   },
   {
@@ -1401,7 +1401,7 @@
    "volumes": [
     17
    ],
-   "preco": 29.9,
+   "preco": 28.96,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1829,11 +1829,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     26
    ],
-   "preco": 37.9,
+   "preco": 47.4,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1876,12 +1876,24 @@
    "url": "https://leitura.com.br/produto/noragami-vol-26-adachitoka-9786525907505"
   },
   {
-   "loja": "Mirane Comics",
-   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 27",
    "volumes": [
     27
    ],
-   "preco": 37.9,
+   "preco": 34.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/652593432X"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    27
+   ],
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1910,18 +1922,6 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/noragami-completo-27-volumes/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 27",
-   "volumes": [
-    27
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/652593432X"
   },
   {
    "loja": "Mercado Livre",
