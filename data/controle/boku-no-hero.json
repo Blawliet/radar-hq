@@ -1,6 +1,6 @@
 {
  "serie": "My Hero Academia (Boku no Hero)",
- "quando": "2026-12-26 11:11",
+ "quando": "2026-12-27 11:22",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -157,6 +157,19 @@
    "url": "https://www.mercadolivre.com.br/p/MLB22268636"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "My Hero Academia Volume 21-30 Collection 10 Books Set",
+   "volumes": [
+    10,
+    21
+   ],
+   "preco": 637.98,
+   "preco_lista": 63.87,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B07XLKQWRV"
+  },
+  {
    "loja": "Leitura",
    "titulo": "My hero academia - boku no hero - vol. 17",
    "volumes": [
@@ -169,30 +182,6 @@
    "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-17-kohei-horikoshi-9788545710561"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia - Boku no Hero - Vol. 17",
-   "volumes": [
-    17
-   ],
-   "preco": 40.04,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8545710569"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia vol. 17",
-   "volumes": [
-    17
-   ],
-   "preco": 12.9,
-   "preco_lista": 44.9,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B07SGFN6RX"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "My Hero Academia Semi-Novo 17",
    "volumes": [
@@ -203,6 +192,18 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/my-hero-academia-semi-novo-17/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "My Hero Academia - Boku no Hero - Vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 44.9,
+   "preco_lista": 44.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8545710569"
   },
   {
    "loja": "Mercado Livre",
@@ -241,18 +242,6 @@
    "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-18-kohei-horikoshi-9788545710578"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia vol.18",
-   "volumes": [
-    18
-   ],
-   "preco": 12.9,
-   "preco_lista": 44.9,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B07SJH8K5Y"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "My Hero Academia Semi-Novo 18",
    "volumes": [
@@ -289,18 +278,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB21579659"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia - Boku no Hero - Vol. 19",
-   "volumes": [
-    19
-   ],
-   "preco": 35.08,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8545710585"
-  },
-  {
    "loja": "Leitura",
    "titulo": "My hero academia - boku no hero - vol. 19",
    "volumes": [
@@ -314,15 +291,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia T19 (19)",
+   "titulo": "My Hero Academia - Boku no Hero - Vol. 19",
    "volumes": [
     19
    ],
-   "preco": 89.01,
-   "preco_lista": 93.69,
+   "preco": 35.08,
+   "preco_lista": 44.9,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma frances)",
-   "url": "https://www.amazon.com.br/dp/B07P87XMMP"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8545710585"
   },
   {
    "loja": "Mercado Livre",
@@ -361,18 +338,6 @@
    "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-20-kohei-horikoshi-9788545710592"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia - Boku no Hero - Vol. 20",
-   "volumes": [
-    20
-   ],
-   "preco": 40.04,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8545710593"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "My Hero Academia 20",
    "volumes": [
@@ -383,6 +348,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/my-hero-academia-20/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "My Hero Academia - Boku no Hero - Vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 40.88,
+   "preco_lista": 44.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8545710593"
   },
   {
    "loja": "Mirane Comics",
@@ -469,18 +446,6 @@
    "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-21-kohei-horikoshi-9788545711902"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia - Boku no Hero - Vol. 22",
-   "volumes": [
-    22
-   ],
-   "preco": 12.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão usado ativo",
-   "url": "https://www.amazon.com.br/dp/8545711913"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "My Hero Academia 22",
    "volumes": [
@@ -494,15 +459,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia vol. 22",
+   "titulo": "My Hero Academia - Boku no Hero - Vol. 22",
    "volumes": [
     22
    ],
-   "preco": 12.9,
-   "preco_lista": null,
+   "preco": 40.61,
+   "preco_lista": 44.9,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B07WZQ7B4B"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8545711913"
   },
   {
    "loja": "Mercado Livre",
@@ -554,7 +519,7 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia vol. 23",
+   "titulo": "My Hero Academia - Boku no Hero - Vol. 23",
    "volumes": [
     23
    ],
@@ -562,7 +527,7 @@
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B083Z6W1MJ"
+   "url": "https://www.amazon.com.br/dp/8545712960"
   },
   {
    "loja": "Mercado Livre",
@@ -625,18 +590,6 @@
    "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-24-kohei-horikoshi-9788545712978"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia - Boku No Hero - Vol. 25",
-   "volumes": [
-    25
-   ],
-   "preco": 22.02,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555940093"
-  },
-  {
    "loja": "Leitura",
    "titulo": "My hero academia - boku no hero - vol. 25",
    "volumes": [
@@ -671,6 +624,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/my-hero-academia-25"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "My Hero Academia - Boku No Hero - Vol. 25",
+   "volumes": [
+    25
+   ],
+   "preco": 22.02,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555940093"
   },
   {
    "loja": "Mercado Livre",
@@ -710,6 +675,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "My Hero Academia vol. 26",
+   "volumes": [
+    26
+   ],
+   "preco": 12.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0FSF8RZS1"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "My Hero Academia - Boku No Hero - Vol. 26",
    "volumes": [
     26
@@ -717,7 +694,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555940085"
   },
   {
@@ -762,10 +739,10 @@
    "volumes": [
     27
    ],
-   "preco": 22.02,
+   "preco": 23.0,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Sao Paulo - Marketplace SP",
    "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-27-kohei-horikoshi-9786555940756"
   },
   {
@@ -817,18 +794,6 @@
    "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-28-kohei-horikoshi-9786555940763"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia - Boku No Hero - Vol. 28",
-   "volumes": [
-    28
-   ],
-   "preco": 23.08,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/655594076X"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "My hero Academia 28",
    "volumes": [
@@ -853,6 +818,18 @@
    "url": "https://tavernadorei.com.br/products/my-hero-academia-vol-28"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "My Hero Academia - Boku No Hero - Vol. 28",
+   "volumes": [
+    28
+   ],
+   "preco": 25.08,
+   "preco_lista": 44.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/655594076X"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "My hero academia - boku no hero - vol. 28 - Horikoshi, Kohei - Companhia das Letras - Capa Mole",
    "volumes": [
@@ -863,18 +840,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB19228268"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia -Boku no Hero - Vol.29",
-   "volumes": [
-    29
-   ],
-   "preco": 30.5,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555942193"
   },
   {
    "loja": "Leitura",
@@ -897,8 +862,20 @@
    "preco": 12.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0FT28TT95"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "My Hero Academia -Boku no Hero - Vol.29",
+   "volumes": [
+    29
+   ],
+   "preco": 30.5,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555942193"
   },
   {
    "loja": "Mercado Livre",
@@ -937,18 +914,6 @@
    "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-30-kohei-horikoshi-9786555942200"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia - Boku No Hero - Vol. 30",
-   "volumes": [
-    30
-   ],
-   "preco": 38.04,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555942207"
-  },
-  {
    "loja": "Comic Boom",
    "titulo": "My Hero Academia #30",
    "volumes": [
@@ -959,6 +924,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/my-hero-academia-30"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "My Hero Academia - Boku No Hero - Vol. 30",
+   "volumes": [
+    30
+   ],
+   "preco": 38.04,
+   "preco_lista": 44.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555942207"
   },
   {
    "loja": "Mercado Livre",
@@ -1009,18 +986,6 @@
    "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-31-kohei-horikoshi-9786555942934"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia vol. 31",
-   "volumes": [
-    31
-   ],
-   "preco": 12.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0FV5W4S7H"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Livro Fisico - My Hero Academia Nº 31",
    "volumes": [
@@ -1033,18 +998,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB71796612"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia - Boku no Hero - Vol. 32",
-   "volumes": [
-    32
-   ],
-   "preco": 31.36,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555942940"
-  },
-  {
    "loja": "Leitura",
    "titulo": "My hero academia - boku no hero - vol. 32",
    "volumes": [
@@ -1055,6 +1008,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-32-kohei-horikoshi-9786555942941"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "My Hero Academia - Boku no Hero - Vol. 32",
+   "volumes": [
+    32
+   ],
+   "preco": 31.36,
+   "preco_lista": 44.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555942940"
   },
   {
    "loja": "Mercado Livre",
@@ -1075,9 +1040,9 @@
     33
    ],
    "preco": 28.65,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "preco_lista": 44.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555944455"
   },
   {
@@ -1129,18 +1094,6 @@
    "url": "https://www.comix.com.br/my-hero-academia-n-34.html"
   },
   {
-   "loja": "Leitura",
-   "titulo": "My hero academia - boku no hero - vol. 34",
-   "volumes": [
-    34
-   ],
-   "preco": 37.74,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MS/Campo Grande - Campo Gde",
-   "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-34-kohei-horikoshi-9786555944464"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "My hero Academia 34",
    "volumes": [
@@ -1153,6 +1106,18 @@
    "url": "https://amorabookstore.com.br/produto/my-hero-academia-34/"
   },
   {
+   "loja": "Leitura",
+   "titulo": "My hero academia - boku no hero - vol. 34",
+   "volumes": [
+    34
+   ],
+   "preco": 37.73,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (1 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-34-kohei-horikoshi-9786555944464"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "My hero academia - boku no hero - vol. 34 - Horikoshi, Kohei - Companhia das Letras - Capa Mole",
    "volumes": [
@@ -1163,18 +1128,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB23968008"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia - Boku no Hero - Vol. 35",
-   "volumes": [
-    35
-   ],
-   "preco": 30.67,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555944587"
   },
   {
    "loja": "Leitura",
@@ -1211,6 +1164,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/my-hero-academia-vol-35"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "My Hero Academia - Boku no Hero - Vol. 35",
+   "volumes": [
+    35
+   ],
+   "preco": 30.67,
+   "preco_lista": 44.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555944587"
   },
   {
    "loja": "Mercado Livre",
@@ -1273,18 +1238,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB31117610"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia - Boku no Hero - Vol. 37",
-   "volumes": [
-    37
-   ],
-   "preco": 31.4,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555944943"
-  },
-  {
    "loja": "Leitura",
    "titulo": "My hero academia - boku no hero - vol. 37",
    "volumes": [
@@ -1309,6 +1262,18 @@
    "url": "https://tavernadorei.com.br/products/my-hero-academia-vol-37"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "My Hero Academia - Boku no Hero - Vol. 37",
+   "volumes": [
+    37
+   ],
+   "preco": 31.4,
+   "preco_lista": 44.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555944943"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Livro - My Hero Academia Nº 37 (català)",
    "volumes": [
@@ -1326,7 +1291,7 @@
    "volumes": [
     38
    ],
-   "preco": 26.71,
+   "preco": 31.4,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1345,18 +1310,6 @@
    "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-38-kohei-horikoshi-9786555945799"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "My Hero Academia - Vol.38",
-   "volumes": [
-    38
-   ],
-   "preco": 43.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/my-hero-academia-vol-38"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "My Hero Academia - Boku no Hero - Vol. 38 - Kohei Horikoshi - Editora JBC - Capa Mole",
    "volumes": [
@@ -1367,18 +1320,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB34002270"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia - Boku no Hero - Vol. 39",
-   "volumes": [
-    39
-   ],
-   "preco": 26.77,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/655594661X"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1415,6 +1356,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/my-hero-academia-vol-39"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "My Hero Academia - Boku no Hero - Vol. 39",
+   "volumes": [
+    39
+   ],
+   "preco": 26.77,
+   "preco_lista": 44.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/655594661X"
   },
   {
    "loja": "Mercado Livre",
@@ -1489,18 +1442,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB45351983"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia - Boku no Hero - Vol. 41",
-   "volumes": [
-    41
-   ],
-   "preco": 30.51,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555948434"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "My Hero Academia 41",
    "volumes": [
@@ -1537,6 +1478,18 @@
    "url": "https://tavernadorei.com.br/products/my-hero-academia-vol-41"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "My Hero Academia - Boku no Hero - Vol. 41",
+   "volumes": [
+    41
+   ],
+   "preco": 30.74,
+   "preco_lista": 44.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555948434"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Livro My Hero Academia, Vol. 41 - Ing",
    "volumes": [
@@ -1547,18 +1500,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB71545674"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia - Boku no Hero - Vol. 42",
-   "volumes": [
-    42
-   ],
-   "preco": 28.96,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555949457"
   },
   {
    "loja": "Leitura",
@@ -1585,12 +1526,24 @@
    "url": "https://amorabookstore.com.br/produto/my-hero-academia-42/"
   },
   {
-   "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
+   "loja": "Amazon Brasil",
+   "titulo": "My Hero Academia - Boku no Hero - Vol. 42",
    "volumes": [
     42
    ],
-   "preco": 44.6,
+   "preco": 28.96,
+   "preco_lista": 44.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555949457"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    42
+   ],
+   "preco": 42.7,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
