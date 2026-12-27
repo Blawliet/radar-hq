@@ -1,6 +1,6 @@
 {
  "serie": "JoJo Parte 2: Battle Tendency",
- "quando": "2026-12-26 11:08",
+ "quando": "2026-12-27 11:19",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -147,18 +147,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB22820779"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Jojo's bizarre adventure - parte 2: battle tendency vol. 2",
-   "volumes": [
-    2
-   ],
-   "preco": 43.4,
-   "preco_lista": 57.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542618289"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Jojos Bizarre Adventure Parte 2: Battle Tendency 2",
    "volumes": [
@@ -229,6 +217,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/combo-jojo-s-bizarre-adventure-com-4-volumes-parte-2-battle-tendency.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jojo's bizarre adventure - parte 2: battle tendency vol. 2",
+   "volumes": [
+    2
+   ],
+   "preco": 43.4,
+   "preco_lista": 57.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8542618289"
   },
   {
    "loja": "Taverna do Rei",
@@ -404,8 +404,8 @@
    "volumes": [
     4
    ],
-   "preco": 52.53,
-   "preco_lista": 55.29,
+   "preco": 55.29,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542622529"
