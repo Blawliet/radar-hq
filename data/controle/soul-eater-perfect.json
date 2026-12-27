@@ -1,6 +1,6 @@
 {
  "serie": "Soul Eater Perfect Edition",
- "quando": "2026-12-26 10:48",
+ "quando": "2026-12-27 10:59",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -85,11 +85,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Cavaleiros do Zodíaco - The Lost Canvas Gaiden Especial #01",
+   "titulo": "Dragon Ball Super #01",
    "volumes": [
     1
    ],
-   "preco": 46.9,
+   "preco": 47.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -132,6 +132,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19230293"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Soul Eater Perfect Edition Vol. 07",
+   "volumes": [
+    7
+   ],
+   "preco": 66.3,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555945230"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Soul eater perfect edition vol. 7",
    "volumes": [
@@ -166,18 +178,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/soul-eater-perfect-edition-vol-7.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Soul Eater Perfect Edition Vol. 07",
-   "volumes": [
-    7
-   ],
-   "preco": 69.79,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555945230"
   },
   {
    "loja": "Taverna do Rei",
@@ -497,23 +497,11 @@
    "volumes": [
     13
    ],
-   "preco": 54.9,
+   "preco": 55.0,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6555949503"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Soul eater perfect edition vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": 66.02,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/soul-eater-perfect-edition-vol-13-atsushi-ohkubo-9786555949506"
   },
   {
    "loja": "Rika Comic Shop",
@@ -574,6 +562,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB53465259"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Soul eater perfect edition vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/soul-eater-perfect-edition-vol-13-atsushi-ohkubo-9786555949506"
   },
   {
    "loja": "Amazon Brasil",
@@ -713,7 +713,7 @@
    "volumes": [
     16
    ],
-   "preco": 66.91,
+   "preco": 66.04,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -814,6 +814,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/soul-eater-perfect-edition-17/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Soul Eater: The Perfect Edition Series 8 Books Set - Includes Volumes 10 to 17 of the Hit Manga Series",
+   "volumes": [
+    17
+   ],
+   "preco": 1006.89,
+   "preco_lista": 100.77,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B0DWK5J782"
   },
   {
    "loja": "Mercado Livre",
