@@ -1,6 +1,6 @@
 {
  "serie": "Rei Spawn",
- "quando": "2026-12-26 11:04",
+ "quando": "2026-12-27 11:15",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -72,18 +72,6 @@
    "url": "https://www.comix.com.br/rei-spawn-vol-01.html"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Rei spawn vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 47.4,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525932424"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Rei Spawn Vol. 1",
    "volumes": [
@@ -133,27 +121,28 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Combo Rei Spawn Vol. 1 + Spawn Pistoleiro Vol. 1 + Spawn Apresenta Vol. 1",
+   "titulo": "Kit Spawn Pistoleiro Vol. 1 + Rei Vol. 1 + Rei Spawn Vol. 2 + Spawn Vol. 1",
    "volumes": [
-    1
+    1,
+    2
    ],
-   "preco": 131.1,
-   "preco_lista": 138.0,
+   "preco": 167.16,
+   "preco_lista": 175.96,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9SNBLL"
+   "url": "https://www.amazon.com.br/dp/B0HJPY4GLZ"
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Kit Graphic Novel: Spawn Apresenta + Rei Spawn + 1 livro",
+   "titulo": "Rei spawn vol. 1",
    "volumes": [
     1
    ],
-   "preco": 131.1,
-   "preco_lista": 138.0,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9XQP98"
+   "preco": 45.05,
+   "preco_lista": 47.42,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525932424"
   },
   {
    "loja": "Amazon Brasil",
@@ -166,8 +155,8 @@
    ],
    "preco": 158.03,
    "preco_lista": 166.35,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HM9Q9MGJ"
   },
   {
@@ -181,23 +170,22 @@
    ],
    "preco": 158.03,
    "preco_lista": 166.35,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HJPY28N5"
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Kit Spawn pistoleiro vol. 2 + Rei Spawn Vol. 3 + Spawn vol. 01 + 3 livros",
+   "titulo": "Combo Spawn Pistoleiro Vol. 1 + Rei Vol. 1 + Rei Spawn Vol. 2 + Spawn Vol",
    "volumes": [
     1,
-    2,
-    3
+    2
    ],
-   "preco": 248.33,
-   "preco_lista": 261.4,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HJR3H3JW"
+   "preco": 167.16,
+   "preco_lista": 175.96,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HLZL1ZK5"
   },
   {
    "loja": "Amazon Brasil",
@@ -208,7 +196,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0DT61SRC5"
   },
   {
@@ -318,6 +306,34 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/rei-spawn-vol-03"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Spawn Vol. 24 + Spawn apresenta Vol. 3 + Rei spawn Vol. 4",
+   "volumes": [
+    3,
+    4,
+    24
+   ],
+   "preco": 151.79,
+   "preco_lista": 159.78,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9DQJKY"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Spawn: origens vol. 23 + Spawn Vol. 3 + Rei spawn Vol. 4 + 2 livros",
+   "volumes": [
+    3,
+    4,
+    23
+   ],
+   "preco": 253.75,
+   "preco_lista": 267.11,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HJR1LBT4"
   },
   {
    "loja": "Mercado Livre",
@@ -436,7 +452,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6562527295"
   },
   {
