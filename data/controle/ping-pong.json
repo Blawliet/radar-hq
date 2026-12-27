@@ -1,6 +1,6 @@
 {
  "serie": "Ping Pong",
- "quando": "2026-12-26 11:12",
+ "quando": "2026-12-27 11:23",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -84,6 +84,18 @@
    "url": "https://leitura.com.br/produto/ping-pong-vol-1-matsumoto-tayo-9786555942149"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Ping Pong Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 71.42,
+   "preco_lista": 109.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555942142"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Ping Pong - Vol.01",
    "volumes": [
@@ -118,18 +130,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/ping-pong-e-drama-vol-01"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Ping Pong Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 71.42,
-   "preco_lista": 109.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6555942142"
   },
   {
    "loja": "Leitura",
