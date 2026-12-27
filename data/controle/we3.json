@@ -1,6 +1,6 @@
 {
  "serie": "WE3: Instinto de Sobrevivência",
- "quando": "2026-12-26 10:42",
+ "quando": "2026-12-27 10:53",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -60,18 +60,6 @@
    "url": "https://www.amazon.com.br/dp/B07Q16HJK4"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "We 3: instinto de sobrevivência – edição definitiva",
-   "volumes": [
-    1
-   ],
-   "preco": 75.99,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão usado ativo",
-   "url": "https://www.amazon.com.br/dp/8565484076"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "We3 - Instinto de Sobrevivência - Edição Definitiva",
    "volumes": [
@@ -82,6 +70,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/we3-instinto-de-sobrevivencia-edicao-definitiva"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "We 3: instinto de sobrevivência – edição definitiva",
+   "volumes": [
+    1
+   ],
+   "preco": 75.99,
+   "preco_lista": 79.99,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/8565484076"
   },
   {
    "loja": "Mercado Livre",
