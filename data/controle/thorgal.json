@@ -1,6 +1,6 @@
 {
  "serie": "Thorgal",
- "quando": "2026-12-26 11:16",
+ "quando": "2026-12-27 11:27",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,18 +23,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Pipoca & Nanquim",
-   "titulo": "Thorgal: Série Clássica Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 219.9,
-   "preco_lista": 219.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://pipocaenanquim.com.br/thorgal-vol-01.html"
-  },
   {
    "loja": "Leitura",
    "titulo": "Thorgal: Série Clássica (Vol. 1 de 4)",
@@ -108,6 +96,18 @@
    "url": "https://pipocaenanquim.com.br/thorgal-vol-3.html"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Thorgal: Série Clássica (Vol. 3 de 4)",
+   "volumes": [
+    3
+   ],
+   "preco": 181.71,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6554484973"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Thorgal: Série Clássica (Vol. 3 de 4)",
    "volumes": [
@@ -130,18 +130,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/thorgal-3---serie-classica-lv559131/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Thorgal: Série Clássica (Vol. 3 de 4)",
-   "volumes": [
-    3
-   ],
-   "preco": 181.71,
-   "preco_lista": 209.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6554484973"
   },
   {
    "loja": "Mercado Livre",
