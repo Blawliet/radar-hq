@@ -1,6 +1,6 @@
 {
  "serie": "Blade: A Lâmina do Imortal",
- "quando": "2026-12-26 11:41",
+ "quando": "2026-12-27 11:52",
  "achados": [
   {
    "loja": "Enjoei",
@@ -40,8 +40,20 @@
   },
   {
    "loja": "Enjoei",
+   "titulo": "mangá blade a lâmina do imortal volume 1",
+   "preco": 55.0,
+   "volumes": [
+    1
+   ],
+   "volumes_txt": "1",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/manga-blade-a-lamina-do-imortal-volume-1-148260842"
+  },
+  {
+   "loja": "Enjoei",
    "titulo": "coleção mangá blade a lâmina do imortal 1 ao 10",
-   "preco": 103.0,
+   "preco": 98.0,
    "volumes": [
     1,
     2,
@@ -498,7 +510,7 @@
   {
    "loja": "Enjoei",
    "titulo": "patins bladerunner formula 82w 39",
-   "preco": 186.0,
+   "preco": 180.0,
    "volumes": [
     39
    ],
@@ -509,13 +521,16 @@
   },
   {
    "loja": "Enjoei",
-   "titulo": "coleção mangá blade a lâmina do imortal completa",
-   "preco": 246.0,
-   "volumes": [],
-   "volumes_txt": "coleção completa",
+   "titulo": "patins inline bladerunner pro 78 39/40",
+   "preco": 282.0,
+   "volumes": [
+    39,
+    40
+   ],
+   "volumes_txt": "39, 40",
    "novo": false,
    "uf": "",
-   "url": "https://www.enjoei.com.br/p/colecao-manga-blade-a-lamina-do-imortal-completa-156256421"
+   "url": "https://www.enjoei.com.br/p/patins-inline-bladerunner-pro-78-39-40-153783172"
   }
  ]
 }

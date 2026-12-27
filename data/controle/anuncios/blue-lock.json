@@ -1,6 +1,6 @@
 {
  "serie": "Blue Lock",
- "quando": "2026-12-26 11:33",
+ "quando": "2026-12-27 11:44",
  "achados": [
   {
    "loja": "Enjoei",
@@ -65,6 +65,22 @@
   },
   {
    "loja": "Enjoei",
+   "titulo": "coleção mangá blue lock volumes 1 ao 5",
+   "preco": 135.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "volumes_txt": "1 a 5",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/colecao-manga-blue-lock-volumes-1-ao-5-157507210"
+  },
+  {
+   "loja": "Enjoei",
    "titulo": "coleção mangá blue lock volumes 1 a 5",
    "preco": 350.0,
    "volumes": [
@@ -82,7 +98,7 @@
   {
    "loja": "Enjoei",
    "titulo": "coleção mangá blue lock 1 ao 34",
-   "preco": 1000.0,
+   "preco": 970.0,
    "volumes": [
     1,
     2,
@@ -143,14 +159,14 @@
   {
    "loja": "Enjoei",
    "titulo": "mangá blue lock volume 3 muneyuki kaneshiro",
-   "preco": 26.0,
+   "preco": 27.0,
    "volumes": [
     3
    ],
    "volumes_txt": "3",
    "novo": false,
    "uf": "",
-   "url": "https://www.enjoei.com.br/p/manga-blue-lock-volume-3-muneyuki-kaneshiro-156282705"
+   "url": "https://www.enjoei.com.br/p/manga-blue-lock-volume-3-muneyuki-kaneshiro-157518371"
   },
   {
    "loja": "Enjoei",
@@ -178,20 +194,21 @@
   },
   {
    "loja": "Enjoei",
-   "titulo": "mangá blue lock volume 5",
-   "preco": 32.0,
+   "titulo": "mangá blue lock volumes 5 e 6",
+   "preco": 58.0,
    "volumes": [
-    5
+    5,
+    6
    ],
-   "volumes_txt": "5",
+   "volumes_txt": "5, 6",
    "novo": false,
    "uf": "",
-   "url": "https://www.enjoei.com.br/p/manga-blue-lock-volume-5-154394740"
+   "url": "https://www.enjoei.com.br/p/manga-blue-lock-volumes-5-e-6-157508005"
   },
   {
    "loja": "Enjoei",
    "titulo": "mangá blue lock: 7",
-   "preco": 23.0,
+   "preco": 22.0,
    "volumes": [
     7
    ],
@@ -267,19 +284,6 @@
   },
   {
    "loja": "Enjoei",
-   "titulo": "mangá blue lock volumes 25 e 35",
-   "preco": 70.0,
-   "volumes": [
-    25,
-    35
-   ],
-   "volumes_txt": "25, 35",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/manga-blue-lock-volumes-25-e-35-156746653"
-  },
-  {
-   "loja": "Enjoei",
    "titulo": "mangá blue lock volume 29 panini",
    "preco": 125.0,
    "volumes": [
@@ -293,7 +297,7 @@
   {
    "loja": "Enjoei",
    "titulo": "mangá blue lock volumes 30 31 e 32",
-   "preco": 125.0,
+   "preco": 250.0,
    "volumes": [
     30,
     31,
@@ -356,7 +360,7 @@
   {
    "loja": "Enjoei",
    "titulo": "mangá blue lock volume 35",
-   "preco": 58.0,
+   "preco": 56.0,
    "volumes": [
     35
    ],
