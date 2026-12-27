@@ -1,6 +1,6 @@
 {
  "serie": "Citrus",
- "quando": "2026-12-26 10:59",
+ "quando": "2026-12-27 11:10",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -36,18 +36,6 @@
    "url": "https://tavernadorei.com.br/products/citrus-volume-01"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Citrus - Volume 01",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/858362240X"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Citrus - volume 01 - Saburouta - NewPOP - Capa Mole",
    "volumes": [
@@ -80,7 +68,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8583622809"
   },
   {
