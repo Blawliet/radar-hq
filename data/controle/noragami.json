@@ -1,6 +1,6 @@
 {
  "serie": "Noragami",
- "quando": "2026-12-27 10:37",
+ "quando": "2026-12-28 13:59",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -73,11 +73,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Dragon Ball Super #01",
+   "titulo": "Bleach Remix #01",
    "volumes": [
     1
    ],
-   "preco": 47.9,
+   "preco": 69.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -92,7 +92,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/8542604342"
   },
   {
@@ -118,6 +118,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--0214005032/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Noragami vol. 2",
+   "volumes": [
+    2
+   ],
+   "preco": 26.48,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/noragami-vol-2-adachitoka-9788542604597"
   },
   {
    "loja": "Taverna do Rei",
@@ -154,18 +166,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB19232198"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Noragami vol. 2",
-   "volumes": [
-    2
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/noragami-vol-2-adachitoka-9788542604597"
   },
   {
    "loja": "Rika Comic Shop",
@@ -281,7 +281,7 @@
    "volumes": [
     4
    ],
-   "preco": 28.85,
+   "preco": 29.9,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -573,7 +573,7 @@
    "volumes": [
     8
    ],
-   "preco": 28.96,
+   "preco": 29.9,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1116,7 +1116,7 @@
    "preco": 36.5,
    "preco_lista": 36.5,
    "disponivel": true,
-   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/noragami--13--reimpressao--14009008/p"
   },
   {
@@ -1401,7 +1401,7 @@
    "volumes": [
     17
    ],
-   "preco": 28.96,
+   "preco": 29.9,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1540,18 +1540,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19213534"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Noragami vol. 20",
-   "volumes": [
-    20
-   ],
-   "preco": 34.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/noragami-vol-20-adachitoka-9788542624892"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Noragami - Vol.20",
    "volumes": [
@@ -1586,6 +1574,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB68177851"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Noragami vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/noragami-vol-20-adachitoka-9788542624892"
   },
   {
    "loja": "Comix Book Shop",
@@ -1829,11 +1829,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     26
    ],
-   "preco": 47.4,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1889,7 +1889,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     27
    ],
