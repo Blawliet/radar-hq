@@ -1,6 +1,6 @@
 {
  "serie": "Fullmetal Alchemist (JBC)",
- "quando": "2026-12-27 11:23",
+ "quando": "2026-12-28 14:46",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -60,18 +60,6 @@
    "url": "https://www.amazon.com.br/dp/8545701926"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Fullmetal alchemist - especial - vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 32.62,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - New York",
-   "url": "https://leitura.com.br/produto/fullmetal-alchemist-especial-vol-1-hiromu-arakawa-9788545701927"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "FullMetal Alchemist Especial (Nova Edição) nº 01",
    "volumes": [
@@ -106,19 +94,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/livro-manga---fullmetal-alchemist---vol--01---edicao-especial---jbc-1003309722/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit 2 Mangás Fullmetal Alchemist Especial Vol. 1 e 2 - Hiromu Arakawa (JBC)",
-   "volumes": [
-    1,
-    2
-   ],
-   "preco": 67.35,
-   "preco_lista": 70.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HS8ZHG3X"
   },
   {
    "loja": "Rika Comic Shop",
@@ -232,6 +207,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB72038925"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Fullmetal alchemist - especial - vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/fullmetal-alchemist-especial-vol-1-hiromu-arakawa-9788545701927"
   }
  ]
 }
