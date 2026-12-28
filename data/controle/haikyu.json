@@ -1,6 +1,6 @@
 {
  "serie": "Haikyu!! (Big)",
- "quando": "2026-12-27 11:28",
+ "quando": "2026-12-28 14:59",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,6 +23,18 @@
   "Mundos Infinitos"
  ],
  "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 01 - Big",
+   "volumes": [
+    1
+   ],
+   "preco": 46.45,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555941294"
+  },
   {
    "loja": "Leitura",
    "titulo": "Haikyu! vol. 01 - big",
@@ -48,31 +60,6 @@
    "url": "https://www.amazon.com.br/dp/B099BQPWZM"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit 2 Mangás Haikyu!! Big Vol. 1 e 2 - Haruichi Furudate (JBC)",
-   "volumes": [
-    1,
-    2
-   ],
-   "preco": 111.05,
-   "preco_lista": 116.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HS91DJLT"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Haikyu!! Vol. 01 - Big",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HNTCMPNJ"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Kit Mangás Haikyu!! Big - Vol. 1 Ao 5",
    "volumes": [
@@ -87,6 +74,20 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB69554335"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Kit 3 Mangás Haikyu!! - Big Volumes 01 Ao 03 | Por Haruichi Furudate, Editorial Jbc",
+   "volumes": [
+    1,
+    2,
+    3
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB74954035"
   },
   {
    "loja": "Mercado Livre",
@@ -109,7 +110,7 @@
    "volumes": [
     17
    ],
-   "preco": 48.9,
+   "preco": 46.45,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -136,8 +137,20 @@
    "preco": 32.9,
    "preco_lista": 69.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0GHPD1V81"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 18 - Big",
+   "volumes": [
+    18
+   ],
+   "preco": 42.57,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555949686"
   },
   {
    "loja": "Leitura",
@@ -162,18 +175,6 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0GHPTKCPW"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Haikyu!! Vol. 18 - Big",
-   "volumes": [
-    18
-   ],
-   "preco": 42.57,
-   "preco_lista": 69.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6555949686"
   },
   {
    "loja": "Amazon Brasil",
@@ -229,7 +230,7 @@
    "volumes": [
     20
    ],
-   "preco": 49.29,
+   "preco": 51.27,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -258,6 +259,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB68668041"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 21 - BIG",
+   "volumes": [
+    21
+   ],
+   "preco": 46.45,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545717164"
   },
   {
    "loja": "Leitura",
@@ -294,18 +307,6 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0HPGTC5NL"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Haikyu!! Vol. 21 - BIG",
-   "volumes": [
-    21
-   ],
-   "preco": 46.45,
-   "preco_lista": 69.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8545717164"
   },
   {
    "loja": "Amazon Brasil",
