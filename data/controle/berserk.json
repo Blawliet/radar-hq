@@ -1,6 +1,6 @@
 {
  "serie": "Berserk (Edição de Luxo)",
- "quando": "2026-12-27 11:25",
+ "quando": "2026-12-28 14:51",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,18 +24,6 @@
  ],
  "achados": [
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Berserk vol. 1: edição de luxo",
-   "volumes": [
-    1
-   ],
-   "preco": 25.24,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542617096"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Berserk 1 - Edição De Luxo",
    "volumes": [
@@ -46,30 +34,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/berserk-1---edicao-de-luxo-lv476095/p"
-  },
-  {
-   "loja": "Comix Book Shop",
-   "titulo": "Berserk - Edição De Luxo - 01",
-   "volumes": [
-    1
-   ],
-   "preco": 40.41,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/berserk-edic-o-de-luxo-01-relancamento.html"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Berserk - Edição De Luxo Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 44.9,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/berserk-edicao-de-luxo-vol-1-amaxs001r8"
   },
   {
    "loja": "Ri Happy",
@@ -96,18 +60,6 @@
    "url": "https://tavernadorei.com.br/products/berserk-vol-01"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Berserk - Edição de Luxo - Volume 01",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B082DVRX9X"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Berserk - Edição De Luxo Vol. 1",
    "volumes": [
@@ -118,18 +70,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB72947973"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Berserk - edição de luxo vol. 42",
-   "volumes": [
-    42
-   ],
-   "preco": 33.2,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525916240"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -144,18 +84,6 @@
    "url": "https://www.livrariascuritiba.com.br/berserk-42---edicao-de-luxo-lv516232/p"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Berserk - Edição De Luxo Vol. 42",
-   "volumes": [
-    42
-   ],
-   "preco": 35.92,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/berserk-edicao-de-luxo-vol-42-amaxs042r2"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Berserk - edição de luxo vol. 42",
    "volumes": [
@@ -166,18 +94,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
    "url": "https://leitura.com.br/produto/berserk-edicao-de-luxo-vol-42-miura-kentaro-9786525916248"
-  },
-  {
-   "loja": "Comix Book Shop",
-   "titulo": "Berserk Edição De Luxo nº 042",
-   "volumes": [
-    42
-   ],
-   "preco": 40.41,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/berserk-edic-o-de-luxo-n-042.html"
   },
   {
    "loja": "Ri Happy",
@@ -228,30 +144,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB79077797"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Berserk - Edição De Luxo Vol. 43",
-   "volumes": [
-    43
-   ],
-   "preco": 47.9,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
-   "url": "https://panini.com.br/berserk-edicao-de-luxo-vol-43"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Berserk - edição de luxo vol. 43",
-   "volumes": [
-    43
-   ],
-   "preco": 47.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6562529344"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Berserk 43 - Edição De Luxo",
    "volumes": [
@@ -274,18 +166,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/box-especial-berserk-43---edicao-de-luxo-lv560523/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Berserk - edição de luxo vol. 43 - box especial",
-   "volumes": [
-    43
-   ],
-   "preco": 199.9,
-   "preco_lista": 33.35,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6562529336"
   },
   {
    "loja": "Mercado Livre",
