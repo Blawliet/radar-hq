@@ -1,6 +1,6 @@
 {
  "serie": "O Espetacular Homem-Aranha: Edição Definitiva",
- "quando": "2026-12-27 10:52",
+ "quando": "2026-12-28 14:14",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -154,18 +154,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB72936768"
-  },
-  {
-   "loja": "Mercado Livre",
-   "titulo": "O espetacular Homem-Aranha: Edição definitiva vol. 2 - Lee, Stan - Panini - Capa Dura",
-   "volumes": [
-    2
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB57422915"
   },
   {
    "loja": "Leitura",
@@ -348,18 +336,6 @@
    "url": "https://www.amazon.com.br/dp/6559602222"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "O espetacular homem-aranha vol. 6: edição definitiva",
-   "volumes": [
-    6
-   ],
-   "preco": 189.5,
-   "preco_lista": 199.98,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559608727"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "O Espetacular Homem-Aranha Edição Definitiva Vol. 6",
    "volumes": [
@@ -382,6 +358,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/o-espetacular-homem-aranha-edicao-definitiva-vol-6"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O espetacular homem-aranha vol. 6: edição definitiva",
+   "volumes": [
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6559608727"
   },
   {
    "loja": "Mercado Livre",
@@ -924,6 +912,18 @@
    "url": "https://leitura.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol-16-bill-mantlo-9786525944012"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "O Espetacular Homem-Aranha Edição Definitiva Vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 201.62,
+   "preco_lista": 212.72,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525953596"
+  },
+  {
    "loja": "Comic Boom",
    "titulo": "O Espetacular Homem-Aranha Edição Definitiva Vol. 17",
    "volumes": [
@@ -958,18 +958,6 @@
    "disponivel": false,
    "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/o-espetacular-homem-aranha-edicao-definitiva-vol-17"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "O Espetacular Homem-Aranha Edição Definitiva Vol. 17",
-   "volumes": [
-    17
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem preço",
-   "url": "https://www.amazon.com.br/dp/6525953596"
   },
   {
    "loja": "Mercado Livre",
