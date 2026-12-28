@@ -1,6 +1,6 @@
 {
  "serie": "Old Boy",
- "quando": "2026-12-27 11:26",
+ "quando": "2026-12-28 14:50",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -60,18 +60,6 @@
    "url": "https://www.comix.com.br/old-boy-manga-volume-1-de-3.html"
   },
   {
-   "loja": "Comix Zone",
-   "titulo": "Old Boy vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 129.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo is_in_stock | botão de compra ativo + JSON-LD instock",
-   "url": "https://comixzone.com.br/produto/old-boy-vol-1/"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Old Boy nº 01",
    "volumes": [
@@ -99,18 +87,6 @@
    "url": "https://tavernadorei.com.br/products/pack-old-boy-vols-1-ao-4"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "I Am One My First Scribble Book for Boys: Gifts for a 1 year old boy - 1 Year Old Boy Gifts - One Year Old Books For Boys - Happy Birthday Book For 1 Year Old -Books For 1 Year Old",
-   "volumes": [
-    1
-   ],
-   "preco": 116.57,
-   "preco_lista": 38.87,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B0C2SFPQ9F"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Old Boy - Vol.01",
    "volumes": [
@@ -131,22 +107,8 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B07WKKD7NY"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Old Boy Vol. 3 + Old Boy Vol. 1 + Old Boy Vol. 2",
-   "volumes": [
-    1,
-    2,
-    3
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HM986X4Z"
   },
   {
    "loja": "Mercado Livre",
