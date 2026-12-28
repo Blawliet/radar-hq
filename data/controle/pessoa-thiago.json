@@ -1,6 +1,6 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-27 10:59",
+ "quando": "2026-12-28 14:21",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -1138,9 +1138,9 @@
   {
    "item": "coringa-o-mundo",
    "loja": "Mirane Comics",
-   "titulo": "Boa Noite Punpun #01",
+   "titulo": "O cão que guarda as estrelas #volume unico",
    "volume": null,
-   "preco": 69.9,
+   "preco": 49.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1317,7 +1317,7 @@
    "titulo": "O Eternauta - Segunda Parte (Edição definitiva)",
    "volume": null,
    "preco": 89.9,
-   "preco_lista": 159.9,
+   "preco_lista": null,
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6554482539"
@@ -1349,7 +1349,7 @@
    "loja": "Amazon Brasil",
    "titulo": "O Fantasma - A Fase Dc comics Completa",
    "volume": null,
-   "preco": 181.91,
+   "preco": 222.21,
    "preco_lista": 259.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1426,7 +1426,7 @@
    "loja": "Amazon Brasil",
    "titulo": "As Guerras de Lucas – Episódio 2",
    "volume": 2,
-   "preco": 83.03,
+   "preco": 83.35,
    "preco_lista": 149.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1935,7 +1935,7 @@
    "preco": 78.99,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PR/Cascavel - Catuai Cascavel",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PR/Foz do Iguaçu - JL Cataratas",
    "url": "https://leitura.com.br/produto/superman-o-mundo-jurgens-dan-9786525937687"
   },
   {
@@ -2127,14 +2127,25 @@
   },
   {
    "item": "tmnt-anos-perdidos",
-   "loja": "Pipoca & Nanquim",
+   "loja": "Mirane Comics",
+   "titulo": "Heróis DC: Do Brasil Para O Mundo (PRÉ-VENDA) DEZEMBRO 2026",
+   "volume": null,
+   "preco": 69.3,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/tartarugas-ninja-o-ultimo-ronin-anos-perdidos-1vhtl/"
+  },
+  {
+   "item": "tmnt-anos-perdidos",
+   "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: O Último Ronin – Anos Perdidos",
    "volume": null,
-   "preco": 119.9,
-   "preco_lista": 119.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://pipocaenanquim.com.br/tartarugas-ninja-o-ultimo-ronin-anos-perdidos.html"
+   "preco": 69.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6554481060"
   },
   {
    "item": "tmnt-anos-perdidos",
@@ -2146,17 +2157,6 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0DJDFX8G1"
-  },
-  {
-   "item": "tmnt-anos-perdidos",
-   "loja": "Mirane Comics",
-   "titulo": "Tartarugas Ninja: O Último Ronin II - Re-evolução",
-   "volume": null,
-   "preco": 124.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/tartarugas-ninja-o-ultimo-ronin-anos-perdidos-1vhtl/"
   },
   {
    "item": "tmnt-classico",
@@ -2262,7 +2262,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: O Último Ronin II - Re-evolução",
    "volume": null,
-   "preco": 83.99,
+   "preco": 84.62,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
