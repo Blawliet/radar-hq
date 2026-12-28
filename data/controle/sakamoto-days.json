@@ -1,6 +1,6 @@
 {
  "serie": "Sakamoto Days",
- "quando": "2026-12-27 11:03",
+ "quando": "2026-12-28 14:26",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -44,7 +44,7 @@
    "preco": 28.4,
    "preco_lista": 28.4,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/sakamoto-days--01-14009550/p"
   },
   {
@@ -213,7 +213,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Bleach Remix #01",
+   "titulo": "Death Note - Black Edition #01",
    "volumes": [
     1
    ],
@@ -321,11 +321,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     2
    ],
-   "preco": 44.6,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -565,7 +565,7 @@
    "volumes": [
     5
    ],
-   "preco": 30.7,
+   "preco": 29.16,
    "preco_lista": 43.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -980,18 +980,6 @@
    "url": "https://tavernadorei.com.br/products/sakamoto-days-vol-08"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Sakamoto Days 09 + Sakamoto Days 10 + Sakamoto Days 08",
-   "volumes": [
-    8
-   ],
-   "preco": 118.56,
-   "preco_lista": 124.8,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9NPLKG"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Sakamoto Days 09",
    "volumes": [
@@ -1292,6 +1280,18 @@
    "url": "https://tavernadorei.com.br/products/sakamoto-days-vol-11"
   },
   {
+   "loja": "Mirane Comics",
+   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    11
+   ],
+   "preco": 42.7,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/sakamoto-days-11/"
+  },
+  {
    "loja": "Amora Bookstore",
    "titulo": "Sakamoto days 11",
    "volumes": [
@@ -1302,18 +1302,6 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/sakamoto-days-11/"
-  },
-  {
-   "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
-   "volumes": [
-    11
-   ],
-   "preco": 45.5,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/sakamoto-days-11/"
   },
   {
    "loja": "Leitura",
@@ -1521,11 +1509,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     13
    ],
-   "preco": 44.6,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1665,11 +1653,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     14
    ],
-   "preco": 42.7,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1938,18 +1926,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/sakamoto-days-17"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Sakamoto Days 19 + Sakamoto Days 18 + Sakamoto Days 17",
-   "volumes": [
-    17
-   ],
-   "preco": 123.86,
-   "preco_lista": 130.38,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9GSLWG"
   },
   {
    "loja": "Loja Panini",
