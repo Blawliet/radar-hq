@@ -1,6 +1,6 @@
 {
  "serie": "Spawn (mensal)",
- "quando": "2026-12-27 10:37",
+ "quando": "2026-12-28 13:59",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -197,7 +197,7 @@
   },
   {
    "loja": "Mercado Livre",
-   "titulo": "Spawn 1 - Edição Comemorativa De 35 Anos",
+   "titulo": "Spawn vol. 01 - McFarlane, Todd - Panini - Capa Mole",
    "volumes": [
     1
    ],
@@ -205,21 +205,7 @@
    "preco_lista": null,
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB88706233"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Spawn Vol. 11 + Spawn Vol. 09 + Spawn Vol. 10",
-   "volumes": [
-    9,
-    10,
-    11
-   ],
-   "preco": 101.27,
-   "preco_lista": 106.6,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9G5QCW"
+   "url": "https://www.mercadolivre.com.br/p/MLB37214215"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -230,7 +216,7 @@
    "preco": 26.2,
    "preco_lista": 34.9,
    "disponivel": true,
-   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/spawn-11-lv544833/p"
   },
   {
@@ -258,18 +244,6 @@
    "url": "https://leitura.com.br/produto/spawn-vol-11-todd-mcfarlane-9786555167412"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn Vol. 11",
-   "volumes": [
-    11
-   ],
-   "preco": 33.68,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555167416"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Spawn Vol. 11",
    "volumes": [
@@ -280,6 +254,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/spawn-vol-11"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn Vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 34.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555167416"
   },
   {
    "loja": "Comic Boom",
@@ -304,6 +290,18 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0060MO2P6"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Spawn Vol. 11 - McFarlane, Todd - Panini - Capa Mole",
+   "volumes": [
+    11
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB72137114"
   },
   {
    "loja": "Mercado Livre",
@@ -580,18 +578,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Spawn Origins, Band 18 (German Edition)",
-   "volumes": [
-    18
-   ],
-   "preco": 189.9,
-   "preco_lista": 1182.0,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma alemao)",
-   "url": "https://www.amazon.com.br/dp/B09BJZNR9F"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Spawn #18 : Reflections Part Three (Image Comics)",
    "volumes": [
     18
@@ -697,18 +683,6 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma frances)",
    "url": "https://www.amazon.com.br/dp/B003A5HTOW"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn No. 25",
-   "volumes": [
-    25
-   ],
-   "preco": 545.68,
-   "preco_lista": 574.4,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B002USXQT2"
   },
   {
    "loja": "Amazon Brasil",
