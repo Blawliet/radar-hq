@@ -1,19 +1,7 @@
 {
  "serie": "Fullmetal Alchemist (JBC)",
- "quando": "2026-12-27 11:51",
+ "quando": "2026-12-28 15:28",
  "achados": [
-  {
-   "loja": "Enjoei",
-   "titulo": "livro fullmetal alchemist 01 hiromu arakawa",
-   "preco": 11.0,
-   "volumes": [
-    1
-   ],
-   "volumes_txt": "1",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/livro-fullmetal-alchemist-01-hiromu-arakawa-156082125"
-  },
   {
    "loja": "Enjoei",
    "titulo": "fullmetal alchemist - especial - vol. 1, de arakawa, hiromu.",
@@ -136,6 +124,19 @@
    "url": "https://www.enjoei.com.br/p/manga-fullmetal-alchemist-volume-1-hiromu-arakawa-156600065"
   },
   {
+   "loja": "OLX",
+   "titulo": "Fullmetal Alchemist Vol. 1 e 17",
+   "preco": 40.0,
+   "volumes": [
+    1,
+    17
+   ],
+   "volumes_txt": "1, 17",
+   "novo": false,
+   "uf": "RJ",
+   "url": "https://rj.olx.com.br/rio-de-janeiro-e-regiao/livros-e-revistas/fullmetal-alchemist-vol-1-e-17-1549881665"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "mangá fullmetal alchemist vol 01 edição especial jbc novo",
    "preco": 42.0,
@@ -163,19 +164,6 @@
   },
   {
    "loja": "Enjoei",
-   "titulo": "mangá fullmetal alchemist 3 em 1 hiromu arakawa",
-   "preco": 67.0,
-   "volumes": [
-    1,
-    3
-   ],
-   "volumes_txt": "1, 3",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/manga-fullmetal-alchemist-3-em-1-hiromu-arakawa-156338971"
-  },
-  {
-   "loja": "Enjoei",
    "titulo": "mangá fullmetal alchemist volumes 1 a 6 hiromu arakawa editora jbc",
    "preco": 118.0,
    "volumes": [
@@ -190,6 +178,26 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/manga-fullmetal-alchemist-volumes-1-a-6-hiromu-arakawa-editora-jbc-156514627"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Fullmetal alchemist 1 ao 9",
+   "preco": 150.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "volumes_txt": "1 a 9",
+   "novo": false,
+   "uf": "SC",
+   "url": "https://sc.olx.com.br/norte-de-santa-catarina/livros-e-revistas/fullmetal-alchemist-1-ao-9-1543573274"
   },
   {
    "loja": "Enjoei",
@@ -239,9 +247,133 @@
    "url": "https://www.enjoei.com.br/p/fullmetal-alchemist-especial-vol-1-ao-16-falta-vol-15-118765009"
   },
   {
+   "loja": "OLX",
+   "titulo": "Lote Mangá Fullmetal Alchemist - Edição Especial - Volumes 1 ao 13 (Sequência sem pulos)",
+   "preco": 320.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "volumes_txt": "1 a 13",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/lote-manga-fullmetal-alchemist-edicao-especial-volumes-1-ao-13-sequencia-sem-pulos-1563770574"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Coleção FULLMETAL ALCHEMIST (1 a 20)",
+   "preco": 400.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "volumes_txt": "1 a 20",
+   "novo": false,
+   "uf": "DF",
+   "url": "https://df.olx.com.br/distrito-federal-e-regiao/livros-e-revistas/colecao-fullmetal-alchemist-1-a-20-1563817706"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Fullmetal Alchemist Especial - mangá vol 1 ao 20 usado",
+   "preco": 540.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "volumes_txt": "1 a 20",
+   "novo": false,
+   "uf": "PE",
+   "url": "https://pe.olx.com.br/grande-recife/livros-e-revistas/fullmetal-alchemist-especial-manga-vol-1-ao-20-usado-1552680730"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Fullmetal Alchemist completo vol. 1 ao 27",
+   "preco": 650.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "volumes_txt": "1 a 27",
+   "novo": false,
+   "uf": "PR",
+   "url": "https://pr.olx.com.br/regiao-de-curitiba-e-paranagua/livros-e-revistas/fullmetal-alchemist-completo-vol-1-ao-27-1551575337"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "coleção mangá fullmetal alchemist 1 ao 54",
-   "preco": 706.0,
+   "preco": 684.0,
    "volumes": [
     1
    ],
@@ -249,6 +381,44 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/colecao-manga-fullmetal-alchemist-1-ao-54-155439065"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Fullmetal Alchemist completo 1 ao 27 em ótimo estado.",
+   "preco": 750.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "volumes_txt": "1 a 27",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/fullmetal-alchemist-completo-1-ao-27-em-otimo-estado-1219262652"
   },
   {
    "loja": "Enjoei",
@@ -288,6 +458,44 @@
    "url": "https://www.enjoei.com.br/p/colecao-manga-fullmetal-alchemist-vol-1-ao-26-154617783"
   },
   {
+   "loja": "OLX",
+   "titulo": "Fullmetal Alchemist coleção completa volumes 1 a 27 JBC",
+   "preco": 829.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "volumes_txt": "1 a 27",
+   "novo": false,
+   "uf": "SE",
+   "url": "https://se.olx.com.br/sergipe/livros-e-revistas/fullmetal-alchemist-colecao-completa-volumes-1-a-27-jbc-1564046132"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "mangá fullmetal alchemist volume 2 hiromu arakawa",
    "preco": 15.0,
@@ -324,6 +532,32 @@
    "url": "https://www.enjoei.com.br/p/lote-2-quadrinhos-marvel-97-e-fullmetal-alchemist-152496650"
   },
   {
+   "loja": "OLX",
+   "titulo": "2 Coleções Mangás Fullmetal Alchemist (Versão Meio-Tanko e Especial)",
+   "preco": 2999.0,
+   "volumes": [
+    2
+   ],
+   "volumes_txt": "2",
+   "novo": false,
+   "uf": "GO",
+   "url": "https://go.olx.com.br/regiao-de-rio-verde-e-caldas-novas/livros-e-revistas/2-colecoes-mangas-fullmetal-alchemist-versao-meio-tanko-e-especial-1526938855"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Lote 9 Mangás Fullmetal Alchemist (04 ao 06 + 08 ao 13) - JBC",
+   "preco": 190.0,
+   "volumes": [
+    4,
+    5,
+    6
+   ],
+   "volumes_txt": "4 a 6",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/regiao-de-sorocaba/livros-e-revistas/lote-9-mangas-fullmetal-alchemist-04-ao-06-08-ao-13-jbc-1543632126"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "manga fullmetal alchemist volume 5 jbc",
    "preco": 22.0,
@@ -347,6 +581,42 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/fullmetal-alchemist-manga-especial-volumes-5-e-6-hiromu-arakawa-119880583"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Fullmetal alchemist vol 06",
+   "preco": 10.0,
+   "volumes": [
+    6
+   ],
+   "volumes_txt": "6",
+   "novo": false,
+   "uf": "PR",
+   "url": "https://pr.olx.com.br/regiao-de-maringa/livros-e-revistas/fullmetal-alchemist-vol-06-1559034213"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Fullmetal alchemist vol 07",
+   "preco": 10.0,
+   "volumes": [
+    7
+   ],
+   "volumes_txt": "7",
+   "novo": false,
+   "uf": "PR",
+   "url": "https://pr.olx.com.br/regiao-de-maringa/livros-e-revistas/fullmetal-alchemist-vol-07-1559034362"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Fullmetal alchemist vol 08",
+   "preco": 10.0,
+   "volumes": [
+    8
+   ],
+   "volumes_txt": "8",
+   "novo": false,
+   "uf": "PR",
+   "url": "https://pr.olx.com.br/regiao-de-maringa/livros-e-revistas/fullmetal-alchemist-vol-08-1559034563"
   },
   {
    "loja": "Enjoei",
@@ -398,6 +668,18 @@
   },
   {
    "loja": "Enjoei",
+   "titulo": "mangá fullmetal alchemist vol 8 *lacrado*",
+   "preco": 50.0,
+   "volumes": [
+    8
+   ],
+   "volumes_txt": "8",
+   "novo": true,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/manga-fullmetal-alchemist-vol-8-lacrado-153983923"
+  },
+  {
+   "loja": "Enjoei",
    "titulo": "mangá fullmetal alchemist volume 9",
    "preco": 30.0,
    "volumes": [
@@ -421,6 +703,21 @@
    "url": "https://www.enjoei.com.br/p/fullmetal-alchemist-volume-9-146719566"
   },
   {
+   "loja": "OLX",
+   "titulo": "Fullmetal alchemist - Coleção JBC 2007 - Vol. 9, 15, 20, 31-53",
+   "preco": 450.0,
+   "volumes": [
+    9,
+    15,
+    20,
+    31
+   ],
+   "volumes_txt": "9, 15, 20, 31",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/fullmetal-alchemist-colecao-jbc-2007-vol-9-15-20-31-53-1561853126"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "manga fullmetal alchemist volume 12",
    "preco": 15.0,
@@ -431,6 +728,18 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/manga-fullmetal-alchemist-volume-12-139431426"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Fullmetal alchemist vol 12",
+   "preco": 15.0,
+   "volumes": [
+    12
+   ],
+   "volumes_txt": "12",
+   "novo": false,
+   "uf": "PR",
+   "url": "https://pr.olx.com.br/regiao-de-maringa/livros-e-revistas/fullmetal-alchemist-vol-12-1559034770"
   },
   {
    "loja": "Enjoei",
@@ -445,6 +754,18 @@
    "url": "https://www.enjoei.com.br/p/livro-fullmetal-alchemist-especial-vol-14-hiromu-arakawa-153955879"
   },
   {
+   "loja": "OLX",
+   "titulo": "Fullmetal alchemist 17",
+   "preco": 15.0,
+   "volumes": [
+    17
+   ],
+   "volumes_txt": "17",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/fullmetal-alchemist-17-1563873611"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "mangá fullmetal alchemist volume 19 hiromu arakawa",
    "preco": 26.0,
@@ -455,6 +776,18 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/manga-fullmetal-alchemist-volume-19-hiromu-arakawa-151894007"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Fullmetal Alchemist - Edição Especial de Aniversário de 20 anos",
+   "preco": 50.0,
+   "volumes": [
+    20
+   ],
+   "volumes_txt": "20",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/fullmetal-alchemist-edicao-especial-de-aniversario-de-20-anos-1557403358"
   },
   {
    "loja": "Enjoei",
@@ -469,14 +802,44 @@
    "url": "https://www.enjoei.com.br/p/manga-fullmetal-alchemist-n-26-lacrado-149733701"
   },
   {
-   "loja": "Enjoei",
-   "titulo": "mangá fullmetal alchemist coleção completa",
-   "preco": 688.0,
+   "loja": "OLX",
+   "titulo": "Fullmetal Alchemist Manga JBC Completo 27 Volumes",
+   "preco": 599.0,
    "volumes": [],
    "volumes_txt": "coleção completa",
    "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/manga-fullmetal-alchemist-colecao-completa-156351336"
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/regiao-de-sorocaba/livros-e-revistas/fullmetal-alchemist-manga-jbc-completo-27-volumes-1560371565"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Fullmetal Alchemist Coleção Completa mangá",
+   "preco": 620.0,
+   "volumes": [],
+   "volumes_txt": "coleção completa",
+   "novo": false,
+   "uf": "RS",
+   "url": "https://rs.olx.com.br/regioes-de-santa-maria-uruguaiana-e-cruz-alta/livros-e-revistas/fullmetal-alchemist-colecao-completa-manga-1559531789"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Fullmetal Alchemist (Coleção Completa)",
+   "preco": 699.0,
+   "volumes": [],
+   "volumes_txt": "coleção completa",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/regiao-de-ribeirao-preto/livros-e-revistas/fullmetal-alchemist-colecao-completa-1561507325"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Coleção completa FullMetal Alchemist",
+   "preco": 700.0,
+   "volumes": [],
+   "volumes_txt": "coleção completa",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/vale-do-paraiba-e-litoral-norte/livros-e-revistas/colecao-completa-fullmetal-alchemist-1551745622"
   },
   {
    "loja": "Enjoei",
@@ -487,6 +850,16 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/colecao-completa-fullmetal-alchemist-jbc-154444962"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Coleção Completa Fullmetal Alchemist Edição Especial",
+   "preco": 1200.0,
+   "volumes": [],
+   "volumes_txt": "coleção completa",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/colecao-completa-fullmetal-alchemist-edicao-especial-1562356633"
   },
   {
    "loja": "Enjoei",
