@@ -1,6 +1,6 @@
 {
  "serie": "We Never Learn",
- "quando": "2026-12-27 10:34",
+ "quando": "2026-12-28 13:55",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -65,7 +65,7 @@
    "volumes": [
     1
    ],
-   "preco": 32.71,
+   "preco": 33.9,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -452,7 +452,7 @@
    "preco": 33.9,
    "preco_lista": 33.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 99999 | API da loja confirma estoque e página sem avisos",
    "url": "https://secure.rihappy.com.br/we-never-learn-vol--6-1003208034/p"
   },
   {
@@ -743,7 +743,7 @@
    "volumes": [
     9
    ],
-   "preco": 16.95,
+   "preco": 19.0,
    "preco_lista": 33.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -932,18 +932,6 @@
    "url": "https://www.amazon.com.br/dp/B0HM9KWL9H"
   },
   {
-   "loja": "Mercado Livre",
-   "titulo": "We never learn vol. 10 - Tsutsui, Taishi - Panini - Capa Mole",
-   "volumes": [
-    10
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB19231858"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "We never learn vol. 11",
    "volumes": [
@@ -1126,18 +1114,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19233942"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "We never learn vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": 14.04,
-   "preco_lista": 33.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559605248"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "We Never Learn nº 13",
    "volumes": [
@@ -1174,6 +1150,18 @@
    "url": "https://www.rika.com.br/we-never-learn--13-14008577/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "We never learn vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 26.81,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559605248"
+  },
+  {
    "loja": "Comic Boom",
    "titulo": "We Never Learn #13",
    "volumes": [
@@ -1199,7 +1187,7 @@
   },
   {
    "loja": "Mercado Livre",
-   "titulo": "Livro We Never Learn 13 De Tsutsui Taishi Ivrea",
+   "titulo": "We never learn vol. 13 - Tsutsui, Taishi - Panini - Capa Mole",
    "volumes": [
     13
    ],
@@ -1207,7 +1195,7 @@
    "preco_lista": null,
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB70965728"
+   "url": "https://www.mercadolivre.com.br/p/MLB68541240"
   },
   {
    "loja": "Comix Book Shop",
@@ -1470,7 +1458,7 @@
    "preco": 47.0,
    "preco_lista": 47.0,
    "disponivel": true,
-   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/we-never-learn--17-14009039/p"
   },
   {
