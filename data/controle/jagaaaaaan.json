@@ -1,6 +1,6 @@
 {
  "serie": "Jagaaaaaan",
- "quando": "2026-12-27 11:04",
+ "quando": "2026-12-28 14:29",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -480,6 +480,18 @@
    "url": "https://amorabookstore.com.br/produto/jagaaan-11/"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Jagaaan vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 19.0,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559601927"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Jagaaan - 11",
    "volumes": [
@@ -514,18 +526,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/jagaaan-11-lv474190/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Jagaaan vol. 11",
-   "volumes": [
-    11
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559601927"
   },
   {
    "loja": "Taverna do Rei",
