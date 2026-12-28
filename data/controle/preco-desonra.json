@@ -1,6 +1,6 @@
 {
  "serie": "O Preço da Desonra",
- "quando": "2026-12-27 11:31",
+ "quando": "2026-12-28 14:57",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -84,30 +84,6 @@
    "url": "https://www.rika.com.br/preco-da-desonra--14007209/p"
   },
   {
-   "loja": "Pipoca & Nanquim",
-   "titulo": "O Preço da Desonra: Kubidai Hikiukenin",
-   "volumes": [
-    1
-   ],
-   "preco": 89.9,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://pipocaenanquim.com.br/o-preco-da-desonra-kubidai-hikiukenin.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "O Preço da Desonra. Kubidai Hikiukenin (Exclusivo Amazon)",
-   "volumes": [
-    1
-   ],
-   "preco": 49.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B07WDD9H34"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "O Preço da Desonra: Kubidai Hikiukenin (Mangá Volume Único)",
    "volumes": [
@@ -152,7 +128,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B08SJRB9H6"
   },
   {
