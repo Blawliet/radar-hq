@@ -1,6 +1,6 @@
 {
  "serie": "Spawn Origens",
- "quando": "2026-12-27 10:40",
+ "quando": "2026-12-28 14:01",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -109,11 +109,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Death Note - Black Edition #01",
+   "titulo": "Dragon Ball Super #01",
    "volumes": [
     1
    ],
-   "preco": 69.9,
+   "preco": 47.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -130,18 +130,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB71505856"
-  },
-  {
-   "loja": "Mercado Livre",
-   "titulo": "Spawn: origens vol. 01 - McFarlane, Todd - Panini - Capa Mole",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB37213693"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -401,7 +389,7 @@
    "volumes": [
     18
    ],
-   "preco": 37.4,
+   "preco": 35.53,
    "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -593,10 +581,10 @@
    "volumes": [
     20
    ],
-   "preco": 45.64,
+   "preco": 43.98,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Sorocaba - Iguatemi Esplanada",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
    "url": "https://leitura.com.br/produto/spawn-origens-vol-20-paco-medina-9786525953069"
   },
   {
@@ -1355,7 +1343,7 @@
     31
    ],
    "preco": 49.9,
-   "preco_lista": null,
+   "preco_lista": 3.05,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/656252475X"
