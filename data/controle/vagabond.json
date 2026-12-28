@@ -1,6 +1,6 @@
 {
  "serie": "Vagabond",
- "quando": "2026-12-27 11:21",
+ "quando": "2026-12-28 14:45",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -46,6 +46,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
    "url": "https://leitura.com.br/produto/vagabond-vol-1-takehiko-inoue-9788542603453"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Vagabond Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 42.24,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542603451"
   },
   {
    "loja": "Comix Book Shop",
@@ -117,18 +129,6 @@
    "url": "https://tavernadorei.com.br/products/vagabond-vol-01"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Vagabond Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 42.24,
-   "preco_lista": 47.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542603451"
-  },
-  {
    "loja": "Mirane Comics",
    "titulo": "One Punch Man #01",
    "volumes": [
@@ -139,6 +139,66 @@
    "disponivel": false,
    "motivo": "JSON-LD diz outofstock",
    "url": "https://miranecomics.com.br/produtos/vagabond-01/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Vagabond Coleção Completa - Volumes 1a37",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B089VJXGN6"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Vagabond Volume 1 (Mangá Conrad 2001)",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B08FBPN3R4"
   },
   {
    "loja": "Mercado Livre",
