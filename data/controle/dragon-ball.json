@@ -1,6 +1,6 @@
 {
  "serie": "Dragon Ball",
- "quando": "2026-12-27 11:21",
+ "quando": "2026-12-28 14:44",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -34,6 +34,38 @@
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/dragon-ball-gaiden-1-lv502766/p"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Box Dragon Ball Vols. 1 Ao 21",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "preco": 525.0,
+   "preco_lista": 750.0,
+   "disponivel": true,
+   "motivo": "Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/box-dragon-ball-vols-1-ao-21"
   },
   {
    "loja": "Amazon Brasil",
