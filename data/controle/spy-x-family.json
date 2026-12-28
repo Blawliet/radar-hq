@@ -1,6 +1,6 @@
 {
  "serie": "Spy x Family",
- "quando": "2026-12-27 10:55",
+ "quando": "2026-12-28 14:16",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -36,16 +36,16 @@
    "url": "https://www.rika.com.br/spy-x-family--01-14008483/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spy X Family Vol. 1",
+   "loja": "Amora Bookstore",
+   "titulo": "Spy x Family Semi-Novo 1",
    "volumes": [
     1
    ],
-   "preco": 40.37,
-   "preco_lista": 47.9,
+   "preco": 20.0,
+   "preco_lista": null,
    "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555123036"
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/spy-x-family-semi-novo-1/"
   },
   {
    "loja": "Leitura",
@@ -82,6 +82,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/spy-x-family-vol-01"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spy X Family Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 40.37,
+   "preco_lista": 47.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/6555123036"
   },
   {
    "loja": "Loja Panini",
@@ -165,18 +177,6 @@
    "url": "https://leitura.com.br/produto/spy-x-family-vol-4-tatsuya-endou-9786555127249"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spy x Family Vol. 4",
-   "volumes": [
-    4
-   ],
-   "preco": 42.65,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555127244"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Spy X Family - Vol.04",
    "volumes": [
@@ -213,6 +213,18 @@
    "url": "https://amorabookstore.com.br/produto/spy-x-family-4/"
   },
   {
+   "loja": "Amora Bookstore",
+   "titulo": "Spy x Family Semi-Novo 4",
+   "volumes": [
+    4
+   ],
+   "preco": 20.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/spy-x-family-semi-novo-4/"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Spy X Family 4",
    "volumes": [
@@ -223,6 +235,18 @@
    "disponivel": false,
    "motivo": "não entrega em São Paulo (só retirada em loja física)",
    "url": "https://www.livrariascuritiba.com.br/spy-x-family-4-lv472294/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spy x Family Vol. 4",
+   "volumes": [
+    4
+   ],
+   "preco": 42.65,
+   "preco_lista": 47.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555127244"
   },
   {
    "loja": "Mercado Livre",
@@ -261,18 +285,6 @@
    "url": "https://panini.com.br/spy-x-family-vol-5"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spy x Family Vol. 5",
-   "volumes": [
-    5
-   ],
-   "preco": 44.9,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559600955"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Spy x Family Vol. 5",
    "volumes": [
@@ -295,6 +307,30 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
    "url": "https://panini.com.br/spy-x-family-vol-5-aspfa005r5"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Spy x Family Semi-Novo 5",
+   "volumes": [
+    5
+   ],
+   "preco": 20.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/spy-x-family-semi-novo-5/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spy x Family Vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 42.65,
+   "preco_lista": 47.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/6559600955"
   },
   {
    "loja": "Taverna do Rei",
@@ -321,18 +357,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB71851709"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spy x Family Vol. 6",
-   "volumes": [
-    6
-   ],
-   "preco": 33.68,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559822761"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Spy x Family Vol. 6",
    "volumes": [
@@ -357,6 +381,30 @@
    "url": "https://panini.com.br/spy-x-family-vl-06"
   },
   {
+   "loja": "Amora Bookstore",
+   "titulo": "Spy x Family Semi-Novo 6",
+   "volumes": [
+    6
+   ],
+   "preco": 20.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/spy-x-family-semi-novo-6/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spy x Family Vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 44.9,
+   "preco_lista": 47.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/6559822761"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Spy X Family - Vol.06",
    "volumes": [
@@ -367,6 +415,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/spy-x-family-vol-06"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spy x Family Manga Volumes 1-6 Set, 6 Books",
+   "volumes": [
+    6
+   ],
+   "preco": 388.87,
+   "preco_lista": 55.57,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/B0HS1KN252"
   },
   {
    "loja": "Mercado Livre",
@@ -405,30 +465,6 @@
    "url": "https://leitura.com.br/produto/spy-x-family-vol-7-tatsuya-endou-9786559609284"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spy x family vol. 7",
-   "volumes": [
-    7
-   ],
-   "preco": 38.69,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559609286"
-  },
-  {
-   "loja": "Comix Book Shop",
-   "titulo": "Spy X Family nº 07",
-   "volumes": [
-    7
-   ],
-   "preco": 40.41,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/spy-x-family-n-07.html"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Spy X Family - Vol.07",
    "volumes": [
@@ -453,6 +489,18 @@
    "url": "https://secure.rihappy.com.br/livro-manga---spy-x-family---volume-07---panini-1003073101/p"
   },
   {
+   "loja": "Amora Bookstore",
+   "titulo": "Spy x Family Semi-Novo 7",
+   "volumes": [
+    7
+   ],
+   "preco": 20.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/spy-x-family-semi-novo-7/"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Spy X Family 7",
    "volumes": [
@@ -463,6 +511,18 @@
    "disponivel": false,
    "motivo": "não entrega em São Paulo (só retirada em loja física)",
    "url": "https://www.livrariascuritiba.com.br/spy-x-family-7-lv477619/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spy x family vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 40.16,
+   "preco_lista": 47.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559609286"
   },
   {
    "loja": "Mercado Livre",
@@ -525,6 +585,18 @@
    "url": "https://secure.rihappy.com.br/livro-manga---spy-x-family---volume-08---panini-1003309919/p"
   },
   {
+   "loja": "Amora Bookstore",
+   "titulo": "Spy x Family Semi-Novo 8",
+   "volumes": [
+    8
+   ],
+   "preco": 20.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/spy-x-family-semi-novo-8/"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Spy X Family Vol. 8",
    "volumes": [
@@ -559,18 +631,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/spy-x-family-vol-08"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spy x family vol. 8",
-   "volumes": [
-    8
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6559604616"
   },
   {
    "loja": "Mercado Livre",
@@ -633,6 +693,18 @@
    "url": "https://secure.rihappy.com.br/livro-manga---spy-x-family---volume-09---panini-1003309990/p"
   },
   {
+   "loja": "Amora Bookstore",
+   "titulo": "Spy x Family Semi-Novo 9",
+   "volumes": [
+    9
+   ],
+   "preco": 22.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/spy-x-family-semi-novo-9/"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Spy X Family 9",
    "volumes": [
@@ -655,18 +727,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/spy-x-family-vol-09"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spy x family - 09",
-   "volumes": [
-    9
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/652590224X"
   },
   {
    "loja": "Mercado Livre",
@@ -705,27 +765,15 @@
    "url": "https://www.rika.com.br/spy-x-family--10-14010841/p"
   },
   {
-   "loja": "Comix Book Shop",
-   "titulo": "Spy X Family nº 10",
-   "volumes": [
-    10
-   ],
-   "preco": 40.41,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/spy-x-family-n-10.html"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Spy x family vol. 10",
    "volumes": [
     10
    ],
-   "preco": 41.48,
+   "preco": 44.09,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/Uberlandia - Center Shopping Uberlandia",
    "url": "https://leitura.com.br/produto/spy-x-family-vol-10-endou-tatsuya-9786559827565"
   },
   {
@@ -739,6 +787,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/spy-x-family-10-2/"
+  },
+  {
+   "loja": "Amora Bookstore",
+   "titulo": "Spy x Family Semi-Novo 10",
+   "volumes": [
+    10
+   ],
+   "preco": 22.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/spy-x-family-semi-novo-10/"
   },
   {
    "loja": "Loja Panini",
@@ -763,18 +823,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/spy-x-family-vol-10"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spy x family vol. 10",
-   "volumes": [
-    10
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6559827569"
   },
   {
    "loja": "Mercado Livre",
@@ -823,18 +871,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/spy-x-family-vol-11"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spy x family vol. 11",
-   "volumes": [
-    11
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6525907128"
   },
   {
    "loja": "Mercado Livre",
@@ -909,18 +945,6 @@
    "url": "https://leitura.com.br/produto/spy-x-family-vol-12-endou-tatsuya-9786525921426"
   },
   {
-   "loja": "Comix Book Shop",
-   "titulo": "Spy X Family nº 12",
-   "volumes": [
-    12
-   ],
-   "preco": 40.41,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/spy-x-family-n-12.html"
-  },
-  {
    "loja": "Ri Happy",
    "titulo": "Livro Mangá - Spy X Family - Volume 12 - Panini",
    "volumes": [
@@ -965,7 +989,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
    "url": "https://www.amazon.com.br/dp/6525921422"
   },
   {
@@ -993,18 +1017,6 @@
    "url": "https://panini.com.br/spy-x-family-vol-13-aspfa013r"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spy X Family Vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": 31.43,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525914787"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Spy X Family Vol. 13",
    "volumes": [
@@ -1015,18 +1027,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
    "url": "https://leitura.com.br/produto/spy-x-family-vol-13-endou-tatsuya-9786525914787"
-  },
-  {
-   "loja": "Comix Book Shop",
-   "titulo": "Spy X Family nº 13",
-   "volumes": [
-    13
-   ],
-   "preco": 40.41,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/spy-x-family-n-13-html.html"
   },
   {
    "loja": "Ri Happy",
@@ -1063,6 +1063,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/spy-x-family-vol-13"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spy X Family Vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 31.43,
+   "preco_lista": 44.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/6525914787"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1157,7 +1169,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
    "url": "https://www.amazon.com.br/dp/6525925444"
   },
   {
@@ -1171,18 +1183,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB71462134"
-  },
-  {
-   "loja": "Comix Book Shop",
-   "titulo": "Spy X Family nº 15",
-   "volumes": [
-    15
-   ],
-   "preco": 134.91,
-   "preco_lista": 149.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/spy-x-family-n-15.html"
   },
   {
    "loja": "Taverna do Rei",
@@ -1207,30 +1207,6 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/spy-x-family-15/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spy x Family 15",
-   "volumes": [
-    15
-   ],
-   "preco": 63.97,
-   "preco_lista": 67.34,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma espanhol)",
-   "url": "https://www.amazon.com.br/dp/B0F9FM159V"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spy X Family Vol. 15 (Volume 15)",
-   "volumes": [
-    15
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6525939895"
   },
   {
    "loja": "Mercado Livre",
@@ -1269,18 +1245,6 @@
    "url": "https://leitura.com.br/produto/spy-x-family-vol-16-tatsuya-endou-9786525953724"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spy x Family, vol. 16",
-   "volumes": [
-    16
-   ],
-   "preco": 63.97,
-   "preco_lista": 67.34,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0GW92PHM8"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Spy X Family 16",
    "volumes": [
@@ -1305,18 +1269,6 @@
    "url": "https://miranecomics.com.br/produtos/spy-x-family-16/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spy x family vol. 16",
-   "volumes": [
-    16
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6525953723"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Spy X Family 17",
    "volumes": [
@@ -1327,18 +1279,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/spy-x-family-17-lv558256/p"
-  },
-  {
-   "loja": "Comix Book Shop",
-   "titulo": "Spy X Family nº 17",
-   "volumes": [
-    17
-   ],
-   "preco": 43.11,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/spy-x-family-n-17.html"
   },
   {
    "loja": "Leitura",
@@ -1360,8 +1300,8 @@
    ],
    "preco": 44.94,
    "preco_lista": 47.31,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
    "url": "https://www.amazon.com.br/dp/6525946018"
   },
   {
