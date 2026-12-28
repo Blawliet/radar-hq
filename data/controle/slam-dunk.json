@@ -1,6 +1,6 @@
 {
  "serie": "Slam Dunk",
- "quando": "2026-12-27 11:21",
+ "quando": "2026-12-28 14:45",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -36,6 +36,18 @@
    "url": "https://amorabookstore.com.br/produto/slam-dunk-1-2/"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Slam dunk vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 29.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542605071"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Slam Dunk 1",
    "volumes": [
@@ -58,18 +70,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/slam-dunk-vol-1-amabr001r3"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Slam dunk vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 36.58,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
-   "url": "https://leitura.com.br/produto/slam-dunk-vol-1-inoue-takehiko-9788542605075"
   },
   {
    "loja": "Comic Boom",
@@ -106,18 +106,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/slam-dunk-1/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Slam dunk vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 29.9,
-   "preco_lista": 43.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542605071"
   },
   {
    "loja": "Amora Bookstore",
@@ -183,28 +171,8 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/B09RYS45FD"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Box Slam Dunk Vol. 01 Ao 9",
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/854261383X"
   },
   {
    "loja": "Mercado Livre",
@@ -219,6 +187,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB25520038"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Slam dunk vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/slam-dunk-vol-1-inoue-takehiko-9788542605075"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Slam Dunk Original Edition 25 (Korean Edition)",
    "volumes": [
@@ -227,7 +207,7 @@
    "preco": 921.0,
    "preco_lista": 85.96,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B07WR6G98C"
   },
   {
