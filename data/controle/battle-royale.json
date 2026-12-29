@@ -1,6 +1,6 @@
 {
  "serie": "Battle Royale Omnibus",
- "quando": "2026-12-28 14:05",
+ "quando": "2026-12-29 12:34",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,6 +24,18 @@
  ],
  "achados": [
   {
+   "loja": "Leitura",
+   "titulo": "Battle Royale Omnibus (Vol. 1 de 5 – Com 4 cards exclusivos)",
+   "volumes": [
+    1
+   ],
+   "preco": 149.13,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/battle-royale-omnibus-vol-1-de-5-com-4-cards-exclusivos-koushun-takami-masayuki-9786554481335"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Battle Royale Omnibus (Vol. 1 de 5 – Com 4 cards exclusivos)",
    "volumes": [
@@ -34,18 +46,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6554481338"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Battle Royale Omnibus (Vol. 1 de 5 – Com 4 cards exclusivos)",
-   "volumes": [
-    1
-   ],
-   "preco": 169.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/battle-royale-omnibus-vol-1-de-5-com-4-cards-exclusivos-koushun-takami-masayuki-9786554481335"
   },
   {
    "loja": "Rika Comic Shop",
@@ -129,7 +129,7 @@
    "volumes": [
     3
    ],
-   "preco": 97.52,
+   "preco": 97.21,
    "preco_lista": 169.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -213,7 +213,7 @@
    "volumes": [
     4
    ],
-   "preco": 114.66,
+   "preco": 115.93,
    "preco_lista": 169.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
