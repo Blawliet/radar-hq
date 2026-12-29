@@ -1,6 +1,6 @@
 {
  "serie": "Terra das Gemas",
- "quando": "2026-12-28 13:58",
+ "quando": "2026-12-29 12:17",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -94,6 +94,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/terra-das-gemas--01-14009069/p"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Terra das gemas (houseki no kuni): volume 01 - Ichikawa, Haruko - NewPOP - Capa Mole",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB21188909"
   },
   {
    "loja": "Rika Comic Shop",
@@ -197,7 +209,7 @@
    "volumes": [
     3
    ],
-   "preco": 29.32,
+   "preco": 29.36,
    "preco_lista": 32.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -353,7 +365,7 @@
    "volumes": [
     5
    ],
-   "preco": 28.34,
+   "preco": 28.39,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
@@ -416,7 +428,7 @@
    "preco": 28.9,
    "preco_lista": 28.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/terra-das-gemas--06-14011739/p"
   },
   {
@@ -468,6 +480,18 @@
    "url": "https://www.amazon.com.br/dp/8583623589"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Terra das gemas (houseki no kuni): volume 07",
+   "volumes": [
+    7
+   ],
+   "preco": 28.46,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
+   "url": "https://leitura.com.br/produto/terra-das-gemas-houseki-no-kuni-volume-07-ichikawa-haruko-9788583623588"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Terra das Gemas # 07",
    "volumes": [
@@ -493,23 +517,11 @@
   },
   {
    "loja": "Leitura",
-   "titulo": "Terra das gemas (houseki no kuni): volume 07",
-   "volumes": [
-    7
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/terra-das-gemas-houseki-no-kuni-volume-07-ichikawa-haruko-9788583623588"
-  },
-  {
-   "loja": "Leitura",
    "titulo": "Terra das gemas (houseki no kuni): volume 08",
    "volumes": [
     8
    ],
-   "preco": 28.37,
+   "preco": 28.47,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
@@ -533,7 +545,7 @@
    "volumes": [
     8
    ],
-   "preco": 29.89,
+   "preco": 29.72,
    "preco_lista": 32.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -584,7 +596,7 @@
    "volumes": [
     9
    ],
-   "preco": 27.18,
+   "preco": 27.58,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -776,10 +788,10 @@
    "volumes": [
     12
    ],
-   "preco": 33.98,
+   "preco": 33.87,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Indaiatuba - Polo Indaiatuba",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/terra-das-gemas-houseki-no-kuni-volume-12-haruko-ichikawa-9788583624431"
   },
   {
@@ -848,10 +860,10 @@
    "volumes": [
     13
    ],
-   "preco": 33.99,
+   "preco": 33.92,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Indaiatuba - Polo Indaiatuba",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/terra-das-gemas-houseki-no-kuni-volume-13-final-ichikawa-haruko-9788583626268"
   },
   {
