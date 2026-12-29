@@ -1,6 +1,6 @@
 {
  "serie": "O Espetacular Homem-Aranha: Edição Definitiva",
- "quando": "2026-12-28 14:14",
+ "quando": "2026-12-29 12:32",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -70,6 +70,18 @@
    "disponivel": false,
    "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/o-espetacular-homem-aranha-edicao-definitiva-vol-1-alizt001r3"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O espetacular homem-aranha vol. 1: edição definitiva",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/8583683522"
   },
   {
    "loja": "Amazon Brasil",
@@ -917,8 +929,8 @@
    "volumes": [
     17
    ],
-   "preco": 201.62,
-   "preco_lista": 212.72,
+   "preco": 174.83,
+   "preco_lista": 227.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525953596"
