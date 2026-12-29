@@ -1,6 +1,6 @@
 {
  "serie": "Jagaaaaaan",
- "quando": "2026-12-28 14:29",
+ "quando": "2026-12-29 12:52",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -442,20 +442,6 @@
    "url": "https://tavernadorei.com.br/products/jagaaan-vol-10"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Jagaaan - 13 + Jagaaan Vol. 10 + Jagaaan Vol. 11",
-   "volumes": [
-    10,
-    11,
-    13
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM925WSP"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Jagaaan vol. 10 - Kaneshiro, Muneyuki - Panini - Capa Mole",
    "volumes": [
@@ -478,18 +464,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/jagaaan-11/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Jagaaan vol. 11",
-   "volumes": [
-    11
-   ],
-   "preco": 19.0,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559601927"
   },
   {
    "loja": "Comix Book Shop",
@@ -526,6 +500,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/jagaaan-11-lv474190/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jagaaan vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559601927"
   },
   {
    "loja": "Taverna do Rei",
