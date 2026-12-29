@@ -1,6 +1,6 @@
 {
  "serie": "Ken Parker",
- "quando": "2026-12-28 15:07",
+ "quando": "2026-12-29 13:23",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,18 +24,6 @@
  ],
  "achados": [
   {
-   "loja": "Leitura",
-   "titulo": "Ken Parker Nº 1",
-   "volumes": [
-    1
-   ],
-   "preco": 15.0,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/ken-parker-n-1-giancarlo-berardi-9771122534681"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Ken Parker # 01",
    "volumes": [
@@ -44,7 +32,7 @@
    "preco": 20.0,
    "preco_lista": 20.0,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/ken-parker--0112001703/p"
   },
   {
@@ -82,18 +70,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/ken-parker--0112001721/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Ken Parker Vol. 01: Rifle comprido / Mine Town: 1",
-   "volumes": [
-    1
-   ],
-   "preco": 78.99,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559511049"
   },
   {
    "loja": "Leitura",
@@ -156,6 +132,18 @@
    "url": "https://tavernadorei.com.br/products/ken-parker-vol-01"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Ken Parker Vol. 01: Rifle comprido / Mine Town: 1",
+   "volumes": [
+    1
+   ],
+   "preco": 78.99,
+   "preco_lista": 89.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559511049"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Ken Parker - Vol. 01 - Berardi, Giancarlo - Mythos Editora",
    "volumes": [
@@ -189,8 +177,8 @@
    ],
    "preco": 263.11,
    "preco_lista": 276.96,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HM991PZH"
   },
   {
@@ -266,6 +254,18 @@
    "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-ken-parker-vol-10-novembro2025"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Ken parker vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 109.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/ken-parker-vol-10-giancarlo-berardi-9786559513727"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Ken Parker Vol. 10 - Berardi, Giancarlo - Mythos - Capa Dura",
    "volumes": [
@@ -276,18 +276,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB21760890"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Ken parker vol. 10",
-   "volumes": [
-    10
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/ken-parker-vol-10-giancarlo-berardi-9786559513727"
   },
   {
    "loja": "Rika Comic Shop",
@@ -537,8 +525,8 @@
    ],
    "preco": 89.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6559514315"
   },
   {
@@ -626,18 +614,6 @@
    "url": "https://www.rika.com.br/ken-parker---2ª-serie--14-12003724/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Ken Parker Vol. 14: Era uma vez / O caso de Oliver Price",
-   "volumes": [
-    14
-   ],
-   "preco": 66.61,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559514587"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Ken Parker Vol.14: Era Uma Vez/ O Caso De Oliver Price",
    "volumes": [
@@ -660,6 +636,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://www.lojamythos.com.br/hq-s/ken-parker-vol-14"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Ken Parker Vol. 14: Era uma vez / O caso de Oliver Price",
+   "volumes": [
+    14
+   ],
+   "preco": 66.28,
+   "preco_lista": 89.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559514587"
   },
   {
    "loja": "Leitura",
@@ -703,7 +691,7 @@
    "volumes": [
     15
    ],
-   "preco": 75.52,
+   "preco": 82.18,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -782,18 +770,6 @@
    "url": "https://www.rika.com.br/ken-parker--1612001663/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Ken Parker Vol. 16: As colinas sagradas / A lenda do general",
-   "volumes": [
-    16
-   ],
-   "preco": 89.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559514986"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Ken Parker Vol.16",
    "volumes": [
@@ -816,6 +792,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://www.lojamythos.com.br/hq-s/ken-parker-vol-16"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Ken Parker Vol. 16: As colinas sagradas / A lenda do general",
+   "volumes": [
+    16
+   ],
+   "preco": 89.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559514986"
   },
   {
    "loja": "Leitura",
@@ -884,7 +872,7 @@
     17
    ],
    "preco": 86.67,
-   "preco_lista": 222.75,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559515184"
@@ -967,7 +955,7 @@
    "volumes": [
     18
    ],
-   "preco": 71.91,
+   "preco": 72.6,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1154,6 +1142,18 @@
    "url": "https://www.lojamythos.com.br/hq-s/pre-venda-ken-parker-vol-20-maio2024"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Ken parker vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 109.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/ken-parker-vol-20-giancarlo-berardi-ivo-milazzo-9786559515646"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Coleção Ken Parker Vol. 21 + Ken Parker Vol. 20 + Ken Parker Vol. 22",
    "volumes": [
@@ -1178,18 +1178,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB41788101"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Ken parker vol. 20",
-   "volumes": [
-    20
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/ken-parker-vol-20-giancarlo-berardi-ivo-milazzo-9786559515646"
   },
   {
    "loja": "Rika Comic Shop",
@@ -1288,18 +1276,6 @@
    "url": "https://www.rika.com.br/ken-parker--2212001742/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Ken parker vol. 22",
-   "volumes": [
-    22
-   ],
-   "preco": 78.99,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
-   "url": "https://leitura.com.br/produto/ken-parker-vol-22-giancarlo-berardi-9786559516063"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Ken Parker Vol.22",
    "volumes": [
@@ -1360,18 +1336,6 @@
    "url": "https://www.rika.com.br/ken-parker--2312001743/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Ken Parker Vol. 23: A mulher de cochito / A vida de Adah",
-   "volumes": [
-    23
-   ],
-   "preco": 89.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559516229"
-  },
-  {
    "loja": "Loja Mythos",
    "titulo": "KEN PARKER VOL. 23",
    "volumes": [
@@ -1382,6 +1346,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://www.lojamythos.com.br/hq-s/pre-venda-ken-parker-vol-23-setembro2024"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Ken Parker Vol. 23: A mulher de cochito / A vida de Adah",
+   "volumes": [
+    23
+   ],
+   "preco": 89.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559516229"
   },
   {
    "loja": "Mercado Livre",
@@ -1430,18 +1406,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/ken-parker--2412001744/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Ken Parker Vol. 24: A verdade / Raça selvagem",
-   "volumes": [
-    24
-   ],
-   "preco": 80.92,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559516261"
   },
   {
    "loja": "Comix Book Shop",
@@ -1494,18 +1458,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB43965588"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Ken parker vol. 24",
-   "volumes": [
-    24
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/ken-parker-vol-24-giancarlo-berardi-9786559516261"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Ken Parker # 25",
    "volumes": [
@@ -1530,18 +1482,6 @@
    "url": "https://www.rika.com.br/ken-parker--2512001745/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Ken Parker Vol. 25: Sangue Vermelho / Histórias de soldados",
-   "volumes": [
-    25
-   ],
-   "preco": 81.14,
-   "preco_lista": 85.41,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559516296"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Ken Parker Vol.25",
    "volumes": [
@@ -1552,6 +1492,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/ken-parker-vol-25.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Ken Parker Vol. 25: Sangue Vermelho / Histórias de soldados",
+   "volumes": [
+    25
+   ],
+   "preco": 81.14,
+   "preco_lista": 85.41,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559516296"
   },
   {
    "loja": "Loja Mythos",
@@ -1614,18 +1566,6 @@
    "url": "https://www.rika.com.br/ken-parker--2612001746/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Ken Parker Vol. 26: Próxima parada: Stockton/A fúria de Naika",
-   "volumes": [
-    26
-   ],
-   "preco": 83.11,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559516644"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Ken Parker Vol.26",
    "volumes": [
@@ -1639,17 +1579,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Coleção Ken Parker Vol. 27 + Ken Parker Vol. 26 + Ken Parker Vol. 28",
+   "titulo": "Ken Parker Vol. 26: Próxima parada: Stockton/A fúria de Naika",
    "volumes": [
-    26,
-    27,
-    28
+    26
    ],
-   "preco": 234.7,
-   "preco_lista": 247.05,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9D9YVB"
+   "preco": 81.44,
+   "preco_lista": 89.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559516644"
   },
   {
    "loja": "Loja Mythos",
@@ -1664,6 +1602,20 @@
    "url": "https://www.lojamythos.com.br/hq-s/pre-venda-ken-parker-vol-26-favereiro2024"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Ken Parker Vol. 27 + Ken Parker Vol. 26 + Ken Parker Vol. 28",
+   "volumes": [
+    26,
+    27,
+    28
+   ],
+   "preco": 234.7,
+   "preco_lista": 247.05,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HM9D9YVB"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Ken parker vol. 26 - Berardi, Giancarlo - Mythos Editora - Capa Dura",
    "volumes": [
@@ -1674,18 +1626,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB46140203"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Ken parker vol. 26",
-   "volumes": [
-    26
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/ken-parker-vol-26-giancarlo-berardi-m-mantero-9786559516643"
   },
   {
    "loja": "Rika Comic Shop",
@@ -1710,6 +1650,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/ken-parker--2712001747/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Ken Parker Vol. 27: Os pioneiros / Boston",
+   "volumes": [
+    27
+   ],
+   "preco": 80.64,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559516717"
   },
   {
    "loja": "Leitura",
@@ -1837,7 +1789,7 @@
    "volumes": [
     29
    ],
-   "preco": 80.61,
+   "preco": 68.96,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1917,23 +1869,11 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Ken Parker Vol. 30: Os Garotos De Donovan/Um Príncipe Para Norma",
-   "volumes": [
-    30
-   ],
-   "preco": 92.72,
-   "preco_lista": 97.6,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HNT925Y4"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Ken Parker Vol. 30: Os Garotos de Donovan / Um Príncipe Para Norma",
    "volumes": [
     30
    ],
-   "preco": 109.11,
+   "preco": 103.11,
    "preco_lista": 119.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1964,18 +1904,6 @@
    "url": "https://leitura.com.br/produto/ken-parker-vol-30-berardi-giancarlo-9786559517213"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Ken Parker - 30",
-   "volumes": [
-    30
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem preço",
-   "url": "https://www.amazon.com.br/dp/8588036304"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Ken Parker vol. 30 - Berardi, Giancarlo - Mythos Editora - Capa Dura",
    "volumes": [
@@ -1986,18 +1914,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB54633726"
-  },
-  {
-   "loja": "Mercado Livre",
-   "titulo": "Livro Ken Parker Vol. 30: Os Garotos De Donovan / Um Príncip",
-   "volumes": [
-    30
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB76916458"
   },
   {
    "loja": "Rika Comic Shop",
@@ -2029,7 +1945,7 @@
    "volumes": [
     31
    ],
-   "preco": 106.6,
+   "preco": 106.59,
    "preco_lista": 119.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -2180,18 +2096,6 @@
    "url": "https://www.rika.com.br/ken-parker--3312001753/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Ken Parker vol. 33: Horas de angustia p2 / Eterno Vagabundo / O grande espetáculo p1",
-   "volumes": [
-    33
-   ],
-   "preco": 84.64,
-   "preco_lista": 109.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/655951756X"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Ken Parker Vol.33",
    "volumes": [
@@ -2216,6 +2120,30 @@
    "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-ken-parker-vol-33-dezembro2025"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Ken Parker vol. 33",
+   "volumes": [
+    33
+   ],
+   "preco": 109.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/ken-parker-vol-33-giancarlo-berardi-9786559517565"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Ken Parker vol. 33: Horas de angustia p2 / Eterno Vagabundo / O grande espetáculo p1",
+   "volumes": [
+    33
+   ],
+   "preco": 84.64,
+   "preco_lista": 109.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/655951756X"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Coleção Ken Parker Vol. 35 + Ken Parker Vol. 33 + Ken Parker Vol. 34",
    "volumes": [
@@ -2225,8 +2153,8 @@
    ],
    "preco": 263.11,
    "preco_lista": 276.96,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HM9FSKWX"
   },
   {
@@ -2240,18 +2168,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB65346266"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Ken Parker vol. 33",
-   "volumes": [
-    33
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/ken-parker-vol-33-giancarlo-berardi-9786559517565"
   },
   {
    "loja": "Rika Comic Shop",
@@ -2295,7 +2211,7 @@
    "volumes": [
     34
    ],
-   "preco": 93.01,
+   "preco": 88.13,
    "preco_lista": 109.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -2326,6 +2242,18 @@
    "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-ken-parker-vol-34-fevereiro2026"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Ken Parker vol. 34",
+   "volumes": [
+    34
+   ],
+   "preco": 109.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/ken-parker-vol-34-giancarlo-berardi-maurizio-mantero-9786559517947"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Ken Parker vol. 34 - Berardi, Giancarlo - Mythos Editora - Capa Dura",
    "volumes": [
@@ -2336,18 +2264,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB71328161"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Ken Parker vol. 34",
-   "volumes": [
-    34
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/ken-parker-vol-34-giancarlo-berardi-maurizio-mantero-9786559517947"
   },
   {
    "loja": "Rika Comic Shop",
@@ -2434,18 +2350,6 @@
    "url": "https://www.rika.com.br/ken-parker--3612001756/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Ken Parker vol. 36: A Lenda de Kenissuaq / Aventura Humana / A Captura",
-   "volumes": [
-    36
-   ],
-   "preco": 86.96,
-   "preco_lista": 109.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559518299"
-  },
-  {
    "loja": "Loja Mythos",
    "titulo": "KEN PARKER VOL. 36",
    "volumes": [
@@ -2468,6 +2372,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/ken-parker-vol-36-berardi-giancarlo-9786559518296"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Ken Parker vol. 36: A Lenda de Kenissuaq / Aventura Humana / A Captura",
+   "volumes": [
+    36
+   ],
+   "preco": 86.96,
+   "preco_lista": 109.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559518299"
   },
   {
    "loja": "Mercado Livre",
@@ -2715,7 +2631,7 @@
    "volumes": [
     40
    ],
-   "preco": 102.21,
+   "preco": 97.1,
    "preco_lista": 109.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -2732,6 +2648,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-ken-parker-vol-40-novembro2026"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Ken Parker 40 - Em Português - Mythos - Bonellihq",
+   "volumes": [
+    40
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB90560793"
   },
   {
    "loja": "Leitura",
