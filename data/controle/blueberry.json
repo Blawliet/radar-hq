@@ -1,6 +1,6 @@
 {
  "serie": "Blueberry",
- "quando": "2026-12-28 14:53",
+ "quando": "2026-12-29 13:11",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -32,7 +32,7 @@
    "preco": 149.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0CB4VL2X2"
   },
   {
@@ -97,39 +97,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Blueberry Edição Definitiva - Vol. 4",
-   "volumes": [
-    4
-   ],
-   "preco": 119.9,
-   "preco_lista": 239.9,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0DS6GQWH9"
-  },
-  {
-   "loja": "Pipoca & Nanquim",
-   "titulo": "Blueberry - Edição Definitiva Vol. 04 (de 4)",
+   "titulo": "Blueberry: Edição Definitiva (Vol. 4 de 4)",
    "volumes": [
     4
    ],
    "preco": 239.9,
-   "preco_lista": 239.9,
+   "preco_lista": 40.0,
    "disponivel": false,
-   "motivo": "Magento IN_STOCK | JSON-LD diz outofstock",
-   "url": "https://pipocaenanquim.com.br/blueberry-edicao-definitiva-volume-4-de-4.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Marshal Blueberry (Edição definitiva) + Blueberry Vol. 4 + 2 livros",
-   "volumes": [
-    4
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B008GFOSDG"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6554480951"
   }
  ]
 }
