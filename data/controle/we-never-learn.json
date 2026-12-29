@@ -1,6 +1,6 @@
 {
  "serie": "We Never Learn",
- "quando": "2026-12-28 13:55",
+ "quando": "2026-12-29 12:14",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -452,7 +452,7 @@
    "preco": 33.9,
    "preco_lista": 33.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/we-never-learn-vol--6-1003208034/p"
   },
   {
@@ -743,7 +743,7 @@
    "volumes": [
     9
    ],
-   "preco": 19.0,
+   "preco": 16.95,
    "preco_lista": 33.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -930,6 +930,18 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9KWL9H"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "We never learn vol. 10 - Tsutsui, Taishi - Panini - Capa Mole",
+   "volumes": [
+    10
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19231858"
   },
   {
    "loja": "Amazon Brasil",
@@ -1187,7 +1199,7 @@
   },
   {
    "loja": "Mercado Livre",
-   "titulo": "We never learn vol. 13 - Tsutsui, Taishi - Panini - Capa Mole",
+   "titulo": "Livro We Never Learn 13 De Tsutsui Taishi Ivrea",
    "volumes": [
     13
    ],
@@ -1195,7 +1207,7 @@
    "preco_lista": null,
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB68541240"
+   "url": "https://www.mercadolivre.com.br/p/MLB70965728"
   },
   {
    "loja": "Comix Book Shop",
@@ -1458,7 +1470,7 @@
    "preco": 47.0,
    "preco_lista": 47.0,
    "disponivel": true,
-   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/we-never-learn--17-14009039/p"
   },
   {
