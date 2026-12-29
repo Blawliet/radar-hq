@@ -1,6 +1,6 @@
 {
  "serie": "Saint Seiya: The Lost Canvas (Especial)",
- "quando": "2026-12-28 14:43",
+ "quando": "2026-12-29 13:01",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -156,18 +156,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19234360"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Cavaleiros do zodíaco - lost canvas especial - vol. 5",
-   "volumes": [
-    5
-   ],
-   "preco": 35.18,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
-   "url": "https://leitura.com.br/produto/cavaleiros-do-zodiaco-lost-canvas-especial-vol-5-kurumada-masami-9788545707813"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 05",
    "volumes": [
@@ -214,6 +202,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB20984826"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Cavaleiros do zodíaco - lost canvas especial - vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/cavaleiros-do-zodiaco-lost-canvas-especial-vol-5-kurumada-masami-9788545707813"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -286,18 +286,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB19232658"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Cavaleiros do zodíaco - lost canvas especial - vol. 8",
-   "volumes": [
-    8
-   ],
-   "preco": 37.42,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/cavaleiros-do-zodiaco-lost-canvas-especial-vol-8-masami-kurumada-shiori-teshirog-9788545711148"
   },
   {
    "loja": "Amazon Brasil",
@@ -785,10 +773,10 @@
    "volumes": [
     20
    ],
-   "preco": null,
+   "preco": 32.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6555941170"
   },
   {
