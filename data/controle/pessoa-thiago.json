@@ -1,6 +1,6 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-28 14:21",
+ "quando": "2026-12-29 12:40",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -533,6 +533,17 @@
   {
    "item": "clube-asterios-polyp",
    "loja": "Amazon Brasil",
+   "titulo": "Combo Persépolis - Completo + Asterios Polyp + Aqui",
+   "volume": null,
+   "preco": 360.94,
+   "preco_lista": 379.94,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9C3BCF"
+  },
+  {
+   "item": "clube-asterios-polyp",
+   "loja": "Amazon Brasil",
    "titulo": "Combo Berlim 1ª edição + Asterios Polyp + Monstros",
    "volume": null,
    "preco": null,
@@ -540,17 +551,6 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9JB9DG"
-  },
-  {
-   "item": "clube-asterios-polyp",
-   "loja": "Amazon Brasil",
-   "titulo": "Combo Persépolis - Completo + Asterios Polyp + Aqui",
-   "volume": null,
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9C3BCF"
   },
   {
    "item": "clube-asterios-polyp",
@@ -719,17 +719,6 @@
   },
   {
    "item": "clube-helen-wyndhorn",
-   "loja": "Amazon Brasil",
-   "titulo": "Combo Tom King: Helen de Wyndhorn + 3 livros",
-   "volume": null,
-   "preco": 236.31,
-   "preco_lista": 248.75,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9BZLPP"
-  },
-  {
-   "item": "clube-helen-wyndhorn",
    "loja": "Mercado Livre",
    "titulo": "Helen de wyndhorn - King, Tom - Companhia das Letras - Capa Dura",
    "volume": null,
@@ -876,33 +865,11 @@
    "loja": "Amazon Brasil",
    "titulo": "Biblioteca Eisner: O Milagre da Vida - 2a. Edição",
    "volume": null,
-   "preco": 173.09,
+   "preco": 172.34,
    "preco_lista": 195.0,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/655514176X"
-  },
-  {
-   "item": "clube-milagre-da-vida",
-   "loja": "Taverna do Rei",
-   "titulo": "Biblioteca Eisner - O Milagre da Vida - Will Eisner",
-   "volume": null,
-   "preco": 175.0,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/biblioteca-eisner-o-milagre-da-vida-will-eisner"
-  },
-  {
-   "item": "clube-milagre-da-vida",
-   "loja": "Taverna do Rei",
-   "titulo": "Biblioteca Eisner - O Milagre da Vida (2ª Edição)",
-   "volume": null,
-   "preco": 179.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/biblioteca-eisner-o-milagre-da-vida-2ª-edicao"
   },
   {
    "item": "clube-milagre-da-vida",
@@ -1121,7 +1088,7 @@
    "preco": 89.9,
    "preco_lista": 89.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 99999 | API da loja confirma estoque e página sem avisos",
    "url": "https://secure.rihappy.com.br/coringa--o-mundo-1003202712/p"
   },
   {
@@ -1138,9 +1105,9 @@
   {
    "item": "coringa-o-mundo",
    "loja": "Mirane Comics",
-   "titulo": "O cão que guarda as estrelas #volume unico",
+   "titulo": "Dragon Ball Super #01",
    "volume": null,
-   "preco": 49.9,
+   "preco": 47.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1247,17 +1214,6 @@
   },
   {
    "item": "dylan-dog-omnibus",
-   "loja": "Amazon Brasil",
-   "titulo": "Combo Dylan Dog Omnibus Vol. 5 + Dylan Dog Omnibus Vol. 3 + Dylan Dog",
-   "volume": 5,
-   "preco": 358.3,
-   "preco_lista": 377.16,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9F3BFL"
-  },
-  {
-   "item": "dylan-dog-omnibus",
    "loja": "Leitura",
    "titulo": "Dylan Dog omnibus vol. 5",
    "volume": 5,
@@ -1349,7 +1305,7 @@
    "loja": "Amazon Brasil",
    "titulo": "O Fantasma - A Fase Dc comics Completa",
    "volume": null,
-   "preco": 222.21,
+   "preco": 181.91,
    "preco_lista": 259.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1426,7 +1382,7 @@
    "loja": "Amazon Brasil",
    "titulo": "As Guerras de Lucas – Episódio 2",
    "volume": 2,
-   "preco": 83.35,
+   "preco": 83.59,
    "preco_lista": 149.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1635,7 +1591,7 @@
    "loja": "Amazon Brasil",
    "titulo": "O melhor da DC - Parcerias: perseguição até o fim dos tempos!",
    "volume": null,
-   "preco": 154.02,
+   "preco": 189.26,
    "preco_lista": 209.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1929,25 +1885,25 @@
   },
   {
    "item": "superman-o-mundo",
+   "loja": "Amazon Brasil",
+   "titulo": "Superman: O Mundo",
+   "volume": null,
+   "preco": 77.61,
+   "preco_lista": 108.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/652593768X"
+  },
+  {
+   "item": "superman-o-mundo",
    "loja": "Leitura",
    "titulo": "Superman: O Mundo",
    "volume": null,
    "preco": 78.99,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PR/Foz do Iguaçu - JL Cataratas",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PR/Cascavel - Catuai Cascavel",
    "url": "https://leitura.com.br/produto/superman-o-mundo-jurgens-dan-9786525937687"
-  },
-  {
-   "item": "superman-o-mundo",
-   "loja": "Amazon Brasil",
-   "titulo": "Superman: O Mundo",
-   "volume": null,
-   "preco": 81.7,
-   "preco_lista": 108.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/652593768X"
   },
   {
    "item": "superman-o-mundo",
@@ -2127,17 +2083,6 @@
   },
   {
    "item": "tmnt-anos-perdidos",
-   "loja": "Mirane Comics",
-   "titulo": "Heróis DC: Do Brasil Para O Mundo (PRÉ-VENDA) DEZEMBRO 2026",
-   "volume": null,
-   "preco": 69.3,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/tartarugas-ninja-o-ultimo-ronin-anos-perdidos-1vhtl/"
-  },
-  {
-   "item": "tmnt-anos-perdidos",
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: O Último Ronin – Anos Perdidos",
    "volume": null,
@@ -2159,11 +2104,22 @@
    "url": "https://www.amazon.com.br/dp/B0DJDFX8G1"
   },
   {
+   "item": "tmnt-anos-perdidos",
+   "loja": "Mirane Comics",
+   "titulo": "Prazer, Stan: A biografia em quadrinhos do lendário Stan Lee",
+   "volume": null,
+   "preco": 139.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/tartarugas-ninja-o-ultimo-ronin-anos-perdidos-1vhtl/"
+  },
+  {
    "item": "tmnt-classico",
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 6 | Reimpressão",
    "volume": 6,
-   "preco": 89.13,
+   "preco": 89.8,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -2256,6 +2212,17 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/tartarugas-ninja-preto-branco-verde"
+  },
+  {
+   "item": "tmnt-preto-branco-verde",
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Tartarugas Ninja: Preto, Branco e Verde + Godzilla + 2 livros",
+   "volume": null,
+   "preco": 419.81,
+   "preco_lista": 441.91,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HJR32DLM"
   },
   {
    "item": "tmnt-ultimo-ronin",
