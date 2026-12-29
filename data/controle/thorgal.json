@@ -1,6 +1,6 @@
 {
  "serie": "Thorgal",
- "quando": "2026-12-28 14:53",
+ "quando": "2026-12-29 13:10",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,30 +24,6 @@
  ],
  "achados": [
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Thorgal: Série Clássica (Vol. 1 de 4)",
-   "volumes": [
-    1
-   ],
-   "preco": 175.99,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/655448244X"
-  },
-  {
-   "loja": "Pipoca & Nanquim",
-   "titulo": "Thorgal: Série Clássica Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 219.9,
-   "preco_lista": 219.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://pipocaenanquim.com.br/thorgal-vol-01.html"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Thorgal: Série Clássica (Vol. 1 de 4)",
    "volumes": [
@@ -58,6 +34,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Americas",
    "url": "https://leitura.com.br/produto/thorgal-serie-classica-vol-1-de-4-jean-van-hamme-9786554482448"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Thorgal: Série Clássica (Vol. 1 de 4)",
+   "volumes": [
+    1
+   ],
+   "preco": 175.99,
+   "preco_lista": 219.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/655448244X"
   },
   {
    "loja": "Taverna do Rei",
@@ -126,7 +114,7 @@
    "volumes": [
     3
    ],
-   "preco": 178.0,
+   "preco": 172.64,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -155,18 +143,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/thorgal-3---serie-classica-lv559131/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Thorgal: Série Clássica - vol. 3 (de 4)",
-   "volumes": [
-    3
-   ],
-   "preco": 100.0,
-   "preco_lista": 209.9,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HK8PLMF4"
   },
   {
    "loja": "Mercado Livre",
