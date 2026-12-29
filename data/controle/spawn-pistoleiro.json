@@ -1,6 +1,6 @@
 {
  "serie": "Spawn Pistoleiro",
- "quando": "2026-12-28 14:43",
+ "quando": "2026-12-29 13:03",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -29,7 +29,7 @@
    "volumes": [
     1
    ],
-   "preco": 32.01,
+   "preco": 33.7,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -196,6 +196,21 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HLZL1ZK5"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Spawn Pistoleiro Vol. 1 A 4",
+   "volumes": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "preco": 167.16,
+   "preco_lista": 175.96,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HK13B1KX"
   },
   {
    "loja": "Amazon Brasil",
@@ -529,6 +544,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/spawn-pistoleiro-vol-4"
+  },
+  {
+   "loja": "Comic Boom",
+   "titulo": "Spawn: Pistoleiro #4",
+   "volumes": [
+    4
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/spawn-pistoleiro-4"
   },
   {
    "loja": "Mercado Livre",
