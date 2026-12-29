@@ -1,6 +1,6 @@
 {
  "serie": "Gigant",
- "quando": "2026-12-28 14:28",
+ "quando": "2026-12-29 12:52",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -36,18 +36,6 @@
    "url": "https://www.rika.com.br/gigant--01-14007657/p"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Gigant - Vol.01",
-   "volumes": [
-    1
-   ],
-   "preco": 24.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/gigant-vol-01"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Gigant vol. 1",
    "volumes": [
@@ -58,6 +46,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8542626575"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "ギガント GIGANT コミック 1-6巻セット",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/B08GF5PP2B"
   },
   {
    "loja": "Mercado Livre",
@@ -349,18 +349,6 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma alemao)",
    "url": "https://www.amazon.com.br/dp/B093Y1V89S"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Gigant T05 (5)",
-   "volumes": [
-    5
-   ],
-   "preco": 202.08,
-   "preco_lista": 212.72,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma frances)",
-   "url": "https://www.amazon.com.br/dp/B087638QDQ"
   },
   {
    "loja": "Mercado Livre",
@@ -661,6 +649,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/gigant--09-14008821/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gigant, Band 9 (German Edition)",
+   "volumes": [
+    9
+   ],
+   "preco": 30.32,
+   "preco_lista": 37.9,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma alemao)",
+   "url": "https://www.amazon.com.br/dp/B0B834P3WB"
   },
   {
    "loja": "Mercado Livre",
