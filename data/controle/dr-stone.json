@@ -1,6 +1,6 @@
 {
  "serie": "Dr. Stone",
- "quando": "2026-12-27 10:49",
+ "quando": "2026-12-29 12:30",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -165,6 +165,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Dr. STONE Manga, Vol. 1-8",
+   "volumes": [
+    1
+   ],
+   "preco": 475.98,
+   "preco_lista": 52.94,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B082T3B5LF"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Dr. stone vol. 1",
    "volumes": [
     1
@@ -260,6 +272,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB78440577"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. Stone Vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 35.9,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555122943"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Dr Stone 13",
    "volumes": [
@@ -306,18 +330,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/dr-stone-edic-o-13-reimpress-o.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Dr. Stone Vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": 44.94,
-   "preco_lista": 47.31,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555122943"
   },
   {
    "loja": "Ri Happy",
@@ -392,18 +404,6 @@
    "url": "https://leitura.com.br/produto/dr-stone-vol-14-riichiro-inagaki-9786555125160"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Dr. Stone Vol. 14",
-   "volumes": [
-    14
-   ],
-   "preco": 42.23,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555125160"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Dr. Stone - Edição 14 (Reimpressão)",
    "volumes": [
@@ -414,6 +414,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/dr-stone-edic-o-14-reimpress-o.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. Stone Vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": 44.94,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555125160"
   },
   {
    "loja": "Ri Happy",
@@ -464,18 +476,6 @@
    "url": "https://www.rika.com.br/dr--stone--15-14007611/p"
   },
   {
-   "loja": "Livrarias Curitiba",
-   "titulo": "Dr Stone 15",
-   "volumes": [
-    15
-   ],
-   "preco": 35.9,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
-   "url": "https://www.livrariascuritiba.com.br/dr-stone-15-lv469894/p"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Dr. Stone Vol. 15",
    "volumes": [
@@ -488,6 +488,18 @@
    "url": "https://panini.com.br/dr-stone-vol-15"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. stone vol. 15",
+   "volumes": [
+    15
+   ],
+   "preco": 38.51,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555129107"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Dr. stone vol. 15",
    "volumes": [
@@ -498,18 +510,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PR/Cascavel - Catuai Cascavel",
    "url": "https://leitura.com.br/produto/dr-stone-vol-15-riichiro-inagaki-9786555129106"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Dr. stone vol. 15",
-   "volumes": [
-    15
-   ],
-   "preco": 42.28,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555129107"
   },
   {
    "loja": "Comix Book Shop",
@@ -589,23 +589,11 @@
    "volumes": [
     16
    ],
-   "preco": 38.32,
+   "preco": 42.28,
    "preco_lista": 47.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/655512735X"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Dr. stone vol. 16",
-   "volumes": [
-    16
-   ],
-   "preco": 39.99,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PR/Foz do Iguaçu - JL Cataratas",
-   "url": "https://leitura.com.br/produto/dr-stone-vol-16-inagaki-riichiro-9786555127355"
   },
   {
    "loja": "Comix Book Shop",
@@ -630,6 +618,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/dr-stone-vol-16"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Dr. stone vol. 16",
+   "volumes": [
+    16
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/dr-stone-vol-16-inagaki-riichiro-9786555127355"
   },
   {
    "loja": "Rika Comic Shop",
@@ -728,6 +728,18 @@
    "url": "https://panini.com.br/dr-stone-vol-18"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. stone vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": 38.32,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559822605"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Dr. stone vol. 18",
    "volumes": [
@@ -750,18 +762,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/dr-stone-edic-o-18.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Dr. stone vol. 18",
-   "volumes": [
-    18
-   ],
-   "preco": 44.94,
-   "preco_lista": 47.31,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559822605"
   },
   {
    "loja": "Rika Comic Shop",
@@ -925,8 +925,8 @@
    "volumes": [
     20
    ],
-   "preco": 44.18,
-   "preco_lista": 46.51,
+   "preco": 44.94,
+   "preco_lista": 47.31,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559608131"
@@ -1033,7 +1033,7 @@
    "volumes": [
     22
    ],
-   "preco": 28.14,
+   "preco": 35.9,
    "preco_lista": 47.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1124,6 +1124,18 @@
    "url": "https://leitura.com.br/produto/dr-stone-23-riichiro-inagaki-9786559602308"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Dr. stone - 23",
+   "volumes": [
+    23
+   ],
+   "preco": 41.45,
+   "preco_lista": 43.82,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559602303"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Dr. Stone - Edição 23 (Reimpressão)",
    "volumes": [
@@ -1136,18 +1148,6 @@
    "url": "https://www.comix.com.br/dr-stone-edic-o-23.html"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Dr. stone - 23",
-   "volumes": [
-    23
-   ],
-   "preco": 44.82,
-   "preco_lista": 47.18,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559602303"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "Dr. Stone 23",
    "volumes": [
@@ -1158,6 +1158,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/dr-stone-23-2/"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Dr. stone - 23 - Inagaki, Riichiro - Panini - Capa Mole",
+   "volumes": [
+    23
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB19230327"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1232,30 +1244,6 @@
    "url": "https://amorabookstore.com.br/produto/dr-stone-24/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Dr. stone - volume 25",
-   "volumes": [
-    25
-   ],
-   "preco": 33.9,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559829537"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Dr. Stone - Vol.25",
-   "volumes": [
-    25
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/dr-stone-vol-25"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Dr. Stone 25",
    "volumes": [
@@ -1317,6 +1305,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Dr. stone - volume 25",
+   "volumes": [
+    25
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6559829537"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Dr. stone vol. 26",
    "volumes": [
     26
@@ -1364,6 +1364,18 @@
    "url": "https://www.amazon.com.br/dp/6525928915"
   },
   {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Dr Stone 27",
+   "volumes": [
+    27
+   ],
+   "preco": 27.9,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/dr-stone-27-lv525441/p"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Dr. Stone Vol. 27",
    "volumes": [
@@ -1374,18 +1386,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/dr-stone-vol-27"
-  },
-  {
-   "loja": "Livrarias Curitiba",
-   "titulo": "Dr Stone 27",
-   "volumes": [
-    27
-   ],
-   "preco": 28.7,
-   "preco_lista": 39.9,
-   "disponivel": true,
-   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
-   "url": "https://www.livrariascuritiba.com.br/dr-stone-27-lv525441/p"
   },
   {
    "loja": "Leitura",
@@ -1413,11 +1413,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     27
    ],
-   "preco": 45.5,
+   "preco": 47.4,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
