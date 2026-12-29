@@ -1,6 +1,6 @@
 {
  "serie": "The Ancient Magus Bride",
- "quando": "2026-12-28 14:47",
+ "quando": "2026-12-29 13:02",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -65,8 +65,8 @@
    "volumes": [
     1
    ],
-   "preco": 112.25,
-   "preco_lista": 37.43,
+   "preco": 111.89,
+   "preco_lista": 37.31,
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B0F9F9F3N4"
@@ -130,22 +130,6 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-volume-1-yamazaki-kore-9788575326596"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção The Ancient Magus Bride Vol. 2 A 6",
-   "volumes": [
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "preco": 216.65,
-   "preco_lista": 228.05,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM97ZHRL"
   },
   {
    "loja": "Rika Comic Shop",
@@ -225,7 +209,7 @@
    "volumes": [
     4
    ],
-   "preco": 36.7,
+   "preco": 38.17,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -304,18 +288,6 @@
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-volume-4-yamazaki-kore-9788575326923"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "The Ancient Magus Bride vol. 05 (reimpressão)",
-   "volumes": [
-    5
-   ],
-   "preco": 32.37,
-   "preco_lista": 46.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8575326996"
-  },
-  {
    "loja": "Leitura",
    "titulo": "The Ancient Magus Bride vol. 05 (reimpressão)",
    "volumes": [
@@ -326,6 +298,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-vol-05-reimpressao-yamazaki-kore-9788575326992"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "The Ancient Magus Bride vol. 05 (reimpressão)",
+   "volumes": [
+    5
+   ],
+   "preco": 41.82,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8575326996"
   },
   {
    "loja": "Taverna do Rei",
@@ -482,18 +466,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/the-ancient-magus-bride-vol-08"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "The Ancient Magus Bride vol. 08 (reimpressão)",
-   "volumes": [
-    8
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/8575327925"
   },
   {
    "loja": "Leitura",
@@ -676,6 +648,18 @@
    "url": "https://tavernadorei.com.br/products/the-ancient-magus-bride-vol-11"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "The Ancient Magus Bride vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 32.35,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555141190"
+  },
+  {
    "loja": "Leitura",
    "titulo": "The Ancient Magus Bride vol. 12",
    "volumes": [
@@ -686,33 +670,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-vol-12-yamazaki-kore-9786555141191"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "The Ancient Magus Bride vol. 12",
-   "volumes": [
-    12
-   ],
-   "preco": 35.22,
-   "preco_lista": 46.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555141190"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção The Ancient Magus Bride Vol. 12 A 15",
-   "volumes": [
-    12,
-    13,
-    14,
-    15
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9HW6YL"
   },
   {
    "loja": "Mercado Livre",
@@ -960,7 +917,7 @@
    "volumes": [
     21
    ],
-   "preco": 80.12,
+   "preco": 78.01,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
