@@ -1,6 +1,6 @@
 {
  "serie": "Batman por Neal Adams: Edição Absoluta",
- "quando": "2026-12-28 14:53",
+ "quando": "2026-12-29 13:10",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -85,18 +85,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB40603932"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Batman por Neal Adams - Edição Absoluta Vol. 2",
-   "volumes": [
-    2
-   ],
-   "preco": 178.03,
-   "preco_lista": 249.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525941385"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Batman - Por Neal Adams 2 - Edição Absoluta",
    "volumes": [
@@ -143,6 +131,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/batman-por-neal-adams-edicao-absoluta-vol-02"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Batman por Neal Adams - Edição Absoluta Vol. 2",
+   "volumes": [
+    2
+   ],
+   "preco": 178.03,
+   "preco_lista": 249.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/6525941385"
   },
   {
    "loja": "Loja Panini",
