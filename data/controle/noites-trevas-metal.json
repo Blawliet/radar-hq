@@ -1,6 +1,6 @@
 {
  "serie": "Noites de Trevas: Metal (Omnibus)",
- "quando": "2026-12-28 14:53",
+ "quando": "2026-12-29 13:09",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,6 +23,18 @@
   "Mundos Infinitos"
  ],
  "achados": [
+  {
+   "loja": "Leitura",
+   "titulo": "Noites de trevas: metal (omnibus)",
+   "volumes": [
+    1
+   ],
+   "preco": 364.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/noites-de-trevas-metal-omnibus-snyder-scott-9786525917726"
+  },
   {
    "loja": "Taverna do Rei",
    "titulo": "Noites de Trevas - Metal (Omnibus)",
@@ -58,18 +70,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB41727725"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Noites de trevas: metal (omnibus)",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/noites-de-trevas-metal-omnibus-snyder-scott-9786525917726"
   }
  ]
 }
