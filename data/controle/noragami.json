@@ -1,6 +1,6 @@
 {
  "serie": "Noragami",
- "quando": "2026-12-28 13:59",
+ "quando": "2026-12-29 12:17",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -60,18 +60,6 @@
    "url": "https://leitura.com.br/produto/noragami-vol-1-adachitoka-9788542604344"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.01",
-   "volumes": [
-    1
-   ],
-   "preco": 34.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-01"
-  },
-  {
    "loja": "Mirane Comics",
    "titulo": "Bleach Remix #01",
    "volumes": [
@@ -90,7 +78,7 @@
     1
    ],
    "preco": null,
-   "preco_lista": null,
+   "preco_lista": 189.0,
    "disponivel": false,
    "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/8542604342"
@@ -176,7 +164,7 @@
    "preco": 14.3,
    "preco_lista": 14.3,
    "disponivel": true,
-   "motivo": "VTEX qtd 100 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--0314006013/p"
   },
   {
@@ -504,7 +492,7 @@
    "preco": 19.7,
    "preco_lista": 19.7,
    "disponivel": true,
-   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--0714006017/p"
   },
   {
@@ -710,18 +698,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--1014006020/p"
-  },
-  {
-   "loja": "Livrarias Curitiba",
-   "titulo": "Noragami 10",
-   "volumes": [
-    10
-   ],
-   "preco": 22.4,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
-   "url": "https://www.livrariascuritiba.com.br/noragami-10-lv426418/p"
   },
   {
    "loja": "Leitura",
@@ -957,7 +933,7 @@
    "volumes": [
     12
    ],
-   "preco": 28.0,
+   "preco": 28.21,
    "preco_lista": 29.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1116,7 +1092,7 @@
    "preco": 36.5,
    "preco_lista": 36.5,
    "disponivel": true,
-   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--13--reimpressao--14009008/p"
   },
   {
@@ -1334,18 +1310,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--16-14006545/p"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.16",
-   "volumes": [
-    16
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-16"
   },
   {
    "loja": "Amazon Brasil",
@@ -1797,8 +1761,8 @@
    "volumes": [
     25
    ],
-   "preco": 117.41,
-   "preco_lista": 39.15,
+   "preco": 117.29,
+   "preco_lista": 39.11,
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B0DJCSMG1T"
@@ -1829,11 +1793,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     26
    ],
-   "preco": 44.6,
+   "preco": 47.4,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1905,7 +1869,7 @@
    "volumes": [
     27
    ],
-   "preco": 70.03,
+   "preco": 69.49,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
