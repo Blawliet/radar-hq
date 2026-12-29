@@ -1,6 +1,6 @@
 {
  "serie": "A Casta dos Metabarões",
- "quando": "2026-12-27 11:27",
+ "quando": "2026-12-29 13:08",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -82,7 +82,7 @@
    "preco": 69.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6554480560"
   },
   {
@@ -94,7 +94,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem preço",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8575323512"
   }
  ]
