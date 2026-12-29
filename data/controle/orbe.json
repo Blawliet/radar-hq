@@ -1,6 +1,6 @@
 {
  "serie": "Orbe: Sobre os Movimentos da Terra",
- "quando": "2026-12-28 13:53",
+ "quando": "2026-12-29 12:12",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -256,34 +256,6 @@
    "url": "https://secure.rihappy.com.br/orbe--sobre-os-movimentos-da-terra-04-1003206997/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Orbe: Sobre os Movimentos da Terra Vol. 4, 6, 7, 8",
-   "volumes": [
-    4,
-    5,
-    6
-   ],
-   "preco": 149.08,
-   "preco_lista": 156.93,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9L2QWN"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Orbe: Sobre os Movimentos da Terra Vol. 4, 6, 7, 8",
-   "volumes": [
-    4,
-    5,
-    6
-   ],
-   "preco": 149.08,
-   "preco_lista": 156.93,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HLYBCC3C"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Orbe: Sobre Os Movimentos Da Terra 04",
    "volumes": [
@@ -306,6 +278,34 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525934354"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Orbe: Sobre os Movimentos da Terra Vol. 4, 6, 7, 8",
+   "volumes": [
+    4,
+    5,
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9L2QWN"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Orbe: Sobre os Movimentos da Terra Vol. 4, 6, 7, 8",
+   "volumes": [
+    4,
+    5,
+    6
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HLYBCC3C"
   },
   {
    "loja": "Mercado Livre",
@@ -440,18 +440,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB78321655"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Orbe: sobre os movimentos da Terra 07",
-   "volumes": [
-    7
-   ],
-   "preco": 23.94,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
-   "url": "https://leitura.com.br/produto/orbe-sobre-os-movimentos-da-terra-07-uoto-9786525929910"
-  },
-  {
    "loja": "Comic Boom",
    "titulo": "Orbe – Sobre Os Movimentos da Terra #7",
    "volumes": [
@@ -474,6 +462,18 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525929911"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Orbe: sobre os movimentos da Terra 07",
+   "volumes": [
+    7
+   ],
+   "preco": 34.98,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
+   "url": "https://leitura.com.br/produto/orbe-sobre-os-movimentos-da-terra-07-uoto-9786525929910"
   },
   {
    "loja": "Rika Comic Shop",
