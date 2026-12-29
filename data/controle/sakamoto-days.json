@@ -1,6 +1,6 @@
 {
  "serie": "Sakamoto Days",
- "quando": "2026-12-28 14:26",
+ "quando": "2026-12-29 12:45",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -80,7 +80,7 @@
    "preco": 40.64,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Jundiai - Maxi Shopping",
    "url": "https://leitura.com.br/produto/sakamoto-days-01-yuto-suzuki-9786559826483"
   },
   {
@@ -213,11 +213,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Death Note - Black Edition #01",
+   "titulo": "Berserk - Ed. Luxo #01",
    "volumes": [
     1
    ],
-   "preco": 69.9,
+   "preco": 44.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1196,6 +1196,18 @@
    "url": "https://panini.com.br/sakamoto-days-11"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Sakamoto days 11",
+   "volumes": [
+    11
+   ],
+   "preco": 30.73,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525914825"
+  },
+  {
    "loja": "Comic Boom",
    "titulo": "Sakamoto Days #11",
    "volumes": [
@@ -1206,18 +1218,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/sakamoto-days-11"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Sakamoto days 11",
-   "volumes": [
-    11
-   ],
-   "preco": 37.45,
-   "preco_lista": 39.61,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525914825"
   },
   {
    "loja": "Rika Comic Shop",
@@ -1280,18 +1280,6 @@
    "url": "https://tavernadorei.com.br/products/sakamoto-days-vol-11"
   },
   {
-   "loja": "Mirane Comics",
-   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
-   "volumes": [
-    11
-   ],
-   "preco": 42.7,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/sakamoto-days-11/"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "Sakamoto days 11",
    "volumes": [
@@ -1302,6 +1290,18 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/sakamoto-days-11/"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    11
+   ],
+   "preco": 44.6,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/sakamoto-days-11/"
   },
   {
    "loja": "Leitura",
@@ -1326,6 +1326,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/sakamoto-days-012"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Sakamoto days 12",
+   "volumes": [
+    12
+   ],
+   "preco": 30.73,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525932998"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1362,18 +1374,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/sakamoto-days-12-14012147/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Sakamoto days 12",
-   "volumes": [
-    12
-   ],
-   "preco": 39.34,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525932998"
   },
   {
    "loja": "Amora Bookstore",
@@ -1509,11 +1509,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     13
    ],
-   "preco": 45.5,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1653,11 +1653,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     14
    ],
-   "preco": 44.6,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
