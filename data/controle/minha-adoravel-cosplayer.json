@@ -1,6 +1,6 @@
 {
  "serie": "Minha Adorável Cosplayer",
- "quando": "2026-12-28 14:02",
+ "quando": "2026-12-29 12:20",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -109,11 +109,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Coleção Anohana vols. 1 a 3",
+   "titulo": "Pack Slam Dunk vols. 1 a 10",
    "volumes": [
     2
    ],
-   "preco": 134.7,
+   "preco": 349.0,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -217,11 +217,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     4
    ],
-   "preco": 44.6,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -858,10 +858,10 @@
    "volumes": [
     14
    ],
-   "preco": 43.82,
+   "preco": 43.98,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PE/Recife - Recife Shopping",
    "url": "https://leitura.com.br/produto/sono-bisque-doll-minha-adoravel-cosplayer-14-shinichi-fukuda-9786525936857"
   },
   {
@@ -961,18 +961,6 @@
    "url": "https://www.livrariascuritiba.com.br/sono-bisque-doll-15-lv547262/p"
   },
   {
-   "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
-   "volumes": [
-    15
-   ],
-   "preco": 44.6,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/sono-bisque-doll-minha-adoravel-cosplayer-15/"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Sono Bisque Doll: Minha Adorável Cosplayer - Vol. 15",
    "volumes": [
@@ -983,6 +971,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/sono-bisque-doll-minha-adoravel-cosplayer-vol-15"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    15
+   ],
+   "preco": 78.8,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/sono-bisque-doll-minha-adoravel-cosplayer-15/"
   },
   {
    "loja": "Mercado Livre",
