@@ -1,6 +1,6 @@
 {
  "serie": "Paper Girls",
- "quando": "2026-12-28 14:47",
+ "quando": "2026-12-29 13:05",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -60,18 +60,6 @@
    "url": "https://www.amazon.com.br/dp/8575327887"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Paper Girls volume 1",
-   "volumes": [
-    1
-   ],
-   "preco": 56.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/857532652X"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Paper Girls Vol. 1 ",
    "volumes": [
@@ -116,6 +104,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/combo-paper-girls.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Paper Girls volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": 56.9,
+   "preco_lista": 59.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/857532652X"
   },
   {
    "loja": "Taverna do Rei",
