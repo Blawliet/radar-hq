@@ -1,6 +1,6 @@
 {
  "serie": "Hokuto no Ken",
- "quando": "2026-12-28 14:38",
+ "quando": "2026-12-29 12:58",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -106,7 +106,7 @@
    "volumes": [
     4
    ],
-   "preco": 52.0,
+   "preco": 48.9,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -118,7 +118,7 @@
    "volumes": [
     4
    ],
-   "preco": 58.11,
+   "preco": 49.89,
    "preco_lista": 64.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -161,6 +161,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19234450"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Hokuto no ken - fist of the north star - vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 48.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol-5-tetsuo-hara-buronson-9788545713661"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Hokuto No Ken - Fist of the North Star Vol. 05",
    "volumes": [
@@ -171,18 +183,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8545713665"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Hokuto no ken - fist of the north star - vol. 5",
-   "volumes": [
-    5
-   ],
-   "preco": 52.0,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/hokuto-no-ken-fist-of-the-north-star-vol-5-tetsuo-hara-buronson-9788545713661"
   },
   {
    "loja": "Mercado Livre",
@@ -214,7 +214,7 @@
    "volumes": [
     6
    ],
-   "preco": 57.85,
+   "preco": 57.96,
    "preco_lista": 64.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -754,7 +754,7 @@
    "volumes": [
     16
    ],
-   "preco": 39.0,
+   "preco": 44.1,
    "preco_lista": 64.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
