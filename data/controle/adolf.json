@@ -1,6 +1,6 @@
 {
  "serie": "Recado a Adolf",
- "quando": "2026-12-28 14:55",
+ "quando": "2026-12-29 13:12",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,6 +24,18 @@
  ],
  "achados": [
   {
+   "loja": "Leitura",
+   "titulo": "Recado a Adolf (Vol. 1 de 2)",
+   "volumes": [
+    1
+   ],
+   "preco": 78.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/recado-a-adolf-vol-1-de-2-osamu-tezuka-9786586672220"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Recado a Adolf - Vol. 1 de 2 - Osamu Tezuka",
    "volumes": [
@@ -44,7 +56,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6586672228"
   },
   {
@@ -58,18 +70,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB21082987"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Recado a Adolf (Vol. 1 de 2)",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/recado-a-adolf-vol-1-de-2-osamu-tezuka-9786586672220"
   }
  ]
 }
