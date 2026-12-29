@@ -1,6 +1,6 @@
 {
  "serie": "Dylan Dog Omnibus",
- "quando": "2026-12-28 14:56",
+ "quando": "2026-12-29 13:13",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,18 +23,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Dylan Dog Omnibus Vol. 1: O despertar dos mortos",
-   "volumes": [
-    1
-   ],
-   "preco": 103.29,
-   "preco_lista": 149.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559516083"
-  },
   {
    "loja": "Comix Book Shop",
    "titulo": "Dylan Dog Omnibus Vol. 01",
@@ -72,6 +60,30 @@
    "url": "https://www.lojamythos.com.br/hq-s/pre-venda-dylan-dog-omnibus-vol-01-julho2024"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Tiziano Sclavi: Dylan Dog Omnibus + 1 livro",
+   "volumes": [
+    1
+   ],
+   "preco": 153.51,
+   "preco_lista": 189.8,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HXJ2D8PT"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Dylan Dog Omnibus Vol. 1: O despertar dos mortos",
+   "volumes": [
+    1
+   ],
+   "preco": 103.29,
+   "preco_lista": 149.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559516083"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Dylan Dog omnibus vol. 1 - Sclavi, Tiziano - Mythos Editora - Capa Mole",
    "volumes": [
@@ -92,22 +104,9 @@
    ],
    "preco": 358.3,
    "preco_lista": 377.16,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9F3BFL"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Tiziano Sclavi: Dylan Dog Omnibus Vol. 3 + Dylan Dog Vol. 07 + 2 livros",
-   "volumes": [
-    3,
-    7
-   ],
-   "preco": null,
-   "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HXH38QG7"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HM9F3BFL"
   },
   {
    "loja": "Amazon Brasil",
@@ -190,7 +189,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6585739329"
   },
   {
