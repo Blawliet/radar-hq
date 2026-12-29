@@ -1,6 +1,6 @@
 {
  "serie": "Diários de uma Apotecária",
- "quando": "2026-12-27 10:52",
+ "quando": "2026-12-29 12:33",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -29,7 +29,7 @@
    "volumes": [
     1
    ],
-   "preco": 34.99,
+   "preco": 32.47,
    "preco_lista": 44.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -41,7 +41,7 @@
    "volumes": [
     1
    ],
-   "preco": 38.59,
+   "preco": 32.47,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -85,11 +85,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Cavaleiros do Zodíaco - The Lost Canvas Gaiden Especial #01",
+   "titulo": "Boa Noite Punpun #01",
    "volumes": [
     1
    ],
-   "preco": 46.9,
+   "preco": 69.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -120,18 +120,6 @@
    "url": "https://www.amazon.com.br/dp/6525920760"
   },
   {
-   "loja": "Mirane Comics",
-   "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
-   "volumes": [
-    2
-   ],
-   "preco": 44.6,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-02/"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária - Vol.02",
    "volumes": [
@@ -154,6 +142,18 @@
    "disponivel": false,
    "motivo": "só em loja física para retirada (1 loja(s)); nenhuma das mais baratas envia para São Paulo",
    "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-02-itsuki-nanao-9786525920764"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    2
+   ],
+   "preco": 45.5,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-02/"
   },
   {
    "loja": "Mercado Livre",
@@ -228,16 +228,16 @@
    "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-03-nanao-itsuki-9786525919683"
   },
   {
-   "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "loja": "Amazon Brasil",
+   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 04",
    "volumes": [
     4
    ],
-   "preco": 37.9,
+   "preco": 44.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-04/"
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/652591731X"
   },
   {
    "loja": "Leitura",
@@ -252,6 +252,18 @@
    "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-04-nanao-itsuki-9786525917313"
   },
   {
+   "loja": "Mirane Comics",
+   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    4
+   ],
+   "preco": 44.6,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-04/"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária - Vol.04",
    "volumes": [
@@ -262,18 +274,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-04"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 04",
-   "volumes": [
-    4
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/652591731X"
   },
   {
    "loja": "Mercado Livre",
@@ -360,6 +360,18 @@
    "url": "https://panini.com.br/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-06-akusu006r3"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 06",
+   "volumes": [
+    6
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525920922"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 06",
    "volumes": [
@@ -408,18 +420,6 @@
    "url": "https://miranecomics.com.br/produtos/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-06/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 06",
-   "volumes": [
-    6
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6525920922"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 06 - Nanao, Itsuki - Panini - Capa Mole",
    "volumes": [
@@ -445,7 +445,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     7
    ],
@@ -504,6 +504,18 @@
    "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-08-nanao-itsuki-9786525932859"
   },
   {
+   "loja": "Mirane Comics",
+   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
+   "volumes": [
+    8
+   ],
+   "preco": 37.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-08/"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária - Vol.08",
    "volumes": [
@@ -514,18 +526,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-08"
-  },
-  {
-   "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
-   "volumes": [
-    8
-   ],
-   "preco": 78.8,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-08/"
   },
   {
    "loja": "Mercado Livre",
@@ -1080,18 +1080,6 @@
    "url": "https://miranecomics.com.br/produtos/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-14/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Kusuriya No Hitorigoto: Diários de uma Apotecária, Vol. 14",
-   "volumes": [
-    14
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0FSJPYV12"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Kusuriya No Hitorigoto - Diários de uma Apotecária 14 - Nanao, Itsuki - Panini - Capa Mole",
    "volumes": [
@@ -1205,7 +1193,7 @@
    "volumes": [
     16
    ],
-   "preco": 39.98,
+   "preco": 41.33,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
