@@ -1,6 +1,6 @@
 {
  "serie": "Juiz Dredd Omnibus",
- "quando": "2026-12-28 14:57",
+ "quando": "2026-12-29 13:14",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -29,7 +29,7 @@
    "volumes": [
     1
    ],
-   "preco": 114.78,
+   "preco": 119.49,
    "preco_lista": 139.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -73,6 +73,33 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Coleção Juiz Dredd Vol. 2 + Juiz Dredd Vol. 3 + Juiz Dredd Omnibus Vol. 1",
+   "volumes": [
+    1,
+    2,
+    3
+   ],
+   "preco": 310.12,
+   "preco_lista": 326.44,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9916N7"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Pat Mills: Juiz Dredd Omnibus Vol. 1 + Réquiem Vol. 3 + Réquiem e mais",
+   "volumes": [
+    1,
+    3
+   ],
+   "preco": 357.11,
+   "preco_lista": 449.7,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HWFS9ZS2"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Coleção Juiz Dredd Omnibus Vol. 1 A 4",
    "volumes": [
     1,
@@ -82,8 +109,8 @@
    ],
    "preco": 459.85,
    "preco_lista": 484.05,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HM9H3BN1"
   },
   {
@@ -104,7 +131,7 @@
    "volumes": [
     2
    ],
-   "preco": 126.86,
+   "preco": 122.09,
    "preco_lista": 149.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -147,20 +174,6 @@
    "url": "https://www.lojamythos.com.br/hq-s/juiz-dredd-omnibus-os-casos-completos-vol-02"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Juiz Dredd Vol. 4 + Juiz Dredd Vol. 2 + Juiz Dredd Omnibus Vol. 3",
-   "volumes": [
-    2,
-    3,
-    4
-   ],
-   "preco": 350.25,
-   "preco_lista": 368.68,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9DBY7Q"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Juiz dredd omnibus vol. 2 - Wagner, John - Mythos Editora - Capa Mole",
    "volumes": [
@@ -178,7 +191,7 @@
    "volumes": [
     3
    ],
-   "preco": 87.77,
+   "preco": 73.62,
    "preco_lista": 99.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -233,18 +246,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB34817509"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Juiz Dredd Omnibus Vol. 4: Os casos completos",
-   "volumes": [
-    4
-   ],
-   "preco": 139.9,
-   "preco_lista": 34.99,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559516091"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Juiz dredd omnibus vol. 4",
    "volumes": [
@@ -279,6 +280,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://www.lojamythos.com.br/hq-s/pre-venda-juiz-dredd-omnibus-os-casos-completos-vol-04-julho2024"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Juiz Dredd Omnibus Vol. 4: Os casos completos",
+   "volumes": [
+    4
+   ],
+   "preco": 139.9,
+   "preco_lista": 34.99,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559516091"
   },
   {
    "loja": "Mercado Livre",
@@ -377,18 +390,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB62100007"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Juiz Dredd omnibus vol. 7: os casos completos (Volume 7)",
-   "volumes": [
-    7
-   ],
-   "preco": 108.33,
-   "preco_lista": 129.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559517837"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Juiz Dredd omnibus vol. 7",
    "volumes": [
@@ -411,6 +412,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-juiz-dredd-omnibus-os-casos-completos-vol-07-janeiro2026"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Juiz Dredd omnibus vol. 7: os casos completos (Volume 7)",
+   "volumes": [
+    7
+   ],
+   "preco": 102.46,
+   "preco_lista": 129.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559517837"
   },
   {
    "loja": "Mercado Livre",
