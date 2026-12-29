@@ -1,6 +1,6 @@
 {
  "serie": "Fullmetal Alchemist (JBC)",
- "quando": "2026-12-28 14:46",
+ "quando": "2026-12-29 13:04",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -58,6 +58,18 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8545701926"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Fullmetal alchemist - especial - vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 32.62,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Ouvidor",
+   "url": "https://leitura.com.br/produto/fullmetal-alchemist-especial-vol-1-hiromu-arakawa-9788545701927"
   },
   {
    "loja": "Comix Book Shop",
@@ -207,18 +219,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB72038925"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Fullmetal alchemist - especial - vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/fullmetal-alchemist-especial-vol-1-hiromu-arakawa-9788545701927"
   }
  ]
 }
