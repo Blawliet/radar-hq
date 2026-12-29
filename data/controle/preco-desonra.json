@@ -1,6 +1,6 @@
 {
  "serie": "O Preço da Desonra",
- "quando": "2026-12-28 14:57",
+ "quando": "2026-12-29 13:14",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -85,15 +85,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "O Preço da Desonra: Kubidai Hikiukenin (Mangá Volume Único)",
+   "titulo": "O Preço da Desonra. Kubidai Hikiukenin (Exclusivo Amazon)",
    "volumes": [
     1
    ],
    "preco": 49.9,
-   "preco_lista": null,
+   "preco_lista": 89.9,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/8593695329"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/B07WDD9H34"
   },
   {
    "loja": "Taverna do Rei",
@@ -106,6 +106,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/o-preco-da-desonra-hiroshi-hirata"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O Preço da Desonra: Kubidai Hikiukenin (Mangá Volume Único)",
+   "volumes": [
+    1
+   ],
+   "preco": 78.99,
+   "preco_lista": 89.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8593695329"
   },
   {
    "loja": "Mirane Comics",
