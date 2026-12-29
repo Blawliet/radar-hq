@@ -1,6 +1,6 @@
 {
  "serie": "My Hero Academia (Boku no Hero)",
- "quando": "2026-12-28 14:45",
+ "quando": "2026-12-29 13:04",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -72,6 +72,18 @@
    "url": "https://www.livrariascuritiba.com.br/my-hero-academia-1-lv406310/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "My hero academia - boku no hero - vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 32.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-1-kohei-horikoshi-9788545701958"
+  },
+  {
    "loja": "Amora Bookstore",
    "titulo": "My Hero Academia 1",
    "volumes": [
@@ -94,21 +106,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/my-hero-academia-vol-01"
-  },
-  {
-   "loja": "Amora Bookstore",
-   "titulo": "My Hero Academia Pacote 1 ao 4",
-   "volumes": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "preco": 56.0,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo API: em estoque",
-   "url": "https://amorabookstore.com.br/produto/my-hero-academia-pacote-1-ao-4/"
   },
   {
    "loja": "Capitão Onigiri",
@@ -148,6 +145,21 @@
    "url": "https://www.capitaoonigiri.com.br/produto/my-hero-academia-vol-1-ao-26-lotes-368-369/"
   },
   {
+   "loja": "Amora Bookstore",
+   "titulo": "My Hero Academia Pacote 1 ao 4",
+   "volumes": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "preco": 56.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/my-hero-academia-pacote-1-ao-4/"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "My Hero Academia - Boku no Hero - Vol. 1 - Horikoshi, Kohei - Editora JBC - Capa Mole",
    "volumes": [
@@ -158,18 +170,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB22268636"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "My hero academia - boku no hero - vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-1-kohei-horikoshi-9788545701958"
   },
   {
    "loja": "Leitura",
@@ -220,6 +220,18 @@
    "url": "https://amorabookstore.com.br/produto/my-hero-academia-semi-novo-17/"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "My Hero Academia T17 (17)",
+   "volumes": [
+    17
+   ],
+   "preco": 89.34,
+   "preco_lista": 94.04,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B07J3GTXV7"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Livro Fisico - My Hero Academia 17",
    "volumes": [
@@ -254,18 +266,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-18-kohei-horikoshi-9788545710578"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "My Hero Academia vol.18",
-   "volumes": [
-    18
-   ],
-   "preco": 12.9,
-   "preco_lista": 44.9,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B07SJH8K5Y"
   },
   {
    "loja": "Amora Bookstore",
@@ -628,6 +628,18 @@
    "url": "https://www.amazon.com.br/dp/6555940093"
   },
   {
+   "loja": "Leitura",
+   "titulo": "My hero academia - boku no hero - vol. 25",
+   "volumes": [
+    25
+   ],
+   "preco": 22.02,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Av.Parana",
+   "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-25-kohei-horikoshi-9786555940091"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "My Hero Academia - Vol.25",
    "volumes": [
@@ -665,18 +677,6 @@
   },
   {
    "loja": "Leitura",
-   "titulo": "My hero academia - boku no hero - vol. 25",
-   "volumes": [
-    25
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-25-kohei-horikoshi-9786555940091"
-  },
-  {
-   "loja": "Leitura",
    "titulo": "My hero academia - boku no hero - vol. 26",
    "volumes": [
     26
@@ -684,7 +684,7 @@
    "preco": 22.02,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Shopping Cidade",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-26-kohei-horikoshi-9786555940084"
   },
   {
@@ -825,7 +825,7 @@
    "volumes": [
     28
    ],
-   "preco": 25.08,
+   "preco": 23.08,
    "preco_lista": 44.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1077,7 +1077,7 @@
    "volumes": [
     33
    ],
-   "preco": 28.65,
+   "preco": 25.79,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1348,18 +1348,6 @@
    "url": "https://leitura.com.br/produto/my-hero-academia-boku-no-hero-vol-38-kohei-horikoshi-9786555945799"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "My Hero Academia - Vol.38",
-   "volumes": [
-    38
-   ],
-   "preco": 43.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/my-hero-academia-vol-38"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "My Hero Academia - Boku no Hero - Vol. 38 - Kohei Horikoshi - Editora JBC - Capa Mole",
    "volumes": [
@@ -1497,7 +1485,7 @@
    "volumes": [
     41
    ],
-   "preco": 30.74,
+   "preco": 30.97,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1589,11 +1577,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     42
    ],
-   "preco": 44.6,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
