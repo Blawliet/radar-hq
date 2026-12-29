@@ -1,6 +1,6 @@
 {
  "serie": "Soul Eater Perfect Edition",
- "quando": "2026-12-28 14:22",
+ "quando": "2026-12-29 12:41",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -85,11 +85,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Berserk - Ed. Luxo #01",
+   "titulo": "Death Note - Black Edition #01",
    "volumes": [
     1
    ],
-   "preco": 44.9,
+   "preco": 69.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -336,6 +336,18 @@
    "url": "https://leitura.com.br/produto/soul-eater-perfect-edition-vol-10-atsushi-ohkubo-9786555946963"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Soul Eater Perfect Edition Vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 61.65,
+   "preco_lista": 65.14,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555946962"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Soul Eater (Perfect Edition) # 10",
    "volumes": [
@@ -358,18 +370,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/soul-eater-perfect-edition-10/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Soul Eater Perfect Edition Vol. 10",
-   "volumes": [
-    10
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6555946962"
   },
   {
    "loja": "Mercado Livre",
@@ -773,7 +773,7 @@
    "volumes": [
     17
    ],
-   "preco": 71.79,
+   "preco": 71.78,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
