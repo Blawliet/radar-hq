@@ -1,6 +1,6 @@
 {
  "serie": "JoJo Parte 3: Stardust Crusaders",
- "quando": "2026-12-28 14:32",
+ "quando": "2026-12-29 12:51",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -125,20 +125,8 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
    "url": "https://www.amazon.com.br/dp/854262405X"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "JoJos Bizarre Adventure Part 3: Stardust Crusaders Volume 1-10 Books Collection Set Collection",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B084HP7L19"
   },
   {
    "loja": "Mercado Livre",
@@ -213,18 +201,6 @@
    "url": "https://leitura.com.br/produto/jojos-bizarre-adventure-parte-3-stardust-crusaders-vol-2-hirohiko-araki-9788542625936"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 2",
-   "volumes": [
-    2
-   ],
-   "preco": 50.29,
-   "preco_lista": 53.05,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542625935"
-  },
-  {
    "loja": "Ri Happy",
    "titulo": "Jojo's Bizarre Adventure Parte 3: Stardust Crusaders Vol. 2",
    "volumes": [
@@ -247,6 +223,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/jojos-bizarre-adventure-parte-3-stardust-crusaders-vol-02"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 2",
+   "volumes": [
+    2
+   ],
+   "preco": 43.4,
+   "preco_lista": 57.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/8542625935"
   },
   {
    "loja": "Mercado Livre",
@@ -283,18 +271,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/jojos-bizarre-adventure-parte-3--stardust-crusaders-3-lv460379/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 3",
-   "volumes": [
-    3
-   ],
-   "preco": 44.41,
-   "preco_lista": 57.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542627822"
   },
   {
    "loja": "Loja Panini",
@@ -345,6 +321,18 @@
    "url": "https://tavernadorei.com.br/products/jojos-bizarre-adventure-parte-3-stardust-crusaders-vol-03"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 3",
+   "volumes": [
+    3
+   ],
+   "preco": 44.41,
+   "preco_lista": 57.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/8542627822"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Mangá Jojo's Bizarre Adventure Parte 3 Stardust Crusaders 3",
    "volumes": [
@@ -393,18 +381,6 @@
    "url": "https://www.livrariascuritiba.com.br/jojos-bizarre-adventure-parte-3--stardust-crusaders-4-lv462624/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 4",
-   "volumes": [
-    4
-   ],
-   "preco": 45.11,
-   "preco_lista": 57.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542628802"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Jojo's Bizarre Adventure Parte 3: Stardust Crusaders Vol. 4",
    "volumes": [
@@ -429,18 +405,6 @@
    "url": "https://leitura.com.br/produto/jojo-s-bizarre-adventure-parte-3-stardust-crusaders-vol-4-araki-hirohiko-9788542628807"
   },
   {
-   "loja": "Comix Book Shop",
-   "titulo": "Jojo's Bizarre Adventure - Volume 4 Parte 3: Stardust Crusaders",
-   "volumes": [
-    4
-   ],
-   "preco": 52.11,
-   "preco_lista": 57.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/jojo-s-bizarre-adventure-volume-04-parte-3-stardust-crusaders.html"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "Jojo Stardust Crusaders 4",
    "volumes": [
@@ -463,6 +427,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/jojos-bizarre-adventure-parte-3-stardust-crusaders-vol-04"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 4",
+   "volumes": [
+    4
+   ],
+   "preco": 45.11,
+   "preco_lista": 57.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/8542628802"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -494,10 +470,10 @@
    "volumes": [
     5
    ],
-   "preco": 47.49,
+   "preco": 47.48,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PR/Foz do Iguaçu - JL Cataratas",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/jojos-bizarre-adventure-parte-3-stardust-crusaders-vol-5-hirohiko-araki-9788542631302"
   },
   {
@@ -511,30 +487,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/jojo-s-bizarre-adventure---stardust-crusaders--05-14007713/p"
-  },
-  {
-   "loja": "Comix Book Shop",
-   "titulo": "Jojo's Bizarre Adventure - 05  Parte 03: Stardust Crusaders",
-   "volumes": [
-    5
-   ],
-   "preco": 52.11,
-   "preco_lista": 57.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/jojo-s-bizarre-adventure-volume-05-parte-3-stardust-crusaders.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 5",
-   "volumes": [
-    5
-   ],
-   "preco": 52.53,
-   "preco_lista": 55.29,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542631307"
   },
   {
    "loja": "Ri Happy",
@@ -559,6 +511,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/jojos-bizarre-adventure-parte-3-stardust-crusaders-vol-05"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 52.53,
+   "preco_lista": 55.29,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/8542631307"
   },
   {
    "loja": "Mercado Livre",
@@ -609,30 +573,6 @@
    "url": "https://leitura.com.br/produto/jojo-s-bizarre-adventure-parte-3-stardust-crusaders-vol-6-araki-hirohiko-9786555122053"
   },
   {
-   "loja": "Comix Book Shop",
-   "titulo": "Jojo's Bizarre Adventure - 06 Parte 03: Stardust Crusaders",
-   "volumes": [
-    6
-   ],
-   "preco": 52.11,
-   "preco_lista": 57.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/jojo-s-bizarre-adventure-volume-06-parte-3-stardust-crusaders.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 6",
-   "volumes": [
-    6
-   ],
-   "preco": 52.53,
-   "preco_lista": 55.29,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555122056"
-  },
-  {
    "loja": "Ri Happy",
    "titulo": "Jojo's Bizarre Adventure Parte 3: Stardust Crusaders Vol. 6",
    "volumes": [
@@ -669,6 +609,18 @@
    "url": "https://tavernadorei.com.br/products/jojos-bizarre-adventure-parte-3-stardust-crusaders-vol-06"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 52.53,
+   "preco_lista": 55.29,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/6555122056"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Jojos Bizarre Adventure Parte 3: Stardust Crusaders 7",
    "volumes": [
@@ -679,18 +631,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/jojos-bizarre-adventure-parte-3--stardust-crusaders-7-lv465557/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 7",
-   "volumes": [
-    7
-   ],
-   "preco": 45.11,
-   "preco_lista": 57.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555122994"
   },
   {
    "loja": "Loja Panini",
@@ -715,18 +655,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PR/Cascavel - Catuai Cascavel",
    "url": "https://leitura.com.br/produto/jojo-s-bizarre-adventure-parte-3-stardust-crusaders-vol-7-araki-hirohiko-9786555122992"
-  },
-  {
-   "loja": "Comix Book Shop",
-   "titulo": "Jojo's Bizarre Adventure - 07  Parte 03: Stardust Crusaders",
-   "volumes": [
-    7
-   ],
-   "preco": 52.19,
-   "preco_lista": 57.99,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/jojo-s-bizarre-adventure-volume-07-parte-3-stardust-crusaders.html"
   },
   {
    "loja": "Ri Happy",
@@ -754,15 +682,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 8",
+   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 7",
    "volumes": [
-    8
+    7
    ],
-   "preco": 43.4,
-   "preco_lista": 57.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555123060"
+   "preco": 52.4,
+   "preco_lista": 55.16,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/6555122994"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -789,18 +717,6 @@
    "url": "https://panini.com.br/jojos-bizarre-adventure-parte-3-stardust-crusaders-vol-8"
   },
   {
-   "loja": "Comix Book Shop",
-   "titulo": "Jojo's Bizarre Adventure - 08 Parte 03: Stardust Crusaders",
-   "volumes": [
-    8
-   ],
-   "preco": 52.11,
-   "preco_lista": 57.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/jojo-s-bizarre-adventure-volume-08-parte-3-stardust-crusaders.html"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 8",
    "volumes": [
@@ -823,6 +739,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/jojo-s-bizarre-adventure-parte-3--stardust-crusaders-vol--8-1003303816/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 45.11,
+   "preco_lista": 57.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/6555123060"
   },
   {
    "loja": "Rika Comic Shop",
@@ -861,30 +789,6 @@
    "url": "https://leitura.com.br/produto/jojos-bizarre-adventure-parte-3-stardust-crusaders-vol-9-hirohiko-araki-9786555129045"
   },
   {
-   "loja": "Comix Book Shop",
-   "titulo": "Jojo's Bizarre Adventure - Volume 09 Parte 3 - Stardust Crusaders",
-   "volumes": [
-    9
-   ],
-   "preco": 52.11,
-   "preco_lista": 57.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/jojo-s-bizarre-adventure-volume-09-parte-3-stardust-crusaders.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 9",
-   "volumes": [
-    9
-   ],
-   "preco": 52.53,
-   "preco_lista": 55.29,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555129042"
-  },
-  {
    "loja": "Ri Happy",
    "titulo": "Jojo's Bizarre Adventure Parte 3: Stardust Crusaders Vol. 9",
    "volumes": [
@@ -907,6 +811,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/jojos-bizarre-adventure-parte-3-stardust-crusaders-vol-09"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jojo's bizarre adventure - parte 3: stardust crusaders vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 52.53,
+   "preco_lista": 55.29,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/6555129042"
   },
   {
    "loja": "Rika Comic Shop",
