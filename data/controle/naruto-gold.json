@@ -1,6 +1,6 @@
 {
  "serie": "Naruto Gold",
- "quando": "2026-12-28 14:34",
+ "quando": "2026-12-29 12:52",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -112,6 +112,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB23594147"
   },
   {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Naruto Gold 12",
+   "volumes": [
+    12
+   ],
+   "preco": 32.0,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/naruto-gold-12-lv401364/p"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Naruto Gold (Reimpressão) # 12",
    "volumes": [
@@ -122,18 +134,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/naruto-gold--12--reimpressao--14010515/p"
-  },
-  {
-   "loja": "Livrarias Curitiba",
-   "titulo": "Naruto Gold 12",
-   "volumes": [
-    12
-   ],
-   "preco": 32.5,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
-   "url": "https://www.livrariascuritiba.com.br/naruto-gold-12-lv401364/p"
   },
   {
    "loja": "Loja Panini",
@@ -784,18 +784,6 @@
    "url": "https://miranecomics.com.br/produtos/naruto-gold-19-reimpressao/"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Naruto gold vol. 20",
-   "volumes": [
-    20
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/naruto-gold-vol-20-masashi-kishimoto-9788542605853"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Naruto Gold Vol. 20",
    "volumes": [
@@ -806,6 +794,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/naruto-gold-vol-20-amaxr020r5"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 38.29,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-20-masashi-kishimoto-9788542605853"
   },
   {
    "loja": "Rika Comic Shop",
@@ -988,6 +988,18 @@
    "url": "https://www.comix.com.br/naruto-gold-nova-edic-o-n-22.html"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": 40.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542606515"
+  },
+  {
    "loja": "Amora Bookstore",
    "titulo": "Naruto Gold 22",
    "volumes": [
@@ -1010,18 +1022,6 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/naruto-gold-22-2/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Naruto gold vol. 22",
-   "volumes": [
-    22
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/8542606515"
   },
   {
    "loja": "Rika Comic Shop",
@@ -1089,7 +1089,7 @@
    "volumes": [
     23
    ],
-   "preco": 40.64,
+   "preco": 43.97,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1402,7 +1402,7 @@
     27
    ],
    "preco": 41.08,
-   "preco_lista": null,
+   "preco_lista": 43.24,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542608151"
@@ -2260,18 +2260,6 @@
    "url": "https://panini.com.br/naruto-gold-vol-41-amaxr041r3"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Naruto Gold vol 41",
-   "volumes": [
-    41
-   ],
-   "preco": 142.5,
-   "preco_lista": 150.0,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HQPQKNB1"
-  },
-  {
    "loja": "Capitão Onigiri",
    "titulo": "Naruto Gold – Vol.42(Festival de Avulsos #132 + #133 + #134)",
    "volumes": [
@@ -2416,24 +2404,12 @@
    "url": "https://www.amazon.com.br/dp/8542614720"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Naruto Gold - Vol.44",
-   "volumes": [
-    44
-   ],
-   "preco": 25.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/naruto-gold-vol-44"
-  },
-  {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     44
    ],
-   "preco": 45.5,
+   "preco": 78.8,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -2464,6 +2440,18 @@
    "url": "https://leitura.com.br/produto/naruto-gold-vol-45-kishimoto-masashi-9788542614732"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 45",
+   "volumes": [
+    45
+   ],
+   "preco": 41.7,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542614739"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Naruto Gold Vol. 45",
    "volumes": [
@@ -2474,18 +2462,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/naruto-gold-vol-45"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Naruto gold vol. 45",
-   "volumes": [
-    45
-   ],
-   "preco": 43.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542614739"
   },
   {
    "loja": "Capitão Onigiri",
@@ -2548,30 +2524,6 @@
    "url": "https://www.rika.com.br/naruto-gold--46-14007484/p"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Naruto Gold - Vol.46",
-   "volumes": [
-    46
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/naruto-gold-vol-46"
-  },
-  {
-   "loja": "Capitão Onigiri",
-   "titulo": "Naruto Gold – Vol.47(Festival de Avulsos #132 + #133 + #134)",
-   "volumes": [
-    47
-   ],
-   "preco": 19.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo is_in_stock | botão de compra ativo",
-   "url": "https://www.capitaoonigiri.com.br/produto/naruto-gold-vol-47festival-de-avulsos-132-133-134/"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Naruto gold vol. 47",
    "volumes": [
@@ -2589,8 +2541,8 @@
    "volumes": [
     47
    ],
-   "preco": 41.8,
-   "preco_lista": null,
+   "preco": 39.6,
+   "preco_lista": 41.8,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542619749"
@@ -2606,18 +2558,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/naruto-gold-vol-47"
-  },
-  {
-   "loja": "Capitão Onigiri",
-   "titulo": "Naruto Gold – Vol.48(Festival de Avulsos #132 + #133 + #134)",
-   "volumes": [
-    48
-   ],
-   "preco": 19.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo is_in_stock | botão de compra ativo",
-   "url": "https://www.capitaoonigiri.com.br/produto/naruto-gold-vol-48festival-de-avulsos-132-133-134/"
   },
   {
    "loja": "Amazon Brasil",
@@ -2728,18 +2668,6 @@
    "url": "https://leitura.com.br/produto/naruto-gold-vol-50-kishimoto-masashi-9788542616934"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Naruto Gold - Vol.51",
-   "volumes": [
-    51
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/naruto-gold-vol-51"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Naruto gold vol. 51",
    "volumes": [
@@ -2786,18 +2714,6 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/naruto-gold-vol-52-kishimoto-masashi-9788542624250"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Naruto Gold - Vol.53",
-   "volumes": [
-    53
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/naruto-gold-vol-53"
   },
   {
    "loja": "Amazon Brasil",
@@ -2848,18 +2764,6 @@
    "url": "https://leitura.com.br/produto/naruto-gold-vol-54-kishimoto-masashi-9788542626643"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Naruto Gold - Vol.55",
-   "volumes": [
-    55
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/naruto-gold-vol-55"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Naruto gold vol. 55",
    "volumes": [
@@ -2906,18 +2810,6 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/naruto-gold-vol-56-kishimoto-masashi-9788542629378"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Naruto Gold - Vol.57",
-   "volumes": [
-    57
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/naruto-gold-vol-57"
   },
   {
    "loja": "Amazon Brasil",
@@ -3016,18 +2908,6 @@
    "url": "https://leitura.com.br/produto/naruto-gold-vol-60-kishimoto-masashi-9786555121063"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Naruto Gold - Vol.61",
-   "volumes": [
-    61
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/naruto-gold-vol-61"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Naruto gold vol. 61",
    "volumes": [
@@ -3076,18 +2956,6 @@
    "url": "https://leitura.com.br/produto/naruto-gold-vol-62-kishimoto-masashi-9786555122831"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Naruto Gold - Vol.63",
-   "volumes": [
-    63
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/naruto-gold-vol-63"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Naruto gold vol. 63",
    "volumes": [
@@ -3117,23 +2985,11 @@
    "volumes": [
     64
    ],
-   "preco": 85.4,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555123702"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Naruto Gold - Vol.64",
-   "volumes": [
-    64
-   ],
-   "preco": 29.9,
+   "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/naruto-gold-vol-64"
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6555123702"
   },
   {
    "loja": "Leitura",
@@ -3146,18 +3002,6 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/naruto-gold-vol-64-kishimoto-masashi-9786555123708"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Naruto Gold - Vol.65",
-   "volumes": [
-    65
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/naruto-gold-vol-65"
   },
   {
    "loja": "Amazon Brasil",
@@ -3184,18 +3028,6 @@
    "url": "https://leitura.com.br/produto/naruto-gold-vol-65-kishimoto-masashi-9786555123081"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Naruto Gold - Vol.66",
-   "volumes": [
-    66
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/naruto-gold-vol-66"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Naruto gold vol. 66",
    "volumes": [
@@ -3220,18 +3052,6 @@
    "url": "https://leitura.com.br/produto/naruto-gold-vol-66-kishimoto-masashi-9786555125658"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Naruto Gold - Vol.67",
-   "volumes": [
-    67
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/naruto-gold-vol-67"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Naruto gold vol. 67",
    "volumes": [
@@ -3254,18 +3074,6 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/naruto-gold-vol-67-kishimoto-masashi-9786555129007"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Naruto Gold - Vol.68",
-   "volumes": [
-    68
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/naruto-gold-vol-68"
   },
   {
    "loja": "Amazon Brasil",
@@ -3362,18 +3170,6 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/naruto-gold-vol-70-kishimoto-masashi-9786559600212"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Naruto Gold - Vol.71",
-   "volumes": [
-    71
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/naruto-gold-vol-71"
   },
   {
    "loja": "Amazon Brasil",
