@@ -1,6 +1,6 @@
 {
  "serie": "Spy x Family",
- "quando": "2026-12-29 12:35",
+ "quando": "2026-12-30 11:55",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -41,7 +41,7 @@
    "volumes": [
     1
    ],
-   "preco": 40.37,
+   "preco": 40.06,
    "preco_lista": 47.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -321,7 +321,7 @@
    "volumes": [
     5
    ],
-   "preco": 42.65,
+   "preco": 44.9,
    "preco_lista": 47.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -424,18 +424,6 @@
    "url": "https://panini.com.br/spy-x-family-vl-06"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spy x Family Manga Volumes 1-6 Set, 6 Books",
-   "volumes": [
-    6
-   ],
-   "preco": 388.87,
-   "preco_lista": 55.57,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HS1KN252"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "Spy x Family Semi-Novo 6",
    "volumes": [
@@ -484,18 +472,6 @@
    "url": "https://www.rika.com.br/spy-x-family--07-14008489/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Spy x family vol. 7",
-   "volumes": [
-    7
-   ],
-   "preco": 37.74,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/spy-x-family-vol-7-tatsuya-endou-9786559609284"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Spy x family vol. 7",
    "volumes": [
@@ -520,6 +496,18 @@
    "url": "https://www.comix.com.br/spy-x-family-n-07.html"
   },
   {
+   "loja": "Comic Boom",
+   "titulo": "Spy x Family #07",
+   "volumes": [
+    7
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/spy-x-family-07"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Spy X Family - Vol.07",
    "volumes": [
@@ -540,7 +528,7 @@
    "preco": 54.9,
    "preco_lista": 54.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/livro-manga---spy-x-family---volume-07---panini-1003073101/p"
   },
   {
@@ -578,6 +566,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB72936532"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Spy x family vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/spy-x-family-vol-7-tatsuya-endou-9786559609284"
   },
   {
    "loja": "Leitura",
@@ -808,18 +808,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB70939363"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spy x family vol. 10",
-   "volumes": [
-    10
-   ],
-   "preco": 31.43,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559827569"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Spy X Family 10",
    "volumes": [
@@ -868,6 +856,18 @@
    "url": "https://leitura.com.br/produto/spy-x-family-vol-10-endou-tatsuya-9786559827565"
   },
   {
+   "loja": "Comic Boom",
+   "titulo": "Spy x Family #10",
+   "volumes": [
+    10
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://comicboom.com.br/spy-x-family-10"
+  },
+  {
    "loja": "Amora Bookstore",
    "titulo": "Spy x Family 10",
    "volumes": [
@@ -914,6 +914,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/spy-x-family-vol-10"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spy x family vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6559827569"
   },
   {
    "loja": "Mercado Livre",
@@ -1497,8 +1509,8 @@
    "volumes": [
     17
    ],
-   "preco": 44.94,
-   "preco_lista": 47.31,
+   "preco": 44.79,
+   "preco_lista": 47.15,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525946018"
