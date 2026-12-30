@@ -1,6 +1,6 @@
 {
  "serie": "Fruits Basket (Edição de Colecionador)",
- "quando": "2026-12-29 12:57",
+ "quando": "2026-12-30 12:17",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -267,18 +267,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19233000"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 04",
-   "volumes": [
-    4
-   ],
-   "preco": 59.5,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/854571419X"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Fruits basket - edição de colecionador - vol. 04",
    "volumes": [
@@ -325,6 +313,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/fruits-basket-edicao-de-colecionador-4/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 04",
+   "volumes": [
+    4
+   ],
+   "preco": 59.5,
+   "preco_lista": 89.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/854571419X"
   },
   {
    "loja": "Taverna do Rei",
@@ -423,18 +423,6 @@
    "url": "https://leitura.com.br/produto/fruits-basket-edicao-de-colecionador-vol-06-natsuki-takaya-9786555940787"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 06",
-   "volumes": [
-    6
-   ],
-   "preco": 68.39,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555940786"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "Fruits Basket Edição de Colecionador 6",
    "volumes": [
@@ -457,6 +445,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/fruits-basket-edicao-de-colecionador-vol-06"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 06",
+   "volumes": [
+    6
+   ],
+   "preco": 72.12,
+   "preco_lista": 89.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555940786"
   },
   {
    "loja": "Mercado Livre",
@@ -491,7 +491,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555941286"
   },
   {
@@ -539,7 +539,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555941669"
   },
   {
@@ -599,7 +599,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555942223"
   },
   {
@@ -755,7 +755,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555943750"
   },
   {
