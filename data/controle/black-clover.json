@@ -1,6 +1,6 @@
 {
  "serie": "Black Clover",
- "quando": "2026-12-29 12:25",
+ "quando": "2026-12-30 11:45",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -36,18 +36,6 @@
    "url": "https://www.amazon.com.br/dp/8542611268"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Black Clover Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 43.9,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
-   "url": "https://panini.com.br/black-clover-vol-1-amaeb001r6"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Black Clover - Vol.01",
    "volumes": [
@@ -58,6 +46,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/black-clover-vol-01"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Black Clover Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": false,
+   "motivo": "Magento IN_STOCK | JSON-LD diz outofstock",
+   "url": "https://panini.com.br/black-clover-vol-1-amaeb001r6"
   },
   {
    "loja": "Mirane Comics",
@@ -1057,11 +1057,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     35
    ],
-   "preco": 46.5,
+   "preco": 42.7,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1093,11 +1093,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     36
    ],
-   "preco": 37.9,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1189,11 +1189,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     37
    ],
-   "preco": 44.6,
+   "preco": 47.4,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
