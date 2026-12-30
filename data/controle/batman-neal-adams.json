@@ -1,6 +1,6 @@
 {
  "serie": "Batman por Neal Adams: Edição Absoluta",
- "quando": "2026-12-29 13:10",
+ "quando": "2026-12-30 12:32",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,18 +23,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Batman por neal adams - edição absoluta vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 178.03,
-   "preco_lista": 249.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525918170"
-  },
   {
    "loja": "Leitura",
    "titulo": "Batman por neal adams - edição absoluta vol. 1",
@@ -71,6 +59,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/batman-por-neal-adams-edic-o-absoluta-vol-1.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Batman por neal adams - edição absoluta vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 178.03,
+   "preco_lista": 249.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525918170"
   },
   {
    "loja": "Mercado Livre",
@@ -141,7 +141,7 @@
    "preco": 178.03,
    "preco_lista": 249.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6525941385"
   },
   {
@@ -167,6 +167,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB76805479"
+  },
+  {
+   "loja": "Mercado Livre",
+   "titulo": "Batman por Neal Adams - Edição Absoluta Vol. 2 - Friedrich, Mike - Panini - Capa Dura",
+   "volumes": [
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71402953"
   }
  ]
 }
