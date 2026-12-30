@@ -1,6 +1,6 @@
 {
  "serie": "Spawn (mensal)",
- "quando": "2026-12-29 12:18",
+ "quando": "2026-12-30 11:37",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,18 +24,6 @@
  ],
  "achados": [
   {
-   "loja": "Rika Comic Shop",
-   "titulo": "Spawn # 01 - Vida e Mortes de Al Simmons",
-   "volumes": [
-    1
-   ],
-   "preco": 10.99,
-   "preco_lista": 35.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
-   "url": "https://www.rika.com.br/spawn--01---vida-e-mortes-de-al-simmons-15010492/p"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Spawn vol. 01",
    "volumes": [
@@ -58,6 +46,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/spawn-vol-01-mcfarlane-todd-9786525918587"
+  },
+  {
+   "loja": "Rika Comic Shop",
+   "titulo": "Spawn - Origem - Volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": 35.99,
+   "preco_lista": 120.0,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://www.rika.com.br/spawn---origem---volume-116000547/p"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -272,6 +272,18 @@
    "url": "https://leitura.com.br/produto/spawn-vol-11-todd-mcfarlane-9786555167412"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn Vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 33.68,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555167416"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Spawn Vol. 11",
    "volumes": [
@@ -284,18 +296,6 @@
    "url": "https://panini.com.br/spawn-vol-11"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn Vol. 11",
-   "volumes": [
-    11
-   ],
-   "preco": 34.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555167416"
-  },
-  {
    "loja": "Comic Boom",
    "titulo": "Spawn #11: Para Curar o Mal",
    "volumes": [
@@ -306,30 +306,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/spawn-11-para-curar-o-mal"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn (1992 series) #11",
-   "volumes": [
-    11
-   ],
-   "preco": 545.68,
-   "preco_lista": 574.4,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0060MO2P6"
-  },
-  {
-   "loja": "Mercado Livre",
-   "titulo": "Spawn Vol. 11 - McFarlane, Todd - Panini - Capa Mole",
-   "volumes": [
-    11
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB72137114"
   },
   {
    "loja": "Mercado Livre",
@@ -515,6 +491,18 @@
    "url": "https://www.amazon.com.br/dp/B0HM9VR7CF"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn (1992 series) #13",
+   "volumes": [
+    13
+   ],
+   "preco": 337.5,
+   "preco_lista": 355.26,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B0060MO396"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Spawn vol. 13 - McFarlane, Todd - Panini - Capa Mole",
    "volumes": [
@@ -565,18 +553,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B002USZEH4"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn #17 : Reflections Part Two (Image Comics)",
-   "volumes": [
-    17
-   ],
-   "preco": 599.0,
-   "preco_lista": 55.9,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B000VI4JU8"
   },
   {
    "loja": "Amazon Brasil",
@@ -642,18 +618,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Spawn (1992) #21",
-   "volumes": [
-    21
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0060MO7C4"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Spawn n°21 - spawn 41 et 42",
    "volumes": [
     21
@@ -663,6 +627,18 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma frances)",
    "url": "https://www.amazon.com.br/dp/B003A5K0NO"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn (1992) #21",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0060MO7C4"
   },
   {
    "loja": "Amazon Brasil",
@@ -702,15 +678,29 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Spawn n°24 - spawn 47 et 49",
+   "titulo": "Spawn No. 23",
    "volumes": [
-    24
+    23
    ],
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma frances)",
-   "url": "https://www.amazon.com.br/dp/B003A5HTOW"
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B002USU4YM"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Spawn Vol. 24 + Spawn Vol. 25 + Spawn Vol. 23",
+   "volumes": [
+    23,
+    24,
+    25
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9N9QCM"
   },
   {
    "loja": "Amazon Brasil",
