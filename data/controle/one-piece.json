@@ -1,6 +1,6 @@
 {
  "serie": "One Piece",
- "quando": "2026-12-29 13:08",
+ "quando": "2026-12-30 12:29",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -34,6 +34,30 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/one-piece-vol-1-eiichiro-oda-9788573516975"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One piece vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 37.29,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8573516976"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "One Piece Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 41.9,
+   "preco_lista": 41.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/one-piece-vol--01-1003316072/p"
   },
   {
    "loja": "Comic Boom",
@@ -144,20 +168,8 @@
    "preco": 10.9,
    "preco_lista": 30.0,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B07S1P3XDZ"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "One piece vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 35.36,
-   "preco_lista": 41.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8573516976"
   },
   {
    "loja": "Loja Panini",
@@ -170,18 +182,6 @@
    "disponivel": false,
    "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
    "url": "https://panini.com.br/one-piece-vol-01-amaop001r5"
-  },
-  {
-   "loja": "Ri Happy",
-   "titulo": "One Piece Vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 41.9,
-   "preco_lista": 41.9,
-   "disponivel": false,
-   "motivo": "não entrega em São Paulo (só retirada em loja física)",
-   "url": "https://secure.rihappy.com.br/one-piece-vol--01-1003316072/p"
   },
   {
    "loja": "Mercado Livre",
@@ -206,18 +206,6 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555128313"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "One Piece, Volumen 97",
-   "volumes": [
-    97
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0FSJBV4GV"
   },
   {
    "loja": "Leitura",
@@ -257,18 +245,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "One Piece, Volumen 103",
-   "volumes": [
-    103
-   ],
-   "preco": 453.15,
-   "preco_lista": 477.0,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0FVZNH8TB"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "One piece vol. 103",
    "volumes": [
     103
@@ -300,7 +276,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/652590711X"
   },
   {
@@ -323,8 +299,8 @@
    ],
    "preco": 161.4,
    "preco_lista": 169.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/652592359X"
   },
   {
@@ -410,18 +386,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/one-piece-106/"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "One Piece - Vol.106",
-   "volumes": [
-    106
-   ],
-   "preco": 41.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/one-piece-vol-106"
   },
   {
    "loja": "Mirane Comics",
@@ -533,11 +497,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     107
    ],
-   "preco": 47.4,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -557,11 +521,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     108
    ],
-   "preco": 45.5,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -576,7 +540,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525934338"
   },
   {
@@ -760,6 +724,18 @@
    "url": "https://panini.com.br/one-piece-vol-111-amaop111r"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "One Piece Vol. 112",
+   "volumes": [
+    112
+   ],
+   "preco": 27.64,
+   "preco_lista": 41.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/652594368X"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "One Piece Vol. 112",
    "volumes": [
@@ -777,10 +753,10 @@
    "volumes": [
     112
    ],
-   "preco": 37.58,
+   "preco": 35.48,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/one-piece-vol-112-eiichiro-oda-9786525943688"
   },
   {
@@ -856,18 +832,6 @@
    "url": "https://miranecomics.com.br/produtos/one-piece-112/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "One Piece Vol. 112",
-   "volumes": [
-    112
-   ],
-   "preco": 27.64,
-   "preco_lista": 41.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/652594368X"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "One Piece 112",
    "volumes": [
@@ -916,18 +880,6 @@
    "url": "https://panini.com.br/one-piece-vol-113"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "One piece vol. 113",
-   "volumes": [
-    113
-   ],
-   "preco": 33.52,
-   "preco_lista": 41.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525949769"
-  },
-  {
    "loja": "Leitura",
    "titulo": "One piece vol. 113",
    "volumes": [
@@ -938,6 +890,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/one-piece-vol-113-eiichiro-oda-9786525949765"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One piece vol. 113",
+   "volumes": [
+    113
+   ],
+   "preco": 40.17,
+   "preco_lista": 42.47,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525949769"
   },
   {
    "loja": "Amora Bookstore",
@@ -1046,6 +1010,18 @@
    "disponivel": true,
    "motivo": "Nuvemshop variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://miranecomics.com.br/produtos/one-piece-114/"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "One Piece - Vol. 114",
+   "volumes": [
+    114
+   ],
+   "preco": 42.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/one-piece-vol-115"
   }
  ]
 }
