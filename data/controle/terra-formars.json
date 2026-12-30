@@ -1,6 +1,6 @@
 {
  "serie": "Terra Formars",
- "quando": "2026-12-29 12:50",
+ "quando": "2026-12-30 12:10",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -48,6 +48,18 @@
    "url": "https://www.capitaoonigiri.com.br/produto/terra-formars-vol-1-festival-de-avulsos-129/"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra Formars - Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 16.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545700423"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Terra Formars nº 01",
    "volumes": [
@@ -58,18 +70,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/terra-formars-n-01.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Terra Formars - Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 29.97,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8545700423"
   },
   {
    "loja": "Amazon Brasil",
@@ -257,7 +257,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     21
    ],
@@ -292,18 +292,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19234230"
   },
   {
-   "loja": "Mercado Livre",
-   "titulo": "Terra Formars - Vol.21 Sasuga, Yu E Tachibana, Ken-ichi Jbc",
-   "volumes": [
-    21
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB72138586"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Terra Formars - Vol. 22",
    "volumes": [
@@ -329,7 +317,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     22
    ],
