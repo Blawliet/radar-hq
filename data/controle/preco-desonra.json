@@ -1,6 +1,6 @@
 {
  "serie": "O Preço da Desonra",
- "quando": "2026-12-29 13:14",
+ "quando": "2026-12-30 12:36",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -84,18 +84,6 @@
    "url": "https://www.rika.com.br/preco-da-desonra--14007209/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "O Preço da Desonra. Kubidai Hikiukenin (Exclusivo Amazon)",
-   "volumes": [
-    1
-   ],
-   "preco": 49.9,
-   "preco_lista": 89.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
-   "url": "https://www.amazon.com.br/dp/B07WDD9H34"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "O Preço da Desonra - Hiroshi Hirata",
    "volumes": [
@@ -140,7 +128,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B08SJRB9H6"
   },
   {
@@ -152,7 +140,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0H912SSL1"
   },
   {
