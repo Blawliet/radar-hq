@@ -1,6 +1,6 @@
 {
  "serie": "Naruto Gold",
- "quando": "2026-12-29 12:52",
+ "quando": "2026-12-30 12:11",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -41,7 +41,7 @@
    "volumes": [
     1
    ],
-   "preco": 36.86,
+   "preco": 41.7,
    "preco_lista": 43.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -112,18 +112,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB23594147"
   },
   {
-   "loja": "Livrarias Curitiba",
-   "titulo": "Naruto Gold 12",
-   "volumes": [
-    12
-   ],
-   "preco": 32.0,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
-   "url": "https://www.livrariascuritiba.com.br/naruto-gold-12-lv401364/p"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Naruto Gold (Reimpressão) # 12",
    "volumes": [
@@ -134,6 +122,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/naruto-gold--12--reimpressao--14010515/p"
+  },
+  {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Naruto Gold 12",
+   "volumes": [
+    12
+   ],
+   "preco": 32.5,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/naruto-gold-12-lv401364/p"
   },
   {
    "loja": "Loja Panini",
@@ -268,6 +268,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB22221275"
   },
   {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Naruto Gold 14",
+   "volumes": [
+    14
+   ],
+   "preco": 32.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/naruto-gold-14-lv405225/p"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Naruto gold vol. 14",
    "volumes": [
@@ -326,18 +338,6 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/naruto-gold-14/"
-  },
-  {
-   "loja": "Livrarias Curitiba",
-   "titulo": "Naruto Gold 14",
-   "volumes": [
-    14
-   ],
-   "preco": 32.9,
-   "preco_lista": 43.9,
-   "disponivel": false,
-   "motivo": "não entrega em São Paulo (só retirada em loja física)",
-   "url": "https://www.livrariascuritiba.com.br/naruto-gold-14-lv405225/p"
   },
   {
    "loja": "Mirane Comics",
@@ -784,6 +784,18 @@
    "url": "https://miranecomics.com.br/produtos/naruto-gold-19-reimpressao/"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-20-masashi-kishimoto-9788542605853"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Naruto Gold Vol. 20",
    "volumes": [
@@ -794,18 +806,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/naruto-gold-vol-20-amaxr020r5"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Naruto gold vol. 20",
-   "volumes": [
-    20
-   ],
-   "preco": 38.29,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
-   "url": "https://leitura.com.br/produto/naruto-gold-vol-20-masashi-kishimoto-9788542605853"
   },
   {
    "loja": "Rika Comic Shop",
@@ -1630,7 +1630,7 @@
     30
    ],
    "preco": 41.77,
-   "preco_lista": 43.97,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542608917"
@@ -1752,7 +1752,7 @@
    "preco": 29.8,
    "preco_lista": 29.8,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/naruto-gold--32--reimpressao--14010534/p"
   },
   {
@@ -1816,6 +1816,18 @@
    "url": "https://www.capitaoonigiri.com.br/produto/naruto-gold-vol-33festival-de-avulsos-132-133-134/"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 33",
+   "volumes": [
+    33
+   ],
+   "preco": 40.5,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-33-kishimoto-masashi-9788542610383"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Naruto gold vol. 33",
    "volumes": [
@@ -1826,18 +1838,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542610385"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Naruto gold vol. 33",
-   "volumes": [
-    33
-   ],
-   "preco": 40.64,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/naruto-gold-vol-33-kishimoto-masashi-9788542610383"
   },
   {
    "loja": "Loja Panini",
@@ -1888,6 +1888,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB22221940"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Naruto gold vol. 34",
+   "volumes": [
+    34
+   ],
+   "preco": 40.5,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/naruto-gold-vol-34-kishimoto-masashi-9788542610819"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Naruto gold vol. 34",
    "volumes": [
@@ -1898,18 +1910,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542610814"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Naruto gold vol. 34",
-   "volumes": [
-    34
-   ],
-   "preco": 40.64,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/naruto-gold-vol-34-kishimoto-masashi-9788542610819"
   },
   {
    "loja": "Loja Panini",
@@ -2001,8 +2001,8 @@
    "volumes": [
     36
    ],
-   "preco": 45.98,
-   "preco_lista": 48.4,
+   "preco": 43.97,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542611527"
@@ -2260,6 +2260,18 @@
    "url": "https://panini.com.br/naruto-gold-vol-41-amaxr041r3"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto Gold vol 41",
+   "volumes": [
+    41
+   ],
+   "preco": 142.5,
+   "preco_lista": 150.0,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HQPQKNB1"
+  },
+  {
    "loja": "Capitão Onigiri",
    "titulo": "Naruto Gold – Vol.42(Festival de Avulsos #132 + #133 + #134)",
    "volumes": [
@@ -2301,7 +2313,7 @@
    "volumes": [
     42
    ],
-   "preco": 43.97,
+   "preco": 43.9,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -2560,18 +2572,6 @@
    "url": "https://panini.com.br/naruto-gold-vol-47"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Naruto gold vol. 48",
-   "volumes": [
-    48
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542619927"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Naruto gold vol. 48",
    "volumes": [
@@ -2582,6 +2582,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/naruto-gold-vol-48-kishimoto-masashi-9788542619928"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Naruto gold vol. 48",
+   "volumes": [
+    48
+   ],
+   "preco": 40.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542619927"
   },
   {
    "loja": "Loja Panini",
@@ -2597,11 +2609,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     48
    ],
-   "preco": 44.6,
+   "preco": 46.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -2748,7 +2760,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem preço",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/8542626648"
   },
   {
@@ -2796,7 +2808,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem preço",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/854262937X"
   },
   {
