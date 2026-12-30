@@ -1,6 +1,6 @@
 {
  "serie": "Yuuna e a Pensão Assombrada",
- "quando": "2026-12-29 12:46",
+ "quando": "2026-12-30 12:08",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -198,7 +198,7 @@
    "volumes": [
     7
    ],
-   "preco": 33.66,
+   "preco": 32.71,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -229,6 +229,18 @@
    "url": "https://tavernadorei.com.br/products/yuuna-e-a-pensao-assombrada-vol-07"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Yuuna e a pensão assombrada vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 19.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Paralela",
+   "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-8-tadahiro-miura-9788542631364"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Yuuna E A Pensão Assombrada 8",
    "volumes": [
@@ -253,18 +265,6 @@
    "url": "https://www.amazon.com.br/dp/8542631366"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Yuuna e a pensão assombrada vol. 8",
-   "volumes": [
-    8
-   ],
-   "preco": 30.33,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-8-tadahiro-miura-9788542631364"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Yuuna e a Pensão Assombrada - Vol.08",
    "volumes": [
@@ -282,10 +282,10 @@
    "volumes": [
     9
    ],
-   "preco": 24.4,
+   "preco": 19.0,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/SJR - Iguatemi Rio Preto",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-9-tadahiro-miura-9786555122008"
   },
   {
@@ -330,7 +330,7 @@
    "volumes": [
     10
    ],
-   "preco": 14.9,
+   "preco": 16.6,
    "preco_lista": 33.9,
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
@@ -458,11 +458,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     12
    ],
-   "preco": 44.6,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -498,10 +498,10 @@
    "volumes": [
     13
    ],
-   "preco": 29.9,
+   "preco": 19.0,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Salvador Shopping",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/yuuna-e-a-pensao-assombrada-vol-13-miura-tadahiro-9786555128055"
   },
   {
@@ -1115,6 +1115,18 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/yuuna-e-a-pensao-assombrada-completo-24-volumes/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Yuuna e a Pensão Assombrada - Coleção em 24 Volumes",
+   "volumes": [
+    24
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0C9VMZS9D"
   }
  ]
 }
