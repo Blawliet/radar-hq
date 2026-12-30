@@ -1,6 +1,6 @@
 {
  "serie": "Terra das Gemas",
- "quando": "2026-12-29 12:17",
+ "quando": "2026-12-30 11:37",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -293,7 +293,7 @@
    "volumes": [
     4
    ],
-   "preco": 30.66,
+   "preco": 29.94,
    "preco_lista": 32.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -428,7 +428,7 @@
    "preco": 28.9,
    "preco_lista": 28.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/terra-das-gemas--06-14011739/p"
   },
   {
@@ -473,7 +473,7 @@
    "volumes": [
     7
    ],
-   "preco": 23.8,
+   "preco": 28.46,
    "preco_lista": 32.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -572,10 +572,10 @@
     10,
     11
    ],
-   "preco": 123.21,
-   "preco_lista": 129.7,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9Q8ZBM"
   },
   {
@@ -591,18 +591,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB36807498"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 09",
-   "volumes": [
-    9
-   ],
-   "preco": 27.58,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8583624461"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Terra das gemas (houseki no kuni): volume 09",
    "volumes": [
@@ -613,6 +601,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
    "url": "https://leitura.com.br/produto/terra-das-gemas-houseki-no-kuni-volume-09-ichikawa-haruko-9788583624462"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra das Gemas (Houseki no Kuni): Volume 09",
+   "volumes": [
+    9
+   ],
+   "preco": 29.43,
+   "preco_lista": 32.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8583624461"
   },
   {
    "loja": "Comix Book Shop",
@@ -864,7 +864,7 @@
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/terra-das-gemas-houseki-no-kuni-volume-13-final-ichikawa-haruko-9788583626268"
+   "url": "https://leitura.com.br/produto/terra-das-gemas-houseki-no-kuni-volume-13-final-haruko-ichikawa-9788583626268"
   },
   {
    "loja": "Comix Book Shop",
