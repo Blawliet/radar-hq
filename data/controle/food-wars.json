@@ -1,6 +1,6 @@
 {
  "serie": "Food Wars",
- "quando": "2026-12-29 12:21",
+ "quando": "2026-12-30 11:40",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -121,6 +121,23 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Coleção Food Wars! Vol. 1 A 6",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "preco": 188.17,
+   "preco_lista": 198.07,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9653SJ"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Food wars! vol. 1",
    "volumes": [
     1
@@ -128,7 +145,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/8542620194"
   },
   {
@@ -190,18 +207,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/food-wars-vol--2-1003207670/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food Wars: The Global Battle for Mouths, Minds and Markets by Tim Lang (2015-11-02)",
-   "volumes": [
-    2
-   ],
-   "preco": 6236.0,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B01JXR9N4O"
   },
   {
    "loja": "Mercado Livre",
@@ -491,8 +496,8 @@
     9,
     10
    ],
-   "preco": 109.43,
-   "preco_lista": 10.21,
+   "preco": 104.4,
+   "preco_lista": 109.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6555123982"
@@ -563,11 +568,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     7
    ],
-   "preco": 45.5,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -623,11 +628,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     8
    ],
-   "preco": 47.4,
+   "preco": 46.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -680,18 +685,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/food-wars-vol-09"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 9",
-   "volumes": [
-    9
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/8542627768"
   },
   {
    "loja": "Capitão Onigiri",
@@ -1235,18 +1228,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Food Wars! Vol. 20",
-   "volumes": [
-    20
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6555125721"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Food wars!. Sentimenti congelati (Vol. 20)",
    "volumes": [
     20
@@ -1402,18 +1383,6 @@
    "url": "https://leitura.com.br/produto/food-wars-vol-23-tsukuda-yuto-9786555127324"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 23",
-   "volumes": [
-    23
-   ],
-   "preco": 20.92,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555127325"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Food Wars - 23",
    "volumes": [
@@ -1424,6 +1393,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/food-wars-n-23.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 23",
+   "volumes": [
+    23
+   ],
+   "preco": 27.9,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555127325"
   },
   {
    "loja": "Taverna do Rei",
@@ -1462,18 +1443,6 @@
    "url": "https://www.rika.com.br/food-wars--24-14008208/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Food wars! vol. 24",
-   "volumes": [
-    24
-   ],
-   "preco": 20.92,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559600122"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Food Wars - 24",
    "volumes": [
@@ -1484,6 +1453,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/food-wars-n-24.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! vol. 24",
+   "volumes": [
+    24
+   ],
+   "preco": 28.85,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559600122"
   },
   {
    "loja": "Taverna do Rei",
@@ -1851,7 +1832,7 @@
    "volumes": [
     30
    ],
-   "preco": 24.22,
+   "preco": 25.93,
    "preco_lista": 29.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1940,6 +1921,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/food-wars--31-14008215/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars! Cofanetto (Vol. 31-36)",
+   "volumes": [
+    31
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma italiano)",
+   "url": "https://www.amazon.com.br/dp/B0FD57J9V4"
   },
   {
    "loja": "Mercado Livre",
@@ -2072,6 +2065,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/food-wars--33-14008217/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Food wars!. Il vero valore della mezzanotte (Vol. 33)",
+   "volumes": [
+    33
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma italiano)",
+   "url": "https://www.amazon.com.br/dp/B0FD4ZH5WM"
   },
   {
    "loja": "Comix Book Shop",
