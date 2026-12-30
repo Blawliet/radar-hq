@@ -1,6 +1,6 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-29 12:40",
+ "quando": "2026-12-30 11:59",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -719,6 +719,17 @@
   },
   {
    "item": "clube-helen-wyndhorn",
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Tom King: Helen de Wyndhorn + 3 livros",
+   "volume": null,
+   "preco": 236.31,
+   "preco_lista": 248.75,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9BZLPP"
+  },
+  {
+   "item": "clube-helen-wyndhorn",
    "loja": "Mercado Livre",
    "titulo": "Helen de wyndhorn - King, Tom - Companhia das Letras - Capa Dura",
    "volume": null,
@@ -747,7 +758,7 @@
    "preco": 63.3,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Shopping da Bahia",
    "url": "https://leitura.com.br/produto/as-muitas-mortes-de-laila-starr-2-edicao-ram-v-9786555142051"
   },
   {
@@ -835,7 +846,7 @@
    "preco": 116.7,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
    "url": "https://leitura.com.br/produto/biblioteca-eisner-o-milagre-da-vida-2a-edicao-eisner-will-9786555141764"
   },
   {
@@ -1088,7 +1099,7 @@
    "preco": 89.9,
    "preco_lista": 89.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/coringa--o-mundo-1003202712/p"
   },
   {
@@ -1105,9 +1116,9 @@
   {
    "item": "coringa-o-mundo",
    "loja": "Mirane Comics",
-   "titulo": "Dragon Ball Super #01",
+   "titulo": "Chainsaw Man #01",
    "volume": null,
-   "preco": 47.9,
+   "preco": 46.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1214,6 +1225,17 @@
   },
   {
    "item": "dylan-dog-omnibus",
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Dylan Dog Omnibus Vol. 5 + Dylan Dog Omnibus Vol. 3 + Dylan Dog",
+   "volume": 5,
+   "preco": 358.3,
+   "preco_lista": 377.16,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9F3BFL"
+  },
+  {
+   "item": "dylan-dog-omnibus",
    "loja": "Leitura",
    "titulo": "Dylan Dog omnibus vol. 5",
    "volume": 5,
@@ -1247,6 +1269,17 @@
   },
   {
    "item": "eternauta-segunda-parte",
+   "loja": "Amazon Brasil",
+   "titulo": "O Eternauta - Segunda Parte (Edição definitiva)",
+   "volume": null,
+   "preco": 134.55,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6554482539"
+  },
+  {
+   "item": "eternauta-segunda-parte",
    "loja": "Leitura",
    "titulo": "O Eternauta - Segunda Parte (Edição definitiva)",
    "volume": null,
@@ -1266,17 +1299,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/o-eternauta-segunda-parte-edic-o-definitiva.html"
-  },
-  {
-   "item": "eternauta-segunda-parte",
-   "loja": "Amazon Brasil",
-   "titulo": "O Eternauta - Segunda Parte (Edição definitiva)",
-   "volume": null,
-   "preco": 89.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6554482539"
   },
   {
    "item": "eternauta-segunda-parte",
@@ -1822,7 +1844,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Superman: Mundos Em Guerra Vol. 2",
    "volume": 2,
-   "preco": 96.31,
+   "preco": 96.57,
    "preco_lista": 139.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -2075,10 +2097,10 @@
    "loja": "Leitura",
    "titulo": "Tartarugas Ninja: O Último Ronin – Anos Perdidos",
    "volume": null,
-   "preco": 109.13,
+   "preco": 119.9,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Salvador Shopping",
    "url": "https://leitura.com.br/produto/tartarugas-ninja-o-ultimo-ronin-anos-perdidos-kevin-eastman-tom-waltz-9786554481069"
   },
   {
@@ -2106,9 +2128,9 @@
   {
    "item": "tmnt-anos-perdidos",
    "loja": "Mirane Comics",
-   "titulo": "Prazer, Stan: A biografia em quadrinhos do lendário Stan Lee",
+   "titulo": "Star Wars: O Mandaloriano e a Criança",
    "volume": null,
-   "preco": 139.9,
+   "preco": 79.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -2214,22 +2236,11 @@
    "url": "https://tavernadorei.com.br/products/tartarugas-ninja-preto-branco-verde"
   },
   {
-   "item": "tmnt-preto-branco-verde",
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Tartarugas Ninja: Preto, Branco e Verde + Godzilla + 2 livros",
-   "volume": null,
-   "preco": 419.81,
-   "preco_lista": 441.91,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HJR32DLM"
-  },
-  {
    "item": "tmnt-ultimo-ronin",
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: O Último Ronin II - Re-evolução",
    "volume": null,
-   "preco": 84.62,
+   "preco": 106.78,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -2240,7 +2251,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: O Último Ronin | Reimpressão",
    "volume": null,
-   "preco": 107.59,
+   "preco": 108.4,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
