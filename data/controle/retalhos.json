@@ -1,6 +1,6 @@
 {
  "serie": "Retalhos",
- "quando": "2026-12-29 12:36",
+ "quando": "2026-12-30 11:55",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,6 +24,18 @@
  ],
  "achados": [
   {
+   "loja": "Leitura",
+   "titulo": "Retalhos",
+   "volumes": [
+    1
+   ],
+   "preco": 62.25,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Paralela",
+   "url": "https://leitura.com.br/produto/retalhos-craig-thompson-9788535914481"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Retalhos",
    "volumes": [
@@ -34,18 +46,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/853591448X"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Retalhos",
-   "volumes": [
-    1
-   ],
-   "preco": 95.37,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
-   "url": "https://leitura.com.br/produto/retalhos-craig-thompson-9788535914481"
   },
   {
    "loja": "Mercado Livre",
