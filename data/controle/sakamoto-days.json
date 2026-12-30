@@ -1,6 +1,6 @@
 {
  "serie": "Sakamoto Days",
- "quando": "2026-12-29 12:45",
+ "quando": "2026-12-30 12:04",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -65,7 +65,7 @@
    "volumes": [
     1
    ],
-   "preco": 32.9,
+   "preco": 31.2,
    "preco_lista": 43.9,
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
@@ -77,10 +77,10 @@
    "volumes": [
     1
    ],
-   "preco": 40.64,
+   "preco": 33.9,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Jundiai - Maxi Shopping",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/sakamoto-days-01-yuto-suzuki-9786559826483"
   },
   {
@@ -90,7 +90,7 @@
     1
    ],
    "preco": 41.7,
-   "preco_lista": 43.9,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559826481"
@@ -321,11 +321,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     2
    ],
-   "preco": 45.5,
+   "preco": 78.8,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -980,6 +980,18 @@
    "url": "https://tavernadorei.com.br/products/sakamoto-days-vol-08"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Sakamoto Days 09 + Sakamoto Days 10 + Sakamoto Days 08",
+   "volumes": [
+    8
+   ],
+   "preco": 118.56,
+   "preco_lista": 124.8,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9NPLKG"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Sakamoto Days 09",
    "volumes": [
@@ -1196,18 +1208,6 @@
    "url": "https://panini.com.br/sakamoto-days-11"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Sakamoto days 11",
-   "volumes": [
-    11
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525914825"
-  },
-  {
    "loja": "Comic Boom",
    "titulo": "Sakamoto Days #11",
    "volumes": [
@@ -1218,6 +1218,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/sakamoto-days-11"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Sakamoto days 11",
+   "volumes": [
+    11
+   ],
+   "preco": 37.45,
+   "preco_lista": 39.61,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525914825"
   },
   {
    "loja": "Rika Comic Shop",
@@ -1293,7 +1305,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     11
    ],
@@ -1653,11 +1665,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     14
    ],
-   "preco": 45.5,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
