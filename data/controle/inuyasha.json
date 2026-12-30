@@ -1,6 +1,6 @@
 {
  "serie": "Inuyasha (Wideban)",
- "quando": "2026-12-29 12:35",
+ "quando": "2026-12-30 11:55",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -173,6 +173,18 @@
    "url": "https://leitura.com.br/produto/inuyasha-vol-04-wideban-rumiko-takahashi-9786555943337"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Inuyasha Vol. 04 - Wideban: Edição Brasileira",
+   "volumes": [
+    4
+   ],
+   "preco": 62.02,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555943335"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Inuyasha Wideban # 04",
    "volumes": [
@@ -195,18 +207,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/inuyasha-inu-yasha-wideban-4/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Inuyasha Vol. 04 - Wideban: Edição Brasileira",
-   "volumes": [
-    4
-   ],
-   "preco": 65.66,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555943335"
   },
   {
    "loja": "Mercado Livre",
@@ -329,18 +329,6 @@
    "url": "https://www.rika.com.br/inuyasha-wideban--06-14009436/p"
   },
   {
-   "loja": "Mercado Livre",
-   "titulo": "Inuyasha Vol. 06 - Wideban, De Rumiko Takahashi. Editora Jbc Em Português",
-   "volumes": [
-    6
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB29877257"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Inuyasha Vol. 07 - Wideban: Edição Brasileira",
    "volumes": [
@@ -447,18 +435,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/inuyasha-wideban--08-14010279/p"
-  },
-  {
-   "loja": "Mercado Livre",
-   "titulo": "Inuyasha Vol. 08 - Wideban - Rumiko Takahashi - Editora JBC - Capa Mole",
-   "volumes": [
-    8
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB30123344"
   },
   {
    "loja": "Amazon Brasil",
@@ -1167,18 +1143,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/inuyasha-22---wideban-lv561890/p"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Inuyasha vol. 22 - wideban",
-   "volumes": [
-    22
-   ],
-   "preco": 89.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD preorder",
-   "url": "https://leitura.com.br/produto/inuyasha-vol-22-wideban-rumiko-takahashi-9788545719663"
   }
  ]
 }
