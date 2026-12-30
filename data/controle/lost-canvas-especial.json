@@ -1,6 +1,6 @@
 {
  "serie": "Saint Seiya: The Lost Canvas (Especial)",
- "quando": "2026-12-29 13:01",
+ "quando": "2026-12-30 12:23",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -96,18 +96,6 @@
    "url": "https://www.rika.com.br/cavaleiros-do-zodiaco---the-lost-canvas-especial--04-14006326/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 04",
-   "volumes": [
-    4
-   ],
-   "preco": 32.8,
-   "preco_lista": 46.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8545707800"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Cavaleiros Do Zodíaco - The Lost Canvas Especial 4",
    "volumes": [
@@ -132,6 +120,18 @@
    "url": "https://leitura.com.br/produto/cavaleiros-do-zodiaco-lost-canvas-especial-vol-4-kurumada-masami-9788545707806"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 04",
+   "volumes": [
+    4
+   ],
+   "preco": 39.42,
+   "preco_lista": 46.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545707800"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "CDZ The Lost Canvas Especial nº 04 - Tesouro do Céu",
    "volumes": [
@@ -154,6 +154,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB19234360"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Cavaleiros do zodíaco - lost canvas especial - vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 35.18,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/cavaleiros-do-zodiaco-lost-canvas-especial-vol-5-kurumada-masami-9788545707813"
   },
   {
    "loja": "Amazon Brasil",
@@ -202,18 +214,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB20984826"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Cavaleiros do zodíaco - lost canvas especial - vol. 5",
-   "volumes": [
-    5
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/cavaleiros-do-zodiaco-lost-canvas-especial-vol-5-kurumada-masami-9788545707813"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -341,7 +341,7 @@
    "volumes": [
     9
    ],
-   "preco": 39.77,
+   "preco": 43.6,
    "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -404,7 +404,7 @@
    "preco": 43.4,
    "preco_lista": 43.4,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/cavaleiros-do-zodiaco---the-lost-canvas-especial--10-14007584/p"
   },
   {
@@ -773,10 +773,10 @@
    "volumes": [
     20
    ],
-   "preco": 32.9,
+   "preco": null,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555941170"
   },
   {
