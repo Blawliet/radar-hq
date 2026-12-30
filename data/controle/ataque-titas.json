@@ -1,6 +1,6 @@
 {
  "serie": "Ataque dos Titãs (Edição 2 em 1)",
- "quando": "2026-12-29 13:02",
+ "quando": "2026-12-30 12:27",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -85,30 +85,6 @@
   },
   {
    "loja": "Livrarias Curitiba",
-   "titulo": "Ataque Dos Titãs 2 - 2 Em 1",
-   "volumes": [
-    1
-   ],
-   "preco": 51.7,
-   "preco_lista": 69.9,
-   "disponivel": true,
-   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
-   "url": "https://www.livrariascuritiba.com.br/ataque-dos-titas-2---2-em-1-lv509222/p"
-  },
-  {
-   "loja": "Livrarias Curitiba",
-   "titulo": "Ataque Dos Titãs 13 - 2 Em 1",
-   "volumes": [
-    1
-   ],
-   "preco": 51.7,
-   "preco_lista": 69.9,
-   "disponivel": true,
-   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
-   "url": "https://www.livrariascuritiba.com.br/ataque-dos-titas-13---2-em-1-lv525407/p"
-  },
-  {
-   "loja": "Livrarias Curitiba",
    "titulo": "Ataque Dos Titãs 12 - 2 Em 1",
    "volumes": [
     1
@@ -157,6 +133,18 @@
   },
   {
    "loja": "Livrarias Curitiba",
+   "titulo": "Ataque Dos Titãs 13 - 2 Em 1",
+   "volumes": [
+    1
+   ],
+   "preco": 52.4,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/ataque-dos-titas-13---2-em-1-lv525407/p"
+  },
+  {
+   "loja": "Livrarias Curitiba",
    "titulo": "Ataque Dos Titãs 3 - 2 Em 1",
    "volumes": [
     1
@@ -176,7 +164,7 @@
    "preco": 55.4,
    "preco_lista": 74.9,
    "disponivel": true,
-   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
+   "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/ataque-dos-titas-15---2-em-1-lv527832/p"
   },
   {
@@ -202,6 +190,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/ataque-dos-titas-2-em-1-vol-01-hajime-isayama-9786525905266"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Ataque dos titãs (2 em 1) vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 70.55,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525905265"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -238,6 +238,18 @@
   },
   {
    "loja": "Livrarias Curitiba",
+   "titulo": "Ataque Dos Titãs 2 - 2 Em 1",
+   "volumes": [
+    1
+   ],
+   "preco": 51.7,
+   "preco_lista": 69.9,
+   "disponivel": false,
+   "motivo": "não entrega em São Paulo (só retirada em loja física)",
+   "url": "https://www.livrariascuritiba.com.br/ataque-dos-titas-2---2-em-1-lv509222/p"
+  },
+  {
+   "loja": "Livrarias Curitiba",
    "titulo": "Ataque Dos Titãs 16 - 2 Em 1",
    "volumes": [
     1
@@ -247,18 +259,6 @@
    "disponivel": false,
    "motivo": "não entrega em São Paulo (só retirada em loja física)",
    "url": "https://www.livrariascuritiba.com.br/ataque-dos-titas-16---2-em-1-lv528727/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Ataque dos titãs (2 em 1) vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6525905265"
   },
   {
    "loja": "Mercado Livre",
