@@ -1,6 +1,6 @@
 {
  "serie": "Old Boy",
- "quando": "2026-12-29 13:07",
+ "quando": "2026-12-30 12:30",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -60,18 +60,6 @@
    "url": "https://www.comix.com.br/old-boy-manga-volume-1-de-3.html"
   },
   {
-   "loja": "Comix Zone",
-   "titulo": "Old Boy vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 129.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Woo is_in_stock | botão de compra ativo + JSON-LD instock",
-   "url": "https://comixzone.com.br/produto/old-boy-vol-1/"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Old Boy nº 01",
    "volumes": [
@@ -119,7 +107,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
    "url": "https://www.amazon.com.br/dp/B07WKKD7NY"
   },
   {
