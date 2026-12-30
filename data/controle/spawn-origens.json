@@ -1,6 +1,6 @@
 {
  "serie": "Spawn Origens",
- "quando": "2026-12-29 12:20",
+ "quando": "2026-12-30 11:40",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -96,18 +96,6 @@
    "url": "https://secure.rihappy.com.br/spawn--origens-vol--01-1003235206/p"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "Spawn - Origens - Vol.01",
-   "volumes": [
-    1
-   ],
-   "preco": 19.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/spawn-origens-vol-01"
-  },
-  {
    "loja": "Mirane Comics",
    "titulo": "Fullmetal Alchemist #01",
    "volumes": [
@@ -132,16 +120,21 @@
    "url": "https://www.mercadolivre.com.br/p/MLB71505856"
   },
   {
-   "loja": "Mercado Livre",
-   "titulo": "Spawn: origens vol. 01 - McFarlane, Todd - Panini - Capa Mole",
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Spawn: Origens Vol. 7 A 12",
    "volumes": [
-    1
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
    ],
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB37213693"
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM98F27G"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -151,8 +144,8 @@
    ],
    "preco": 33.7,
    "preco_lista": 44.9,
-   "disponivel": false,
-   "motivo": "não entrega em São Paulo (só retirada em loja física)",
+   "disponivel": true,
+   "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/spawn--origens-12-lv534395/p"
   },
   {
@@ -178,6 +171,18 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525924820"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn: Origens Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0FSJL3VN6"
   },
   {
    "loja": "Mercado Livre",
@@ -552,18 +557,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB68176209"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn: Origens Vol. 20",
-   "volumes": [
-    20
-   ],
-   "preco": 37.4,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525953065"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Spawn: Origens 20",
    "volumes": [
@@ -586,6 +579,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
    "url": "https://leitura.com.br/produto/spawn-origens-vol-20-paco-medina-9786525953069"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn: Origens Vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 47.4,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525953065"
   },
   {
    "loja": "Loja Panini",
@@ -845,18 +850,6 @@
    "url": "https://leitura.com.br/produto/spawn-origens-vol-23-todd-mcfarlane-9786525948447"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn: origens vol. 23",
-   "volumes": [
-    23
-   ],
-   "preco": 62.6,
-   "preco_lista": 65.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525948444"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Spawn: Origens Vol. 23",
    "volumes": [
@@ -879,6 +872,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/spawn-origens-23"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn: origens vol. 23",
+   "volumes": [
+    23
+   ],
+   "preco": 66.88,
+   "preco_lista": 70.4,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525948444"
   },
   {
    "loja": "Mercado Livre",
@@ -905,6 +910,18 @@
    "url": "https://www.livrariascuritiba.com.br/spawn--origens-24-lv553463/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn: Origens Vol. 24",
+   "volumes": [
+    24
+   ],
+   "preco": 39.71,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525947626"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Spawn: Origens Vol. 24",
    "volumes": [
@@ -915,18 +932,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
    "url": "https://leitura.com.br/produto/spawn-origens-vol-24-hine-david-9786525947624"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn: Origens Vol. 24",
-   "volumes": [
-    24
-   ],
-   "preco": 46.69,
-   "preco_lista": 49.15,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525947626"
   },
   {
    "loja": "Comic Boom",
@@ -965,6 +970,30 @@
    "url": "https://www.livrariascuritiba.com.br/spawn--origens-25-lv554639/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Spawn: Origens Vol. 25",
+   "volumes": [
+    25
+   ],
+   "preco": 45.48,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-origens-vol-25-lan-medina-9786525946788"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn: Origens Vol. 25",
+   "volumes": [
+    25
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525946786"
+  },
+  {
    "loja": "Comic Boom",
    "titulo": "Spawn: Origens #25",
    "volumes": [
@@ -977,18 +1006,6 @@
    "url": "https://comicboom.com.br/spawn-origens-25"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn: Origens Vol. 25",
-   "volumes": [
-    25
-   ],
-   "preco": 52.22,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525946786"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Spawn: Origens Vol. 25 - Medina, Lan - Panini - Capa Mole",
    "volumes": [
@@ -999,18 +1016,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB78932797"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Spawn: Origens Vol. 25",
-   "volumes": [
-    25
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/spawn-origens-vol-25-lan-medina-9786525946788"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1042,7 +1047,7 @@
    "volumes": [
     26
    ],
-   "preco": 48.28,
+   "preco": 48.61,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1145,18 +1150,6 @@
    "url": "https://www.livrariascuritiba.com.br/spawn--origens-28-lv558845/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn: origens vol. 28",
-   "volumes": [
-    28
-   ],
-   "preco": 49.81,
-   "preco_lista": 52.43,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6562527538"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Spawn: origens vol. 28",
    "volumes": [
@@ -1167,6 +1160,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/spawn-origens-vol-28-todd-mcfarlane-9786562527537"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn: origens vol. 28",
+   "volumes": [
+    28
+   ],
+   "preco": 52.15,
+   "preco_lista": 54.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6562527538"
   },
   {
    "loja": "Comic Boom",
