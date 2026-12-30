@@ -1,19 +1,7 @@
 {
  "serie": "Neon Genesis Evangelion",
- "quando": "2026-12-29 13:33",
+ "quando": "2026-12-30 12:55",
  "achados": [
-  {
-   "loja": "Enjoei",
-   "titulo": "maiô cosplay evangelion unit 00 branco",
-   "preco": 43.0,
-   "volumes": [
-    0
-   ],
-   "volumes_txt": "0",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/maio-cosplay-evangelion-unit-00-branco-155681172"
-  },
   {
    "loja": "Enjoei",
    "titulo": "livro neon genesis evangelion collector's edition 01",
@@ -49,6 +37,18 @@
    "novo": true,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/livro-manga-neon-genesis-evangelion-collector-s-edition-01-editora-jbc-vol-1-novo-yoshiyuki-sadamoto-157425160"
+  },
+  {
+   "loja": "Enjoei",
+   "titulo": "mangá neon genesis evangelion volume 1",
+   "preco": 45.0,
+   "volumes": [
+    1
+   ],
+   "volumes_txt": "1",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/manga-neon-genesis-evangelion-volume-1-137469793"
   },
   {
    "loja": "OLX",
@@ -88,6 +88,18 @@
   },
   {
    "loja": "Enjoei",
+   "titulo": "livro neon genesis evangelion collector's edition 01",
+   "preco": 55.0,
+   "volumes": [
+    1
+   ],
+   "volumes_txt": "1",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/livro-neon-genesis-evangelion-collector-s-edition-01-157250564"
+  },
+  {
+   "loja": "Enjoei",
    "titulo": "mangá neon genesis evangelion collector's edition volume 1",
    "preco": 55.0,
    "volumes": [
@@ -109,18 +121,6 @@
    "novo": false,
    "uf": "SE",
    "url": "https://se.olx.com.br/sergipe/livros-e-revistas/evangelion-collector-ed-1-1560339933"
-  },
-  {
-   "loja": "Enjoei",
-   "titulo": "livro neon genesis evangelion collector's edition 01",
-   "preco": 58.0,
-   "volumes": [
-    1
-   ],
-   "volumes_txt": "1",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/livro-neon-genesis-evangelion-collector-s-edition-01-157250564"
   },
   {
    "loja": "Enjoei",
@@ -184,22 +184,6 @@
    "novo": false,
    "uf": "RJ",
    "url": "https://rj.olx.com.br/rio-de-janeiro-e-regiao/livros-e-revistas/neon-genesis-evangelion-the-iron-maiden-2nd-edicoes-de-1-a-4-editora-conrad-1370505239"
-  },
-  {
-   "loja": "Enjoei",
-   "titulo": "mangá neon genesis evangelion volumes 1 a 5",
-   "preco": 81.0,
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "volumes_txt": "1 a 5",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/manga-neon-genesis-evangelion-volumes-1-a-5-155825399"
   },
   {
    "loja": "Enjoei",
@@ -301,6 +285,21 @@
    "url": "https://pr.olx.com.br/regiao-de-curitiba-e-paranagua/livros-e-revistas/neon-genesis-evangelion-collector-s-edition-vol-1-1418643454"
   },
   {
+   "loja": "Enjoei",
+   "titulo": "coleção neon genesis evangelion collector's edition 1 a 4",
+   "preco": 157.0,
+   "volumes": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "volumes_txt": "1 a 4",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/colecao-neon-genesis-evangelion-collector-s-edition-1-a-4-156548715"
+  },
+  {
    "loja": "OLX",
    "titulo": "Neon Genesis Evangelion Collectors Edition 01, 02, 03 e 06",
    "preco": 170.0,
@@ -333,7 +332,7 @@
   {
    "loja": "Enjoei",
    "titulo": "coleção mangás neon genesis evangelion 1 ao 19",
-   "preco": 219.0,
+   "preco": 212.0,
    "volumes": [
     1,
     2,
@@ -440,24 +439,6 @@
   },
   {
    "loja": "OLX",
-   "titulo": "Evangelion Collector's Edition Completo (vol 1 ao 7)",
-   "preco": 310.0,
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-   ],
-   "volumes_txt": "1 a 7",
-   "novo": false,
-   "uf": "CE",
-   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/evangelion-collector-s-edition-completo-vol-1-ao-7-1564352810"
-  },
-  {
-   "loja": "OLX",
    "titulo": "Neon Genesis Evangelion (edição especial) 1-14 COMPLETO",
    "preco": 350.0,
    "volumes": [
@@ -509,7 +490,7 @@
   {
    "loja": "Enjoei",
    "titulo": "mangá neon genesis evangelion collector's edition 02",
-   "preco": 42.0,
+   "preco": 40.0,
    "volumes": [
     2
    ],
@@ -569,17 +550,16 @@
    "url": "https://sp.olx.com.br/regiao-de-sorocaba/games/jogos-de-video-game/evangelion-pachinko-vol-14-ps2-1498537615"
   },
   {
-   "loja": "Enjoei",
-   "titulo": "coleção 3 figuras rei ayanami sega evangelion vol.2",
-   "preco": 382.0,
+   "loja": "OLX",
+   "titulo": "Evangelion Asuka Shikinami Langley (Ver. 2) Figura Super Premium",
+   "preco": 249.0,
    "volumes": [
-    2,
-    3
+    2
    ],
-   "volumes_txt": "2, 3",
+   "volumes_txt": "2",
    "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/colecao-3-figuras-rei-ayanami-sega-evangelion-vol-2-156832305"
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/regiao-de-sorocaba/hobbies-e-colecoes/evangelion-asuka-shikinami-langley-ver-2-figura-super-premium-1352768299"
   },
   {
    "loja": "OLX",
@@ -632,18 +612,6 @@
   },
   {
    "loja": "Enjoei",
-   "titulo": "neo genesis evangelion edição especial 5",
-   "preco": 49.0,
-   "volumes": [
-    5
-   ],
-   "volumes_txt": "5",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/neo-genesis-evangelion-edicao-especial-5-134705468"
-  },
-  {
-   "loja": "Enjoei",
    "titulo": "mangá neon genesis evangelion volume 6 conrad",
    "preco": 50.0,
    "volumes": [
@@ -665,18 +633,6 @@
    "novo": false,
    "uf": "SC",
    "url": "https://sc.olx.com.br/florianopolis-e-regiao/hobbies-e-colecoes/evangelion-shin-gekijouban-eva-mark-06-electroys-limitada-exclusiva-1523226161"
-  },
-  {
-   "loja": "Enjoei",
-   "titulo": "mangá neon genesis evangelion volume 7",
-   "preco": 31.0,
-   "volumes": [
-    7
-   ],
-   "volumes_txt": "7",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/manga-neon-genesis-evangelion-volume-7-150795776"
   },
   {
    "loja": "Enjoei",
