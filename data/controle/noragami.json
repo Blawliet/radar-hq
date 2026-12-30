@@ -1,6 +1,6 @@
 {
  "serie": "Noragami",
- "quando": "2026-12-29 12:17",
+ "quando": "2026-12-30 11:40",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -61,11 +61,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Bleach Remix #01",
+   "titulo": "Vagabond #01",
    "volumes": [
     1
    ],
-   "preco": 69.9,
+   "preco": 47.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -78,7 +78,7 @@
     1
    ],
    "preco": null,
-   "preco_lista": 189.0,
+   "preco_lista": null,
    "disponivel": false,
    "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/8542604342"
@@ -269,7 +269,7 @@
    "volumes": [
     4
    ],
-   "preco": 29.9,
+   "preco": 28.85,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -353,7 +353,7 @@
    "volumes": [
     5
    ],
-   "preco": 29.9,
+   "preco": 28.85,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -437,7 +437,7 @@
    "volumes": [
     6
    ],
-   "preco": 28.96,
+   "preco": 28.85,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -501,7 +501,7 @@
    "volumes": [
     7
    ],
-   "preco": 29.9,
+   "preco": 28.85,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -561,7 +561,7 @@
    "volumes": [
     8
    ],
-   "preco": 29.9,
+   "preco": 28.85,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -700,6 +700,18 @@
    "url": "https://www.rika.com.br/noragami--1014006020/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 28.85,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542609425"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Noragami vol. 10",
    "volumes": [
@@ -710,18 +722,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/noragami-vol-10-adachitoka-9788542609424"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 10",
-   "volumes": [
-    10
-   ],
-   "preco": 29.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542609425"
   },
   {
    "loja": "Taverna do Rei",
@@ -760,6 +760,18 @@
    "url": "https://www.capitaoonigiri.com.br/produto/noragami-vol-11-festival-de-avulsos-131/"
   },
   {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Noragami 11",
+   "volumes": [
+    11
+   ],
+   "preco": 16.1,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/noragami-11-lv428836/p"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami # 11",
    "volumes": [
@@ -794,18 +806,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/noragami-reimpressao-11/"
-  },
-  {
-   "loja": "Livrarias Curitiba",
-   "titulo": "Noragami 11",
-   "volumes": [
-    11
-   ],
-   "preco": 22.1,
-   "preco_lista": 29.9,
-   "disponivel": true,
-   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
-   "url": "https://www.livrariascuritiba.com.br/noragami-11-lv428836/p"
   },
   {
    "loja": "Comix Book Shop",
@@ -868,6 +868,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19234234"
   },
   {
+   "loja": "Ri Happy",
+   "titulo": "Revista - Planet Manga - Noragami - Edição 12 - Panini",
+   "volumes": [
+    12
+   ],
+   "preco": 9.91,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/revista---planet-manga---noragami---edicao-12---panini/p"
+  },
+  {
    "loja": "Capitão Onigiri",
    "titulo": "Noragami – Vol.12 (Festival de Avulsos #131)",
    "volumes": [
@@ -878,6 +890,18 @@
    "disponivel": true,
    "motivo": "Woo is_in_stock | botão de compra ativo",
    "url": "https://www.capitaoonigiri.com.br/produto/noragami-vol-12-festival-de-avulsos-131/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Noragami vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Paralela",
+   "url": "https://leitura.com.br/produto/noragami-vol-12-adachitoka-9788542611311"
   },
   {
    "loja": "Rika Comic Shop",
@@ -916,24 +940,12 @@
    "url": "https://www.comix.com.br/noragami-n-12.html"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Noragami vol. 12",
-   "volumes": [
-    12
-   ],
-   "preco": 27.23,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/noragami-vol-12-adachitoka-9788542611311"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Noragami vol. 12",
    "volumes": [
     12
    ],
-   "preco": 28.21,
+   "preco": 28.0,
    "preco_lista": 29.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -964,18 +976,6 @@
    "url": "https://www.rika.com.br/noragami--12--reimpressao--14009007/p"
   },
   {
-   "loja": "Ri Happy",
-   "titulo": "Revista - Planet Manga - Noragami - Edição 12 - Panini",
-   "volumes": [
-    12
-   ],
-   "preco": 9.91,
-   "preco_lista": 29.9,
-   "disponivel": false,
-   "motivo": "não entrega em São Paulo (só retirada em loja física)",
-   "url": "https://secure.rihappy.com.br/revista---planet-manga---noragami---edicao-12---panini/p"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Noragami vol. 12 - Adachitoka - Panini - Capa Mole",
    "volumes": [
@@ -986,6 +986,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB68501915"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Revista - Planet Manga - Noragami - Edição 13 - Panini",
+   "volumes": [
+    13
+   ],
+   "preco": 9.91,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/revista---planet-manga---noragami---edicao-13---panini/p"
   },
   {
    "loja": "Rika Comic Shop",
@@ -1094,18 +1106,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--13--reimpressao--14009008/p"
-  },
-  {
-   "loja": "Ri Happy",
-   "titulo": "Revista - Planet Manga - Noragami - Edição 13 - Panini",
-   "volumes": [
-    13
-   ],
-   "preco": 9.91,
-   "preco_lista": 29.9,
-   "disponivel": false,
-   "motivo": "não entrega em São Paulo (só retirada em loja física)",
-   "url": "https://secure.rihappy.com.br/revista---planet-manga---noragami---edicao-13---panini/p"
   },
   {
    "loja": "Mercado Livre",
@@ -1365,7 +1365,7 @@
    "volumes": [
     17
    ],
-   "preco": 29.9,
+   "preco": 28.85,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1793,11 +1793,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     26
    ],
-   "preco": 47.4,
+   "preco": 42.7,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1840,20 +1840,8 @@
    "url": "https://leitura.com.br/produto/noragami-vol-26-adachitoka-9786525907505"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 27",
-   "volumes": [
-    27
-   ],
-   "preco": 34.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/652593432X"
-  },
-  {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     27
    ],
@@ -1886,6 +1874,18 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/noragami-completo-27-volumes/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 27",
+   "volumes": [
+    27
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/652593432X"
   },
   {
    "loja": "Mercado Livre",
