@@ -1,6 +1,6 @@
 {
  "serie": "The Ancient Magus Bride",
- "quando": "2026-12-29 13:02",
+ "quando": "2026-12-30 12:22",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -61,18 +61,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "The Ancient Magus' Bride: Collected Fragments Vol. 1: Fragments Collection",
-   "volumes": [
-    1
-   ],
-   "preco": 111.89,
-   "preco_lista": 37.31,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B0F9F9F3N4"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "The Ancient Magus Bride vol. 01 (reimpressão)",
    "volumes": [
     1
@@ -82,18 +70,6 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555140151"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "The Ancient Magus Bride: volume 1",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/8575326597"
   },
   {
    "loja": "Mercado Livre",
@@ -132,6 +108,22 @@
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-volume-1-yamazaki-kore-9788575326596"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção The Ancient Magus Bride Vol. 2 A 6",
+   "volumes": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "preco": 216.65,
+   "preco_lista": 228.05,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HM97ZHRL"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "The Ancient Magus Bride # 03",
    "volumes": [
@@ -152,20 +144,8 @@
    "preco": 35.9,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/Contagem - Shop Contagem",
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-vol-03-kore-yamazaki-9788575326831"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "The Ancient Magus Bride vol. 03",
-   "volumes": [
-    3
-   ],
-   "preco": 38.17,
-   "preco_lista": 46.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/857532683X"
   },
   {
    "loja": "Taverna do Rei",
@@ -181,15 +161,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "The Ancient Magus Bride vol. 04",
+   "titulo": "The Ancient Magus Bride vol. 03",
    "volumes": [
-    4
+    3
    ],
-   "preco": 32.64,
+   "preco": 38.17,
    "preco_lista": 46.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555142189"
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/857532683X"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -212,7 +192,7 @@
    "preco": 38.17,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-vol-04-kore-yamazaki-9786555142181"
   },
   {
@@ -264,6 +244,18 @@
    "url": "https://tavernadorei.com.br/products/the-ancient-magus-bride-vol-04"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "The Ancient Magus Bride vol. 04",
+   "volumes": [
+    4
+   ],
+   "preco": 32.64,
+   "preco_lista": 46.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555142189"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Ancient Magus Bride Vol 04 ,the - Devir",
    "volumes": [
@@ -296,20 +288,8 @@
    "preco": 32.37,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Sao Paulo - Jardim Sul",
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-vol-05-reimpressao-yamazaki-kore-9788575326992"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "The Ancient Magus Bride vol. 05 (reimpressão)",
-   "volumes": [
-    5
-   ],
-   "preco": 41.82,
-   "preco_lista": 46.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8575326996"
   },
   {
    "loja": "Taverna do Rei",
@@ -322,6 +302,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/the-ancient-magus-bride-vol-05"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "The Ancient Magus Bride vol. 05 (reimpressão)",
+   "volumes": [
+    5
+   ],
+   "preco": 41.82,
+   "preco_lista": 46.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8575326996"
   },
   {
    "loja": "Mercado Livre",
@@ -356,7 +348,7 @@
    "preco": 22.82,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Sao Paulo - Jardim Sul",
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-vol-06-reimpressao-yamazaki-kore-9788575327326"
   },
   {
@@ -404,7 +396,7 @@
    "preco": 32.35,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Sao Paulo - Jardim Sul",
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-volume-7-reimpressao-kore-yamazaki-9788575327395"
   },
   {
@@ -428,7 +420,7 @@
    "preco": 43.89,
    "preco_lista": 46.2,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8575327399"
   },
   {
@@ -540,18 +532,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB71859034"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "The Ancient Magus Bride vol. 10 (reimpressão)",
-   "volumes": [
-    10
-   ],
-   "preco": 27.51,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555140453"
-  },
-  {
    "loja": "Leitura",
    "titulo": "The Ancient Magus Bride vol. 10 (reimpressão)",
    "volumes": [
@@ -560,7 +540,7 @@
    "preco": 27.51,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/SBC - São Bernardo Plaza",
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-vol-10-reimpressao-kore-yamazaki-9786555140453"
   },
   {
@@ -588,6 +568,18 @@
    "url": "https://www.livrariascuritiba.com.br/the-ancient-magus-bride-10-lv562481/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "The Ancient Magus Bride vol. 10 (reimpressão)",
+   "volumes": [
+    10
+   ],
+   "preco": 20.22,
+   "preco_lista": 49.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555140453"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "The Ancient Magus Bride - Vol.10",
    "volumes": [
@@ -608,7 +600,7 @@
    "preco": 22.82,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de ES/Vila Velha - Praia da Costa",
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-vol-11-yamazaki-kore-9786555140316"
   },
   {
@@ -649,15 +641,19 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "The Ancient Magus Bride vol. 12",
+   "titulo": "Coleção The Ancient Magus Bride Vol. 11 A 15",
    "volumes": [
-    12
+    11,
+    12,
+    13,
+    14,
+    15
    ],
-   "preco": 32.35,
-   "preco_lista": 46.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555141190"
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9MZ6WT"
   },
   {
    "loja": "Leitura",
@@ -668,8 +664,35 @@
    "preco": 32.35,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Sao Paulo - Jardim Sul",
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-vol-12-yamazaki-kore-9786555141191"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "The Ancient Magus Bride vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 32.35,
+   "preco_lista": 46.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555141190"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção The Ancient Magus Bride Vol. 12 A 15",
+   "volumes": [
+    12,
+    13,
+    14,
+    15
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9HW6YL"
   },
   {
    "loja": "Mercado Livre",
@@ -704,7 +727,7 @@
    "preco": 22.01,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de ES/Vitória - Shopping Vitória",
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-vol-13-yamazaki-kore-9786555140958"
   },
   {
@@ -752,7 +775,7 @@
    "preco": 35.9,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - New York",
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-vol-14-9786555141399"
   },
   {
@@ -768,18 +791,6 @@
    "url": "https://www.comix.com.br/the-ancient-magus-bride-volume-14.html"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "The Ancient Magus Bride vol. 15",
-   "volumes": [
-    15
-   ],
-   "preco": 32.64,
-   "preco_lista": 46.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555141654"
-  },
-  {
    "loja": "Leitura",
    "titulo": "The Ancient Magus Bride vol. 15",
    "volumes": [
@@ -788,20 +799,20 @@
    "preco": 36.7,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Delrey",
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-vol-15-yamazaki-kore-9786555141658"
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "The Ancient Magus Bride vol. 16",
+   "titulo": "The Ancient Magus Bride vol. 15",
    "volumes": [
-    16
+    15
    ],
-   "preco": 32.35,
+   "preco": 32.64,
    "preco_lista": 46.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555142278"
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555141654"
   },
   {
    "loja": "Leitura",
@@ -812,8 +823,20 @@
    "preco": 32.35,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Sao Paulo - Jardim Sul",
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-vol-16-yamazaki-kore-9786555142273"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "The Ancient Magus Bride vol. 16",
+   "volumes": [
+    16
+   ],
+   "preco": 32.35,
+   "preco_lista": 46.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555142278"
   },
   {
    "loja": "Taverna do Rei",
@@ -828,16 +851,16 @@
    "url": "https://tavernadorei.com.br/products/pre-vendathe-ancient-magus-bride-vol-16"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "The Ancient Magus Bride vol. 17",
+   "loja": "Livrarias Curitiba",
+   "titulo": "The Ancient Magus Bride 17",
    "volumes": [
     17
    ],
    "preco": 35.2,
    "preco_lista": 46.9,
    "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555142634"
+   "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/the-ancient-magus-bride-17-lv549153/p"
   },
   {
    "loja": "Leitura",
@@ -848,8 +871,20 @@
    "preco": 38.17,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
    "url": "https://leitura.com.br/produto/the-ancient-magus-bride-vol-17-kore-yamazaki-9786555142631"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "The Ancient Magus Bride vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 35.2,
+   "preco_lista": 46.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555142634"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -881,10 +916,10 @@
    "volumes": [
     18
    ],
-   "preco": 46.69,
-   "preco_lista": 49.15,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "preco": 38.87,
+   "preco_lista": 49.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/655514288X"
   },
   {
@@ -893,23 +928,11 @@
    "volumes": [
     19
    ],
-   "preco": 75.01,
+   "preco": 92.91,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0BY7TF5GC"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "The Ancient Magus' Bride Vol. 20",
-   "volumes": [
-    20
-   ],
-   "preco": 240.86,
-   "preco_lista": 253.54,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B0CK7T3BKG"
   },
   {
    "loja": "Amazon Brasil",
@@ -920,7 +943,7 @@
    "preco": 78.01,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0DYN552YK"
   },
   {
@@ -929,10 +952,10 @@
    "volumes": [
     22
    ],
-   "preco": 112.85,
-   "preco_lista": 37.63,
+   "preco": 112.61,
+   "preco_lista": 37.55,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0FHVFJBMD"
   },
   {
@@ -946,18 +969,6 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B0FV7T5SDJ"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "The Ancient Magus' Bride Vol. 24",
-   "volumes": [
-    24
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B0HBV2CPP7"
   }
  ]
 }
