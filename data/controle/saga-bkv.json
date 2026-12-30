@@ -1,6 +1,6 @@
 {
  "serie": "Saga (Brian K. Vaughan e Fiona Staples)",
- "quando": "2026-12-29 13:02",
+ "quando": "2026-12-30 12:23",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -78,7 +78,7 @@
    "preco": 72.0,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8575326368"
   },
   {
@@ -94,6 +94,20 @@
    "url": "https://www.mercadolivre.com.br/p/MLB38178401"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Saga Volume 5 + Saga Volume 3 + Saga Volume 4",
+   "volumes": [
+    3,
+    4,
+    5
+   ],
+   "preco": 301.07,
+   "preco_lista": 316.92,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM96QMSP"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Saga volume 4",
    "volumes": [
@@ -102,20 +116,8 @@
    "preco": 66.0,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Paralela",
    "url": "https://leitura.com.br/produto/saga-volume-4-vaughan-brian-k-9786555140439"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Saga volume 4",
-   "volumes": [
-    4
-   ],
-   "preco": 93.69,
-   "preco_lista": 115.0,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555140437"
   },
   {
    "loja": "Ri Happy",
@@ -128,6 +130,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/saga-vol-04--ed-2-1003271191/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Saga volume 4",
+   "volumes": [
+    4
+   ],
+   "preco": 93.69,
+   "preco_lista": 115.0,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555140437"
   },
   {
    "loja": "Mercado Livre",
@@ -154,18 +168,6 @@
    "url": "https://leitura.com.br/produto/saga-volume-4-brian-k-vaughan-9788575326473"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Saga volume 06 - reimpressão",
-   "volumes": [
-    6
-   ],
-   "preco": 94.3,
-   "preco_lista": 115.0,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555142545"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Saga volume 6",
    "volumes": [
@@ -179,6 +181,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Saga volume 06 - reimpressão",
+   "volumes": [
+    6
+   ],
+   "preco": 94.3,
+   "preco_lista": 115.0,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555142545"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Saga volume 6",
    "volumes": [
     6
@@ -186,7 +200,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8575327038"
   },
   {
@@ -198,7 +212,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/8542617665"
   },
   {
@@ -262,6 +276,18 @@
    "url": "https://leitura.com.br/produto/saga-volume-9-brian-k-vaughan-9788575327654"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Saga volume 9",
+   "volumes": [
+    9
+   ],
+   "preco": 47.9,
+   "preco_lista": 65.2,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/8575327658"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Saga (volume 9), De Vaughan K.. Editora Devir Livraria Em Português",
    "volumes": [
@@ -282,20 +308,8 @@
    "preco": 72.0,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Paralela",
    "url": "https://leitura.com.br/produto/saga-volume-10-vaughan-brian-k-9786555141320"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Saga volume 10",
-   "volumes": [
-    10
-   ],
-   "preco": 87.83,
-   "preco_lista": 115.0,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555141328"
   },
   {
    "loja": "Ri Happy",
@@ -308,6 +322,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/saga---vol--10-1003271202/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Saga volume 10",
+   "volumes": [
+    10
+   ],
+   "preco": 87.83,
+   "preco_lista": 115.0,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555141328"
   },
   {
    "loja": "Mercado Livre",
@@ -323,18 +349,6 @@
   },
   {
    "loja": "Mercado Livre",
-   "titulo": "Saga volume 10 - Vaughan, Brian K. - Devir Livraria - Capa Dura",
-   "volumes": [
-    10
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB78280713"
-  },
-  {
-   "loja": "Mercado Livre",
    "titulo": "Saga - Vol. 10",
    "volumes": [
     10
@@ -346,18 +360,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB69514799"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Saga volume 12",
-   "volumes": [
-    12
-   ],
-   "preco": 85.99,
-   "preco_lista": 115.0,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555142332"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Saga volume 12",
    "volumes": [
@@ -366,8 +368,20 @@
    "preco": 102.0,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - BH Shopping",
    "url": "https://leitura.com.br/produto/saga-volume-12-brian-k-vaughan-9786555142334"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Saga volume 12",
+   "volumes": [
+    12
+   ],
+   "preco": 85.99,
+   "preco_lista": 115.0,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555142332"
   },
   {
    "loja": "Mercado Livre",
