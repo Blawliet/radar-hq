@@ -1,6 +1,6 @@
 {
  "serie": "One-Punch Man",
- "quando": "2026-12-29 12:48",
+ "quando": "2026-12-30 12:07",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -36,6 +36,18 @@
    "url": "https://leitura.com.br/produto/one-punch-man-vol-01-one-9788542603620"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "One-punch man vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 46.47,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542603621"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "One-Punch Man Vol. 1",
    "volumes": [
@@ -46,6 +58,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/one-punch-man-vol-1-amabf001r4"
+  },
+  {
+   "loja": "Ri Happy",
+   "titulo": "Saitama e 1974 Mazda RX-3 - One Punch Man - 1/24 - Jada",
+   "volumes": [
+    1
+   ],
+   "preco": 317.9,
+   "preco_lista": 317.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/saitama-e-1974-mazda-rx-3---one-punch-man---1-24---jada-1003206039/p"
   },
   {
    "loja": "Comic Boom",
@@ -106,18 +130,6 @@
    "url": "https://miranecomics.com.br/produtos/one-punch-man-01/"
   },
   {
-   "loja": "Ri Happy",
-   "titulo": "Saitama e 1974 Mazda RX-3 - One Punch Man - 1/24 - Jada",
-   "volumes": [
-    1
-   ],
-   "preco": 317.9,
-   "preco_lista": 317.9,
-   "disponivel": false,
-   "motivo": "VTEX qtd 1 | HTTP 404",
-   "url": "https://secure.rihappy.com.br/saitama-e-1974-mazda-rx-3---one-punch-man---1-24---jada-1003206039/p"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "One-Punch Man Pacote 1 ao 23",
    "volumes": [
@@ -150,18 +162,6 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/one-punch-man-pacote-1-ao-23/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "One-punch man vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem preço",
-   "url": "https://www.amazon.com.br/dp/8542603621"
   },
   {
    "loja": "Leitura",
@@ -296,6 +296,18 @@
    "url": "https://www.amazon.com.br/dp/854261478X"
   },
   {
+   "loja": "Leitura",
+   "titulo": "One-punch man vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 21.62,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/one-punch-man-vol-17-one-9788542614787"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "One-Punch Man Vol. 17",
    "volumes": [
@@ -318,18 +330,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/one-punch-man-17-lv444414/p"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "One-punch man vol. 17",
-   "volumes": [
-    17
-   ],
-   "preco": 36.58,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
-   "url": "https://leitura.com.br/produto/one-punch-man-vol-17-one-9788542614787"
   },
   {
    "loja": "Comix Book Shop",
@@ -474,30 +474,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB76619797"
-  },
-  {
-   "loja": "Mercado Livre",
-   "titulo": "Livro - One-punch Man 18",
-   "volumes": [
-    18
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB71623777"
-  },
-  {
-   "loja": "Mercado Livre",
-   "titulo": "One-punch man vol. 18 - One - Panini - Capa Mole",
-   "volumes": [
-    18
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB19215114"
   },
   {
    "loja": "Amora Bookstore",
@@ -764,6 +740,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19231110"
   },
   {
+   "loja": "Leitura",
+   "titulo": "One-punch man - 21",
+   "volumes": [
+    21
+   ],
+   "preco": 21.62,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/one-punch-man-21-one-9786555122183"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "One-Punch Man Vol. 21",
    "volumes": [
@@ -798,18 +786,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/one-punch-man-21-lv463494/p"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "One-punch man - 21",
-   "volumes": [
-    21
-   ],
-   "preco": 36.58,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
-   "url": "https://leitura.com.br/produto/one-punch-man-21-one-9786555122183"
   },
   {
    "loja": "Comix Book Shop",
@@ -882,30 +858,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB71485656"
-  },
-  {
-   "loja": "Mercado Livre",
-   "titulo": "One-punch man - 21 - One - Panini - Capa Mole",
-   "volumes": [
-    21
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB19233094"
-  },
-  {
-   "loja": "Mercado Livre",
-   "titulo": "One-Punch Man Vol. 21 - Yusuke Murata,ONE - Panini",
-   "volumes": [
-    21
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB79991875"
   },
   {
    "loja": "Loja Panini",
@@ -1045,7 +997,7 @@
    "volumes": [
     23
    ],
-   "preco": 19.76,
+   "preco": 32.9,
    "preco_lista": 43.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1256,6 +1208,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB21798743"
   },
   {
+   "loja": "Leitura",
+   "titulo": "One-punch man vol. 25",
+   "volumes": [
+    25
+   ],
+   "preco": 30.4,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Paralela",
+   "url": "https://leitura.com.br/produto/one-punch-man-vol-25-yusuke-murata-9786559828289"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "One-punch man vol. 25",
    "volumes": [
@@ -1278,18 +1242,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/one-punch-man-25-lv492536/p"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "One-punch man vol. 25",
-   "volumes": [
-    25
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Taboão da Serra - Shopping Taboão",
-   "url": "https://leitura.com.br/produto/one-punch-man-vol-25-yusuke-murata-9786559828289"
   },
   {
    "loja": "Loja Panini",
@@ -1569,11 +1521,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     28
    ],
-   "preco": 46.5,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1641,7 +1593,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     29
    ],
@@ -1669,8 +1621,8 @@
    "volumes": [
     30
    ],
-   "preco": 39.9,
-   "preco_lista": null,
+   "preco": 37.31,
+   "preco_lista": 39.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525932777"
@@ -1753,19 +1705,19 @@
    "volumes": [
     31
    ],
-   "preco": 46.64,
-   "preco_lista": 49.09,
+   "preco": 43.6,
+   "preco_lista": 45.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525926068"
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     31
    ],
-   "preco": 47.4,
+   "preco": 78.8,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
