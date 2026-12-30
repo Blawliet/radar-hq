@@ -1,6 +1,6 @@
 {
  "serie": "A Saga do Lanterna Verde",
- "quando": "2026-12-29 12:33",
+ "quando": "2026-12-30 11:53",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -113,7 +113,7 @@
    "volumes": [
     3
    ],
-   "preco": 39.92,
+   "preco": 43.18,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -154,18 +154,6 @@
    "disponivel": false,
    "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6525938341"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "A Saga do Lanterna Verde 04",
-   "volumes": [
-    4
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0G334DBVX"
   },
   {
    "loja": "Mercado Livre",
@@ -216,6 +204,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB71511297"
   },
   {
+   "loja": "Mercado Livre",
+   "titulo": "A Saga do Lanterna Verde 05 - Johns, Geoff - Panini - Capa Mole",
+   "volumes": [
+    5
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB62812510"
+  },
+  {
    "loja": "Leitura",
    "titulo": "A Saga do Lanterna Verde 05",
    "volumes": [
@@ -226,18 +226,6 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-05-geoff-johns-9786525940489"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "A saga do lanterna verde 06",
-   "volumes": [
-    6
-   ],
-   "preco": 42.31,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-06-sciver-ethan-van-9786525941622"
   },
   {
    "loja": "Comic Boom",
@@ -432,6 +420,18 @@
    "url": "https://www.livrariascuritiba.com.br/a-saga-do-lanterna-verde-10-lv553980/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "A Saga do Lanterna Verde 10",
+   "volumes": [
+    10
+   ],
+   "preco": 46.07,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525951291"
+  },
+  {
    "loja": "Leitura",
    "titulo": "A Saga do Lanterna Verde 10",
    "volumes": [
@@ -454,18 +454,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/assinatura-a-saga-do-lanterna-verde-6-meses-10-desc-sub5594"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "A Saga do Lanterna Verde 10",
-   "volumes": [
-    10
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6525951291"
   },
   {
    "loja": "Mercado Livre",
@@ -598,6 +586,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/a-saga-do-lanterna-verde-12"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "A Saga do Lanterna Verde - Vol.12",
+   "volumes": [
+    12
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
+   "url": "https://tavernadorei.com.br/products/a-saga-do-lanterna-verde-vol-12"
   },
   {
    "loja": "Mercado Livre",
