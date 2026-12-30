@@ -1,6 +1,6 @@
 {
  "serie": "Air Gear",
- "quando": "2026-12-29 12:16",
+ "quando": "2026-12-30 11:37",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -269,7 +269,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem preço",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B019QHMUQ4"
   },
   {
@@ -422,8 +422,8 @@
    "volumes": [
     21
    ],
-   "preco": 75.9,
-   "preco_lista": 79.9,
+   "preco": 56.05,
+   "preco_lista": 59.0,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B08L291DBF"
