@@ -1,6 +1,6 @@
 {
  "serie": "Ping Pong",
- "quando": "2026-12-29 13:06",
+ "quando": "2026-12-30 12:28",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,6 +23,18 @@
   "Mundos Infinitos"
  ],
  "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Ping Pong & Drama - Volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": 32.9,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6584852016"
+  },
   {
    "loja": "Leitura",
    "titulo": "Ping Pong Kids Star Edition 1 Sb",
@@ -130,104 +142,6 @@
    "disponivel": false,
    "motivo": "edição estrangeira (ISBN estrangeiro 9786674189845)",
    "url": "https://leitura.com.br/produto/ping-pong-kids-star-edition-students-pack-1-wilson-chequi-9786674189845"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Taiyo Matsumoto: Ping Pong Vol. 1 + Takemitsu Zamurai Vol. 01 + 1 livro",
-   "volumes": [
-    1
-   ],
-   "preco": 240.46,
-   "preco_lista": 253.12,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HXDVP2YY"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Taiyo Matsumoto: Ping Pong Vol. 1 + Ping Pong Vol. 2",
-   "volumes": [
-    1,
-    2
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HXDNMQF2"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Combo Ping Pong Vol. 2 + Ping Pong Vol. 1 + Os Gatos Do Louvre Vol. 02",
-   "volumes": [
-    1,
-    2
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9SGXFD"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Taiyo Matsumoto: Ping Pong Vol. 1 + 4 livros",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HXF297HJ"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Taiyo Matsumoto: Ping Pong Vol. 1 + 3 livros",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HXDVWG92"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Taiyo Matsumoto: Ping Pong Vol. 1 + 2 livros",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HXDQWJ4F"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Taiyo Matsumoto: Ping Pong Vol. 1 + Os Gatos + 2 livros",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HXDJ5JVN"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Taiyo Matsumoto: Ping Pong Vol. 1 + Takemitsu Zamurai + 2 livros",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HXDNKVBX"
   },
   {
    "loja": "Leitura",
