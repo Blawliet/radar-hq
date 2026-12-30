@@ -1,6 +1,6 @@
 {
  "serie": "We Never Learn",
- "quando": "2026-12-29 12:14",
+ "quando": "2026-12-30 11:34",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -65,7 +65,7 @@
    "volumes": [
     1
    ],
-   "preco": 33.9,
+   "preco": 32.71,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -589,23 +589,6 @@
    "url": "https://secure.rihappy.com.br/we-never-learn-vol--7-1003208033/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção We Never Learn Vol. 7 A 12",
-   "volumes": [
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "preco": 181.02,
-   "preco_lista": 190.55,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9NWPG9"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "We never learn vol. 7 - Tsutsui, Taishi - Panini - Capa Mole",
    "volumes": [
@@ -1089,20 +1072,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Coleção We Never Vol. 12 + We Never Learn Vol. 13 + We Never Learn Vol. 14",
-   "volumes": [
-    12,
-    13,
-    14
-   ],
-   "preco": 99.29,
-   "preco_lista": 104.52,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9GCFW3"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "We never learn vol. 12",
    "volumes": [
     12
@@ -1258,6 +1227,18 @@
    "url": "https://www.rika.com.br/we-never-learn--14-14008578/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "We never learn vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": 29.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559604535"
+  },
+  {
    "loja": "Comic Boom",
    "titulo": "We Never Learn #14",
    "volumes": [
@@ -1359,7 +1340,7 @@
    "volumes": [
     16
    ],
-   "preco": 22.07,
+   "preco": 23.9,
    "preco_lista": 33.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1630,6 +1611,18 @@
    "url": "https://leitura.com.br/produto/we-never-learn-20-taishi-tsutsui-9786559829385"
   },
   {
+   "loja": "Ri Happy",
+   "titulo": "We Never Learn Vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 33.9,
+   "preco_lista": 33.9,
+   "disponivel": true,
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "url": "https://secure.rihappy.com.br/we-never-learn-vol--20-1002979431/p"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "We Never Learn nº 20",
    "volumes": [
@@ -1640,18 +1633,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/we-never-learn-n-20.html"
-  },
-  {
-   "loja": "Ri Happy",
-   "titulo": "We Never Learn Vol. 20",
-   "volumes": [
-    20
-   ],
-   "preco": 33.9,
-   "preco_lista": 33.9,
-   "disponivel": false,
-   "motivo": "não entrega em São Paulo (só retirada em loja física)",
-   "url": "https://secure.rihappy.com.br/we-never-learn-vol--20-1002979431/p"
   },
   {
    "loja": "Amazon Brasil",
