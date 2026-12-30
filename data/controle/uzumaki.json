@@ -1,6 +1,6 @@
 {
  "serie": "Uzumaki (volume único)",
- "quando": "2026-12-29 13:08",
+ "quando": "2026-12-30 12:30",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -53,23 +53,11 @@
    "volumes": [
     1
    ],
-   "preco": 179.4,
-   "preco_lista": 35.88,
+   "preco": 170.43,
+   "preco_lista": 179.4,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6555140577"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Study Guide: Uzumaki by Junji Ito, Transl. Yuji Oniki (SuperSummary)",
-   "volumes": [
-    1
-   ],
-   "preco": 86.72,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0B28FQQYK"
   },
   {
    "loja": "Amora Bookstore",
@@ -106,6 +94,18 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma Inglês)",
    "url": "https://leitura.com.br/produto/uzumaki-spiral-into-horror-junji-ito-9781421561325"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Uzumaki - 1a edição",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8575326902"
   },
   {
    "loja": "Amazon Brasil",
