@@ -1,6 +1,6 @@
 {
  "serie": "Helen de Wyndhorn",
- "quando": "2026-12-29 12:34",
+ "quando": "2026-12-30 11:52",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -53,10 +53,10 @@
    "volumes": [
     1
    ],
-   "preco": 74.93,
+   "preco": 75.65,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Sao Paulo - Light",
    "url": "https://leitura.com.br/produto/helen-de-wyndhorn-king-tom-9788556512581"
   },
   {
@@ -118,6 +118,42 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM99G1HV"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Tom King: Helen de Wyndhorn + 3 livros",
+   "volumes": [
+    1
+   ],
+   "preco": 236.31,
+   "preco_lista": 248.75,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9BZLPP"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Helen de Wyndhorn + HÄXAN - A BRUXA",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM1SV3MD"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Helen De Wyndhorn + Ouroboros + Dormindo Entre Cadáveres",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM1Z29H3"
   },
   {
    "loja": "Mercado Livre",
