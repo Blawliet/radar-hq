@@ -1,6 +1,6 @@
 {
  "serie": "Haikyu!! (Big)",
- "quando": "2026-12-31 00:08",
+ "quando": "2026-12-31 12:45",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -29,7 +29,7 @@
    "volumes": [
     1
    ],
-   "preco": 44.03,
+   "preco": 41.7,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -41,10 +41,10 @@
    "volumes": [
     1
    ],
-   "preco": 51.77,
+   "preco": 48.55,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/haikyu-vol-01-big-haruichi-furudate-9786555941296"
   },
   {
@@ -91,6 +91,30 @@
    "url": "https://www.mercadolivre.com.br/p/MLB77140078"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Haikyu!! Vol. 17 - Big",
+   "volumes": [
+    17
+   ],
+   "preco": 51.27,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - R.Espirito Santo",
+   "url": "https://leitura.com.br/produto/haikyu-vol-17-big-haruichi-furudate-9786555949049"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 17 - Big",
+   "volumes": [
+    17
+   ],
+   "preco": 52.31,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/655594904X"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Haikyu!! BIG vol. 17",
    "volumes": [
@@ -99,32 +123,8 @@
    "preco": 32.9,
    "preco_lista": 69.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0GHPD1V81"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Haikyu!! Vol. 17 - Big",
-   "volumes": [
-    17
-   ],
-   "preco": 53.46,
-   "preco_lista": 69.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
-   "url": "https://www.amazon.com.br/dp/655594904X"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Haikyu!! Vol. 17 - Big",
-   "volumes": [
-    17
-   ],
-   "preco": 53.46,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (76 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/haikyu-vol-17-big-haruichi-furudate-9786555949049"
   },
   {
    "loja": "Amazon Brasil",
@@ -159,7 +159,7 @@
    "preco": 32.9,
    "preco_lista": 69.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0GHPTKCPW"
   },
   {
@@ -168,10 +168,10 @@
    "volumes": [
     19
    ],
-   "preco": 52.9,
+   "preco": 51.27,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/haikyu-vol-19-big-haruichi-furudate-9788545715108"
   },
   {
@@ -180,7 +180,7 @@
    "volumes": [
     19
    ],
-   "preco": 53.41,
+   "preco": 51.44,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -195,7 +195,7 @@
    "preco": 32.9,
    "preco_lista": 69.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0GHPRL8CF"
   },
   {
@@ -212,6 +212,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 20 - Big",
+   "volumes": [
+    20
+   ],
+   "preco": 50.59,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545715544"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Haikyu!! BIG vol. 20",
    "volumes": [
     20
@@ -219,20 +231,8 @@
    "preco": 32.9,
    "preco_lista": 69.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0GX32H7Q5"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Haikyu!! Vol. 20 - Big",
-   "volumes": [
-    20
-   ],
-   "preco": 50.59,
-   "preco_lista": 69.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
-   "url": "https://www.amazon.com.br/dp/8545715544"
   },
   {
    "loja": "Mercado Livre",
@@ -245,6 +245,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB68668041"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Haikyu!! Vol. 21 - BIG",
+   "volumes": [
+    21
+   ],
+   "preco": 46.45,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545717164"
   },
   {
    "loja": "Leitura",
@@ -276,11 +288,11 @@
    "volumes": [
     21
    ],
-   "preco": 46.45,
+   "preco": 32.9,
    "preco_lista": 69.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
-   "url": "https://www.amazon.com.br/dp/8545717164"
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HPGTC5NL"
   },
   {
    "loja": "Amazon Brasil",
@@ -315,7 +327,7 @@
    "preco": 49.9,
    "preco_lista": 94.9,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0HR6JL46V"
   }
  ]
