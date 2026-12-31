@@ -1,6 +1,6 @@
 {
  "serie": "Dylan Dog Omnibus",
- "quando": "2026-12-31 00:11",
+ "quando": "2026-12-31 12:46",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -29,7 +29,7 @@
    "volumes": [
     1
    ],
-   "preco": 127.59,
+   "preco": 121.42,
    "preco_lista": 149.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -79,8 +79,8 @@
    ],
    "preco": 153.51,
    "preco_lista": 189.8,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HXJ2D8PT"
   },
   {
@@ -104,8 +104,8 @@
    ],
    "preco": 358.3,
    "preco_lista": 377.16,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9F3BFL"
   },
   {
@@ -202,7 +202,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6585739329"
   },
   {
