@@ -1,6 +1,6 @@
 {
  "serie": "Black Clover",
- "quando": "2026-12-30 11:45",
+ "quando": "2026-12-30 23:23",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -46,18 +46,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/black-clover-vol-01"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Black Clover Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 43.9,
-   "preco_lista": 43.9,
-   "disponivel": false,
-   "motivo": "Magento IN_STOCK | JSON-LD diz outofstock",
-   "url": "https://panini.com.br/black-clover-vol-1-amaeb001r6"
   },
   {
    "loja": "Mirane Comics",
@@ -396,18 +384,6 @@
    "url": "https://leitura.com.br/produto/black-clover-vol-19-tabata-yuki-9786559822577"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Black clover vol. 20",
-   "volumes": [
-    20
-   ],
-   "preco": 35.49,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/black-clover-vol-20-tabata-yuki-9786559820344"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Black Clover - Vol.20",
    "volumes": [
@@ -418,6 +394,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/black-clover-vol-20"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Black clover vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 35.49,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (1 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/black-clover-vol-20-tabata-yuki-9786559820344"
   },
   {
    "loja": "Amazon Brasil",
@@ -1057,11 +1045,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     35
    ],
-   "preco": 42.7,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1093,11 +1081,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     36
    ],
-   "preco": 44.6,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1152,18 +1140,6 @@
    "url": "https://www.amazon.com.br/dp/6525954398"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Black Clover Vol. 37",
-   "volumes": [
-    37
-   ],
-   "preco": 36.99,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/black-clover-vol-37-yuki-tabata-9786525954394"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Black Clover nº 37",
    "volumes": [
@@ -1189,15 +1165,27 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     37
    ],
-   "preco": 47.4,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/black-clover-37/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Black Clover Vol. 37",
+   "volumes": [
+    37
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/black-clover-vol-37-yuki-tabata-9786525954394"
   }
  ]
 }
