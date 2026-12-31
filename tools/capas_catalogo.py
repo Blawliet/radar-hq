@@ -125,7 +125,10 @@ def main() -> None:
         if not item.get("catalogo") or (so and chave not in so):
             continue
         nome = f"{chave}-{item.get('inicio', 1):02d}"
-        if nome in mapa or any(CAPAS.glob(nome + ".*")):
+        if item.get("capa_url") and (so or nome not in mapa):
+            for velho in CAPAS.glob(nome + ".*"):
+                velho.unlink()
+        elif nome in mapa or any(CAPAS.glob(nome + ".*")):
             continue
         alvos.append((chave, nome, item))
     print(len(alvos), "obras sem capa", flush=True)
@@ -136,7 +139,10 @@ def main() -> None:
     CAPAS.mkdir(parents=True, exist_ok=True)
     with httpx.Client(headers=CAB, follow_redirects=True, timeout=30) as cliente:
         for chave, nome, item in alvos:
-            ok = por_isbn(cliente, item, CAPAS / nome)
+            ok = None
+            if item.get("capa_url") and baixar(cliente, item["capa_url"], CAPAS / nome):
+                ok = item["capa_url"]
+            ok = ok or por_isbn(cliente, item, CAPAS / nome)
             for loja in ([] if ok else ORDEM):
                 lj = lojas.get(loja)
                 if not lj:
