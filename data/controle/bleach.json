@@ -1,6 +1,6 @@
 {
  "serie": "Bleach (nova edição)",
- "quando": "2026-12-30 23:57",
+ "quando": "2026-12-31 12:33",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,18 +23,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Loja Panini",
-   "titulo": "Bleach Remix Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 55.92,
-   "preco_lista": 69.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/bleach-remix-vol-1-abler001r5"
-  },
   {
    "loja": "Rika Comic Shop",
    "titulo": "Bleach Remix # 01 - Arco do Shinigami Substituto - Parte 1 - Encontro do Destino",
@@ -70,6 +58,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/bleach-remix-vol-1.html"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Bleach Remix Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 69.9,
+   "preco_lista": 69.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/bleach-remix-vol-1-abler001r5"
   },
   {
    "loja": "Mirane Comics",
