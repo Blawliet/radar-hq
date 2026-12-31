@@ -1,6 +1,6 @@
 {
  "serie": "Boa Noite Punpun",
- "quando": "2026-12-30 23:33",
+ "quando": "2026-12-31 12:10",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -53,7 +53,7 @@
    "volumes": [
     1
    ],
-   "preco": 37.79,
+   "preco": 38.6,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -72,18 +72,6 @@
    "url": "https://www.livrariascuritiba.com.br/boa-noite-punpun-1-lv444544/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Boa noite punpun - vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 51.83,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
-   "url": "https://leitura.com.br/produto/boa-noite-punpun-vol-1-inio-asano-9788545709619"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Boa Noite Punpun # 1",
    "volumes": [
@@ -94,6 +82,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/boa-noite-punpun--1-14006873/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Boa noite punpun - vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 55.03,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Diamond BH",
+   "url": "https://leitura.com.br/produto/boa-noite-punpun-vol-1-inio-asano-9788545709619"
   },
   {
    "loja": "Comix Book Shop",
@@ -145,7 +145,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "One Piece 3 em 1 #01",
+   "titulo": "Kimetsu No Yaiba - Demon Slayer #01",
    "volumes": [
     1
    ],
