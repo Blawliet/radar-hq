@@ -1,6 +1,6 @@
 {
  "serie": "Thorgal",
- "quando": "2026-12-30 12:32",
+ "quando": "2026-12-31 12:42",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -84,6 +84,19 @@
    "url": "https://www.mercadolivre.com.br/p/MLB76598958"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Thorgal: Série Clássica (Vol. 2 De 4) + Tartarugas Vol. 3 + 2 Livros",
+   "volumes": [
+    2,
+    3
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM18S164"
+  },
+  {
    "loja": "Pipoca & Nanquim",
    "titulo": "Thorgal: Série Clássica Vol. 3",
    "volumes": [
@@ -94,6 +107,30 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://pipocaenanquim.com.br/thorgal-vol-3.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Thorgal: Série Clássica (Vol. 3 de 4)",
+   "volumes": [
+    3
+   ],
+   "preco": 172.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6554484973"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Thorgal: Série Clássica (Vol. 3 de 4)",
+   "volumes": [
+    3
+   ],
+   "preco": 181.73,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/thorgal-serie-classica-vol-3-de-4-jean-van-hamme-9786554484978"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -108,18 +145,6 @@
    "url": "https://www.livrariascuritiba.com.br/thorgal-3---serie-classica-lv559131/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Thorgal: Série Clássica (Vol. 3 de 4)",
-   "volumes": [
-    3
-   ],
-   "preco": 172.64,
-   "preco_lista": 209.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6554484973"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Thorgal: Série Clássica (Vol. 3 de 4) - Van Hamme, Jean - Pipoca e Nanquim - Capa Dura",
    "volumes": [
@@ -130,18 +155,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB79279954"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Thorgal: Série Clássica (Vol. 3 de 4)",
-   "volumes": [
-    3
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/thorgal-serie-classica-vol-3-de-4-jean-van-hamme-9786554484978"
   }
  ]
 }
