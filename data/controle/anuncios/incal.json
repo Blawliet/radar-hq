@@ -1,7 +1,21 @@
 {
  "serie": "Todo Incal",
- "quando": "2026-12-31 00:33",
+ "quando": "2026-12-31 13:16",
  "achados": [
+  {
+   "loja": "OLX",
+   "titulo": "Trilogia Incal 1, 2 e 3 - Completo com Box - HQ Pipoca e Nanquim",
+   "preco": 579.0,
+   "volumes": [
+    1,
+    2,
+    3
+   ],
+   "volumes_txt": "1 a 3",
+   "novo": false,
+   "uf": "CE",
+   "url": "https://ce.olx.com.br/fortaleza-e-regiao/livros-e-revistas/trilogia-incal-1-2-e-3-completo-com-box-hq-pipoca-e-nanquim-1553511692"
+  },
   {
    "loja": "Enjoei",
    "titulo": "box incal + matabarões volume 1",
@@ -15,6 +29,18 @@
    "url": "https://www.enjoei.com.br/p/box-incal-matabaroes-volume-1-140797918"
   },
   {
+   "loja": "OLX",
+   "titulo": "RACK INCAL 2 PORTAS 220 OFF WHITE",
+   "preco": 1289.0,
+   "volumes": [
+    2
+   ],
+   "volumes_txt": "2",
+   "novo": false,
+   "uf": "BA",
+   "url": "https://ba.olx.com.br/grande-salvador/moveis/racks-e-paineis/rack-incal-2-portas-220-off-white-1465531859"
+  },
+  {
    "loja": "Enjoei",
    "titulo": "incall of duty: ghosts para ps3.",
    "preco": 36.0,
@@ -25,6 +51,48 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/incall-of-duty-ghosts-para-ps3-126981557"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Incal final vol 3 e box quadrinhos PN",
+   "preco": 165.0,
+   "volumes": [
+    3
+   ],
+   "volumes_txt": "3",
+   "novo": false,
+   "uf": "RJ",
+   "url": "https://rj.olx.com.br/rio-de-janeiro-e-regiao/livros-e-revistas/incal-final-vol-3-e-box-quadrinhos-pn-1560361687"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Incal - Psicoverso completo em 3 volumes Pipoca & Nanquim",
+   "preco": 210.0,
+   "volumes": [],
+   "volumes_txt": "coleção completa",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/incal-psicoverso-completo-em-3-volumes-pipoca-nanquim-1559507608"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Coleção completa INCAL, do Pipoca e Nanquim em 3 volumes + box",
+   "preco": 550.0,
+   "volumes": [],
+   "volumes_txt": "coleção completa",
+   "novo": false,
+   "uf": "SP",
+   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/colecao-completa-incal-do-pipoca-e-nanquim-em-3-volumes-box-1532903136"
+  },
+  {
+   "loja": "OLX",
+   "titulo": "Incal Completo + Psicoverso",
+   "preco": 799.0,
+   "volumes": [],
+   "volumes_txt": "coleção completa",
+   "novo": false,
+   "uf": "AL",
+   "url": "https://al.olx.com.br/alagoas/livros-e-revistas/incal-completo-psicoverso-1537546239"
   }
  ]
 }
