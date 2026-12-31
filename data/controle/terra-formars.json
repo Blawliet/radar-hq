@@ -1,6 +1,6 @@
 {
  "serie": "Terra Formars",
- "quando": "2026-12-30 23:45",
+ "quando": "2026-12-31 12:21",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -72,27 +72,6 @@
    "url": "https://www.amazon.com.br/dp/8545700423"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Box Terra Formars 01 a 10",
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-   ],
-   "preco": 119.15,
-   "preco_lista": 152.0,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B07YNSYKP2"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Box Terra Formars 01 A 10",
    "volumes": [
@@ -107,11 +86,32 @@
     9,
     10
    ],
-   "preco": 126.72,
+   "preco": 105.24,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/box-terra-formars-01-a-10-varios-autores-7898312963020"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Box Terra Formars 01 a 10",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "preco": 116.75,
+   "preco_lista": 152.0,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B07YNSYKP2"
   },
   {
    "loja": "Amazon Brasil",
@@ -268,6 +268,18 @@
    "url": "https://www.amazon.com.br/dp/8545711247"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Terra formars - vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (18 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/terra-formars-vol-21-sasuga-9788545711247"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Terra formars - vol. 21 - Sasuga - Companhia das Letras - Capa Mole",
    "volumes": [
@@ -280,18 +292,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19234230"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Terra formars - vol. 21",
-   "volumes": [
-    21
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/terra-formars-vol-21-sasuga-9788545711247"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Terra Formars - Vol. 22",
    "volumes": [
@@ -302,6 +302,18 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8545711255"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Terra formars - vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/SBC - São Bernardo Plaza",
+   "url": "https://leitura.com.br/produto/terra-formars-vol-22-sasuga-9788545711254"
   },
   {
    "loja": "Mirane Comics",
@@ -326,18 +338,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB19234222"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Terra formars - vol. 22",
-   "volumes": [
-    22
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/terra-formars-vol-22-sasuga-9788545711254"
   }
  ]
 }
