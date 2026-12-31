@@ -1,6 +1,6 @@
 {
  "serie": "JoJo Parte 2: Battle Tendency",
- "quando": "2026-12-30 23:59",
+ "quando": "2026-12-31 12:34",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -72,6 +72,18 @@
    "url": "https://www.comix.com.br/jojo-s-bizarre-adventure-volume-01-parte-2-battle-tendency.html"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Jojo's bizarre adventure - parte 2: battle tendency vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 53.05,
+   "preco_lista": 57.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542615670"
+  },
+  {
    "loja": "Ri Happy",
    "titulo": "Jojo's Bizarre Adventure Parte 2: Battle Tendency Vol. 1",
    "volumes": [
@@ -109,18 +121,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/pack-jojos-bizarre-adventure-parte-2-battle-tendency-vols-01-ao-4"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Jojo's bizarre adventure - parte 2: battle tendency vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 46.32,
-   "preco_lista": 57.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8542615670"
   },
   {
    "loja": "Mirane Comics",
@@ -255,6 +255,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB72928411"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Jojo's bizarre adventure - parte 2: battle tendency vol. 3",
+   "volumes": [
+    3
+   ],
+   "preco": 41.23,
+   "preco_lista": 57.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542620216"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Jojos Bizarre Adventure Parte 2: Battle Tendency 3",
    "volumes": [
@@ -279,16 +291,16 @@
    "url": "https://panini.com.br/jojos-bizarre-adventure-parte-2-battle-tendency-vol-3"
   },
   {
-   "loja": "Amazon Brasil",
+   "loja": "Leitura",
    "titulo": "Jojo's bizarre adventure - parte 2: battle tendency vol. 3",
    "volumes": [
     3
    ],
-   "preco": 50.2,
-   "preco_lista": 53.05,
+   "preco": 47.49,
+   "preco_lista": null,
    "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542620216"
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/jojos-bizarre-adventure-parte-2-battle-tendency-vol-3-hirohiko-araki-9788542620214"
   },
   {
    "loja": "Comix Book Shop",
@@ -325,18 +337,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/jojos-bizarre-adventure-parte-2-battle-tendency-vol-03"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Jojo's bizarre adventure - parte 2: battle tendency vol. 3",
-   "volumes": [
-    3
-   ],
-   "preco": 47.49,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (44 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/jojos-bizarre-adventure-parte-2-battle-tendency-vol-3-hirohiko-araki-9788542620214"
   },
   {
    "loja": "Mercado Livre",
