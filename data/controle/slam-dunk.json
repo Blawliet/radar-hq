@@ -1,6 +1,6 @@
 {
  "serie": "Slam Dunk",
- "quando": "2026-12-30 12:25",
+ "quando": "2026-12-30 23:59",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -34,18 +34,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/slam-dunk-1-2/"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Slam dunk vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 26.01,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Paralela",
-   "url": "https://leitura.com.br/produto/slam-dunk-vol-1-inoue-takehiko-9788542605075"
   },
   {
    "loja": "Amazon Brasil",
@@ -82,6 +70,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/slam-dunk-vol-1-amabr001r3"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Slam dunk vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 36.58,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/slam-dunk-vol-1-inoue-takehiko-9788542605075"
   },
   {
    "loja": "Comic Boom",
