@@ -1,6 +1,6 @@
 {
  "serie": "Hellboy Omnibus",
- "quando": "2026-12-30 12:20",
+ "quando": "2026-12-30 23:54",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -25,15 +25,15 @@
  "achados": [
   {
    "loja": "Amazon Brasil",
-   "titulo": "Hellboy omnibus - volume 01: Sementes da destruição",
+   "titulo": "Hellboy Omnibus - Histórias Curtas Volume 1",
    "volumes": [
     1
    ],
-   "preco": 139.9,
-   "preco_lista": 189.9,
+   "preco": 109.9,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8578674359"
+   "url": "https://www.amazon.com.br/dp/6559510549"
   },
   {
    "loja": "Comix Book Shop",
@@ -96,18 +96,6 @@
    "url": "https://tavernadorei.com.br/products/hellboy-omnibus-vol-1"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Hellboy Omnibus - Histórias Curtas Volume 1",
-   "volumes": [
-    1
-   ],
-   "preco": 109.9,
-   "preco_lista": 36.64,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6559510549"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Hellboy - Omnibus - Histórias Curtas - Vol.01",
    "volumes": [
@@ -130,6 +118,18 @@
    "disponivel": false,
    "motivo": "JSON-LD diz outofstock",
    "url": "https://www.lojamythos.com.br/hq-s/universo-hellboy-omnibus-vol-1-1710447"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Hellboy omnibus - volume 01: Sementes da destruição",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/8578674359"
   },
   {
    "loja": "Leitura",
