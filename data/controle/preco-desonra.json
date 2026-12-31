@@ -1,6 +1,6 @@
 {
  "serie": "O Preço da Desonra",
- "quando": "2026-12-31 00:11",
+ "quando": "2026-12-31 12:46",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -108,6 +108,18 @@
    "url": "https://tavernadorei.com.br/products/o-preco-da-desonra-hiroshi-hirata"
   },
   {
+   "loja": "Pipoca & Nanquim",
+   "titulo": "O Preço da Desonra: Kubidai Hikiukenin",
+   "volumes": [
+    1
+   ],
+   "preco": 89.9,
+   "preco_lista": 89.9,
+   "disponivel": false,
+   "motivo": "Magento IN_STOCK | JSON-LD diz outofstock",
+   "url": "https://pipocaenanquim.com.br/o-preco-da-desonra-kubidai-hikiukenin.html"
+  },
+  {
    "loja": "Mirane Comics",
    "titulo": "KOGARASHI MONJIROU: O Prenúncio do Inverno",
    "volumes": [
@@ -140,7 +152,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0H912SSL1"
   },
   {
