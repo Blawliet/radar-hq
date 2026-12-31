@@ -1,6 +1,6 @@
 {
  "serie": "Flash por Geoff Johns (Omnibus)",
- "quando": "2026-12-30 12:34",
+ "quando": "2026-12-31 00:09",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -44,7 +44,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/655960666X"
   },
   {
@@ -53,10 +53,10 @@
    "volumes": [
     2
    ],
-   "preco": 181.76,
+   "preco": 199.25,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/SJR - Iguatemi Rio Preto",
    "url": "https://leitura.com.br/produto/flash-por-geoff-johns-vol-2-omnibus-geoff-johns-9786559827961"
   },
   {
@@ -80,7 +80,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6559827968"
   },
   {
