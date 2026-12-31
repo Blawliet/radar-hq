@@ -1,6 +1,6 @@
 {
  "serie": "Jujutsu Kaisen",
- "quando": "2026-12-30 23:24",
+ "quando": "2026-12-31 11:59",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -84,18 +84,6 @@
    "url": "https://www.amazon.com.br/dp/6525938376"
   },
   {
-   "loja": "Ri Happy",
-   "titulo": "Livro Mangá - Jujutsu Kaisen - Batalha de Feiticeiros - Volume 01 - Panini",
-   "volumes": [
-    1
-   ],
-   "preco": 59.99,
-   "preco_lista": 59.99,
-   "disponivel": true,
-   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
-   "url": "https://secure.rihappy.com.br/livro-manga---jujutsu-kaisen---batalha-de-feiticeiros---volume-01---panini-1003138991/p"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Jujutsu Kaisen - Guia Completo da 1ª Temporada do Animê",
    "volumes": [
@@ -113,7 +101,7 @@
    "volumes": [
     1
    ],
-   "preco": 95.92,
+   "preco": 119.9,
    "preco_lista": 119.9,
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
@@ -216,18 +204,6 @@
    "url": "https://www.amazon.com.br/dp/6559600203"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Jujutsu Kaisen: Batalha de Feiticeiros Vol. 5",
-   "volumes": [
-    5
-   ],
-   "preco": 39.92,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/jujutsu-kaisen-batalha-de-feiticeiros-vol-5-gege-akutami-9786559600205"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Jujutsu Kaisen - Batalha de Feiticeiros - 05",
    "volumes": [
@@ -288,6 +264,18 @@
    "url": "https://secure.rihappy.com.br/livro-manga---jujutsu-kaisen---batalha-de-feiticeiros---volume-05---panini-1003073070/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Jujutsu Kaisen: Batalha de Feiticeiros Vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 39.92,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (82 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/jujutsu-kaisen-batalha-de-feiticeiros-vol-5-gege-akutami-9786559600205"
+  },
+  {
    "loja": "Mirane Comics",
    "titulo": "Figure Lookup Series - Panda",
    "volumes": [
@@ -310,18 +298,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/jujutsu-kaisen-6---batalha-de-feiticeiros-lv474191/p"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Jujutsu Kaisen: Batalha de Feiticeiros Vol. 6",
-   "volumes": [
-    6
-   ],
-   "preco": 39.92,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/jujutsu-kaisen-batalha-de-feiticeiros-vol-6-gege-akutami-9786559601912"
   },
   {
    "loja": "Comix Book Shop",
@@ -380,7 +356,7 @@
    "preco": 59.99,
    "preco_lista": 59.99,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/livro-manga---jujutsu-kaisen---batalha-de-feiticeiros---volume-06---panini-1003073071/p"
   },
   {
@@ -396,16 +372,40 @@
    "url": "https://www.amazon.com.br/dp/B0HS17DGHZ"
   },
   {
-   "loja": "Mirane Comics",
-   "titulo": "Jujutsu Kaisen #28",
+   "loja": "Leitura",
+   "titulo": "Jujutsu Kaisen: Batalha de Feiticeiros Vol. 6",
    "volumes": [
     6
    ],
-   "preco": 47.9,
+   "preco": 39.92,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (78 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/jujutsu-kaisen-batalha-de-feiticeiros-vol-6-gege-akutami-9786559601912"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Figure Jujutsu Kaisen - Satoru Gojo",
+   "volumes": [
+    6
+   ],
+   "preco": 250.0,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/jujutsu-kaisen-06/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jujutsu kaisen: batalha de feiticeiros vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 34.1,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559822702"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -442,18 +442,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/jujutsu-kaisen-batalha-de-feiticeiros-07.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Jujutsu kaisen: batalha de feiticeiros vol. 7",
-   "volumes": [
-    7
-   ],
-   "preco": 43.9,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559822702"
   },
   {
    "loja": "Taverna do Rei",
@@ -1477,7 +1465,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Jujutsu Kaisen #28",
+   "titulo": "Jujutsu Kaisen #25",
    "volumes": [
     19
    ],
@@ -1601,7 +1589,7 @@
    "volumes": [
     21
    ],
-   "preco": 45.5,
+   "preco": 39.32,
    "preco_lista": 47.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1686,7 +1674,7 @@
     22
    ],
    "preco": 44.82,
-   "preco_lista": null,
+   "preco_lista": 47.18,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/652590840X"
@@ -1829,7 +1817,7 @@
    "volumes": [
     24
    ],
-   "preco": 43.9,
+   "preco": 38.27,
    "preco_lista": 47.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1867,13 +1855,13 @@
    ],
    "preco": 47.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (5 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/jujutsu-kaisen-batalha-de-feiticeiros-vol-24-gege-akutami-9786525919690"
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Jujutsu Kaisen #28",
+   "titulo": "Jujutsu Kaisen #25",
    "volumes": [
     24
    ],
@@ -2076,18 +2064,6 @@
    "url": "https://www.livrariascuritiba.com.br/jujutsu-kaisen--batalha-de-feiticeiros-27-lv526732/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Jujutsu Kaisen: Batalha de Feiticeiros Vol. 27",
-   "volumes": [
-    27
-   ],
-   "preco": 39.92,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/jujutsu-kaisen-batalha-de-feiticeiros-vol-27-gege-akutami-9786525928340"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Jujutsu Kaisen - Batalha De Feiticeiros - Vol.27",
    "volumes": [
@@ -2098,6 +2074,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/jujutsu-kaisen-batalha-de-feiticeiros-vol-27"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Jujutsu Kaisen: Batalha de Feiticeiros Vol. 27",
+   "volumes": [
+    27
+   ],
+   "preco": 43.98,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
+   "url": "https://leitura.com.br/produto/jujutsu-kaisen-batalha-de-feiticeiros-vol-27-gege-akutami-9786525928340"
   },
   {
    "loja": "Loja Panini",
@@ -2299,8 +2287,8 @@
    ],
    "preco": 47.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Nuvemshop variant.available | botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/jujutsu-kaisen-29/"
   },
   {
@@ -2328,18 +2316,6 @@
    "url": "https://leitura.com.br/produto/jujutsu-kaisen-batalha-de-feiticeiros-vol-30-gege-akutami-9786525939339"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Jujutsu Kaisen: Batalha de Feiticeiros Vol. 30 (Volume 30)",
-   "volumes": [
-    30
-   ],
-   "preco": 43.9,
-   "preco_lista": 21.95,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/652593933X"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Jujutsu Kaisen - Batalha de Feiticeiros - Vol.30",
    "volumes": [
@@ -2350,6 +2326,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/jujutsu-kaisen-batalha-de-feiticeiros-vol-30"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Jujutsu Kaisen: Batalha de Feiticeiros Vol. 30 (Volume 30)",
+   "volumes": [
+    30
+   ],
+   "preco": 43.97,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/652593933X"
   },
   {
    "loja": "Loja Panini",
@@ -2365,7 +2353,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Jujutsu Kaisen #29",
+   "titulo": "Jujutsu Kaisen Módulo #01",
    "volumes": [
     30
    ],
