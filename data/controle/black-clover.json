@@ -1,6 +1,6 @@
 {
  "serie": "Black Clover",
- "quando": "2026-12-30 23:23",
+ "quando": "2026-12-31 11:59",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -756,18 +756,6 @@
    "url": "https://tavernadorei.com.br/products/black-clover-vol-27"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Black clover - volume 27",
-   "volumes": [
-    27
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/6559829618"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Black clover - volume 27",
    "volumes": [
@@ -1116,28 +1104,28 @@
    "url": "https://leitura.com.br/produto/black-clover-vol-36-yuki-tabata-9786525915043"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Black Clover Vol. 37",
-   "volumes": [
-    37
-   ],
-   "preco": 35.12,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/black-clover-vol-37"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Black Clover Vol. 37",
    "volumes": [
     37
    ],
-   "preco": 35.12,
+   "preco": 36.99,
    "preco_lista": 43.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525954398"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Black Clover Vol. 37",
+   "volumes": [
+    37
+   ],
+   "preco": 36.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/black-clover-vol-37-yuki-tabata-9786525954394"
   },
   {
    "loja": "Comix Book Shop",
@@ -1150,6 +1138,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/black-clover-n-37.html"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Black Clover Vol. 37",
+   "volumes": [
+    37
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/black-clover-vol-37"
   },
   {
    "loja": "Taverna do Rei",
@@ -1174,18 +1174,6 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/black-clover-37/"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Black Clover Vol. 37",
-   "volumes": [
-    37
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/black-clover-vol-37-yuki-tabata-9786525954394"
   }
  ]
 }
