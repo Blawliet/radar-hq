@@ -1,6 +1,6 @@
 {
  "serie": "Paper Girls",
- "quando": "2026-12-31 00:01",
+ "quando": "2026-12-31 12:38",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -36,16 +36,40 @@
    "url": "https://www.rika.com.br/paper-girls--1-19005647/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Paper Girls volume 1 - reimpressão",
+   "volumes": [
+    1
+   ],
+   "preco": 42.55,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/paper-girls-volume-1-reimpressao-vaughan-brian-k-9788575327883"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Paper Girls volume 1 - reimpressão (Volume 1)",
    "volumes": [
     1
    ],
-   "preco": 55.75,
+   "preco": 43.59,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8575327887"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Paper Girls volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": 56.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/857532652X"
   },
   {
    "loja": "Comix Book Shop",
@@ -58,32 +82,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/paper-girls-vol-1-2-edic-o-com-adesivo-capa-comum.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Paper Girls Vol. 2 + Paper Girls Vol. 1 + Paper Girls Vol. 3",
-   "volumes": [
-    1,
-    2,
-    3
-   ],
-   "preco": 180.0,
-   "preco_lista": 189.47,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9QDFSP"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Paper Girls Volume 1",
-   "volumes": [
-    1
-   ],
-   "preco": 345.8,
-   "preco_lista": 364.0,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B07FKBLJ77"
   },
   {
    "loja": "Amazon Brasil",
@@ -101,23 +99,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM925ZBH"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Paper Girls Vol. 1 a 6",
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "preco": 356.71,
-   "preco_lista": 375.48,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HLYFH4X9"
   },
   {
    "loja": "Comix Book Shop",
@@ -147,69 +128,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/paper-girls-vol-01"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Paper Girls volume 1 - reimpressão",
-   "volumes": [
-    1
-   ],
-   "preco": 68.0,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (12 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/paper-girls-volume-1-reimpressao-vaughan-brian-k-9788575327883"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Paper Girls Vol. 1 A 4",
-   "volumes": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "preco": 239.92,
-   "preco_lista": 252.55,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HM9512PP"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Paper Girls #1 Image Firsts",
-   "volumes": [
-    1
-   ],
-   "preco": 699.96,
-   "preco_lista": 736.8,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B01MTR377J"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Paper Girls 01",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma frances)",
-   "url": "https://www.amazon.com.br/dp/B01FLOC4LC"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Paper Girls #1",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0B919S5RR"
   },
   {
    "loja": "Mercado Livre",
