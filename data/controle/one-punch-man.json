@@ -1,6 +1,6 @@
 {
  "serie": "One-Punch Man",
- "quando": "2026-12-30 23:44",
+ "quando": "2026-12-31 12:21",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -177,18 +177,6 @@
    "url": "https://www.amazon.com.br/dp/B0DNGH7HHD"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "One-Punch Man Vol. 16",
-   "volumes": [
-    16
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/one-punch-man-vol-16"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "One-punch man - volume 16",
    "volumes": [
@@ -223,6 +211,30 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/one-punch-man-n-16.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "One-punch man - volume 16",
+   "volumes": [
+    16
+   ],
+   "preco": 40.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Rio Sul",
+   "url": "https://leitura.com.br/produto/one-punch-man-volume-16-one-9788542613360"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "One-Punch Man Vol. 16",
+   "volumes": [
+    16
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/one-punch-man-vol-16"
   },
   {
    "loja": "Ri Happy",
@@ -285,18 +297,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19231310"
   },
   {
-   "loja": "Leitura",
-   "titulo": "One-punch man - volume 16",
-   "volumes": [
-    16
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/one-punch-man-volume-16-one-9788542613360"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "One-punch man vol. 17",
    "volumes": [
@@ -307,18 +307,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/854261478X"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "One-Punch Man Vol. 17",
-   "volumes": [
-    17
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/one-punch-man-vol-17"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -357,6 +345,18 @@
    "url": "https://www.comix.com.br/one-punch-man-n-17.html"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "One-Punch Man Vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/one-punch-man-vol-17"
+  },
+  {
    "loja": "Comic Boom",
    "titulo": "One-Punch Man #17",
    "volumes": [
@@ -393,24 +393,12 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19215136"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "One-Punch Man Vol. 18",
-   "volumes": [
-    18
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/one-punch-man-vol-18-amabf018r"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "One-punch man vol. 18",
    "volumes": [
     18
    ],
-   "preco": 30.73,
+   "preco": 32.9,
    "preco_lista": 43.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -429,6 +417,18 @@
    "url": "https://www.livrariascuritiba.com.br/one-punch-man-18-lv451427/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "One-punch man vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": 36.58,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/one-punch-man-vol-18-one-9788542620528"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "One-Punch Man - 18",
    "volumes": [
@@ -441,16 +441,16 @@
    "url": "https://www.comix.com.br/one-punch-man-n-18.html"
   },
   {
-   "loja": "Leitura",
-   "titulo": "One-punch man vol. 18",
+   "loja": "Loja Panini",
+   "titulo": "One-Punch Man Vol. 18",
    "volumes": [
     18
    ],
-   "preco": 40.64,
-   "preco_lista": null,
+   "preco": 43.9,
+   "preco_lista": 43.9,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Rio Sul",
-   "url": "https://leitura.com.br/produto/one-punch-man-vol-18-one-9788542620528"
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/one-punch-man-vol-18-amabf018r"
   },
   {
    "loja": "Ri Happy",
@@ -501,30 +501,6 @@
    "url": "https://amorabookstore.com.br/produto/one-punch-man-19-2/"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "One-Punch Man Vol. 19",
-   "volumes": [
-    19
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/one-punch-man-vol-19"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "One-punch man - 19",
-   "volumes": [
-    19
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542624866"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "One Punch Man 19",
    "volumes": [
@@ -559,6 +535,30 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/one-punch-man-n-19.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One-punch man - 19",
+   "volumes": [
+    19
+   ],
+   "preco": 40.38,
+   "preco_lista": 42.51,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542624866"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "One-Punch Man Vol. 19",
+   "volumes": [
+    19
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/one-punch-man-vol-19"
   },
   {
    "loja": "Ri Happy",
@@ -645,18 +645,6 @@
    "url": "https://amorabookstore.com.br/produto/one-punch-man-20/"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "One-Punch Man Vol. 20",
-   "volumes": [
-    20
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/one-punch-man-vol-20"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "One punch man - 20",
    "volumes": [
@@ -681,6 +669,18 @@
    "url": "https://www.livrariascuritiba.com.br/one-punch-man-20-lv463444/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "One punch man - 20",
+   "volumes": [
+    20
+   ],
+   "preco": 36.58,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/one-punch-man-20-one-9788542629385"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "One-Punch Man - 20",
    "volumes": [
@@ -691,6 +691,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/one-punch-man-n-20.html"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "One-Punch Man Vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/one-punch-man-vol-20"
   },
   {
    "loja": "Comic Boom",
@@ -741,36 +753,12 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19231110"
   },
   {
-   "loja": "Leitura",
-   "titulo": "One punch man - 20",
-   "volumes": [
-    20
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/one-punch-man-20-one-9788542629385"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "One-Punch Man Vol. 21",
-   "volumes": [
-    21
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/one-punch-man-vol-21"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "One-punch man - 21",
    "volumes": [
     21
    ],
-   "preco": 30.73,
+   "preco": 32.9,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -811,6 +799,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/one-punch-man-n-21.html"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "One-Punch Man Vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/one-punch-man-vol-21"
   },
   {
    "loja": "Ri Happy",
@@ -873,24 +873,12 @@
    "url": "https://www.mercadolivre.com.br/p/MLB71485656"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "One-Punch Man Vol. 22",
-   "volumes": [
-    22
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/one-punch-man-vol-22"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "One-Punch Man Vol. 22",
    "volumes": [
     22
    ],
-   "preco": 30.73,
+   "preco": 30.83,
    "preco_lista": 43.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -931,6 +919,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/one-punch-man-n-22.html"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "One-Punch Man Vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/one-punch-man-vol-22"
   },
   {
    "loja": "Ri Happy",
@@ -1029,16 +1029,16 @@
    "url": "https://www.livrariascuritiba.com.br/one-punch-man-23-lv472979/p"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "One-Punch Man Vol. 23",
+   "loja": "Leitura",
+   "titulo": "One punch man - 23",
    "volumes": [
     23
    ],
-   "preco": 35.12,
-   "preco_lista": 43.9,
+   "preco": 36.58,
+   "preco_lista": null,
    "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/one-punch-man-vol-23"
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/one-punch-man-23-one-9786559600304"
   },
   {
    "loja": "Comix Book Shop",
@@ -1051,6 +1051,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/one-punch-man-n-23.html"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "One-Punch Man Vol. 23",
+   "volumes": [
+    23
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/one-punch-man-vol-23"
   },
   {
    "loja": "Ri Happy",
@@ -1087,18 +1099,6 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/one-punch-man-23/"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "One punch man - 23",
-   "volumes": [
-    23
-   ],
-   "preco": 40.64,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (65 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/one-punch-man-23-one-9786559600304"
   },
   {
    "loja": "Mercado Livre",
@@ -1149,30 +1149,6 @@
    "url": "https://leitura.com.br/produto/one-punch-man-24-one-9786559603107"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "One-Punch Man Vol. 24",
-   "volumes": [
-    24
-   ],
-   "preco": 35.12,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/one-punch-man-vol-24"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "One punch man - 24",
-   "volumes": [
-    24
-   ],
-   "preco": 35.12,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559603105"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "One-Punch Man nº 24",
    "volumes": [
@@ -1183,6 +1159,30 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/one-punch-man-n-24.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "One punch man - 24",
+   "volumes": [
+    24
+   ],
+   "preco": 40.64,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559603105"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "One-Punch Man Vol. 24",
+   "volumes": [
+    24
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/one-punch-man-vol-24"
   },
   {
    "loja": "Ri Happy",
@@ -1245,30 +1245,6 @@
    "url": "https://www.livrariascuritiba.com.br/one-punch-man-25-lv492536/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "One-punch man vol. 25",
-   "volumes": [
-    25
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Santo Andre - Shopping ABC",
-   "url": "https://leitura.com.br/produto/one-punch-man-vol-25-yusuke-murata-9786559828289"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "One-Punch Man Vol. 25",
-   "volumes": [
-    25
-   ],
-   "preco": 35.12,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/one-punch-man-vol-25"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "One-Punch Man nº 25",
    "volumes": [
@@ -1279,6 +1255,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/one-punch-man-n-25.html"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "One-Punch Man Vol. 25",
+   "volumes": [
+    25
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/one-punch-man-vol-25"
   },
   {
    "loja": "Ri Happy",
@@ -1317,6 +1305,18 @@
    "url": "https://amorabookstore.com.br/produto/one-punch-man-25/"
   },
   {
+   "loja": "Leitura",
+   "titulo": "One-punch man vol. 25",
+   "volumes": [
+    25
+   ],
+   "preco": 40.64,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (66 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/one-punch-man-vol-25-yusuke-murata-9786559828289"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "One-punch Man Vol. 25",
    "volumes": [
@@ -1339,6 +1339,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/one-punch-man-26-2/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "One-punch man vol. 26",
+   "volumes": [
+    26
+   ],
+   "preco": 30.4,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Diamond BH",
+   "url": "https://leitura.com.br/produto/one-punch-man-vol-26-yusuke-murata-9786525914428"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1365,18 +1377,6 @@
    "url": "https://amorabookstore.com.br/produto/one-punch-man-26/"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "One-Punch Man Vol. 26",
-   "volumes": [
-    26
-   ],
-   "preco": 35.12,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/one-punch-man-vol-26"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "One-Punch Man nº 26",
    "volumes": [
@@ -1401,6 +1401,18 @@
    "url": "https://www.amazon.com.br/dp/6525914426"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "One-Punch Man Vol. 26",
+   "volumes": [
+    26
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/one-punch-man-vol-26"
+  },
+  {
    "loja": "Ri Happy",
    "titulo": "One-Punch Man Vol. 26",
    "volumes": [
@@ -1423,18 +1435,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/one-punch-man-vol-26"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "One-punch man vol. 26",
-   "volumes": [
-    26
-   ],
-   "preco": 40.64,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (72 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/one-punch-man-vol-26-yusuke-murata-9786525914428"
   },
   {
    "loja": "Mercado Livre",
@@ -1545,16 +1545,16 @@
    "url": "https://miranecomics.com.br/produtos/one-punch-man-28/"
   },
   {
-   "loja": "Amazon Brasil",
+   "loja": "Leitura",
    "titulo": "One-punch man vol. 29",
    "volumes": [
     29
    ],
    "preco": 28.0,
-   "preco_lista": 39.9,
+   "preco_lista": null,
    "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525917255"
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/one-punch-man-vol-29-yusuke-murata-9786525917252"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1581,6 +1581,18 @@
    "url": "https://www.comix.com.br/one-punch-man-n-29.html"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "One-punch man vol. 29",
+   "volumes": [
+    29
+   ],
+   "preco": 37.31,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525917255"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "One Punch Man - Vol.29",
    "volumes": [
@@ -1591,18 +1603,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/one-punch-man-vol-29"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "One-punch man vol. 29",
-   "volumes": [
-    29
-   ],
-   "preco": 28.0,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (57 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/one-punch-man-vol-29-yusuke-murata-9786525917252"
   },
   {
    "loja": "Mirane Comics",
@@ -1701,6 +1701,18 @@
    "url": "https://www.livrariascuritiba.com.br/one-punch-man-31-lv527808/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "One-punch man vol. 31",
+   "volumes": [
+    31
+   ],
+   "preco": 40.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Rio Sul",
+   "url": "https://leitura.com.br/produto/one-punch-man-vol-31-yusuke-murata-9786525926063"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "One-punch man vol. 31",
    "volumes": [
@@ -1714,27 +1726,15 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     31
    ],
-   "preco": 78.8,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/one-punch-man-31/"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "One-punch man vol. 31",
-   "volumes": [
-    31
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/one-punch-man-vol-31-yusuke-murata-9786525926063"
   },
   {
    "loja": "Amazon Brasil",
@@ -1742,7 +1742,7 @@
    "volumes": [
     32
    ],
-   "preco": 25.84,
+   "preco": 25.87,
    "preco_lista": 43.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1761,6 +1761,18 @@
    "url": "https://www.livrariascuritiba.com.br/one-punch-man-32-lv531756/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "One-Punch Man Vol. 32",
+   "volumes": [
+    32
+   ],
+   "preco": 40.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Rio Sul",
+   "url": "https://leitura.com.br/produto/one-punch-man-vol-32-yusuke-murata-9786525937045"
+  },
+  {
    "loja": "Mirane Comics",
    "titulo": "One Punch Man #01",
    "volumes": [
@@ -1771,18 +1783,6 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/one-punch-man-32/"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "One-Punch Man Vol. 32",
-   "volumes": [
-    32
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/one-punch-man-vol-32-yusuke-murata-9786525937045"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1893,6 +1893,18 @@
    "url": "https://www.livrariascuritiba.com.br/one-punch-man-35-lv551263/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "One-punch man vol. 35",
+   "volumes": [
+    35
+   ],
+   "preco": 40.41,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/one-punch-man-vol-35-yusuke-murata-9786525949772"
+  },
+  {
    "loja": "Amora Bookstore",
    "titulo": "One-Punch Man 35",
    "volumes": [
@@ -1917,18 +1929,6 @@
    "url": "https://www.amazon.com.br/dp/6525949777"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "One-Punch Man Vol. 35",
-   "volumes": [
-    35
-   ],
-   "preco": 37.52,
-   "preco_lista": 46.9,
-   "disponivel": false,
-   "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
-   "url": "https://panini.com.br/one-punch-man-vol-35"
-  },
-  {
    "loja": "Mirane Comics",
    "titulo": "One Punch Man #01",
    "volumes": [
@@ -1941,16 +1941,16 @@
    "url": "https://miranecomics.com.br/produtos/one-punch-man-35-1puub/"
   },
   {
-   "loja": "Leitura",
-   "titulo": "One-punch man vol. 35",
+   "loja": "Loja Panini",
+   "titulo": "One-Punch Man Vol. 35",
    "volumes": [
     35
    ],
-   "preco": null,
-   "preco_lista": null,
+   "preco": 46.9,
+   "preco_lista": 46.9,
    "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/one-punch-man-vol-35-yusuke-murata-9786525949772"
+   "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
+   "url": "https://panini.com.br/one-punch-man-vol-35"
   }
  ]
 }
