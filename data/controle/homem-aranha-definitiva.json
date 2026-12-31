@@ -1,6 +1,6 @@
 {
  "serie": "O Espetacular Homem-Aranha: Edição Definitiva",
- "quando": "2026-12-30 11:52",
+ "quando": "2026-12-30 23:29",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -41,7 +41,7 @@
    "volumes": [
     1
    ],
-   "preco": 246.49,
+   "preco": 247.68,
    "preco_lista": 286.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -128,7 +128,7 @@
    "preco": 164.4,
    "preco_lista": 234.9,
    "disponivel": false,
-   "motivo": "não entrega em São Paulo (só retirada em loja física)",
+   "motivo": "VTEX qtd 1 | HTTP 404",
    "url": "https://www.livrariascuritiba.com.br/o-espetacular-homem-aranha--edicao-definitiva-2-lv534805/p"
   },
   {
@@ -186,7 +186,7 @@
     3
    ],
    "preco": 247.9,
-   "preco_lista": 41.35,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525926564"
@@ -202,6 +202,18 @@
    "disponivel": false,
    "motivo": "não entrega em São Paulo (só retirada em loja física)",
    "url": "https://www.livrariascuritiba.com.br/o-espetacular-homem-aranha-3---edicao-definitiva-lv527594/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O espetacular homem-aranha vol. 3: edição definitiva",
+   "volumes": [
+    3
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem preço",
+   "url": "https://www.amazon.com.br/dp/8542627113"
   },
   {
    "loja": "Mercado Livre",
@@ -384,6 +396,18 @@
    "url": "https://www.livrariascuritiba.com.br/o-espetacular-homem-aranha---edicao-definitiva-7-lv485740/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "O espetacular homem-aranha edição definitiva vol.07",
+   "volumes": [
+    7
+   ],
+   "preco": 197.19,
+   "preco_lista": 243.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6559603679"
+  },
+  {
    "loja": "Leitura",
    "titulo": "O espetacular homem-aranha edição definitiva vol.07",
    "volumes": [
@@ -394,18 +418,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol07-stan-lee-gerry-conway-len-wei-9786559603671"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "O espetacular homem-aranha edição definitiva vol.07",
-   "volumes": [
-    7
-   ],
-   "preco": 208.53,
-   "preco_lista": 243.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559603679"
   },
   {
    "loja": "Loja Panini",
@@ -533,7 +545,7 @@
    "volumes": [
     9
    ],
-   "preco": 197.76,
+   "preco": 217.96,
    "preco_lista": 244.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -557,7 +569,7 @@
    "volumes": [
     9
    ],
-   "preco": 231.07,
+   "preco": 231.88,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
@@ -768,18 +780,6 @@
    "url": "https://leitura.com.br/produto/o-espetacular-homem-aranha-edicao-definitiva-vol-13-bill-mantlo-9786525922096"
   },
   {
-   "loja": "Taverna do Rei",
-   "titulo": "O Espetacular Homem-Aranha - Edição Definitiva - Vol.13",
-   "volumes": [
-    13
-   ],
-   "preco": 215.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
-   "url": "https://tavernadorei.com.br/products/o-espetacular-homem-aranha-edicao-definitiva-vol-13"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "O espetacular homem-aranha edição definitiva vol. 13 - Mantlo, Bill - Panini - Capa Mole",
    "volumes": [
@@ -978,7 +978,7 @@
     18
    ],
    "preco": 206.83,
-   "preco_lista": 227.9,
+   "preco_lista": 217.7,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525950082"
