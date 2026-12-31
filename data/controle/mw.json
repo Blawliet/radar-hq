@@ -1,6 +1,6 @@
 {
  "serie": "MW (Osamu Tezuka)",
- "quando": "2026-12-31 00:11",
+ "quando": "2026-12-31 12:45",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,6 +24,18 @@
  ],
  "achados": [
   {
+   "loja": "Leitura",
+   "titulo": "MW: Psicopatia Profana, de Osamu Tezuka (mangá volume único)",
+   "volumes": [
+    1
+   ],
+   "preco": 78.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/mw-psicopatia-profana-de-osamu-tezuka-manga-volume-unico-osamu-tezuka-9786586672800"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "MW: Psicopatia Profana, de Osamu Tezuka (mangá volume único)",
    "volumes": [
@@ -32,20 +44,8 @@
    "preco": 60.0,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6586672805"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "MW: Psicopatia Profana, de Osamu Tezuka (mangá volume único)",
-   "volumes": [
-    1
-   ],
-   "preco": 78.99,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (8 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/mw-psicopatia-profana-de-osamu-tezuka-manga-volume-unico-osamu-tezuka-9786586672800"
   }
  ]
 }
