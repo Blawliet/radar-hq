@@ -1,6 +1,6 @@
 {
  "serie": "Sakamoto Days",
- "quando": "2026-12-30 12:04",
+ "quando": "2026-12-30 23:41",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -48,6 +48,18 @@
    "url": "https://www.rika.com.br/sakamoto-days--01-14009550/p"
   },
   {
+   "loja": "Livrarias Curitiba",
+   "titulo": "Sakamoto Days 1",
+   "volumes": [
+    1
+   ],
+   "preco": 30.7,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
+   "url": "https://www.livrariascuritiba.com.br/sakamoto-days-1-lv493657/p"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Sakamoto Days 01",
    "volumes": [
@@ -60,37 +72,13 @@
    "url": "https://panini.com.br/sakamoto-days-01-asakd001r3"
   },
   {
-   "loja": "Livrarias Curitiba",
-   "titulo": "Sakamoto Days 1",
-   "volumes": [
-    1
-   ],
-   "preco": 31.2,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
-   "url": "https://www.livrariascuritiba.com.br/sakamoto-days-1-lv493657/p"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Sakamoto days 01",
-   "volumes": [
-    1
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/sakamoto-days-01-yuto-suzuki-9786559826483"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Sakamoto days 01",
    "volumes": [
     1
    ],
-   "preco": 41.7,
-   "preco_lista": null,
+   "preco": 30.73,
+   "preco_lista": 43.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559826481"
@@ -212,12 +200,24 @@
    "url": "https://amorabookstore.com.br/produto/sakamoto-days-1/"
   },
   {
-   "loja": "Mirane Comics",
-   "titulo": "Berserk - Ed. Luxo #01",
+   "loja": "Leitura",
+   "titulo": "Sakamoto days 01",
    "volumes": [
     1
    ],
-   "preco": 44.9,
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (17 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/sakamoto-days-01-yuto-suzuki-9786559826483"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Boa Noite Punpun #01",
+   "volumes": [
+    1
+   ],
+   "preco": 69.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -272,18 +272,6 @@
    "url": "https://panini.com.br/sakamoto-days-2-asakd002r"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Sakamoto days 2",
-   "volumes": [
-    2
-   ],
-   "preco": 39.13,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MA/Sao Luis - Sao Luis",
-   "url": "https://leitura.com.br/produto/sakamoto-days-2-suzuki-yuuto-9786559824687"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Sakamoto Days Vol 02",
    "volumes": [
@@ -294,6 +282,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/sakamoto-days-vol-02.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Sakamoto days 2",
+   "volumes": [
+    2
+   ],
+   "preco": 40.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/sakamoto-days-2-suzuki-yuuto-9786559824687"
   },
   {
    "loja": "Ri Happy",
@@ -321,11 +321,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     2
    ],
-   "preco": 78.8,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -424,7 +424,7 @@
    "preco": 43.9,
    "preco_lista": 43.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 99999 | API da loja confirma estoque e página sem avisos",
    "url": "https://secure.rihappy.com.br/sakamoto-days-03-1003138993/p"
   },
   {
@@ -601,10 +601,10 @@
    "volumes": [
     5
    ],
-   "preco": 36.9,
+   "preco": 38.08,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de DF - Esplanada JK",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/sakamoto-days-05-suzuki-yuuto-9786525908571"
   },
   {
@@ -817,10 +817,10 @@
    "volumes": [
     7
    ],
-   "preco": 36.9,
+   "preco": 38.08,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Av.Parana",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/sakamoto-days-07-suzuki-yuuto-9786525923758"
   },
   {
@@ -978,18 +978,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/sakamoto-days-vol-08"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Sakamoto Days 09 + Sakamoto Days 10 + Sakamoto Days 08",
-   "volumes": [
-    8
-   ],
-   "preco": 118.56,
-   "preco_lista": 124.8,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9NPLKG"
   },
   {
    "loja": "Loja Panini",
@@ -1264,7 +1252,7 @@
    "preco": 39.9,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Av.Parana",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/SBC - São Bernardo Plaza",
    "url": "https://leitura.com.br/produto/sakamoto-days-11-suzuki-yuuto-9786525914824"
   },
   {
@@ -1305,11 +1293,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     11
    ],
-   "preco": 44.6,
+   "preco": 78.8,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1521,11 +1509,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     13
    ],
-   "preco": 44.6,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1665,11 +1653,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "A Brisa Marinha E A Morada Dos Dragões #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     14
    ],
-   "preco": 44.6,
+   "preco": 47.4,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1904,18 +1892,6 @@
    "url": "https://www.livrariascuritiba.com.br/sakamoto-days-17-lv540157/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Sakamoto Days 17",
-   "volumes": [
-    17
-   ],
-   "preco": 38.08,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/sakamoto-days-17-suzuki-yuuto-9786525939841"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Sakamoto Days Vol 17",
    "volumes": [
@@ -1926,6 +1902,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/sakamoto-days-vol-17.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Sakamoto Days 17",
+   "volumes": [
+    17
+   ],
+   "preco": 40.5,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Tijuca",
+   "url": "https://leitura.com.br/produto/sakamoto-days-17-suzuki-yuuto-9786525939841"
   },
   {
    "loja": "Comic Boom",
