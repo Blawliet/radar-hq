@@ -1,6 +1,6 @@
 {
  "serie": "Old Boy",
- "quando": "2026-12-30 12:30",
+ "quando": "2026-12-31 00:03",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -36,18 +36,6 @@
    "url": "https://www.livrariascuritiba.com.br/old-boy-1-lv531543/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Old Boy (mangá volume 1 de 3)",
-   "volumes": [
-    1
-   ],
-   "preco": 110.78,
-   "preco_lista": 129.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/650130315X"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Old Boy Mangá (Volume 1 de 3)",
    "volumes": [
@@ -58,6 +46,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/old-boy-manga-volume-1-de-3.html"
+  },
+  {
+   "loja": "Comix Zone",
+   "titulo": "Old Boy vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 129.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo is_in_stock | botão de compra ativo + JSON-LD instock",
+   "url": "https://comixzone.com.br/produto/old-boy-vol-1/"
   },
   {
    "loja": "Comix Book Shop",
@@ -87,6 +87,18 @@
    "url": "https://tavernadorei.com.br/products/pack-old-boy-vols-1-ao-4"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Old Boy (mangá volume 1 de 3)",
+   "volumes": [
+    1
+   ],
+   "preco": 115.4,
+   "preco_lista": 129.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/650130315X"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Old Boy - Vol.01",
    "volumes": [
@@ -107,7 +119,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B07WKKD7NY"
   },
   {
