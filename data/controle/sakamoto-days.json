@@ -1,6 +1,6 @@
 {
  "serie": "Sakamoto Days",
- "quando": "2026-12-30 23:41",
+ "quando": "2026-12-31 12:18",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -60,18 +60,6 @@
    "url": "https://www.livrariascuritiba.com.br/sakamoto-days-1-lv493657/p"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Sakamoto Days 01",
-   "volumes": [
-    1
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/sakamoto-days-01-asakd001r3"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Sakamoto days 01",
    "volumes": [
@@ -84,6 +72,30 @@
    "url": "https://www.amazon.com.br/dp/6559826481"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Sakamoto days 01",
+   "volumes": [
+    1
+   ],
+   "preco": 40.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Jundiai - Maxi Shopping",
+   "url": "https://leitura.com.br/produto/sakamoto-days-01-yuto-suzuki-9786559826483"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Sakamoto Days 01",
+   "volumes": [
+    1
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/sakamoto-days-01-asakd001r3"
+  },
+  {
    "loja": "Ri Happy",
    "titulo": "Sakamoto Days 01",
    "volumes": [
@@ -92,7 +104,7 @@
    "preco": 43.9,
    "preco_lista": 43.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 99999 | API da loja confirma estoque e página sem avisos",
    "url": "https://secure.rihappy.com.br/sakamoto-days-01-1003138992/p"
   },
   {
@@ -141,7 +153,7 @@
     4,
     5
    ],
-   "preco": 138.285,
+   "preco": 197.55,
    "preco_lista": 219.5,
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
@@ -200,18 +212,6 @@
    "url": "https://amorabookstore.com.br/produto/sakamoto-days-1/"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Sakamoto days 01",
-   "volumes": [
-    1
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (17 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/sakamoto-days-01-yuto-suzuki-9786559826483"
-  },
-  {
    "loja": "Mirane Comics",
    "titulo": "Boa Noite Punpun #01",
    "volumes": [
@@ -260,18 +260,6 @@
    "url": "https://www.livrariascuritiba.com.br/sakamoto-days-2-lv496218/p"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Sakamoto Days 2",
-   "volumes": [
-    2
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/sakamoto-days-2-asakd002r"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Sakamoto Days Vol 02",
    "volumes": [
@@ -294,6 +282,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/sakamoto-days-2-suzuki-yuuto-9786559824687"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Sakamoto Days 2",
+   "volumes": [
+    2
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/sakamoto-days-2-asakd002r"
   },
   {
    "loja": "Ri Happy",
@@ -380,18 +380,6 @@
    "url": "https://www.livrariascuritiba.com.br/sakamoto-days-3-lv498174/p"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Sakamoto Days 03",
-   "volumes": [
-    3
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/sakamoto-days-03-asakd003r"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Sakamoto days - 03",
    "volumes": [
@@ -416,6 +404,18 @@
    "url": "https://www.comix.com.br/sakamoto-days-vol-03.html"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Sakamoto Days 03",
+   "volumes": [
+    3
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/sakamoto-days-03-asakd003r"
+  },
+  {
    "loja": "Ri Happy",
    "titulo": "Sakamoto Days 03",
    "volumes": [
@@ -424,7 +424,7 @@
    "preco": 43.9,
    "preco_lista": 43.9,
    "disponivel": true,
-   "motivo": "VTEX qtd 99999 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/sakamoto-days-03-1003138993/p"
   },
   {
@@ -476,18 +476,6 @@
    "url": "https://www.livrariascuritiba.com.br/sakamoto-days-4-lv500781/p"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Sakamoto Days 04",
-   "volumes": [
-    4
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/sakamoto-days-04-asakd004r"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Sakamoto days 04",
    "volumes": [
@@ -510,6 +498,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/sakamoto-days-vol-04.html"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Sakamoto Days 04",
+   "volumes": [
+    4
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/sakamoto-days-04-asakd004r"
   },
   {
    "loja": "Ri Happy",
@@ -584,27 +584,15 @@
    "url": "https://www.livrariascuritiba.com.br/sakamoto-days-5-lv502725/p"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Sakamoto Days 05",
-   "volumes": [
-    5
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/sakamoto-days-05-asakd005r"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Sakamoto days 05",
    "volumes": [
     5
    ],
-   "preco": 38.08,
+   "preco": 36.9,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Campinas Shopping",
    "url": "https://leitura.com.br/produto/sakamoto-days-05-suzuki-yuuto-9786525908571"
   },
   {
@@ -618,6 +606,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/sakamoto-days-vol-5.html"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Sakamoto Days 05",
+   "volumes": [
+    5
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/sakamoto-days-05-asakd005r"
   },
   {
    "loja": "Ri Happy",
@@ -680,18 +680,6 @@
    "url": "https://www.livrariascuritiba.com.br/sakamoto-days-6-lv505212/p"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Sakamoto Days 06",
-   "volumes": [
-    6
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/sakamoto-days-06-asakd006r"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Sakamoto days 06",
    "volumes": [
@@ -714,6 +702,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/sakamoto-days-vol-06.html"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Sakamoto Days 06",
+   "volumes": [
+    6
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/sakamoto-days-06-asakd006r"
   },
   {
    "loja": "Ri Happy",
@@ -776,24 +776,12 @@
    "url": "https://comicboom.com.br/sakamoto-days-7"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Sakamoto Days 07",
-   "volumes": [
-    7
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/sakamoto-days-07-asakd007r"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Sakamoto days 07",
    "volumes": [
     7
    ],
-   "preco": 30.73,
+   "preco": 31.25,
    "preco_lista": 43.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -812,18 +800,6 @@
    "url": "https://www.livrariascuritiba.com.br/sakamoto-days-7-lv507824/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Sakamoto days 07",
-   "volumes": [
-    7
-   ],
-   "preco": 38.08,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/sakamoto-days-07-suzuki-yuuto-9786525923758"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Sakamoto Days Vol 07",
    "volumes": [
@@ -834,6 +810,30 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/sakamoto-days-vol-07.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Sakamoto days 07",
+   "volumes": [
+    7
+   ],
+   "preco": 39.55,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Tijuca",
+   "url": "https://leitura.com.br/produto/sakamoto-days-07-suzuki-yuuto-9786525923758"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Sakamoto Days 07",
+   "volumes": [
+    7
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/sakamoto-days-07-asakd007r"
   },
   {
    "loja": "Ri Happy",
@@ -908,18 +908,6 @@
    "url": "https://www.livrariascuritiba.com.br/sakamoto-days-8-lv510395/p"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Sakamoto Days 08",
-   "volumes": [
-    8
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/sakamoto-days-08"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Sakamoto days 08",
    "volumes": [
@@ -956,6 +944,18 @@
    "url": "https://www.comix.com.br/sakamoto-days-vol-08.html"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Sakamoto Days 08",
+   "volumes": [
+    8
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/sakamoto-days-08"
+  },
+  {
    "loja": "Ri Happy",
    "titulo": "Sakamoto Days 08",
    "volumes": [
@@ -980,24 +980,12 @@
    "url": "https://tavernadorei.com.br/products/sakamoto-days-vol-08"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Sakamoto Days 09",
-   "volumes": [
-    9
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/sakamoto-days-09"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Sakamoto days 09",
    "volumes": [
     9
    ],
-   "preco": 30.73,
+   "preco": 30.87,
    "preco_lista": 43.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1038,6 +1026,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/sakamoto-days-09-suzuki-yuuto-9786525919584"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Sakamoto Days 09",
+   "volumes": [
+    9
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/sakamoto-days-09"
   },
   {
    "loja": "Ri Happy",
@@ -1100,18 +1100,6 @@
    "url": "https://www.livrariascuritiba.com.br/sakamoto-days-10-lv514631/p"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Sakamoto Days 10",
-   "volumes": [
-    10
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/sakamoto-days-10"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Sakamoto days 10",
    "volumes": [
@@ -1134,6 +1122,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/sakamoto-days-vol-10.html"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Sakamoto Days 10",
+   "volumes": [
+    10
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/sakamoto-days-10"
   },
   {
    "loja": "Ri Happy",
@@ -1182,18 +1182,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/sakamoto-days-11-lv517409/p"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Sakamoto Days 11",
-   "volumes": [
-    11
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/sakamoto-days-11"
   },
   {
    "loja": "Comic Boom",
@@ -1256,6 +1244,18 @@
    "url": "https://leitura.com.br/produto/sakamoto-days-11-suzuki-yuuto-9786525914824"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Sakamoto Days 11",
+   "volumes": [
+    11
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/sakamoto-days-11"
+  },
+  {
    "loja": "Ri Happy",
    "titulo": "Sakamoto Days 11",
    "volumes": [
@@ -1316,30 +1316,6 @@
    "url": "https://leitura.com.br/produto/sakamoto-days-12-suzuki-yuuto-9786525932996"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Sakamoto Days 12",
-   "volumes": [
-    12
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/sakamoto-days-012"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Sakamoto days 12",
-   "volumes": [
-    12
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525932998"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Sakamoto Days 12",
    "volumes": [
@@ -1364,6 +1340,18 @@
    "url": "https://www.comix.com.br/sakamoto-days-vol-12.html"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Sakamoto days 12",
+   "volumes": [
+    12
+   ],
+   "preco": 37.31,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525932998"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Sakamoto Days # 12",
    "volumes": [
@@ -1386,6 +1374,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/sakamoto-days-12/"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Sakamoto Days 12",
+   "volumes": [
+    12
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/sakamoto-days-012"
   },
   {
    "loja": "Ri Happy",
@@ -1417,7 +1417,7 @@
    "volumes": [
     13
    ],
-   "preco": 30.7,
+   "preco": 26.33,
    "preco_lista": 43.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1434,18 +1434,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/sakamoto-days-13-lv525397/p"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Sakamoto Days 13",
-   "volumes": [
-    13
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/sakamoto-days-013"
   },
   {
    "loja": "Leitura",
@@ -1482,6 +1470,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/sakamoto-days-13-14012148/p"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Sakamoto Days 13",
+   "volumes": [
+    13
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/sakamoto-days-013"
   },
   {
    "loja": "Ri Happy",
@@ -1530,18 +1530,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB76715796"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Sakamoto Days 14",
-   "volumes": [
-    14
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
-   "url": "https://panini.com.br/sakamoto-days-vol-14"
   },
   {
    "loja": "Amazon Brasil",
@@ -1604,6 +1592,18 @@
    "url": "https://www.comix.com.br/sakamoto-days-vol-14.html"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Sakamoto Days 14",
+   "volumes": [
+    14
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
+   "url": "https://panini.com.br/sakamoto-days-vol-14"
+  },
+  {
    "loja": "Ri Happy",
    "titulo": "Sakamoto Days 14",
    "volumes": [
@@ -1664,24 +1664,12 @@
    "url": "https://miranecomics.com.br/produtos/sakamoto-days-14/"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Sakamoto Days 15",
-   "volumes": [
-    15
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/sakamoto-days-15-asakd015r"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Sakamoto Days 15",
    "volumes": [
     15
    ],
-   "preco": 30.73,
+   "preco": 32.9,
    "preco_lista": 43.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1736,6 +1724,18 @@
    "url": "https://www.comix.com.br/sakamoto-days-vol-15.html"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Sakamoto Days 15",
+   "volumes": [
+    15
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/sakamoto-days-15-asakd015r"
+  },
+  {
    "loja": "Ri Happy",
    "titulo": "Sakamoto Days 15",
    "volumes": [
@@ -1777,7 +1777,7 @@
    "volumes": [
     16
    ],
-   "preco": 31.25,
+   "preco": 29.94,
    "preco_lista": 43.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1794,18 +1794,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/sakamoto-days-16-lv536126/p"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Sakamoto Days 16",
-   "volumes": [
-    16
-   ],
-   "preco": 38.08,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/sakamoto-days-16-yuuto-suzuki-9786525937700"
   },
   {
    "loja": "Comix Book Shop",
@@ -1844,6 +1832,18 @@
    "url": "https://tavernadorei.com.br/products/sakamoto-days-vol-16"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Sakamoto Days 16",
+   "volumes": [
+    16
+   ],
+   "preco": 38.08,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (40 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/sakamoto-days-16-yuuto-suzuki-9786525937700"
+  },
+  {
    "loja": "Mirane Comics",
    "titulo": "Sakamoto Days #01",
    "volumes": [
@@ -1866,18 +1866,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525939844"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Sakamoto Days 17",
-   "volumes": [
-    17
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/sakamoto-days-17"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1909,11 +1897,23 @@
    "volumes": [
     17
    ],
-   "preco": 40.5,
+   "preco": 40.64,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Tijuca",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Rio Sul",
    "url": "https://leitura.com.br/produto/sakamoto-days-17-suzuki-yuuto-9786525939841"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Sakamoto Days 17",
+   "volumes": [
+    17
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/sakamoto-days-17"
   },
   {
    "loja": "Comic Boom",
@@ -1928,24 +1928,12 @@
    "url": "https://comicboom.com.br/sakamoto-days-17"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Sakamoto Days 18",
-   "volumes": [
-    18
-   ],
-   "preco": 30.73,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/sakamoto-days-18"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Sakamoto Days 18",
    "volumes": [
     18
    ],
-   "preco": 30.73,
+   "preco": 31.25,
    "preco_lista": 43.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1986,6 +1974,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/sakamoto-days-vol-18.html"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Sakamoto Days 18",
+   "volumes": [
+    18
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/sakamoto-days-18"
   },
   {
    "loja": "Ri Happy",
@@ -2060,30 +2060,6 @@
    "url": "https://www.livrariascuritiba.com.br/sakamoto-days-19-lv544843/p"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Sakamoto Days 19",
-   "volumes": [
-    19
-   ],
-   "preco": 35.12,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/sakamoto-days-19"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Sakamoto Days 19",
-   "volumes": [
-    19
-   ],
-   "preco": 39.18,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
-   "url": "https://leitura.com.br/produto/sakamoto-days-19-yuuto-suzuki-9786555169485"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Sakamoto Days Vol 19",
    "volumes": [
@@ -2094,6 +2070,30 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/sakamoto-days-vol-19.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Sakamoto Days 19",
+   "volumes": [
+    19
+   ],
+   "preco": 40.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/sakamoto-days-19-yuuto-suzuki-9786555169485"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Sakamoto Days 19",
+   "volumes": [
+    19
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/sakamoto-days-19"
   },
   {
    "loja": "Ri Happy",
@@ -2144,18 +2144,6 @@
    "url": "https://www.livrariascuritiba.com.br/sakamoto-days-20-lv548537/p"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Sakamoto Days 20",
-   "volumes": [
-    20
-   ],
-   "preco": 35.12,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/sakamoto-days-20"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Sakamoto Days 20",
    "volumes": [
@@ -2166,6 +2154,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/sakamoto-days-20-yuuto-suzuki-9786525953830"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Sakamoto Days 20",
+   "volumes": [
+    20
+   ],
+   "preco": 43.9,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/sakamoto-days-20"
   },
   {
    "loja": "Ri Happy",
