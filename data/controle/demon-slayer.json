@@ -1,6 +1,6 @@
 {
  "serie": "Demon Slayer: Kimetsu no Yaiba",
- "quando": "2026-12-31 00:11",
+ "quando": "2026-12-31 12:36",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -84,6 +84,18 @@
    "url": "https://miranecomics.com.br/produtos/kimetsu-no-yaiba-demon-slayer-01/"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Demon slayer - kimetsu no yaiba vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 49.78,
+   "preco_lista": 479.0,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0CQ5J4KMD"
+  },
+  {
    "loja": "Amora Bookstore",
    "titulo": "Demon Slayer Art Book 1",
    "volumes": [
@@ -149,18 +161,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/box-demon-slayer-vols--1-ao-23-1003202132/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Demon slayer - kimetsu no yaiba vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 49.78,
-   "preco_lista": 479.0,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0CQ5J4KMD"
   },
   {
    "loja": "Leitura",
