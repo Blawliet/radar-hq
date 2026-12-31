@@ -1,47 +1,47 @@
 {
+ "saga brian k vaughan": {
+  "http": 200,
+  "itens": 20,
+  "exemplos": [
+   {
+    "nome": "Inu-yasha Wideban Pacote 1 ao 7",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Vagabond Pacote 1 ao 12",
+    "estoque": false,
+    "compravel": true
+   },
+   {
+    "nome": "Recomeçando depois de voltar para casa",
+    "estoque": false,
+    "compravel": true
+   }
+  ]
+ },
+ "saga devir vaughan staples": {
+  "http": 200,
+  "itens": 20,
+  "exemplos": [
+   {
+    "nome": "Inu-yasha Wideban Pacote 1 ao 7",
+    "estoque": true,
+    "compravel": true
+   },
+   {
+    "nome": "Vagabond Pacote 1 ao 12",
+    "estoque": false,
+    "compravel": true
+   },
+   {
+    "nome": "Recomeçando depois de voltar para casa",
+    "estoque": false,
+    "compravel": true
+   }
+  ]
+ },
  "a saga do flash": {
-  "http": 200,
-  "itens": 20,
-  "exemplos": [
-   {
-    "nome": "Inu-yasha Wideban Pacote 1 ao 7",
-    "estoque": true,
-    "compravel": true
-   },
-   {
-    "nome": "Vagabond Pacote 1 ao 12",
-    "estoque": false,
-    "compravel": true
-   },
-   {
-    "nome": "Recomeçando depois de voltar para casa",
-    "estoque": false,
-    "compravel": true
-   }
-  ]
- },
- "quarteto fantastico hickman omnibus": {
-  "http": 200,
-  "itens": 20,
-  "exemplos": [
-   {
-    "nome": "Inu-yasha Wideban Pacote 1 ao 7",
-    "estoque": true,
-    "compravel": true
-   },
-   {
-    "nome": "Vagabond Pacote 1 ao 12",
-    "estoque": false,
-    "compravel": true
-   },
-   {
-    "nome": "Recomeçando depois de voltar para casa",
-    "estoque": false,
-    "compravel": true
-   }
-  ]
- },
- "one piece vol 97": {
   "http": 200,
   "itens": 20,
   "exemplos": [
