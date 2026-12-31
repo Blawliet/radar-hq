@@ -1,6 +1,6 @@
 {
  "serie": "As Muitas Mortes de Laila Starr",
- "quando": "2026-12-30 23:31",
+ "quando": "2026-12-31 12:07",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,6 +24,18 @@
  ],
  "achados": [
   {
+   "loja": "Leitura",
+   "titulo": "As muitas mortes de Laila Starr - 2ª edição",
+   "volumes": [
+    1
+   ],
+   "preco": 61.53,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/as-muitas-mortes-de-laila-starr-2-edicao-ram-v-9786555142051"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "As muitas mortes de Laila Starr - 2ª edição",
    "volumes": [
@@ -34,18 +46,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6555142057"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "As muitas mortes de Laila Starr - 2ª edição",
-   "volumes": [
-    1
-   ],
-   "preco": 75.0,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Diamond BH",
-   "url": "https://leitura.com.br/produto/as-muitas-mortes-de-laila-starr-2-edicao-ram-v-9786555142051"
   },
   {
    "loja": "Amazon Brasil",
