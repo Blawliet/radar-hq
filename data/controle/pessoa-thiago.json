@@ -1,6 +1,6 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-30 11:59",
+ "quando": "2026-12-30 23:37",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -454,6 +454,17 @@
    "url": "https://www.mercadolivre.com.br/p/MLB76805479"
   },
   {
+   "item": "batman-neal-adams-absoluta",
+   "loja": "Mercado Livre",
+   "titulo": "Batman por Neal Adams - Edição Absoluta Vol. 2 - Friedrich, Mike - Panini - Capa Dura",
+   "volume": 2,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB71402953"
+  },
+  {
    "item": "batman-padroes-sombrios",
    "loja": "Livrarias Curitiba",
    "titulo": "Batman: Padrões Sombrios 2",
@@ -482,8 +493,8 @@
    "volume": 2,
    "preco": 47.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (1 loja(s)); nenhuma das mais baratas envia para São Paulo",
    "url": "https://leitura.com.br/produto/batman-padroes-sombrios-vol-02-hayden-sherman-9786525951577"
   },
   {
@@ -645,7 +656,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Helen de Wyndhorn",
    "volume": null,
-   "preco": 71.68,
+   "preco": 62.98,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -755,10 +766,10 @@
    "loja": "Leitura",
    "titulo": "As muitas mortes de Laila Starr - 2ª edição",
    "volume": null,
-   "preco": 63.3,
+   "preco": 75.0,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Shopping da Bahia",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Diamond BH",
    "url": "https://leitura.com.br/produto/as-muitas-mortes-de-laila-starr-2-edicao-ram-v-9786555142051"
   },
   {
@@ -840,25 +851,36 @@
   },
   {
    "item": "clube-milagre-da-vida",
-   "loja": "Leitura",
-   "titulo": "Biblioteca Eisner: O Milagre da Vida - 2a. Edição",
-   "volume": null,
-   "preco": 116.7,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
-   "url": "https://leitura.com.br/produto/biblioteca-eisner-o-milagre-da-vida-2a-edicao-eisner-will-9786555141764"
-  },
-  {
-   "item": "clube-milagre-da-vida",
    "loja": "Amazon Brasil",
    "titulo": "Biblioteca Eisner O Milagre da Vida",
    "volume": null,
-   "preco": 161.09,
+   "preco": 140.6,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8575327895"
+  },
+  {
+   "item": "clube-milagre-da-vida",
+   "loja": "Amazon Brasil",
+   "titulo": "Biblioteca Eisner: O Milagre da Vida - 2a. Edição",
+   "volume": null,
+   "preco": 153.5,
+   "preco_lista": 195.0,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/655514176X"
+  },
+  {
+   "item": "clube-milagre-da-vida",
+   "loja": "Leitura",
+   "titulo": "Biblioteca Eisner: O Milagre da Vida - 2a. Edição",
+   "volume": null,
+   "preco": 170.55,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Shopping da Bahia",
+   "url": "https://leitura.com.br/produto/biblioteca-eisner-o-milagre-da-vida-2a-edicao-eisner-will-9786555141764"
   },
   {
    "item": "clube-milagre-da-vida",
@@ -870,17 +892,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/biblioteca-eisner-o-milagre-da-vida.html"
-  },
-  {
-   "item": "clube-milagre-da-vida",
-   "loja": "Amazon Brasil",
-   "titulo": "Biblioteca Eisner: O Milagre da Vida - 2a. Edição",
-   "volume": null,
-   "preco": 172.34,
-   "preco_lista": 195.0,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/655514176X"
   },
   {
    "item": "clube-milagre-da-vida",
@@ -1041,22 +1052,11 @@
    "loja": "Leitura",
    "titulo": "Coringa: o mundo",
    "volume": null,
-   "preco": 74.47,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
-   "url": "https://leitura.com.br/produto/coringa-o-mundo-johns-geoff-9786525933580"
-  },
-  {
-   "item": "coringa-o-mundo",
-   "loja": "Leitura",
-   "titulo": "Coringa: O Mundo - Capa Variante Exclusiva Ccxp",
-   "volume": null,
-   "preco": 74.47,
+   "preco": 78.66,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/coringa-o-mundo-capa-variante-exclusiva-ccxp-diversos-autores-9786525929460"
+   "url": "https://leitura.com.br/produto/coringa-o-mundo-johns-geoff-9786525933580"
   },
   {
    "item": "coringa-o-mundo",
@@ -1115,10 +1115,21 @@
   },
   {
    "item": "coringa-o-mundo",
-   "loja": "Mirane Comics",
-   "titulo": "Chainsaw Man #01",
+   "loja": "Leitura",
+   "titulo": "Coringa: O Mundo - Capa Variante Exclusiva Ccxp",
    "volume": null,
-   "preco": 46.9,
+   "preco": 74.47,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (3 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/coringa-o-mundo-capa-variante-exclusiva-ccxp-diversos-autores-9786525929460"
+  },
+  {
+   "item": "coringa-o-mundo",
+   "loja": "Mirane Comics",
+   "titulo": "One Piece 3 em 1 #01",
+   "volume": null,
+   "preco": 99.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1404,7 +1415,7 @@
    "loja": "Amazon Brasil",
    "titulo": "As Guerras de Lucas – Episódio 2",
    "volume": 2,
-   "preco": 83.59,
+   "preco": 84.12,
    "preco_lista": 149.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1753,17 +1764,6 @@
   },
   {
    "item": "supergirl-o-mundo",
-   "loja": "Leitura",
-   "titulo": "Supergirl: o mundo",
-   "volume": null,
-   "preco": 55.1,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/supergirl-o-mundo-mariko-tamaki-9786525951508"
-  },
-  {
-   "item": "supergirl-o-mundo",
    "loja": "Amazon Brasil",
    "titulo": "Supergirl: o mundo",
    "volume": null,
@@ -1819,6 +1819,17 @@
   },
   {
    "item": "supergirl-o-mundo",
+   "loja": "Leitura",
+   "titulo": "Supergirl: o mundo",
+   "volume": null,
+   "preco": 105.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Rio Sul",
+   "url": "https://leitura.com.br/produto/supergirl-o-mundo-mariko-tamaki-9786525951508"
+  },
+  {
+   "item": "supergirl-o-mundo",
    "loja": "Amazon Brasil",
    "titulo": "Combo Supergirl: O Mundo + Supergirl (2026) Vol. 01",
    "volume": 1,
@@ -1844,7 +1855,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Superman: Mundos Em Guerra Vol. 2",
    "volume": 2,
-   "preco": 96.57,
+   "preco": 98.12,
    "preco_lista": 139.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1924,7 +1935,7 @@
    "preco": 78.99,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PR/Cascavel - Catuai Cascavel",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PR/Foz do Iguaçu - JL Cataratas",
    "url": "https://leitura.com.br/produto/superman-o-mundo-jurgens-dan-9786525937687"
   },
   {
@@ -2094,14 +2105,14 @@
   },
   {
    "item": "tmnt-anos-perdidos",
-   "loja": "Leitura",
-   "titulo": "Tartarugas Ninja: O Último Ronin – Anos Perdidos",
+   "loja": "Mirane Comics",
+   "titulo": "Batman: Padrões Sombrios #01",
    "volume": null,
-   "preco": 119.9,
+   "preco": 47.9,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Salvador Shopping",
-   "url": "https://leitura.com.br/produto/tartarugas-ninja-o-ultimo-ronin-anos-perdidos-kevin-eastman-tom-waltz-9786554481069"
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/tartarugas-ninja-o-ultimo-ronin-anos-perdidos-1vhtl/"
   },
   {
    "item": "tmnt-anos-perdidos",
@@ -2127,14 +2138,14 @@
   },
   {
    "item": "tmnt-anos-perdidos",
-   "loja": "Mirane Comics",
-   "titulo": "Star Wars: O Mandaloriano e a Criança",
+   "loja": "Leitura",
+   "titulo": "Tartarugas Ninja: O Último Ronin – Anos Perdidos",
    "volume": null,
-   "preco": 79.9,
+   "preco": 119.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/tartarugas-ninja-o-ultimo-ronin-anos-perdidos-1vhtl/"
+   "motivo": "só em loja física para retirada (2 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/tartarugas-ninja-o-ultimo-ronin-anos-perdidos-kevin-eastman-tom-waltz-9786554481069"
   },
   {
    "item": "tmnt-classico",
@@ -2149,17 +2160,6 @@
   },
   {
    "item": "tmnt-classico",
-   "loja": "Leitura",
-   "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 6 (Reimpressão)",
-   "volume": 6,
-   "preco": 99.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Jundiai - Maxi Shopping",
-   "url": "https://leitura.com.br/produto/tartarugas-ninja-colecao-classica-vol-6-reimpressao-kevin-eastman-9786586672725"
-  },
-  {
-   "item": "tmnt-classico",
    "loja": "Pipoca & Nanquim",
    "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 6 (Reimpressão)",
    "volume": 6,
@@ -2170,11 +2170,22 @@
    "url": "https://pipocaenanquim.com.br/tartarugas-ninja-colec-o-classica-vol-6.html"
   },
   {
+   "item": "tmnt-classico",
+   "loja": "Leitura",
+   "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 6 (Reimpressão)",
+   "volume": 6,
+   "preco": 134.13,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/tartarugas-ninja-colecao-classica-vol-6-reimpressao-kevin-eastman-9786586672725"
+  },
+  {
    "item": "tmnt-preto-branco-verde",
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: Preto, Branco e Verde",
    "volume": null,
-   "preco": 55.03,
+   "preco": 55.44,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -2281,17 +2292,6 @@
   },
   {
    "item": "tmnt-ultimo-ronin",
-   "loja": "Leitura",
-   "titulo": "Tartarugas Ninja: O Último Ronin II - Re-evolução",
-   "volume": null,
-   "preco": 112.88,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/tartarugas-ninja-o-ultimo-ronin-ii-re-evolucao-kevin-eastman-9786554485029"
-  },
-  {
-   "item": "tmnt-ultimo-ronin",
    "loja": "Pipoca & Nanquim",
    "titulo": "Tartarugas Ninja: O Último Ronin (Reimpressão)",
    "volume": null,
@@ -2311,6 +2311,17 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://pipocaenanquim.com.br/tartarugas-ninja-o-ultimo-ronin-2-re-evolucao.html"
+  },
+  {
+   "item": "tmnt-ultimo-ronin",
+   "loja": "Leitura",
+   "titulo": "Tartarugas Ninja: O Último Ronin II - Re-evolução",
+   "volume": null,
+   "preco": 124.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Galleria",
+   "url": "https://leitura.com.br/produto/tartarugas-ninja-o-ultimo-ronin-ii-re-evolucao-kevin-eastman-9786554485029"
   },
   {
    "item": "tmnt-ultimo-ronin",
@@ -2370,17 +2381,6 @@
   {
    "item": "tmnt-ultimo-ronin",
    "loja": "Mercado Livre",
-   "titulo": "Tmnt Ninja Turtles O último Ronin Rogue Abandonado Neca",
-   "volume": null,
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB53433793"
-  },
-  {
-   "item": "tmnt-ultimo-ronin",
-   "loja": "Mercado Livre",
    "titulo": "Acessório Neca Mutant Teenage Ninja Turtles (o último Ronin)",
    "volume": null,
    "preco": null,
@@ -2388,6 +2388,17 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB53438883"
+  },
+  {
+   "item": "tmnt-ultimo-ronin",
+   "loja": "Mercado Livre",
+   "titulo": "Bandai Teenage Mutant Ninja Turtles O último Ronin Michelang",
+   "volume": null,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
+   "url": "https://www.mercadolivre.com.br/p/MLB53052714"
   }
  ]
 }
