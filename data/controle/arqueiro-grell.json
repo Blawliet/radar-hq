@@ -1,6 +1,6 @@
 {
  "serie": "Arqueiro Verde por Mike Grell (Omnibus)",
- "quando": "2026-12-31 00:08",
+ "quando": "2026-12-31 12:43",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,6 +24,18 @@
  ],
  "achados": [
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Arqueiro verde por mike grell vol. 01 (omnibus)",
+   "volumes": [
+    1
+   ],
+   "preco": 238.1,
+   "preco_lista": 314.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525920469"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Arqueiro Verde por Mike Grell Vol. 01 (DC Omnibus)",
    "volumes": [
@@ -34,18 +46,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/arqueiro-verde-por-mike-grell-vol-01-dc-omnibus.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Arqueiro verde por mike grell vol. 01 (omnibus)",
-   "volumes": [
-    1
-   ],
-   "preco": 238.1,
-   "preco_lista": 314.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525920469"
   },
   {
    "loja": "Taverna do Rei",
