@@ -1,6 +1,6 @@
 {
  "serie": "Satsuma Gishiden",
- "quando": "2026-12-30 12:36",
+ "quando": "2026-12-31 00:11",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -57,7 +57,7 @@
    "preco": 54.9,
    "preco_lista": 69.9,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B08FVCX8HG"
   },
   {
@@ -71,18 +71,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/satsuma-gishiden-cronicas-dos-leais-guerreiros-de-satsuma-vol-1"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Satsuma Gishiden Volume 1",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B005M51EKI"
   },
   {
    "loja": "Mercado Livre",
