@@ -1,6 +1,6 @@
 {
  "serie": "Biblioteca Eisner: O Milagre da Vida",
- "quando": "2026-12-30 11:55",
+ "quando": "2026-12-30 23:31",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,28 +24,40 @@
  ],
  "achados": [
   {
-   "loja": "Leitura",
-   "titulo": "Biblioteca Eisner: O Milagre da Vida - 2a. Edição",
-   "volumes": [
-    1
-   ],
-   "preco": 116.7,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
-   "url": "https://leitura.com.br/produto/biblioteca-eisner-o-milagre-da-vida-2a-edicao-eisner-will-9786555141764"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Biblioteca Eisner O Milagre da Vida",
    "volumes": [
     1
    ],
-   "preco": 161.09,
+   "preco": 140.6,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8575327895"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Biblioteca Eisner: O Milagre da Vida - 2a. Edição",
+   "volumes": [
+    1
+   ],
+   "preco": 153.5,
+   "preco_lista": 195.0,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/655514176X"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Biblioteca Eisner: O Milagre da Vida - 2a. Edição",
+   "volumes": [
+    1
+   ],
+   "preco": 170.55,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Shopping da Bahia",
+   "url": "https://leitura.com.br/produto/biblioteca-eisner-o-milagre-da-vida-2a-edicao-eisner-will-9786555141764"
   },
   {
    "loja": "Comix Book Shop",
@@ -58,18 +70,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/biblioteca-eisner-o-milagre-da-vida.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Biblioteca Eisner: O Milagre da Vida - 2a. Edição",
-   "volumes": [
-    1
-   ],
-   "preco": 172.34,
-   "preco_lista": 195.0,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/655514176X"
   },
   {
    "loja": "Taverna do Rei",
