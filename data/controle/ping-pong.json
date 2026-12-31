@@ -1,6 +1,6 @@
 {
  "serie": "Ping Pong",
- "quando": "2026-12-31 00:03",
+ "quando": "2026-12-31 12:39",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,6 +24,30 @@
  ],
  "achados": [
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Ping Pong & Drama - Volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": 32.9,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6584852016"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Ping Pong Kids Star Edition 1 Sb",
+   "volumes": [
+    1
+   ],
+   "preco": 40.31,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/ping-pong-kids-star-edition-1-sb-ceres-lobeto-9788574188133"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Ping Pong e Drama # 1",
    "volumes": [
@@ -37,15 +61,39 @@
   },
   {
    "loja": "Leitura",
+   "titulo": "Ping Pong & Drama - Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 49.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/ping-pong-drama-vol-1-hataoh-9786584852013"
+  },
+  {
+   "loja": "Leitura",
    "titulo": "Ping pong vol. 1",
    "volumes": [
     1
    ],
-   "preco": 70.74,
+   "preco": 54.26,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MT/Cuiaba - Estacao Cuiaba",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de CE/Fortaleza - Kennedy",
    "url": "https://leitura.com.br/produto/ping-pong-vol-1-matsumoto-tayo-9786555942149"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Ping Pong Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 71.42,
+   "preco_lista": 109.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555942142"
   },
   {
    "loja": "Taverna do Rei",
@@ -72,30 +120,6 @@
    "url": "https://www.rika.com.br/ping-pong--1-14009193/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Taiyo Matsumoto: Ping Pong Vol. 1 + Takemitsu Zamurai Vol. 01 + 1 livro",
-   "volumes": [
-    1
-   ],
-   "preco": 240.46,
-   "preco_lista": 253.12,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HXDVP2YY"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Ping Pong Kids Star Edition 1 Sb",
-   "volumes": [
-    1
-   ],
-   "preco": 40.31,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (1 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/ping-pong-kids-star-edition-1-sb-ceres-lobeto-9788574188133"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "PING PONG E DRAMA - VOL.01",
    "volumes": [
@@ -109,30 +133,6 @@
   },
   {
    "loja": "Leitura",
-   "titulo": "Ping Pong & Drama - Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 49.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (8 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/ping-pong-drama-vol-1-hataoh-9786584852013"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Ping Pong Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 71.42,
-   "preco_lista": 109.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6555942142"
-  },
-  {
-   "loja": "Leitura",
    "titulo": "Ping Pong Kids Star Edition Student's Pack-1",
    "volumes": [
     1
@@ -142,56 +142,6 @@
    "disponivel": false,
    "motivo": "edição estrangeira (ISBN estrangeiro 9786674189845)",
    "url": "https://leitura.com.br/produto/ping-pong-kids-star-edition-students-pack-1-wilson-chequi-9786674189845"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Taiyo Matsumoto: Ping Pong Vol. 1 + Ping Pong Vol. 2",
-   "volumes": [
-    1,
-    2
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HXDNMQF2"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Taiyo Matsumoto: Ping Pong Vol. 1 + 2 livros",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HXDQWJ4F"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Taiyo Matsumoto: Ping Pong Vol. 1 + Os Gatos + 2 livros",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HXDJ5JVN"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Combo Ping Pong Vol. 2 + Ping Pong Vol. 1 + Os Gatos Do Louvre Vol. 02",
-   "volumes": [
-    1,
-    2
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9SGXFD"
   },
   {
    "loja": "Leitura",
