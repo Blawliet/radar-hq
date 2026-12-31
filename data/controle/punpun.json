@@ -1,6 +1,6 @@
 {
  "serie": "Boa Noite Punpun",
- "quando": "2026-12-30 11:57",
+ "quando": "2026-12-30 23:33",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -60,18 +60,6 @@
    "url": "https://www.amazon.com.br/dp/8545709617"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Boa noite punpun - vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 48.53,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Nova America",
-   "url": "https://leitura.com.br/produto/boa-noite-punpun-vol-1-inio-asano-9788545709619"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Boa Noite Punpun 1",
    "volumes": [
@@ -82,6 +70,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/boa-noite-punpun-1-lv444544/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Boa noite punpun - vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 51.83,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/boa-noite-punpun-vol-1-inio-asano-9788545709619"
   },
   {
    "loja": "Rika Comic Shop",
