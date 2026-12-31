@@ -1,6 +1,6 @@
 {
  "serie": "Berserk (Edição de Luxo)",
- "quando": "2026-12-31 00:03",
+ "quando": "2026-12-31 12:43",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -48,16 +48,16 @@
    "url": "https://www.livrariascuritiba.com.br/berserk-1---edicao-de-luxo-lv476095/p"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Berserk - Edição De Luxo Vol. 1",
+   "loja": "Comix Book Shop",
+   "titulo": "Berserk - Edição De Luxo - 01",
    "volumes": [
     1
    ],
-   "preco": 44.9,
+   "preco": 40.41,
    "preco_lista": 44.9,
    "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/berserk-edicao-de-luxo-vol-1-amaxs001r8"
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/berserk-edic-o-de-luxo-01-relancamento.html"
   },
   {
    "loja": "Ri Happy",
@@ -132,18 +132,6 @@
    "url": "https://www.livrariascuritiba.com.br/berserk-42---edicao-de-luxo-lv516232/p"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Berserk - Edição De Luxo Vol. 42",
-   "volumes": [
-    42
-   ],
-   "preco": 35.92,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/berserk-edicao-de-luxo-vol-42-amaxs042r2"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Berserk - edição de luxo vol. 42",
    "volumes": [
@@ -154,6 +142,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
    "url": "https://leitura.com.br/produto/berserk-edicao-de-luxo-vol-42-miura-kentaro-9786525916248"
+  },
+  {
+   "loja": "Comix Book Shop",
+   "titulo": "Berserk Edição De Luxo nº 042",
+   "volumes": [
+    42
+   ],
+   "preco": 40.41,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/berserk-edic-o-de-luxo-n-042.html"
   },
   {
    "loja": "Ri Happy",
@@ -192,6 +192,18 @@
    "url": "https://tavernadorei.com.br/products/berserk-vol-42"
   },
   {
+   "loja": "Comix Book Shop",
+   "titulo": "Coleção Berserk ( Edição de Luxo- 42 Volumes)",
+   "volumes": [
+    42
+   ],
+   "preco": 2249.91,
+   "preco_lista": 2499.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available",
+   "url": "https://www.comix.com.br/combo-berserk-nova-edic-o-40437.html"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Berserk - edição de luxo vol. 42 - Miura, Kentaro - Panini - Capa Mole",
    "volumes": [
@@ -202,18 +214,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB79077797"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Berserk - Edição De Luxo Vol. 43",
-   "volumes": [
-    43
-   ],
-   "preco": 47.9,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD preorder",
-   "url": "https://panini.com.br/berserk-edicao-de-luxo-vol-43"
   },
   {
    "loja": "Amazon Brasil",
