@@ -1,6 +1,6 @@
 {
  "serie": "Helen de Wyndhorn",
- "quando": "2026-12-30 11:52",
+ "quando": "2026-12-30 23:29",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -29,7 +29,7 @@
    "volumes": [
     1
    ],
-   "preco": 71.68,
+   "preco": 62.98,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -53,10 +53,10 @@
    "volumes": [
     1
    ],
-   "preco": 75.65,
+   "preco": 74.93,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Sao Paulo - Light",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
    "url": "https://leitura.com.br/produto/helen-de-wyndhorn-king-tom-9788556512581"
   },
   {
@@ -130,6 +130,18 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9BZLPP"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Helen de Wyndhorn (French Edition)",
+   "volumes": [
+    1
+   ],
+   "preco": 51.97,
+   "preco_lista": 103.99,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma frances)",
+   "url": "https://www.amazon.com.br/dp/B0FJ2399NS"
   },
   {
    "loja": "Amazon Brasil",
