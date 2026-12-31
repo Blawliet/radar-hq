@@ -1654,7 +1654,7 @@
   "autor": "Tsugumi Ohba e Takeshi Obata"
  },
  "batman-cavaleiro-branco": {
-  "nome": "Batman: Cavaleiro Branco",
+  "nome": "Batman: Cavaleiro Branco (Edição de Bolso)",
   "total": 1,
   "inicio": 1,
   "tenho": "1",
@@ -1665,7 +1665,8 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Sean Murphy"
+  "autor": "Sean Murphy",
+  "edicao": "bolso"
  },
  "batman-contagio": {
   "nome": "Batman: Contágio",
@@ -1724,7 +1725,7 @@
   "autor": "Jim Starlin e Bernie Wrightson"
  },
  "batman-silencio": {
-  "nome": "Batman: Silêncio",
+  "nome": "Batman: Silêncio (Edição de Bolso)",
   "total": 1,
   "inicio": 1,
   "tenho": "1",
@@ -1735,7 +1736,8 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Jeph Loeb e Jim Lee"
+  "autor": "Jeph Loeb e Jim Lee",
+  "edicao": "bolso"
  },
  "battle-angel-alita": {
   "nome": "Battle Angel Alita",
@@ -1767,14 +1769,14 @@
  },
  "blame": {
   "nome": "Blame!",
-  "total": 6,
+  "total": 10,
   "inicio": 1,
-  "tenho": "1-6",
+  "tenho": "1-10",
   "planilha": "",
   "editora": "JBC",
   "tipo": "mangá",
   "parada": false,
-  "aprox": true,
+  "aprox": false,
   "catalogo": true,
   "notion": true,
   "autor": "Tsutomu Nihei"
@@ -1838,14 +1840,14 @@
  },
  "buda": {
   "nome": "Buda",
-  "total": 10,
+  "total": 8,
   "inicio": 1,
-  "tenho": "1-10",
+  "tenho": "1-8",
   "planilha": "",
   "editora": "JBC",
   "tipo": "mangá",
   "parada": false,
-  "aprox": true,
+  "aprox": false,
   "catalogo": true,
   "notion": true,
   "autor": "Osamu Tezuka"
@@ -2064,20 +2066,6 @@
   "notion": true,
   "autor": "Shintaro Kago"
  },
- "devilman-crybaby": {
-  "nome": "Devilman Crybaby",
-  "total": 2,
-  "inicio": 1,
-  "tenho": "1-2",
-  "planilha": "",
-  "editora": "NewPOP",
-  "tipo": "mangá",
-  "parada": false,
-  "aprox": true,
-  "catalogo": true,
-  "notion": true,
-  "autor": "Go Nagai"
- },
  "dormindo-entre-cadaveres": {
   "nome": "Dormindo entre Cadáveres",
   "total": 1,
@@ -2295,7 +2283,7 @@
   "inicio": 1,
   "tenho": "1",
   "planilha": "",
-  "editora": "JBC",
+  "editora": "NewPOP",
   "tipo": "mangá",
   "parada": false,
   "aprox": false,
@@ -2404,7 +2392,7 @@
   "autor": "David Michelinie"
  },
  "homem-animal-o-evangelho-segundo-o-coiote": {
-  "nome": "Homem-Animal: O Evangelho Segundo o Coiote",
+  "nome": "Homem-Animal: O Evangelho Segundo o Coiote (Edição de Bolso)",
   "total": 1,
   "inicio": 1,
   "tenho": "1",
@@ -2415,7 +2403,8 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Grant Morrison"
+  "autor": "Grant Morrison",
+  "edicao": "bolso"
  },
  "horimiya": {
   "nome": "Horimiya",
@@ -2503,7 +2492,7 @@
   "autor": "Hiroya Oku"
  },
  "invasao": {
-  "nome": "Invasão!",
+  "nome": "Invasão! (Grandes Eventos DC)",
   "total": 1,
   "inicio": 1,
   "tenho": "1",
@@ -2602,7 +2591,7 @@
   "autor": "Kazuo Koike e Kazuo Kamimura"
  },
  "lanterna-verde-ano-um": {
-  "nome": "Lanterna Verde: Ano Um",
+  "nome": "Lanterna Verde: Ano Um (Edição de Bolso)",
   "total": 1,
   "inicio": 1,
   "tenho": "1",
@@ -2613,7 +2602,8 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Gabriel Hardman e Corinna Bechko"
+  "autor": "Gabriel Hardman e Corinna Bechko",
+  "edicao": "bolso"
  },
  "lobo-solitario": {
   "nome": "Lobo Solitário",
@@ -3696,7 +3686,7 @@
   "inicio": 1,
   "tenho": "",
   "planilha": "",
-  "editora": "NewPOP",
+  "editora": "Panini",
   "tipo": "mangá",
   "parada": false,
   "aprox": true,

@@ -89,7 +89,11 @@ def por_isbn(cliente: httpx.Client, item: dict, destino: Path) -> str | None:
             r = cliente.get("https://www.googleapis.com/books/v1/volumes",
                             params={"q": q, "langRestrict": "pt", "maxResults": 20, "printType": "books"})
             livros = r.json().get("items", []) if r.status_code == 200 else []
-        except (httpx.HTTPError, ValueError):
+            if os.getenv("CAPAS_DEBUG"):
+                print(f"  google [{q}]: HTTP {r.status_code}, {len(livros)} livros | "
+                      + " ; ".join((b.get('volumeInfo', {}).get('title', '') + ' ' + ','.join(i.get('identifier', '') for i in b.get('volumeInfo', {}).get('industryIdentifiers', [])))[:70] for b in livros[:5]), flush=True)
+        except (httpx.HTTPError, ValueError) as e:
+            print(f"  google falhou: {e}", flush=True)
             livros = []
         for b in livros:
             v = b.get("volumeInfo", {})

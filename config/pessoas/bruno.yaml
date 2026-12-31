@@ -51,6 +51,16 @@ bloqueios:
 # RAROS (alerta em QUALQUER valor, com estoque real)
 # ---------------------------------------------------------------------
 raros:
+  - id: saga-bkv
+    nome: Saga (Brian K. Vaughan e Fiona Staples)
+    editora: Devir
+    termos: [saga]
+    qualquer: [vaughan, staples, devir]
+    excluir: [saga do flash, saga do lanterna, saga da mulher, saga do, saga de, crepusculo, harry potter, star wars, box]
+    volumes: "4,6,7,9,10,12"      # tem 1-3, 5, 8, 11 (29/12)
+    formato: Encadernado
+    buscas: [saga brian k vaughan, saga devir vaughan staples]
+
   - id: saga-do-flash
     nome: A Saga do Flash
     editora: Panini
