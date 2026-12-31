@@ -1166,7 +1166,10 @@
   "aprox": false,
   "catalogo": true,
   "clube": 4,
-  "autor": "Laura Pérez"
+  "autor": "Laura Pérez",
+  "capa_url": [
+   "https://foradoplastico.com.br/wp-content/uploads/2026/01/Noturnos1-754x1024.webp"
+  ]
  },
  "helen-wyndhorn": {
   "nome": "Helen de Wyndhorn",
@@ -1490,13 +1493,16 @@
   "inicio": 1,
   "tenho": "1-15",
   "planilha": "",
-  "editora": "NewPOP",
+  "editora": "Panini",
   "tipo": "mangá",
   "parada": false,
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Takahiro e Tetsuya Tashiro"
+  "autor": "Takahiro e Tetsuya Tashiro",
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2025/09/akame_ga_kill_01.jpg"
+  ]
  },
  "akane-banashi": {
   "nome": "Akane-banashi",
@@ -1530,17 +1536,16 @@
  },
  "alive": {
   "nome": "Alive",
-  "total": 21,
+  "total": 1,
   "inicio": 1,
-  "tenho": "1-21",
+  "tenho": "1",
   "planilha": "",
   "editora": "Panini",
   "tipo": "mangá",
   "parada": false,
   "aprox": true,
   "catalogo": true,
-  "notion": true,
-  "autor": "Tadashi Kawashima e Adachitoka"
+  "notion": true
  },
  "another": {
   "nome": "Another",
@@ -1700,7 +1705,11 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Darwyn Cooke"
+  "autor": "Darwyn Cooke",
+  "capa_url": [
+   "https://images4.penguinrandomhouse.com/cover/9781401213596"
+  ],
+  "formato": "Encadernado"
  },
  "batman-noite-de-trevas": {
   "nome": "Batman: Noite de Trevas",
@@ -1714,7 +1723,11 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Paul Dini e Eduardo Risso"
+  "autor": "Paul Dini e Eduardo Risso",
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2026/03/noite_de_trevas_uma_historia_real_do_batman.jpg"
+  ],
+  "formato": "Encadernado"
  },
  "batman-o-messias": {
   "nome": "Batman: O Messias",
@@ -1817,7 +1830,10 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Alejandro Jodorowsky e François Boucq"
+  "autor": "Alejandro Jodorowsky e François Boucq",
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2025/08/quadrinhos-28148d9b809e33-ecf9d99914.jpg"
+  ]
  },
  "bouncer-to-hell-and-back": {
   "nome": "Bouncer: To Hell and Back",
@@ -1831,7 +1847,10 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Alejandro Jodorowsky e François Boucq"
+  "autor": "Alejandro Jodorowsky e François Boucq",
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2025/08/bouncer_to_hell_and_back_graphic_novel_volume_unico_capa_dura.jpg"
+  ]
  },
  "boys-run-the-riot": {
   "nome": "Boys Run the Riot",
@@ -1875,10 +1894,13 @@
   "catalogo": true,
   "notion": true,
   "autor": "Yoichi Takahashi",
-  "amarcar": true
+  "amarcar": true,
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2026/08/quadrinhos-5d0eb611b3620b-f7e8369df0.png"
+  ]
  },
  "cavaleiros-da-lua-maus-pressagios": {
-  "nome": "Cavaleiros da Lua: Maus Presságios",
+  "nome": "Cavaleiro da Lua: Maus Presságios (Epic Collection)",
   "total": 1,
   "inicio": 1,
   "tenho": "1",
@@ -1889,7 +1911,10 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": ""
+  "autor": "",
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2025/08/cavaleiro_da_lua_maus_pressagios.jpg"
+  ]
  },
  "cavaleiros-do-zodiaco": {
   "nome": "Cavaleiros do Zodíaco",
@@ -2220,7 +2245,11 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Junji Ito"
+  "autor": "Junji Ito",
+  "capa_url": [
+   "https://skoob.s3.amazonaws.com/livros/682601/FRAGMENTOS_DO_HORROR_1495577830682601SK1495577830B.jpg",
+   "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/682601/FRAGMENTOS_DO_HORROR_1495577830682601SK1495577830B.jpg"
+  ]
  },
  "frankenstein-e-outras-historias-de-horror": {
   "nome": "Frankenstein e Outras Histórias de Horror",
@@ -2410,7 +2439,12 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "David Michelinie"
+  "autor": "David Michelinie",
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2026/03/homem_de_ferro_o_demonio_na_garrafa_marvel_essenciais.jpg",
+   "https://www.touchelivros.com.br/wp-content/uploads/2025/06/homem_de_ferro_o_demonio_na_garrafa.jpg"
+  ],
+  "formato": "Encadernado"
  },
  "homem-animal-o-evangelho-segundo-o-coiote": {
   "nome": "Homem-Animal: O Evangelho Segundo o Coiote (Edição de Bolso)",
@@ -2513,7 +2547,11 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Hiroya Oku"
+  "autor": "Hiroya Oku",
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2024/11/9788542607390.jpg",
+   "https://capas.leitura.com.br/300/9788542607390.jpg"
+  ]
  },
  "invasao": {
   "nome": "Invasão! (Grandes Eventos DC)",
@@ -2527,7 +2565,11 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Keith Giffen e Bill Mantlo"
+  "autor": "Keith Giffen e Bill Mantlo",
+  "capa_url": [
+   "https://m.media-amazon.com/images/I/61PQ0omhDpL.jpg",
+   "https://images-na.ssl-images-amazon.com/images/I/61PQ0omhDpL.jpg"
+  ]
  },
  "invencivel": {
   "nome": "Invencível",
@@ -2599,13 +2641,16 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Tadatoshi Fujimaki"
+  "autor": "Tadatoshi Fujimaki",
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2025/02/kuroko_no_basket_01.jpg"
+  ]
  },
  "lady-snowblood": {
   "nome": "Lady Snowblood",
-  "total": 2,
+  "total": 4,
   "inicio": 1,
-  "tenho": "1-2",
+  "tenho": "1-4",
   "planilha": "",
   "editora": "Panini",
   "tipo": "mangá",
@@ -2613,7 +2658,10 @@
   "aprox": true,
   "catalogo": true,
   "notion": true,
-  "autor": "Kazuo Koike e Kazuo Kamimura"
+  "autor": "Kazuo Koike e Kazuo Kamimura",
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2024/08/9786559821181.jpg"
+  ]
  },
  "lanterna-verde-ano-um": {
   "nome": "Lanterna Verde: Terra Um (Edição de Bolso)",
@@ -2714,7 +2762,9 @@
   "catalogo": true,
   "notion": true,
   "autor": "ONE",
-  "capa_url": "https://capas.leitura.com.br/300/9788542608656.jpg"
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2024/08/quadrinhos-4631387f4bdbac-6b6172278a.jpg"
+  ]
  },
  "monstro-do-pantano-por-alan-moore": {
   "nome": "Monstro do Pântano por Alan Moore",
@@ -2731,7 +2781,7 @@
   "autor": "Alan Moore"
  },
  "monstro-do-pantano-por-len-wein-e-bernie-wrights": {
-  "nome": "Monstro do Pântano por Len Wein e Bernie Wrightson",
+  "nome": "Monstro do Pântano por Len Wein e Bernie Wrightson (Edição Absoluta)",
   "total": 1,
   "inicio": 1,
   "tenho": "1",
@@ -2742,7 +2792,10 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Len Wein e Bernie Wrightson"
+  "autor": "Len Wein e Bernie Wrightson",
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2025/09/monstro_do_pantano_por_lein_wein_e_bernie_wrightson_-_edicao_absoluta.jpg"
+  ]
  },
  "moca-gaviao-era-uma-vez-na-galaxia": {
   "nome": "Moça-Gavião: Era uma Vez na Galáxia",
@@ -2759,7 +2812,7 @@
   "autor": "Jadzia Axelrod e Amancay Nahuelpan"
  },
  "mulher-maravilha-terra-um": {
-  "nome": "Mulher-Maravilha: Terra Um",
+  "nome": "Mulher-Maravilha: Terra Um (Edição de Bolso)",
   "total": 3,
   "inicio": 1,
   "tenho": "1-3",
@@ -2770,7 +2823,11 @@
   "aprox": true,
   "catalogo": true,
   "notion": true,
-  "autor": "Grant Morrison e Yanick Paquette"
+  "autor": "Grant Morrison e Yanick Paquette",
+  "edicao": "bolso",
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2026/03/mulher_maravilha_terra_um_dc_de_bolso.jpg"
+  ]
  },
  "my-broken-mariko": {
   "nome": "My Broken Mariko",
@@ -2985,7 +3042,10 @@
   "aprox": true,
   "catalogo": true,
   "notion": true,
-  "autor": ""
+  "autor": "",
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2025/11/jogo_do_rei_ousama_game_vol1.jpg"
+  ]
  },
  "o-lama-branco": {
   "nome": "O Lama Branco",
@@ -2999,7 +3059,10 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Alejandro Jodorowsky e Georges Bess"
+  "autor": "Alejandro Jodorowsky e Georges Bess",
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2025/07/quadrinhos-69a3ab3591f165-22a093c25a.jpg"
+  ]
  },
  "o-mestre-das-armas": {
   "nome": "O Mestre das Armas",
@@ -3084,7 +3147,12 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Boichi"
+  "autor": "Boichi",
+  "capa_url": [
+   "https://capas.leitura.com.br/300/9788542616897.jpg",
+   "https://www.touchelivros.com.br/wp-content/uploads/2024/08/9788542616897.jpg",
+   "https://www.touchelivros.com.br/wp-content/uploads/2024/11/9788542616897.jpg"
+  ]
  },
  "ouroboros": {
   "nome": "Ouroboros",
@@ -3126,10 +3194,14 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": ""
+  "autor": "",
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2025/08/quando_nasce_a_autoestima.jpg",
+   "https://www.touchelivros.com.br/wp-content/uploads/2026/07/quadrinhos-549f4cd0a0acda-713816ca7e.jpg"
+  ]
  },
  "quarteto-fantastico-por-jonathan-hickman": {
-  "nome": "Quarteto Fantástico por Jonathan Hickman",
+  "nome": "Quarteto Fantástico por Jonathan Hickman (Omnibus)",
   "total": 3,
   "inicio": 1,
   "tenho": "",
@@ -3141,10 +3213,13 @@
   "catalogo": true,
   "notion": true,
   "autor": "Jonathan Hickman",
-  "amarcar": true
+  "amarcar": true,
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2025/08/quarteto_fantastico_por_jonathan_hickman_-_vol_1.jpg"
+  ]
  },
  "quarteto-fantastico-por-mark-millar-e-bryan-hitc": {
-  "nome": "Quarteto Fantástico por Mark Millar e Bryan Hitch",
+  "nome": "Quarteto Fantástico por Mark Millar e Bryan Hitch (Omnibus)",
   "total": 1,
   "inicio": 1,
   "tenho": "1",
@@ -3155,10 +3230,13 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Mark Millar e Bryan Hitch"
+  "autor": "Mark Millar e Bryan Hitch",
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2026/03/quarteto_fantastico_por_mark_millar_omnibus.jpg"
+  ]
  },
  "reino-do-amanha": {
-  "nome": "Reino do Amanhã",
+  "nome": "Reino do Amanhã (Edição de Bolso)",
   "total": 1,
   "inicio": 1,
   "tenho": "1",
@@ -3169,7 +3247,11 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Mark Waid e Alex Ross"
+  "autor": "Mark Waid e Alex Ross",
+  "edicao": "bolso",
+  "capa_url": [
+   "https://d14d9vp3wdof84.cloudfront.net/image/589816272436/image_5m0c2fh1ft5afecf5dlfg01058/-S600-FJPG"
+  ]
  },
  "sailor-moon-eternal-edition": {
   "nome": "Sailor Moon (Eternal Edition)",
@@ -3230,7 +3312,10 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Mitsuru Hattori"
+  "autor": "Mitsuru Hattori",
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2025/04/sankarea_01-1.jpg"
+  ]
  },
  "senhor-milagre": {
   "nome": "Senhor Milagre",
@@ -3258,7 +3343,12 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Junji Ito"
+  "autor": "Junji Ito",
+  "capa_url": [
+   "https://skoob.s3.amazonaws.com/livros/11900928/SENSOR_166836216311900928SK-V11668362164B.jpg",
+   "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/11900928/SENSOR_166836216311900928SK-V11668362164B.jpg",
+   "https://skoob.s3.amazonaws.com/livros/11900928/SENSOR_162040141811900928SK-V11620401418B.jpg"
+  ]
  },
  "shimanami-tasogare": {
   "nome": "Shimanami Tasogare",
@@ -3345,7 +3435,10 @@
   "catalogo": true,
   "notion": true,
   "autor": "James Tynion IV e Werther Dell'Edera",
-  "amarcar": true
+  "amarcar": true,
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2026/07/something_is_killing_the_children_alguma_coisa_esta_matando_as_criancas_vol_1_2a_edicao.jpg"
+  ]
  },
  "somna": {
   "nome": "Somna",
@@ -3376,7 +3469,7 @@
   "autor": "Tom King e Bilquis Evely"
  },
  "superman-as-quatro-estacoes": {
-  "nome": "Superman: As Quatro Estações",
+  "nome": "Superman: As Quatro Estações (Edição de Bolso)",
   "total": 1,
   "inicio": 1,
   "tenho": "1",
@@ -3387,7 +3480,8 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Jeph Loeb e Tim Sale"
+  "autor": "Jeph Loeb e Tim Sale",
+  "edicao": "bolso"
  },
  "superman-entre-a-foice-e-o-martelo": {
   "nome": "Superman: Entre a Foice e o Martelo",
@@ -3417,7 +3511,10 @@
   "catalogo": true,
   "notion": true,
   "autor": "Tom Waltz e Kevin Eastman",
-  "amarcar": true
+  "amarcar": true,
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2025/07/tartarugas_ninja_edicao_absoluta_vol_1.jpg"
+  ]
  },
  "tekkonkinkreet": {
   "nome": "Tekkonkinkreet",
@@ -3431,7 +3528,11 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Taiyo Matsumoto"
+  "autor": "Taiyo Matsumoto",
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2024/11/9786555140033.jpg",
+   "https://www.touchelivros.com.br/wp-content/uploads/2024/08/9788575326930.jpg"
+  ]
  },
  "tenebrosa": {
   "nome": "Tenebrosa",
@@ -3459,7 +3560,10 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": ""
+  "autor": "",
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2025/07/texas_kid_my_bro.jpg"
+  ]
  },
  "to-love-ru": {
   "nome": "To Love Ru",
@@ -3605,7 +3709,7 @@
   "amarcar": true
  },
  "watchmen": {
-  "nome": "Watchmen",
+  "nome": "Watchmen (Edição de Bolso)",
   "total": 1,
   "inicio": 1,
   "tenho": "1",
@@ -3616,7 +3720,11 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Alan Moore e Dave Gibbons"
+  "autor": "Alan Moore e Dave Gibbons",
+  "edicao": "bolso",
+  "capa_url": [
+   "https://d14d9vp3wdof84.cloudfront.net/image/589816272436/image_u7hb350qr557jefoei7k61b82a/-S600-FJPG"
+  ]
  },
  "western": {
   "nome": "Western",
@@ -3724,14 +3832,18 @@
   "inicio": 1,
   "tenho": "",
   "planilha": "",
-  "editora": "Panini",
+  "editora": "JBC",
   "tipo": "mangá",
   "parada": false,
   "aprox": true,
   "catalogo": true,
   "notion": true,
   "autor": "Makoto Shinkai",
-  "amarcar": true
+  "amarcar": true,
+  "capa_url": [
+   "https://www.touchelivros.com.br/wp-content/uploads/2024/08/9788545703082.jpg",
+   "https://capas.leitura.com.br/300/9788545703082.jpg"
+  ]
  },
  "yu-yu-hakusho": {
   "nome": "Yu Yu Hakusho",
@@ -3762,7 +3874,7 @@
   "autor": "Mariko Tamaki"
  },
  "zero-hora": {
-  "nome": "Zero Hora",
+  "nome": "Zero Hora (Grandes Eventos DC)",
   "total": 1,
   "inicio": 1,
   "tenho": "1",
@@ -3773,7 +3885,10 @@
   "aprox": false,
   "catalogo": true,
   "notion": true,
-  "autor": "Dan Jurgens"
+  "autor": "Dan Jurgens",
+  "capa_url": [
+   "https://d14d9vp3wdof84.cloudfront.net/image/589816272436/image_iet44cfee55sd2gi6drj5mte6c/-S600-FJPG"
+  ]
  },
  "zoo-no-inverno": {
   "nome": "Zoo no Inverno",

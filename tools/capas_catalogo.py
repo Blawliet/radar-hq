@@ -140,8 +140,12 @@ def main() -> None:
     with httpx.Client(headers=CAB, follow_redirects=True, timeout=30) as cliente:
         for chave, nome, item in alvos:
             ok = None
-            if item.get("capa_url") and baixar(cliente, item["capa_url"], CAPAS / nome):
-                ok = item["capa_url"]
+            urls = item.get("capa_url") or []
+            for url in ([urls] if isinstance(urls, str) else urls):
+                if baixar(cliente, url, CAPAS / nome):
+                    ok = url
+                    break
+                print(f"  {nome}: falhou {url[:90]}", flush=True)
             ok = ok or por_isbn(cliente, item, CAPAS / nome)
             for loja in ([] if ok else ORDEM):
                 lj = lojas.get(loja)
