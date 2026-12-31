@@ -1,6 +1,6 @@
 {
  "serie": "Soul Eater Perfect Edition",
- "quando": "2026-12-30 23:38",
+ "quando": "2026-12-31 12:14",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -36,6 +36,18 @@
    "url": "https://www.rika.com.br/soul-eater--perfect-edition---01-14009218/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Soul Eater Perfect Edition Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 56.16,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555942320"
+  },
+  {
    "loja": "Capitão Onigiri",
    "titulo": "Soul Eater Perfect Edition – Vol.1 (Festival de Avulsos #130)",
    "volumes": [
@@ -46,18 +58,6 @@
    "disponivel": true,
    "motivo": "Woo is_in_stock | botão de compra ativo",
    "url": "https://www.capitaoonigiri.com.br/produto/soul-eater-perfect-edition-vol-1-festival-de-avulsos-130/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Soul Eater Perfect Edition Vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 62.0,
-   "preco_lista": 89.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555942320"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -85,7 +85,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Bleach Remix #01",
+   "titulo": "Boa Noite Punpun #01",
    "volumes": [
     1
    ],
@@ -336,6 +336,18 @@
    "url": "https://www.amazon.com.br/dp/6555946962"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Soul eater perfect edition vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 62.11,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/soul-eater-perfect-edition-vol-10-atsushi-ohkubo-9786555946963"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Soul Eater (Perfect Edition) # 10",
    "volumes": [
@@ -358,18 +370,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/soul-eater-perfect-edition-10/"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Soul eater perfect edition vol. 10",
-   "volumes": [
-    10
-   ],
-   "preco": 57.57,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (33 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/soul-eater-perfect-edition-vol-10-atsushi-ohkubo-9786555946963"
   },
   {
    "loja": "Mercado Livre",
@@ -449,7 +449,7 @@
    "volumes": [
     12
    ],
-   "preco": 62.09,
+   "preco": 51.67,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -497,11 +497,23 @@
    "volumes": [
     13
    ],
-   "preco": 55.5,
+   "preco": 52.34,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6555949503"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Soul eater perfect edition vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 66.02,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/soul-eater-perfect-edition-vol-13-atsushi-ohkubo-9786555949506"
   },
   {
    "loja": "Rika Comic Shop",
@@ -552,18 +564,6 @@
    "url": "https://amorabookstore.com.br/produto/soul-eater-perfect-edition-13/"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Soul eater perfect edition vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": 66.02,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (63 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/soul-eater-perfect-edition-vol-13-atsushi-ohkubo-9786555949506"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Soul Eater Perfect Edition Vol. 13 - Ohkubo, Atsushi - Editora JBC - Capa Mole",
    "volumes": [
@@ -588,6 +588,18 @@
    "url": "https://www.amazon.com.br/dp/8545715145"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Soul eater perfect edition vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": 62.11,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/soul-eater-perfect-edition-vol-14-atsushi-ohkubo-9788545715146"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Soul Eater Perfect Edition 14",
    "volumes": [
@@ -598,18 +610,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/soul-eater-perfect-edition-14-lv545629/p"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Soul eater perfect edition vol. 14",
-   "volumes": [
-    14
-   ],
-   "preco": 65.53,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Rio Sul",
-   "url": "https://leitura.com.br/produto/soul-eater-perfect-edition-vol-14-atsushi-ohkubo-9788545715146"
   },
   {
    "loja": "Comix Book Shop",
@@ -773,7 +773,7 @@
    "volumes": [
     17
    ],
-   "preco": 71.65,
+   "preco": 70.38,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
