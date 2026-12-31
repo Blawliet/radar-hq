@@ -1,6 +1,6 @@
 {
  "serie": "Spawn (mensal)",
- "quando": "2026-12-30 23:14",
+ "quando": "2026-12-31 11:50",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -58,18 +58,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/spawn-1-lv513978/p"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Spawn vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 43.25,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
-   "url": "https://leitura.com.br/produto/spawn-vol-01-mcfarlane-todd-9786525918587"
   },
   {
    "loja": "Taverna do Rei",
@@ -171,20 +159,33 @@
    "url": "https://www.comix.com.br/spawn-vol-8.html"
   },
   {
-   "loja": "Comic Boom",
-   "titulo": "Spawn Especial #1: Violador",
+   "loja": "Leitura",
+   "titulo": "Spawn vol. 01",
    "volumes": [
     1
    ],
-   "preco": 59.9,
+   "preco": 35.4,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
-   "url": "https://comicboom.com.br/spawn-especial-1-violador"
+   "motivo": "só em loja física para retirada (48 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/spawn-vol-01-mcfarlane-todd-9786525918587"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn #29 (Spawn, 1)",
+   "volumes": [
+    1,
+    29
+   ],
+   "preco": 545.68,
+   "preco_lista": 574.4,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B000KD30PE"
   },
   {
    "loja": "Mercado Livre",
-   "titulo": "Spawn vol. 01 - McFarlane, Todd - Panini - Capa Mole",
+   "titulo": "Spawn 1 - Edição Comemorativa De 35 Anos",
    "volumes": [
     1
    ],
@@ -192,7 +193,7 @@
    "preco_lista": null,
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB37214215"
+   "url": "https://www.mercadolivre.com.br/p/MLB88706233"
   },
   {
    "loja": "Amazon Brasil",
@@ -355,18 +356,6 @@
    "url": "https://www.comix.com.br/spawn-vol-12.html"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Spawn Vol. 12",
-   "volumes": [
-    12
-   ],
-   "preco": 34.81,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/SBC - São Bernardo Plaza",
-   "url": "https://leitura.com.br/produto/spawn-vol-12-todd-mcfarlane-9786525953472"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Spawn Vol. 12",
    "volumes": [
@@ -389,6 +378,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/spawn-vol-12"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Spawn Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 34.32,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (27 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/spawn-vol-12-todd-mcfarlane-9786525953472"
   },
   {
    "loja": "Amazon Brasil",
@@ -543,6 +544,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Spawn #17 : Reflections Part Two (Image Comics)",
+   "volumes": [
+    17
+   ],
+   "preco": 599.0,
+   "preco_lista": 55.9,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B000VI4JU8"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Spawn Origins Vol 17 TP by McFarlane, Todd, Holguin, Brian (2013) Paperback",
    "volumes": [
     17
@@ -624,7 +637,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B0060MO7C4"
   },
   {
@@ -686,18 +699,6 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B002USXQT2"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn - Volume 25",
-   "volumes": [
-    25
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem preço",
-   "url": "https://www.amazon.com.br/dp/B0DY98XJ36"
   },
   {
    "loja": "Amazon Brasil",
