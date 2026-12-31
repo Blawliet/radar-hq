@@ -1,6 +1,6 @@
 {
  "serie": "O Preço da Desonra",
- "quando": "2026-12-30 12:36",
+ "quando": "2026-12-31 00:11",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -46,6 +46,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/o-preco-da-desonra-kubidai-hikiukenin-manga-volume-unico-hiroshi-hirata-9788593695322"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "O Preço da Desonra: Kubidai Hikiukenin (Mangá Volume Único)",
+   "volumes": [
+    1
+   ],
+   "preco": 78.99,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8593695329"
   },
   {
    "loja": "Comix Book Shop",
@@ -96,18 +108,6 @@
    "url": "https://tavernadorei.com.br/products/o-preco-da-desonra-hiroshi-hirata"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "O Preço da Desonra: Kubidai Hikiukenin (Mangá Volume Único)",
-   "volumes": [
-    1
-   ],
-   "preco": 78.99,
-   "preco_lista": 89.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8593695329"
-  },
-  {
    "loja": "Mirane Comics",
    "titulo": "KOGARASHI MONJIROU: O Prenúncio do Inverno",
    "volumes": [
@@ -128,7 +128,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B08SJRB9H6"
   },
   {
