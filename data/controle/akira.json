@@ -1,6 +1,6 @@
 {
  "serie": "Akira",
- "quando": "2026-12-31 00:01",
+ "quando": "2026-12-31 12:37",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,6 +24,30 @@
  ],
  "achados": [
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Akira - Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 70.57,
+   "preco_lista": 109.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545702876"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Akira - vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 74.73,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de CE/Fortaleza - Riomar",
+   "url": "https://leitura.com.br/produto/akira-vol-1-katsuhiro-otomo-9788545702870"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Akira 1",
    "volumes": [
@@ -34,18 +58,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/akira-1-lv414746/p"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Akira - vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 78.99,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/akira-vol-1-katsuhiro-otomo-9788545702870"
   },
   {
    "loja": "Rika Comic Shop",
@@ -114,18 +126,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Akira - Vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 74.28,
-   "preco_lista": 109.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8545702876"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Coleção Akira Vol. 1 A 6",
    "volumes": [
     1,
@@ -137,8 +137,8 @@
    ],
    "preco": 607.48,
    "preco_lista": 639.45,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9XLTJH"
   },
   {
@@ -150,7 +150,7 @@
    "preco": 973.57,
    "preco_lista": 97.42,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "edição estrangeira (idioma ingles)",
    "url": "https://www.amazon.com.br/dp/B088KTXSVY"
   },
   {
