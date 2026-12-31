@@ -1,6 +1,6 @@
 {
  "serie": "Rei Spawn",
- "quando": "2026-12-30 23:56",
+ "quando": "2026-12-31 12:32",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -72,6 +72,18 @@
    "url": "https://www.comix.com.br/rei-spawn-vol-01.html"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Rei spawn vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 45.05,
+   "preco_lista": 47.42,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525932424"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Rei Spawn Vol. 1",
    "volumes": [
@@ -109,18 +121,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Combo Rei Spawn Vol. 1 + Spawn Pistoleiro Vol. 1 + Spawn Apresenta Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 131.1,
-   "preco_lista": 138.0,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9SNBLL"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Coleção Rei Spawn Vol. 1 A 4",
    "volumes": [
     1,
@@ -136,45 +136,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Kit Spawn pistoleiro vol. 2 + Rei Spawn Vol. 3 + Spawn vol. 01 + 3 livros",
-   "volumes": [
-    1,
-    2,
-    3
-   ],
-   "preco": 248.33,
-   "preco_lista": 261.4,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HJR3H3JW"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Rei spawn vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 45.05,
-   "preco_lista": 47.42,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525932424"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Combo Spawn Pistoleiro Vol. 1 + Rei Vol. 1 + Rei Spawn Vol. 2 + Spawn Vol",
-   "volumes": [
-    1,
-    2
-   ],
-   "preco": 167.16,
-   "preco_lista": 175.96,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B0HLZL1ZK5"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Rei Spawn, Volume 1",
    "volumes": [
     1
@@ -182,7 +143,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/B0DT61SRC5"
   },
   {
@@ -210,6 +171,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB45101188"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Rei Spawn Vol. 3",
+   "volumes": [
+    3
+   ],
+   "preco": 28.4,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525944295"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Rei Spawn 3",
    "volumes": [
@@ -220,6 +193,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 100 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/rei-spawn-3-lv543020/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Rei Spawn Vol. 3",
+   "volumes": [
+    3
+   ],
+   "preco": 35.98,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/rei-spawn-vol-3-sean-fernandez-9786525944296"
   },
   {
    "loja": "Loja Panini",
@@ -268,44 +253,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/rei-spawn-vol-03"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Spawn Vol. 24 + Spawn apresenta Vol. 3 + Rei spawn Vol. 4",
-   "volumes": [
-    3,
-    4,
-    24
-   ],
-   "preco": 151.79,
-   "preco_lista": 159.78,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9DQJKY"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Rei Spawn Vol. 3",
-   "volumes": [
-    3
-   ],
-   "preco": 28.4,
-   "preco_lista": 39.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525944295"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Rei Spawn Vol. 3",
-   "volumes": [
-    3
-   ],
-   "preco": 35.98,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (16 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/rei-spawn-vol-3-sean-fernandez-9786525944296"
   },
   {
    "loja": "Mercado Livre",
