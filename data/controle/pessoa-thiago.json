@@ -1,6 +1,6 @@
 {
  "pessoa": "thiago",
- "quando": "2026-12-30 23:37",
+ "quando": "2026-12-31 12:14",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -752,6 +752,17 @@
   },
   {
    "item": "clube-laila-starr",
+   "loja": "Leitura",
+   "titulo": "As muitas mortes de Laila Starr - 2ª edição",
+   "volume": null,
+   "preco": 61.53,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/as-muitas-mortes-de-laila-starr-2-edicao-ram-v-9786555142051"
+  },
+  {
+   "item": "clube-laila-starr",
    "loja": "Amazon Brasil",
    "titulo": "As muitas mortes de Laila Starr - 2ª edição",
    "volume": null,
@@ -760,17 +771,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6555142057"
-  },
-  {
-   "item": "clube-laila-starr",
-   "loja": "Leitura",
-   "titulo": "As muitas mortes de Laila Starr - 2ª edição",
-   "volume": null,
-   "preco": 75.0,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Diamond BH",
-   "url": "https://leitura.com.br/produto/as-muitas-mortes-de-laila-starr-2-edicao-ram-v-9786555142051"
   },
   {
    "item": "clube-laila-starr",
@@ -876,10 +876,10 @@
    "loja": "Leitura",
    "titulo": "Biblioteca Eisner: O Milagre da Vida - 2a. Edição",
    "volume": null,
-   "preco": 170.55,
+   "preco": 166.12,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Shopping da Bahia",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/biblioteca-eisner-o-milagre-da-vida-2a-edicao-eisner-will-9786555141764"
   },
   {
@@ -1357,17 +1357,6 @@
   },
   {
    "item": "fantasma-fase-dc",
-   "loja": "Mercado Livre",
-   "titulo": "O Fantasma - A Fase Dc comics Completa - Quinones, Peter - Mythos Editora - Capa Mole",
-   "volume": null,
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB76749281"
-  },
-  {
-   "item": "fantasma-fase-dc",
    "loja": "Leitura",
    "titulo": "O Fantasma - A Fase Dc comics Completa",
    "volume": null,
@@ -1500,17 +1489,6 @@
   },
   {
    "item": "lv-dia-mais-claro",
-   "loja": "Leitura",
-   "titulo": "Grandes Eventos DC: Lanterna Verde: O Dia Mais Claro 02",
-   "volume": 2,
-   "preco": 167.42,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
-   "url": "https://leitura.com.br/produto/grandes-eventos-dc-lanterna-verde-o-dia-mais-claro-02-geoff-johns-9786525941318"
-  },
-  {
-   "item": "lv-dia-mais-claro",
    "loja": "Loja Panini",
    "titulo": "Grandes Eventos DC: Lanterna Verde: O Dia Mais Claro 02",
    "volume": 2,
@@ -1541,6 +1519,17 @@
    "disponivel": true,
    "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/grandes-eventos-dc--lanterna-verde--o-dia-mais-claro-02-1003266674/p"
+  },
+  {
+   "item": "lv-dia-mais-claro",
+   "loja": "Leitura",
+   "titulo": "Grandes Eventos DC: Lanterna Verde: O Dia Mais Claro 02",
+   "volume": 2,
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/grandes-eventos-dc-lanterna-verde-o-dia-mais-claro-02-geoff-johns-9786525941318"
   },
   {
    "item": "lv-outro-lanterna",
@@ -1675,17 +1664,6 @@
    "url": "https://tavernadorei.com.br/products/o-melhor-da-dc-parcerias-perseguicao-ate-o-fim-dos-tempos"
   },
   {
-   "item": "parcerias-perseguicao",
-   "loja": "Mercado Livre",
-   "titulo": "O melhor da DC - Parcerias: perseguição até o fim dos tempos! - Haney, Bob - Panini - Capa Mole",
-   "volume": null,
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB75953036"
-  },
-  {
    "item": "sja-geoff-johns",
    "loja": "Amazon Brasil",
    "titulo": "Sociedade da justiça da América por geoff johns vol. 3 (omnibus)",
@@ -1752,17 +1730,6 @@
    "url": "https://panini.com.br/sociedade-da-justica-da-america-por-geoff-johns-vol-3-omnibus"
   },
   {
-   "item": "sja-geoff-johns",
-   "loja": "Mercado Livre",
-   "titulo": "Sociedade da justiça da América por geoff johns vol. 3 (omnibus) - Johns, Geoff - Panini - Capa Dura",
-   "volume": 3,
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB41778779"
-  },
-  {
    "item": "supergirl-o-mundo",
    "loja": "Amazon Brasil",
    "titulo": "Supergirl: o mundo",
@@ -1783,6 +1750,17 @@
    "disponivel": true,
    "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/supergirl--o-mundo-lv552564/p"
+  },
+  {
+   "item": "supergirl-o-mundo",
+   "loja": "Leitura",
+   "titulo": "Supergirl: o mundo",
+   "volume": null,
+   "preco": 88.25,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/supergirl-o-mundo-mariko-tamaki-9786525951508"
   },
   {
    "item": "supergirl-o-mundo",
@@ -1819,17 +1797,6 @@
   },
   {
    "item": "supergirl-o-mundo",
-   "loja": "Leitura",
-   "titulo": "Supergirl: o mundo",
-   "volume": null,
-   "preco": 105.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Rio Sul",
-   "url": "https://leitura.com.br/produto/supergirl-o-mundo-mariko-tamaki-9786525951508"
-  },
-  {
-   "item": "supergirl-o-mundo",
    "loja": "Amazon Brasil",
    "titulo": "Combo Supergirl: O Mundo + Supergirl (2026) Vol. 01",
    "volume": 1,
@@ -1855,7 +1822,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Superman: Mundos Em Guerra Vol. 2",
    "volume": 2,
-   "preco": 98.12,
+   "preco": 98.64,
    "preco_lista": 139.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -2039,17 +2006,6 @@
   },
   {
    "item": "superman-quatro-estacoes-bolso",
-   "loja": "Leitura",
-   "titulo": "Superman: As Quatro Estações (DC de Bolso)",
-   "volume": null,
-   "preco": 50.07,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/superman-as-quatro-estacoes-dc-de-bolso-tim-sale-9786525939162"
-  },
-  {
-   "item": "superman-quatro-estacoes-bolso",
    "loja": "Loja Panini",
    "titulo": "Superman: As Quatro Estações (DC De Bolso)",
    "volume": null,
@@ -2083,25 +2039,14 @@
   },
   {
    "item": "superman-quatro-estacoes-bolso",
-   "loja": "Mercado Livre",
-   "titulo": "Superman: As Quatro Estações (dc De Bolso)",
+   "loja": "Leitura",
+   "titulo": "Superman: As Quatro Estações (DC de Bolso)",
    "volume": null,
-   "preco": null,
+   "preco": 50.07,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB72922332"
-  },
-  {
-   "item": "superman-quatro-estacoes-bolso",
-   "loja": "Mercado Livre",
-   "titulo": "Superman: As Quatro Estações (DC de Bolso) - Sale, Tim - Panini - Capa Mole",
-   "volume": null,
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB54209612"
+   "motivo": "só em loja física para retirada (10 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/superman-as-quatro-estacoes-dc-de-bolso-tim-sale-9786525939162"
   },
   {
    "item": "tmnt-anos-perdidos",
@@ -2218,10 +2163,10 @@
    "loja": "Leitura",
    "titulo": "Tartarugas Ninja: Preto, Branco e Verde",
    "volume": null,
-   "preco": 72.22,
+   "preco": 72.23,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Sao Paulo - Jardim Sul",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/tartarugas-ninja-preto-branco-e-verde-declan-shalvey-9786554482073"
   },
   {
@@ -2262,7 +2207,7 @@
    "loja": "Amazon Brasil",
    "titulo": "Tartarugas Ninja: O Último Ronin | Reimpressão",
    "volume": null,
-   "preco": 108.4,
+   "preco": 106.79,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -2284,10 +2229,10 @@
    "loja": "Leitura",
    "titulo": "Tartarugas Ninja: O Último Ronin | Reimpressão",
    "volume": null,
-   "preco": 112.88,
+   "preco": 118.65,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
    "url": "https://leitura.com.br/produto/tartarugas-ninja-o-ultimo-ronin-reimpressao-peter-laird-9786554480475"
   },
   {
@@ -2317,10 +2262,10 @@
    "loja": "Leitura",
    "titulo": "Tartarugas Ninja: O Último Ronin II - Re-evolução",
    "volume": null,
-   "preco": 124.9,
+   "preco": 112.88,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Galleria",
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (15 loja(s)); nenhuma das mais baratas envia para São Paulo",
    "url": "https://leitura.com.br/produto/tartarugas-ninja-o-ultimo-ronin-ii-re-evolucao-kevin-eastman-9786554485029"
   },
   {
