@@ -1,6 +1,6 @@
 {
  "serie": "Liga da Justiça Internacional (DeMatteis e Giffen, Luxo)",
- "quando": "2026-12-30 12:21",
+ "quando": "2026-12-30 23:56",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -34,18 +34,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/liga-da-justica-internacional-por-jm-dematteis-e-keith-giffen-edicao-de-luxo-vol-9786525930190"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Liga Da Justiça Internacional Por J.M. DeMatteis E Keith Giffen – Edição De Luxo Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 81.32,
-   "preco_lista": 90.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525930197"
   },
   {
    "loja": "Loja Panini",
@@ -82,6 +70,18 @@
    "disponivel": false,
    "motivo": "não entrega em São Paulo (só retirada em loja física)",
    "url": "https://www.livrariascuritiba.com.br/liga-da-justica-internacional-1---edicao-de-luxo-lv533232/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Liga Da Justiça Internacional Por J.M. DeMatteis E Keith Giffen – Edição De Luxo Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 81.9,
+   "preco_lista": 90.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525930197"
   },
   {
    "loja": "Amazon Brasil",
@@ -197,7 +197,7 @@
    "volumes": [
     5
    ],
-   "preco": 145.76,
+   "preco": 145.55,
    "preco_lista": 183.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
