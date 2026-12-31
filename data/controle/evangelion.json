@@ -1,6 +1,6 @@
 {
  "serie": "Neon Genesis Evangelion",
- "quando": "2026-12-30 23:33",
+ "quando": "2026-12-31 12:10",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,24 +24,12 @@
  ],
  "achados": [
   {
-   "loja": "Leitura",
-   "titulo": "Neon genesis evangelion collector's edition vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 54.04,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
-   "url": "https://leitura.com.br/produto/neon-genesis-evangelion-collectors-edition-vol-01-yoshiyuki-sadamoto-9786555943412"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Neon Genesis Evangelion Collector's Edition Vol. 01",
    "volumes": [
     1
    ],
-   "preco": 55.0,
+   "preco": 57.9,
    "preco_lista": 84.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -120,6 +108,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/neon-genesis-evangelion-collector-s-edition-2.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Neon genesis evangelion collector's edition vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 65.01,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (90 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/neon-genesis-evangelion-collectors-edition-vol-01-yoshiyuki-sadamoto-9786555943412"
   },
   {
    "loja": "Mirane Comics",
