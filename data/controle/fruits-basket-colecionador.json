@@ -1,6 +1,6 @@
 {
  "serie": "Fruits Basket (Edição de Colecionador)",
- "quando": "2026-12-30 12:17",
+ "quando": "2026-12-30 23:55",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -29,10 +29,10 @@
    "volumes": [
     1
    ],
-   "preco": 62.0,
+   "preco": 65.09,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de CE/Fortaleza - Riomar",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Tijuca",
    "url": "https://leitura.com.br/produto/fruits-basket-edicao-de-colecionador-vol1-natsuki-takaya-9788545711865"
   },
   {
@@ -101,23 +101,11 @@
    "volumes": [
     2
    ],
-   "preco": 59.45,
+   "preco": 60.13,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8545711875"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Fruits basket - edição de colecionador - vol.2",
-   "volumes": [
-    2
-   ],
-   "preco": 62.02,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/fruits-basket-edicao-de-colecionador-vol2-natsuki-takaya-9788545711872"
   },
   {
    "loja": "Comix Book Shop",
@@ -142,6 +130,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/fruits-basket-edicao-de-colecionador-2/"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Fruits basket - edição de colecionador - vol.2",
+   "volumes": [
+    2
+   ],
+   "preco": 62.02,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (58 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/fruits-basket-edicao-de-colecionador-vol2-natsuki-takaya-9788545711872"
   },
   {
    "loja": "Taverna do Rei",
@@ -176,7 +176,7 @@
    "preco": 44.4,
    "preco_lista": 44.4,
    "disponivel": true,
-   "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
+   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
    "url": "https://www.rika.com.br/fruits-basket---edicao-de-colecionador--03-14007641/p"
   },
   {
@@ -185,7 +185,7 @@
    "volumes": [
     3
    ],
-   "preco": 60.84,
+   "preco": 60.44,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -197,10 +197,10 @@
    "volumes": [
     3
    ],
-   "preco": 62.02,
+   "preco": 65.09,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de CE/Fortaleza - Riomar",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Tijuca",
    "url": "https://leitura.com.br/produto/fruits-basket-edicao-de-colecionador-vol-3-natsuki-takaya-9788545711926"
   },
   {
@@ -267,6 +267,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19233000"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 04",
+   "volumes": [
+    4
+   ],
+   "preco": 60.03,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/854571419X"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Fruits basket - edição de colecionador - vol. 04",
    "volumes": [
@@ -275,7 +287,7 @@
    "preco": 65.09,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Av.Parana",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Santo Andre - Shopping ABC",
    "url": "https://leitura.com.br/produto/fruits-basket-edicao-de-colecionador-vol-04-natsuki-takaya-9788545714194"
   },
   {
@@ -313,18 +325,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/fruits-basket-edicao-de-colecionador-4/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 04",
-   "volumes": [
-    4
-   ],
-   "preco": 59.5,
-   "preco_lista": 89.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/854571419X"
   },
   {
    "loja": "Taverna do Rei",
@@ -423,6 +423,18 @@
    "url": "https://leitura.com.br/produto/fruits-basket-edicao-de-colecionador-vol-06-natsuki-takaya-9786555940787"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 06",
+   "volumes": [
+    6
+   ],
+   "preco": 68.39,
+   "preco_lista": 89.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555940786"
+  },
+  {
    "loja": "Amora Bookstore",
    "titulo": "Fruits Basket Edição de Colecionador 6",
    "volumes": [
@@ -445,18 +457,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/fruits-basket-edicao-de-colecionador-vol-06"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Fruits Basket - Edição de Colecionador - Vol. 06",
-   "volumes": [
-    6
-   ],
-   "preco": 72.12,
-   "preco_lista": 89.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6555940786"
   },
   {
    "loja": "Mercado Livre",
@@ -491,7 +491,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555941286"
   },
   {
@@ -539,7 +539,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555941669"
   },
   {
@@ -599,7 +599,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555942223"
   },
   {
@@ -755,7 +755,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "motivo": "Amazon: sem botão de compra ativo",
    "url": "https://www.amazon.com.br/dp/6555943750"
   },
   {
