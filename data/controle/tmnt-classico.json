@@ -1,6 +1,6 @@
 {
  "serie": "Tartarugas Ninja: Coleção Clássica",
- "quando": "2026-12-31 00:05",
+ "quando": "2026-12-31 12:42",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -36,6 +36,18 @@
    "url": "https://pipocaenanquim.com.br/tartarugas-ninja-colec-o-classica-vol-1.html"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 1 (Reimpressão)",
+   "volumes": [
+    1
+   ],
+   "preco": 108.35,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
+   "url": "https://leitura.com.br/produto/tartarugas-ninja-colecao-classica-vol-1-reimpressao-kevin-eastman-peter-laird-9788593695636"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Tartarugas Ninja - Coleção Clássica - Vol.1",
    "volumes": [
@@ -46,42 +58,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/tartarugas-ninja-colecao-classica-vol-1"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Tartarugas Ninja: Coleçao Clássica Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 60.0,
-   "preco_lista": 119.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/B08KBJBSR5"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 1 (Reimpressão)",
-   "volumes": [
-    1
-   ],
-   "preco": 80.13,
-   "preco_lista": 119.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/8593695639"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 1 (Reimpressão)",
-   "volumes": [
-    1
-   ],
-   "preco": 117.7,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (41 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/tartarugas-ninja-colecao-classica-vol-1-reimpressao-kevin-eastman-peter-laird-9788593695636"
   }
  ]
 }
