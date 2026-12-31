@@ -1,6 +1,6 @@
 {
  "serie": "Terra Formars",
- "quando": "2026-12-30 12:10",
+ "quando": "2026-12-30 23:45",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -48,18 +48,6 @@
    "url": "https://www.capitaoonigiri.com.br/produto/terra-formars-vol-1-festival-de-avulsos-129/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Terra Formars - Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 16.0,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8545700423"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Terra Formars nº 01",
    "volumes": [
@@ -70,6 +58,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/terra-formars-n-01.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra Formars - Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 36.6,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8545700423"
   },
   {
    "loja": "Amazon Brasil",
@@ -244,20 +244,8 @@
    "url": "https://www.amazon.com.br/dp/B0HM9FW3VP"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Terra formars - vol. 21",
-   "volumes": [
-    21
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/terra-formars-vol-21-sasuga-9788545711247"
-  },
-  {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     21
    ],
@@ -292,6 +280,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19234230"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Terra formars - vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/terra-formars-vol-21-sasuga-9788545711247"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Terra Formars - Vol. 22",
    "volumes": [
@@ -304,20 +304,8 @@
    "url": "https://www.amazon.com.br/dp/8545711255"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Terra formars - vol. 22",
-   "volumes": [
-    22
-   ],
-   "preco": 15.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/terra-formars-vol-22-sasuga-9788545711254"
-  },
-  {
    "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     22
    ],
@@ -338,6 +326,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB19234222"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Terra formars - vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/terra-formars-vol-22-sasuga-9788545711254"
   }
  ]
 }
