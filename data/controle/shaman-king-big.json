@@ -1,6 +1,6 @@
 {
  "serie": "Shaman King (Big)",
- "quando": "2026-12-30 12:09",
+ "quando": "2026-12-30 23:46",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,18 +24,6 @@
  ],
  "achados": [
   {
-   "loja": "Leitura",
-   "titulo": "Shaman king big vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 32.02,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Shopping Cidade",
-   "url": "https://leitura.com.br/produto/shaman-king-big-vol-01-takei-hiroyuki-9786555941548"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Shaman King Big Nº 01",
    "volumes": [
@@ -46,6 +34,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/shaman-king-big-n-01.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Shaman king big vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 34.95,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "url": "https://leitura.com.br/produto/shaman-king-big-vol-01-takei-hiroyuki-9786555941548"
   },
   {
    "loja": "Amora Bookstore",
@@ -96,6 +96,19 @@
    "url": "https://tavernadorei.com.br/products/shaman-king-big-vol-01"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit 2 Livros Mangá Shaman King Edição Big Vols 1 e 2",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": 135.75,
+   "preco_lista": 142.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0H6QNSXS8"
+  },
+  {
    "loja": "Amora Bookstore",
    "titulo": "Shaman King BIG Pacote 1 ao 5",
    "volumes": [
@@ -110,18 +123,6 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/shaman-king-big-pacote-1-ao-5/"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Shaman King BIG vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 32.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0CGRS6J6C"
   },
   {
    "loja": "Amazon Brasil",
@@ -160,18 +161,6 @@
    "url": "https://leitura.com.br/produto/shaman-king-big-vol-03-takei-hiroyuki-9786555943009"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Shaman King Big Vol. 03",
-   "volumes": [
-    3
-   ],
-   "preco": 44.61,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555943009"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Shaman King Big # 03",
    "volumes": [
@@ -182,6 +171,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/shaman-king-big--03-14009224/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Shaman King Big Vol. 03",
+   "volumes": [
+    3
+   ],
+   "preco": 46.96,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6555943009"
   },
   {
    "loja": "Comix Book Shop",
@@ -220,18 +221,6 @@
    "url": "https://tavernadorei.com.br/products/shaman-king-big-vol-03"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Shaman King BIG vol. 03",
-   "volumes": [
-    3
-   ],
-   "preco": 32.9,
-   "preco_lista": 69.9,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0CH1VYHSQ"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Shaman king big vol. 03 - Takei, Hiroyuki - Companhia das Letras - Capa Mole",
    "volumes": [
@@ -249,10 +238,10 @@
    "volumes": [
     4
    ],
-   "preco": 32.02,
+   "preco": 39.01,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Diamond BH",
    "url": "https://leitura.com.br/produto/shaman-king-big-vol-04-takei-hiroyuki-9786555943368"
   },
   {
@@ -333,10 +322,10 @@
    "volumes": [
     5
    ],
-   "preco": 35.52,
+   "preco": 39.01,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Diamond BH",
    "url": "https://leitura.com.br/produto/shaman-king-big-vol-05-takei-hiroyuki-9786555943658"
   },
   {
@@ -681,11 +670,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     9
    ],
-   "preco": 37.9,
+   "preco": 46.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -704,28 +693,28 @@
    "url": "https://www.mercadolivre.com.br/p/MLB40001660"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Shaman king big vol. 10",
-   "volumes": [
-    10
-   ],
-   "preco": 39.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/shaman-king-big-vol-10-takei-hiroyuki-9786555948011"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Shaman King Big Vol. 10",
    "volumes": [
     10
    ],
-   "preco": 62.03,
+   "preco": 62.5,
    "preco_lista": 87.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6555948019"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Shaman king big vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 65.53,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Rio Sul",
+   "url": "https://leitura.com.br/produto/shaman-king-big-vol-10-takei-hiroyuki-9786555948011"
   },
   {
    "loja": "Rika Comic Shop",
@@ -753,11 +742,28 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Kit Shaman King BIG Vol. 10 a 15",
+   "volumes": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HLWNHYSQ"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Shaman King Big Vol. 11",
    "volumes": [
     11
    ],
-   "preco": 56.88,
+   "preco": 57.41,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -817,7 +823,7 @@
    "volumes": [
     12
    ],
-   "preco": 48.19,
+   "preco": 49.98,
    "preco_lista": 87.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -858,18 +864,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/shaman-king-big--12-14011689/p"
-  },
-  {
-   "loja": "Ri Happy",
-   "titulo": "Shaman King Big - Vol. 12",
-   "volumes": [
-    12
-   ],
-   "preco": 87.9,
-   "preco_lista": 87.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 100 | botão de compra ativo + JSON-LD instock",
-   "url": "https://secure.rihappy.com.br/shaman-king-big---vol--12-1003271264/p"
   },
   {
    "loja": "Mirane Comics",
@@ -925,10 +919,10 @@
    "volumes": [
     13
    ],
-   "preco": 65.53,
+   "preco": 68.22,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Sao Paulo - Jardim Sul",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/shaman-king-big-vol-13-takei-hiroyuki-9788545715306"
   },
   {
@@ -1022,10 +1016,10 @@
    "volumes": [
     14
    ],
-   "preco": 66.17,
+   "preco": 68.22,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/shaman-king-big-vol-14-hiroyuki-takei-9788545715931"
   },
   {
@@ -1094,19 +1088,19 @@
    "volumes": [
     15
    ],
-   "preco": 69.2,
+   "preco": 70.18,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Rio Sul",
    "url": "https://leitura.com.br/produto/shaman-king-big-vol-15-hiroyuki-takei-9788545716570"
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     15
    ],
-   "preco": 45.5,
+   "preco": 78.8,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1173,18 +1167,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB75683087"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Shaman king big vol. 17",
-   "volumes": [
-    17
-   ],
-   "preco": 70.18,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/shaman-king-big-vol-17-hiroyuki-takei-9788545718789"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Shaman King BIG Vol. 17: Edição Brasileira",
    "volumes": [
@@ -1210,7 +1192,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     17
    ],
@@ -1231,6 +1213,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB81598383"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Shaman king big vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/shaman-king-big-vol-17-hiroyuki-takei-9788545718789"
   }
  ]
 }
