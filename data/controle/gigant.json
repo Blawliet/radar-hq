@@ -1,6 +1,6 @@
 {
  "serie": "Gigant",
- "quando": "2026-12-30 23:43",
+ "quando": "2026-12-31 12:19",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -339,18 +339,6 @@
    "url": "https://www.amazon.com.br/dp/B093Y1V89S"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Gigant T05 (5)",
-   "volumes": [
-    5
-   ],
-   "preco": 202.08,
-   "preco_lista": 212.72,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma frances)",
-   "url": "https://www.amazon.com.br/dp/B087638QDQ"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Gigant - Vol.05",
    "volumes": [
@@ -447,18 +435,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19234156"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Gigant vol. 7",
-   "volumes": [
-    7
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/gigant-vol-7-oku-hiroya-9786559601974"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Gigant vol. 7",
    "volumes": [
@@ -493,6 +469,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/gigant-vol-07"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Gigant vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (10 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/gigant-vol-7-oku-hiroya-9786559601974"
   },
   {
    "loja": "Mercado Livre",
