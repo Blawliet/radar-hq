@@ -1,6 +1,6 @@
 {
  "serie": "Shaman King (Big)",
- "quando": "2026-12-30 23:46",
+ "quando": "2026-12-31 12:22",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -262,7 +262,7 @@
    "volumes": [
     4
    ],
-   "preco": 54.62,
+   "preco": 53.17,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -389,6 +389,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB23496129"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Shaman king big vol. 06",
+   "volumes": [
+    6
+   ],
+   "preco": 60.73,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/SBC - São Bernardo Plaza",
+   "url": "https://leitura.com.br/produto/shaman-king-big-vol-06-takei-hiroyuki-9786555944792"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Shaman King Big # 06",
    "volumes": [
@@ -406,7 +418,7 @@
    "volumes": [
     6
    ],
-   "preco": 65.13,
+   "preco": 73.05,
    "preco_lista": 76.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -469,7 +481,7 @@
    "volumes": [
     7
    ],
-   "preco": 56.71,
+   "preco": 57.77,
    "preco_lista": 76.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -626,7 +638,7 @@
    "volumes": [
     9
    ],
-   "preco": 61.33,
+   "preco": 59.74,
    "preco_lista": 79.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -795,11 +807,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     11
    ],
-   "preco": 78.8,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -867,11 +879,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     12
    ],
-   "preco": 37.9,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -964,11 +976,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     13
    ],
-   "preco": 37.9,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1036,7 +1048,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     14
    ],
@@ -1150,8 +1162,8 @@
    ],
    "preco": 80.91,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (13 loja(s)); nenhuma das mais baratas envia para São Paulo",
    "url": "https://leitura.com.br/produto/shaman-king-bigvol-16-hiroyuki-takei-9788545717928"
   },
   {
@@ -1203,6 +1215,18 @@
    "url": "https://miranecomics.com.br/produtos/shaman-king-big-17/"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Shaman king big vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 70.18,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (2 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/shaman-king-big-vol-17-hiroyuki-takei-9788545718789"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Shaman King BIG Vol. 17 - Takei, Hiroyuki - Editora JBC - Capa Mole",
    "volumes": [
@@ -1213,18 +1237,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB81598383"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Shaman king big vol. 17",
-   "volumes": [
-    17
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/shaman-king-big-vol-17-hiroyuki-takei-9788545718789"
   }
  ]
 }
