@@ -1,6 +1,6 @@
 {
  "serie": "Blade: A Lâmina do Imortal",
- "quando": "2026-12-31 00:02",
+ "quando": "2026-12-31 12:39",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,6 +24,18 @@
  ],
  "achados": [
   {
+   "loja": "Leitura",
+   "titulo": "Blade - a lâmina do imortal - nova edição - vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 46.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Diamond BH",
+   "url": "https://leitura.com.br/produto/blade-a-lamina-do-imortal-nova-edicao-vol-01-hiroaki-samura-9786555946284"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Blade - A Lâmina do Imortal - Nova Edição - Vol. 01",
    "volumes": [
@@ -34,18 +46,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6555946288"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Blade - a lâmina do imortal - nova edição - vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 48.79,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
-   "url": "https://leitura.com.br/produto/blade-a-lamina-do-imortal-nova-edicao-vol-01-hiroaki-samura-9786555946284"
   },
   {
    "loja": "Comix Book Shop",
