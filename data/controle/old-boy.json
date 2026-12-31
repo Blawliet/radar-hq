@@ -1,6 +1,6 @@
 {
  "serie": "Old Boy",
- "quando": "2026-12-31 00:03",
+ "quando": "2026-12-31 12:39",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -34,6 +34,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 1 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/old-boy-1-lv531543/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Old Boy (mangá volume 1 de 3)",
+   "volumes": [
+    1
+   ],
+   "preco": 115.4,
+   "preco_lista": 129.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/650130315X"
   },
   {
    "loja": "Comix Book Shop",
@@ -85,18 +97,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/pack-old-boy-vols-1-ao-4"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Old Boy (mangá volume 1 de 3)",
-   "volumes": [
-    1
-   ],
-   "preco": 115.4,
-   "preco_lista": 129.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/650130315X"
   },
   {
    "loja": "Taverna do Rei",
