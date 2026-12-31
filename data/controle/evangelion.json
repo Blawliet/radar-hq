@@ -1,6 +1,6 @@
 {
  "serie": "Neon Genesis Evangelion",
- "quando": "2026-12-30 11:57",
+ "quando": "2026-12-30 23:33",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -41,7 +41,7 @@
    "volumes": [
     1
    ],
-   "preco": 58.84,
+   "preco": 55.0,
    "preco_lista": 84.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -127,10 +127,10 @@
    "volumes": [
     1
    ],
-   "preco": 79.9,
+   "preco": 84.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
+   "motivo": "JSON-LD diz outofstock",
    "url": "https://miranecomics.com.br/produtos/neon-genesis-evangelion-collectors-edition-01/"
   },
   {
