@@ -1,6 +1,6 @@
 {
  "serie": "A Saga do Lanterna Verde",
- "quando": "2026-12-30 11:53",
+ "quando": "2026-12-30 23:29",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -113,10 +113,10 @@
    "volumes": [
     3
    ],
-   "preco": 43.18,
+   "preco": 43.98,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/SBC - São Bernardo Plaza",
    "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-03-gibbons-dave-9786525936413"
   },
   {
@@ -365,10 +365,10 @@
    "volumes": [
     9
    ],
-   "preco": 42.38,
+   "preco": 47.9,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/SBC - São Bernardo Plaza",
    "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-09-ethan-van-sciver-9786525951775"
   },
   {
@@ -432,18 +432,6 @@
    "url": "https://www.amazon.com.br/dp/6525951291"
   },
   {
-   "loja": "Leitura",
-   "titulo": "A Saga do Lanterna Verde 10",
-   "volumes": [
-    10
-   ],
-   "preco": 46.07,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-10-geoff-johns-9786525951294"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Assinatura A Saga Do Lanterna Verde - 6 Meses + 10% Desc.",
    "volumes": [
@@ -454,6 +442,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/assinatura-a-saga-do-lanterna-verde-6-meses-10-desc-sub5594"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A Saga do Lanterna Verde 10",
+   "volumes": [
+    10
+   ],
+   "preco": 46.07,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (3 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-10-geoff-johns-9786525951294"
   },
   {
    "loja": "Mercado Livre",
@@ -480,18 +480,6 @@
    "url": "https://www.livrariascuritiba.com.br/a-saga-do-lanterna-verde-11-lv556615/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "A saga do lanterna verde 11",
-   "volumes": [
-    11
-   ],
-   "preco": 43.98,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-11-geoff-johns-9786525945637"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "A saga do lanterna verde 11",
    "volumes": [
@@ -514,6 +502,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/a-saga-do-lanterna-verde-11"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do lanterna verde 11",
+   "volumes": [
+    11
+   ],
+   "preco": 43.98,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (6 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-11-geoff-johns-9786525945637"
   },
   {
    "loja": "Loja Panini",
@@ -564,18 +564,6 @@
    "url": "https://www.amazon.com.br/dp/6562528224"
   },
   {
-   "loja": "Leitura",
-   "titulo": "A saga do lanterna verde 12",
-   "volumes": [
-    12
-   ],
-   "preco": 43.98,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-12-geoff-johns-9786562528220"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "A Saga Do Lanterna Verde 12",
    "volumes": [
@@ -598,6 +586,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/a-saga-do-lanterna-verde-vol-12"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do lanterna verde 12",
+   "volumes": [
+    12
+   ],
+   "preco": 43.98,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (8 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "url": "https://leitura.com.br/produto/a-saga-do-lanterna-verde-12-geoff-johns-9786562528220"
   },
   {
    "loja": "Mercado Livre",
