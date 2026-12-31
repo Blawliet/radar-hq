@@ -1,6 +1,6 @@
 {
  "serie": "Recado a Adolf",
- "quando": "2026-12-30 12:35",
+ "quando": "2026-12-31 00:10",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -31,8 +31,8 @@
    ],
    "preco": 78.99,
    "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "disponivel": false,
+   "motivo": "só em loja física para retirada (1 loja(s)); nenhuma das mais baratas envia para São Paulo",
    "url": "https://leitura.com.br/produto/recado-a-adolf-vol-1-de-2-osamu-tezuka-9786586672220"
   },
   {
@@ -56,7 +56,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6586672228"
   },
   {
