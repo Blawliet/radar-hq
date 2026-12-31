@@ -1,6 +1,6 @@
 {
  "serie": "Batman por Neal Adams: Edição Absoluta",
- "quando": "2026-12-31 00:06",
+ "quando": "2026-12-31 12:42",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,6 +23,18 @@
   "Mundos Infinitos"
  ],
  "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Batman por neal adams - edição absoluta vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 178.03,
+   "preco_lista": 249.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525918170"
+  },
   {
    "loja": "Leitura",
    "titulo": "Batman por neal adams - edição absoluta vol. 1",
@@ -61,18 +73,6 @@
    "url": "https://www.comix.com.br/batman-por-neal-adams-edic-o-absoluta-vol-1.html"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Batman por neal adams - edição absoluta vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 178.03,
-   "preco_lista": 249.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525918170"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Batman por neal adams - edição absoluta vol. 1 - Haney, Bob - Panini - Capa Dura",
    "volumes": [
@@ -83,6 +83,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB40603932"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Batman por Neal Adams - Edição Absoluta Vol. 2",
+   "volumes": [
+    2
+   ],
+   "preco": 178.03,
+   "preco_lista": 249.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525941385"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -131,18 +143,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/batman-por-neal-adams-edicao-absoluta-vol-02"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Batman por Neal Adams - Edição Absoluta Vol. 2",
-   "volumes": [
-    2
-   ],
-   "preco": 178.03,
-   "preco_lista": 249.9,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
-   "url": "https://www.amazon.com.br/dp/6525941385"
   },
   {
    "loja": "Loja Panini",
