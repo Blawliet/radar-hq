@@ -1,6 +1,6 @@
 {
  "serie": "Noragami",
- "quando": "2026-12-31 11:52",
+ "quando": "2027-01-01 12:13",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -55,17 +55,17 @@
    ],
    "preco": 34.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (1 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/noragami-vol-1-adachitoka-9788542604344"
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Boa Noite Punpun #01",
+   "titulo": "Dragon Ball Super #01",
    "volumes": [
     1
    ],
-   "preco": 69.9,
+   "preco": 47.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -115,8 +115,8 @@
    ],
    "preco": 26.48,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (4 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/noragami-vol-2-adachitoka-9788542604597"
   },
   {
@@ -252,6 +252,18 @@
    "url": "https://www.rika.com.br/noragami--0414006014/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Noragami vol. 4",
+   "volumes": [
+    4
+   ],
+   "preco": 19.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/noragami-vol-4-adachitoka-9788542605624"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Noragami vol. 4",
    "volumes": [
@@ -274,18 +286,6 @@
    "disponivel": false,
    "motivo": "Woo API: sem estoque",
    "url": "https://amorabookstore.com.br/produto/noragami-antigo-4/"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Noragami vol. 4",
-   "volumes": [
-    4
-   ],
-   "preco": 19.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (22 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/noragami-vol-4-adachitoka-9788542605624"
   },
   {
    "loja": "Taverna do Rei",
@@ -420,6 +420,18 @@
    "url": "https://www.rika.com.br/noragami--0614006016/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Noragami vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 22.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/noragami-vol-6-adachitoka-9788542607345"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Noragami vol. 6",
    "volumes": [
@@ -430,18 +442,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/8542607341"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Noragami vol. 6",
-   "volumes": [
-    6
-   ],
-   "preco": 22.0,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (28 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/noragami-vol-6-adachitoka-9788542607345"
   },
   {
    "loja": "Taverna do Rei",
@@ -470,6 +470,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB71266201"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Noragami vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/noragami-vol-7-adachitoka-9788542606874"
   },
   {
    "loja": "Rika Comic Shop",
@@ -520,18 +532,6 @@
    "url": "https://www.rika.com.br/noragami--07--reimpressao--14009002/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Noragami vol. 7",
-   "volumes": [
-    7
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (35 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/noragami-vol-7-adachitoka-9788542606874"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Noragami vol. 7 - Adachitoka - Panini - Capa Mole",
    "volumes": [
@@ -580,6 +580,18 @@
    "url": "https://tavernadorei.com.br/products/noragami-vol-08"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Noragami vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 29.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/7 Lagoas - Sete Lagoas",
+   "url": "https://leitura.com.br/produto/noragami-vol-8-adachitoka-9788542608182"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami (Reimpressão) # 08",
    "volumes": [
@@ -590,18 +602,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--08--reimpressao--14009003/p"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Noragami vol. 8",
-   "volumes": [
-    8
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (33 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/noragami-vol-8-adachitoka-9788542608182"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -633,10 +633,10 @@
    "volumes": [
     9
    ],
-   "preco": 27.23,
+   "preco": 19.0,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de PI/Teresina - Rio Poty",
    "url": "https://leitura.com.br/produto/noragami-vol-9-adachitoka-9788542608694"
   },
   {
@@ -712,6 +712,18 @@
    "url": "https://www.amazon.com.br/dp/8542609425"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Noragami vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 28.88,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/noragami-vol-10-adachitoka-9788542609424"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Noragami - Vol.10",
    "volumes": [
@@ -734,18 +746,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--10--reimpressao--14009005/p"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Noragami vol. 10",
-   "volumes": [
-    10
-   ],
-   "preco": 28.88,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (24 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/noragami-vol-10-adachitoka-9788542609424"
   },
   {
    "loja": "Capitão Onigiri",
@@ -782,6 +782,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--1114006021/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Noragami vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/noragami-vol-11-adachitoka-9788542610406"
   },
   {
    "loja": "Amora Bookstore",
@@ -844,18 +856,6 @@
    "url": "https://www.rika.com.br/noragami--11--reimpressao--14009006/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Noragami vol. 11",
-   "volumes": [
-    11
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (23 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/noragami-vol-11-adachitoka-9788542610406"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Noragami vol. 11 - Adachitoka - Panini - Capa Mole",
    "volumes": [
@@ -892,6 +892,18 @@
    "url": "https://www.capitaoonigiri.com.br/produto/noragami-vol-12-festival-de-avulsos-131/"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Noragami vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de BA/Salvador - Paralela",
+   "url": "https://leitura.com.br/produto/noragami-vol-12-adachitoka-9788542611311"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami # 12",
    "volumes": [
@@ -926,18 +938,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/noragami-n-12.html"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Noragami vol. 12",
-   "volumes": [
-    12
-   ],
-   "preco": 27.23,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/noragami-vol-12-adachitoka-9788542611311"
   },
   {
    "loja": "Amazon Brasil",
@@ -1036,6 +1036,18 @@
    "url": "https://amorabookstore.com.br/produto/noragami-reimpressao-13/"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Noragami vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 22.4,
+   "preco_lista": 29.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8542611845"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Noragami 13",
    "volumes": [
@@ -1058,18 +1070,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/noragami-n-13.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Noragami vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": 27.23,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8542611845"
   },
   {
    "loja": "Leitura",
@@ -1144,6 +1144,18 @@
    "url": "https://www.comix.com.br/noragami-n-14.html"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Noragami vol. 14",
+   "volumes": [
+    14
+   ],
+   "preco": 27.49,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/noragami-vol-14-adac-adachitoka-9788542613513"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Noragami (Reimpressão) # 14",
    "volumes": [
@@ -1154,18 +1166,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--14--reimpressao--14009009/p"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Noragami vol. 14",
-   "volumes": [
-    14
-   ],
-   "preco": 27.49,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (9 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/noragami-vol-14-adac-adachitoka-9788542613513"
   },
   {
    "loja": "Taverna do Rei",
@@ -1204,6 +1204,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19232832"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Noragami vol. 15",
+   "volumes": [
+    15
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/noragami-vol-15-adachitoka-9788542614176"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Noragami vol. 15",
    "volumes": [
@@ -1240,18 +1252,6 @@
    "url": "https://www.rika.com.br/noragami--15-14006544/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Noragami vol. 15",
-   "volumes": [
-    15
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (32 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/noragami-vol-15-adachitoka-9788542614176"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Noragami vol. 15 - Adachitoka - Panini - Capa Mole",
    "volumes": [
@@ -1262,6 +1262,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB19217509"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Noragami vol. 16",
+   "volumes": [
+    16
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/noragami-vol-16-adachitoka-9788542615876"
   },
   {
    "loja": "Amora Bookstore",
@@ -1300,18 +1312,6 @@
    "url": "https://www.rika.com.br/noragami--16-14006545/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Noragami vol. 16",
-   "volumes": [
-    16
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (14 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/noragami-vol-16-adachitoka-9788542615876"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Noragami vol. 16",
    "volumes": [
@@ -1334,6 +1334,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB19217511"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Noragami vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/noragami-vol-17-adachitoka-9788542619416"
   },
   {
    "loja": "Amora Bookstore",
@@ -1382,18 +1394,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/noragami--17-14007055/p"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Noragami vol. 17",
-   "volumes": [
-    17
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (12 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/noragami-vol-17-adachitoka-9788542619416"
   },
   {
    "loja": "Mercado Livre",
@@ -1475,8 +1475,8 @@
    ],
    "preco": 34.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (19 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/noragami-vol-19-adachitoka-9788542623420"
   },
   {
@@ -1502,18 +1502,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB19213534"
-  },
-  {
-   "loja": "Taverna do Rei",
-   "titulo": "Noragami - Vol.20",
-   "volumes": [
-    20
-   ],
-   "preco": 34.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Shopify: nenhuma variante disponível",
-   "url": "https://tavernadorei.com.br/products/noragami-vol-20"
   },
   {
    "loja": "Amazon Brasil",
@@ -1571,8 +1559,8 @@
    ],
    "preco": 33.14,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (7 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/noragami-vol-21-adachitoka-9788542629521"
   },
   {
@@ -1612,6 +1600,18 @@
    "url": "https://www.rika.com.br/noragami--22-14007765/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Noragami Vol 22",
+   "volumes": [
+    22
+   ],
+   "preco": 24.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/noragami-vol-22-adachitoka-9786555125719"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Noragami Vol. 22",
    "volumes": [
@@ -1622,18 +1622,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6555125713"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Noragami Vol 22",
-   "volumes": [
-    22
-   ],
-   "preco": 24.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (10 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/noragami-vol-22-adachitoka-9786555125719"
   },
   {
    "loja": "Mercado Livre",
@@ -1677,10 +1665,10 @@
    "volumes": [
     23
    ],
-   "preco": null,
+   "preco": 36.9,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6555128682"
   },
   {
@@ -1739,8 +1727,8 @@
    ],
    "preco": 28.73,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (3 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/noragami-vol-25-adachitoka-9786559827589"
   },
   {
@@ -1793,11 +1781,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     26
    ],
-   "preco": 45.5,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1841,7 +1829,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     27
    ],
