@@ -1,6 +1,6 @@
 {
  "serie": "Paper Girls",
- "quando": "2026-12-31 12:38",
+ "quando": "2027-01-01 12:58",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -84,23 +84,6 @@
    "url": "https://www.comix.com.br/paper-girls-vol-1-2-edic-o-com-adesivo-capa-comum.html"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Paper Girls Vol. 1 a 6",
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "preco": 356.71,
-   "preco_lista": 375.48,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM925ZBH"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Coleção Paper Girls (Vol. 01 ao 06)",
    "volumes": [
@@ -130,6 +113,23 @@
    "url": "https://tavernadorei.com.br/products/paper-girls-vol-01"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Paper Girls Vol. 1 a 6",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "preco": 356.71,
+   "preco_lista": 375.48,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HM925ZBH"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Paper Girls volume 1 - reimpressão - Vaughan, Brian K. - Devir Livraria - Capa Mole",
    "volumes": [
@@ -155,18 +155,6 @@
   },
   {
    "loja": "Leitura",
-   "titulo": "Paper Girls volume 1",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/paper-girls-volume-1-brian-k-vaughan-9788575326527"
-  },
-  {
-   "loja": "Leitura",
    "titulo": "Paper Girls volume 1 - com adesivo",
    "volumes": [
     1
@@ -176,6 +164,18 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/paper-girls-volume-1-com-adesivo-vaughan-brian-k-9786555140040"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Paper Girls volume 1",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/paper-girls-volume-1-brian-k-vaughan-9788575326527"
   }
  ]
 }
