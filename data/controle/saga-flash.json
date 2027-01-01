@@ -1,6 +1,6 @@
 {
  "serie": "A Saga do Flash",
- "quando": "2026-12-30 23:29",
+ "quando": "2027-01-01 12:28",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -126,7 +126,7 @@
     4
    ],
    "preco": null,
-   "preco_lista": null,
+   "preco_lista": 108570.0,
    "disponivel": false,
    "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/6525905419"
@@ -365,7 +365,7 @@
    "volumes": [
     9
    ],
-   "preco": 39.9,
+   "preco": 31.92,
    "preco_lista": 39.9,
    "disponivel": false,
    "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
@@ -408,6 +408,18 @@
    "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-10-lv522840/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "A saga do flash 10",
+   "volumes": [
+    10
+   ],
+   "preco": 34.98,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-10-ron-lim-9786525930855"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "A Saga Do Flash 10",
    "volumes": [
@@ -442,18 +454,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/a-saga-do-flash-10"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "A saga do flash 10",
-   "volumes": [
-    10
-   ],
-   "preco": 34.98,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (6 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/a-saga-do-flash-10-ron-lim-9786525930855"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -528,18 +528,6 @@
    "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-12-lv527572/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "A Saga do Flash 12",
-   "volumes": [
-    12
-   ],
-   "preco": 39.63,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/a-saga-do-flash-12-johnston-anthony-9786525925936"
-  },
-  {
    "loja": "Ri Happy",
    "titulo": "A Saga Do Flash 12",
    "volumes": [
@@ -569,7 +557,7 @@
    "volumes": [
     12
    ],
-   "preco": 45.9,
+   "preco": 36.72,
    "preco_lista": 45.9,
    "disponivel": false,
    "motivo": "Magento IN_STOCK | aviso na página: 'fora de estoque'",
@@ -610,18 +598,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/652593530X"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "A saga do Flash 13",
-   "volumes": [
-    13
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/a-saga-do-flash-13-jim-cheung-9786525935300"
   },
   {
    "loja": "Amazon Brasil",
@@ -672,16 +648,16 @@
    "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-15-lv536770/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "A saga do Flash 15",
+   "loja": "Loja Panini",
+   "titulo": "A Saga Do Flash 15",
    "volumes": [
     15
    ],
-   "preco": 39.63,
-   "preco_lista": null,
+   "preco": 36.72,
+   "preco_lista": 45.9,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/a-saga-do-flash-15-ron-lim-9786525939261"
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/a-saga-do-flash-15"
   },
   {
    "loja": "Comix Book Shop",
@@ -706,18 +682,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/a-saga-do-flash-15"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "A Saga Do Flash 15",
-   "volumes": [
-    15
-   ],
-   "preco": 45.9,
-   "preco_lista": 45.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/a-saga-do-flash-15"
   },
   {
    "loja": "Taverna do Rei",
@@ -756,16 +720,16 @@
    "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-16-lv540178/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "A Saga do Flash 16",
+   "loja": "Loja Panini",
+   "titulo": "A Saga Do Flash 16",
    "volumes": [
     16
    ],
-   "preco": 39.63,
-   "preco_lista": null,
+   "preco": 36.72,
+   "preco_lista": 45.9,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/a-saga-do-flash-16-ryan-paul-9786525941233"
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/a-saga-do-flash-16"
   },
   {
    "loja": "Comix Book Shop",
@@ -778,18 +742,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/a-saga-do-flash-16.html"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "A Saga Do Flash 16",
-   "volumes": [
-    16
-   ],
-   "preco": 45.9,
-   "preco_lista": 45.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/a-saga-do-flash-16"
   },
   {
    "loja": "Comic Boom",
@@ -840,6 +792,30 @@
    "url": "https://www.mercadolivre.com.br/p/MLB76831197"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "A Saga do Flash 17",
+   "volumes": [
+    17
+   ],
+   "preco": 38.89,
+   "preco_lista": 51.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525941865"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "A Saga Do Flash 17",
+   "volumes": [
+    17
+   ],
+   "preco": 41.52,
+   "preco_lista": 51.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/a-saga-do-flash-17"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "A Saga Do Flash 17",
    "volumes": [
@@ -850,42 +826,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/a-saga-do-flash-17.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "A Saga do Flash 17",
-   "volumes": [
-    17
-   ],
-   "preco": 47.31,
-   "preco_lista": 51.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525941865"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "A Saga do Flash 17",
-   "volumes": [
-    17
-   ],
-   "preco": 47.31,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/a-saga-do-flash-17-jeff-marz-9786525941868"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "A Saga Do Flash 17",
-   "volumes": [
-    17
-   ],
-   "preco": 51.9,
-   "preco_lista": 51.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/a-saga-do-flash-17"
   },
   {
    "loja": "Comic Boom",
@@ -948,6 +888,18 @@
    "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-18-lv544826/p"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "A Saga Do Flash 18",
+   "volumes": [
+    18
+   ],
+   "preco": 47.92,
+   "preco_lista": 59.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/a-saga-do-flash-18"
+  },
+  {
    "loja": "Leitura",
    "titulo": "A Saga do Flash 18",
    "volumes": [
@@ -958,18 +910,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/a-saga-do-flash-18-pop-mhan-9786555166460"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "A Saga Do Flash 18",
-   "volumes": [
-    18
-   ],
-   "preco": 59.9,
-   "preco_lista": 59.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/a-saga-do-flash-18"
   },
   {
    "loja": "Comic Boom",
@@ -1008,28 +948,28 @@
    "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-19-lv549508/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "A saga do flash 19",
-   "volumes": [
-    19
-   ],
-   "preco": 43.98,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Rio Sul",
-   "url": "https://leitura.com.br/produto/a-saga-do-flash-19-paul-pelletier-9786525952024"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "A Saga Do Flash 19",
    "volumes": [
     19
    ],
-   "preco": 47.9,
+   "preco": 38.32,
    "preco_lista": 47.9,
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/a-saga-do-flash-19"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "A saga do flash 19",
+   "volumes": [
+    19
+   ],
+   "preco": 42.38,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/a-saga-do-flash-19-paul-pelletier-9786525952024"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -1044,28 +984,28 @@
    "url": "https://www.livrariascuritiba.com.br/a-saga-do-flash-20-lv552557/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "A saga do Flash 20",
-   "volumes": [
-    20
-   ],
-   "preco": 49.81,
-   "preco_lista": 52.43,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/652595147X"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "A Saga Do Flash 20",
    "volumes": [
     20
    ],
-   "preco": 54.9,
+   "preco": 43.92,
    "preco_lista": 54.9,
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/a-saga-do-flash-20"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "A saga do Flash 20",
+   "volumes": [
+    20
+   ],
+   "preco": 43.92,
+   "preco_lista": 54.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/652595147X"
   },
   {
    "loja": "Leitura",
@@ -1075,8 +1015,8 @@
    ],
    "preco": 50.55,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (5 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/a-saga-do-flash-20-jose-marzan-jr-9786525951478"
   },
   {
