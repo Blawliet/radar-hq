@@ -1,6 +1,6 @@
 {
  "serie": "Spawn Origens",
- "quando": "2026-12-31 11:52",
+ "quando": "2027-01-01 12:15",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -48,7 +48,31 @@
    "url": "https://www.livrariascuritiba.com.br/spawn-origens-1-lv513960/p"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Spawn: Origens Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 15.92,
+   "preco_lista": 19.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/spawn-origens-vol-01-hbrsp001r2"
+  },
+  {
    "loja": "Amazon Brasil",
+   "titulo": "Spawn: origens vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 15.92,
+   "preco_lista": 19.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525918596"
+  },
+  {
+   "loja": "Leitura",
    "titulo": "Spawn: origens vol. 01",
    "volumes": [
     1
@@ -56,20 +80,8 @@
    "preco": 19.0,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525918596"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Spawn: Origens Vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 19.9,
-   "preco_lista": 19.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/spawn-origens-vol-01-hbrsp001r2"
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-origens-vol-01-mcfarlane-todd-9786525918594"
   },
   {
    "loja": "Ri Happy",
@@ -96,24 +108,12 @@
    "url": "https://tavernadorei.com.br/products/spawn-origens-vol-01"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Spawn: origens vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (22 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/spawn-origens-vol-01-mcfarlane-todd-9786525918594"
-  },
-  {
    "loja": "Mirane Comics",
-   "titulo": "Chainsaw Man #01",
+   "titulo": "Vagabond #01",
    "volumes": [
     1
    ],
-   "preco": 46.9,
+   "preco": 47.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -185,6 +185,18 @@
    "url": "https://www.amazon.com.br/dp/6525924820"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn: Origens Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0FSJL3VN6"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Spawn: Origens Vol. 12 - McFarlane, Todd - Panini - Capa Mole",
    "volumes": [
@@ -221,6 +233,18 @@
    "url": "https://www.livrariascuritiba.com.br/spawn--origens-15-lv539093/p"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Spawn: Origens Vol. 15",
+   "volumes": [
+    15
+   ],
+   "preco": 39.92,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/spawn-origens-vol-15"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Spawn Origens Vol. 15",
    "volumes": [
@@ -233,16 +257,16 @@
    "url": "https://www.comix.com.br/spawn-origens-vol-15.html"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Spawn: Origens Vol. 15",
+   "loja": "Leitura",
+   "titulo": "Spawn: origens vol. 15",
    "volumes": [
     15
    ],
-   "preco": 49.9,
-   "preco_lista": 49.9,
+   "preco": 43.98,
+   "preco_lista": null,
    "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/spawn-origens-vol-15"
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-origens-vol-15-mcfarlane-todd-9786525936772"
   },
   {
    "loja": "Ri Happy",
@@ -269,18 +293,6 @@
    "url": "https://tavernadorei.com.br/products/spawn-origens-vol-15"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Spawn: origens vol. 15",
-   "volumes": [
-    15
-   ],
-   "preco": 43.98,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (23 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/spawn-origens-vol-15-mcfarlane-todd-9786525936772"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Spawn: origens vol. 15 - McFarlane, Todd - Panini - Capa Mole",
    "volumes": [
@@ -305,6 +317,30 @@
    "url": "https://www.livrariascuritiba.com.br/spawn--origens-17-lv542343/p"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Spawn: Origens Vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 39.92,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/spawn-origens-vol-17"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Spawn: Origens Vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 43.98,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-origens-vol-17-todd-mcfarlane-9786525944098"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Spawn Origens Vol. 17",
    "volumes": [
@@ -315,18 +351,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/spawn-origens-vol-17.html"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Spawn: Origens Vol. 17",
-   "volumes": [
-    17
-   ],
-   "preco": 49.9,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/spawn-origens-vol-17"
   },
   {
    "loja": "Ri Happy",
@@ -358,23 +382,11 @@
    "volumes": [
     17
    ],
-   "preco": 52.33,
-   "preco_lista": 55.08,
+   "preco": 55.08,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525944090"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Spawn: Origens Vol. 17",
-   "volumes": [
-    17
-   ],
-   "preco": 43.98,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (13 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/spawn-origens-vol-17-todd-mcfarlane-9786525944098"
   },
   {
    "loja": "Mercado Livre",
@@ -394,7 +406,7 @@
    "volumes": [
     18
    ],
-   "preco": 35.53,
+   "preco": 37.4,
    "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -413,6 +425,30 @@
    "url": "https://www.livrariascuritiba.com.br/spawn--origens-18-lv544051/p"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Spawn: Origens Vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": 39.92,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/spawn-origens-vol-18"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Spawn: Origens Vol. 18",
+   "volumes": [
+    18
+   ],
+   "preco": 44.81,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-origens-vol-18-todd-mcfarlane-9786525944616"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Spawn Origens Vol. 18",
    "volumes": [
@@ -423,18 +459,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/spawn-origens-vol-18.html"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Spawn: Origens Vol. 18",
-   "volumes": [
-    18
-   ],
-   "preco": 49.9,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/spawn-origens-vol-18"
   },
   {
    "loja": "Comic Boom",
@@ -473,18 +497,6 @@
    "url": "https://miranecomics.com.br/produtos/spawn-origens-18/"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Spawn: Origens Vol. 18",
-   "volumes": [
-    18
-   ],
-   "preco": 44.81,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (13 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/spawn-origens-vol-18-todd-mcfarlane-9786525944616"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Spawn: Origens Vol. 18 - McFarlane, Todd - Panini - Capa Mole",
    "volumes": [
@@ -502,7 +514,7 @@
    "volumes": [
     19
    ],
-   "preco": 35.53,
+   "preco": 37.4,
    "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -526,7 +538,7 @@
    "volumes": [
     19
    ],
-   "preco": 49.9,
+   "preco": 39.92,
    "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
@@ -540,8 +552,8 @@
    ],
    "preco": 43.98,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (20 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/spawn-origens-vol-19-todd-mcfarlane-9786555167399"
   },
   {
@@ -569,28 +581,40 @@
    "url": "https://www.livrariascuritiba.com.br/spawn--origens-20-lv547220/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn: Origens Vol. 20",
-   "volumes": [
-    20
-   ],
-   "preco": 47.72,
-   "preco_lista": 50.23,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525953065"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Spawn: Origens Vol. 20",
    "volumes": [
     20
    ],
-   "preco": 49.9,
+   "preco": 39.92,
    "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/spawn-origens-vol-20"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn: Origens Vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 39.92,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525953065"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Spawn: Origens Vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 43.98,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
+   "url": "https://leitura.com.br/produto/spawn-origens-vol-20-paco-medina-9786525953069"
   },
   {
    "loja": "Ri Happy",
@@ -603,18 +627,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/spawn--origens-vol--20-1003314273/p"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Spawn: Origens Vol. 20",
-   "volumes": [
-    20
-   ],
-   "preco": 49.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (37 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/spawn-origens-vol-20-paco-medina-9786525953069"
   },
   {
    "loja": "Mercado Livre",
@@ -641,6 +653,18 @@
    "url": "https://www.livrariascuritiba.com.br/spawn--origens-21-lv548499/p"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Spawn: Origens Vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 43.92,
+   "preco_lista": 54.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/spawn-origens-vol-21"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Spawn: Origens Vol. 21",
    "volumes": [
@@ -653,6 +677,18 @@
    "url": "https://www.amazon.com.br/dp/6525950015"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Spawn: Origens Vol. 21",
+   "volumes": [
+    21
+   ],
+   "preco": 48.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-origens-vol-21-todd-mcfarlane-9786525950013"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Spawn Origens Vol. 21",
    "volumes": [
@@ -663,18 +699,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/spawn-origens-vol-21.html"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Spawn: Origens Vol. 21",
-   "volumes": [
-    21
-   ],
-   "preco": 54.9,
-   "preco_lista": 54.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/spawn-origens-vol-21"
   },
   {
    "loja": "Taverna do Rei",
@@ -699,18 +723,6 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/spawn-origens-21/"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Spawn: Origens Vol. 21",
-   "volumes": [
-    21
-   ],
-   "preco": 48.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (14 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/spawn-origens-vol-21-todd-mcfarlane-9786525950013"
   },
   {
    "loja": "Amazon Brasil",
@@ -758,7 +770,7 @@
    "volumes": [
     22
    ],
-   "preco": 35.53,
+   "preco": 37.4,
    "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -782,7 +794,7 @@
    "volumes": [
     22
    ],
-   "preco": 49.9,
+   "preco": 39.92,
    "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
@@ -794,10 +806,10 @@
    "volumes": [
     22
    ],
-   "preco": 45.64,
+   "preco": 46.61,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (16 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Nova America",
    "url": "https://leitura.com.br/produto/spawn-origens-vol-22-todd-mcfarlane-9786525948706"
   },
   {
@@ -843,11 +855,23 @@
    "volumes": [
     23
    ],
-   "preco": 65.9,
+   "preco": 52.72,
    "preco_lista": 65.9,
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/spawn-origens-vol-23"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Spawn: origens vol. 23",
+   "volumes": [
+    23
+   ],
+   "preco": 59.72,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-origens-vol-23-todd-mcfarlane-9786525948447"
   },
   {
    "loja": "Comic Boom",
@@ -860,18 +884,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/spawn-origens-23"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Spawn: origens vol. 23",
-   "volumes": [
-    23
-   ],
-   "preco": 59.72,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (11 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/spawn-origens-vol-23-todd-mcfarlane-9786525948447"
   },
   {
    "loja": "Amazon Brasil",
@@ -922,6 +934,18 @@
    "url": "https://www.amazon.com.br/dp/6525947626"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Spawn: Origens Vol. 24",
+   "volumes": [
+    24
+   ],
+   "preco": 45.64,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
+   "url": "https://leitura.com.br/produto/spawn-origens-vol-24-hine-david-9786525947624"
+  },
+  {
    "loja": "Comic Boom",
    "titulo": "Spawn: Origens #24",
    "volumes": [
@@ -932,18 +956,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/spawn-origens-24"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Spawn: Origens Vol. 24",
-   "volumes": [
-    24
-   ],
-   "preco": 49.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/spawn-origens-vol-24-hine-david-9786525947624"
   },
   {
    "loja": "Mercado Livre",
@@ -970,6 +982,18 @@
    "url": "https://www.livrariascuritiba.com.br/spawn--origens-25-lv554639/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Spawn: Origens Vol. 25",
+   "volumes": [
+    25
+   ],
+   "preco": 45.48,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-origens-vol-25-lan-medina-9786525946788"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Spawn: Origens Vol. 25",
    "volumes": [
@@ -992,18 +1016,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/spawn-origens-25"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Spawn: Origens Vol. 25",
-   "volumes": [
-    25
-   ],
-   "preco": 45.48,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (12 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/spawn-origens-vol-25-lan-medina-9786525946788"
   },
   {
    "loja": "Mercado Livre",
@@ -1035,8 +1047,8 @@
    "volumes": [
     26
    ],
-   "preco": 48.28,
-   "preco_lista": null,
+   "preco": 38.28,
+   "preco_lista": 49.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6525945151"
@@ -1049,8 +1061,8 @@
    ],
    "preco": 45.64,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (8 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/spawn-origens-vol-26-lan-medina-9786525945156"
   },
   {
@@ -1102,6 +1114,18 @@
    "url": "https://www.amazon.com.br/dp/6525945038"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Spawn: origens vol. 27",
+   "volumes": [
+    27
+   ],
+   "preco": 59.5,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-origens-vol-27-mike-mayhew-9786525945033"
+  },
+  {
    "loja": "Mirane Comics",
    "titulo": "Spawn Origens #01",
    "volumes": [
@@ -1112,18 +1136,6 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/spawn-origens-27/"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Spawn: origens vol. 27",
-   "volumes": [
-    27
-   ],
-   "preco": 59.5,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (5 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/spawn-origens-vol-27-mike-mayhew-9786525945033"
   },
   {
    "loja": "Mercado Livre",
@@ -1150,6 +1162,18 @@
    "url": "https://www.livrariascuritiba.com.br/spawn--origens-28-lv558845/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Spawn: origens vol. 28",
+   "volumes": [
+    28
+   ],
+   "preco": 50.37,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-origens-vol-28-todd-mcfarlane-9786562527537"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Spawn: origens vol. 28",
    "volumes": [
@@ -1172,18 +1196,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/spawn-origens-28"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Spawn: origens vol. 28",
-   "volumes": [
-    28
-   ],
-   "preco": 50.37,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (7 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/spawn-origens-vol-28-todd-mcfarlane-9786562527537"
   },
   {
    "loja": "Loja Panini",
