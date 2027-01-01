@@ -1,6 +1,6 @@
 {
  "serie": "Spawn Pistoleiro",
- "quando": "2026-12-31 12:36",
+ "quando": "2027-01-01 12:55",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,18 +24,6 @@
  ],
  "achados": [
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn pistoleiro vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 33.7,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525931401"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Spawn Pistoleiro 1",
    "volumes": [
@@ -46,6 +34,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/spawn-pistoleiro-1-lv523968/p"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Spawn Pistoleiro Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 35.92,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/spawn-pistoleiro-vol-1"
   },
   {
    "loja": "Leitura",
@@ -96,18 +96,6 @@
    "url": "https://www.amazon.com.br/dp/B0FSJH5M28"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Spawn Pistoleiro Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 44.9,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/spawn-pistoleiro-vol-1"
-  },
-  {
    "loja": "Ri Happy",
    "titulo": "Spawn Pistoleiro Vol. 1",
    "volumes": [
@@ -130,6 +118,32 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM964TWG"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Spawn Pistoleiro Vol. 1 + Spawn Apresenta Vol. 1 + Rei Spawn Vol. 2",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": 122.06,
+   "preco_lista": 128.48,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM94KNNJ"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Spawn Pistoleiro Vol. 1 + Rei Spawn, Volume 1 + Rei Spawn Vol. 2",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": 126.58,
+   "preco_lista": 133.24,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM96Q11F"
   },
   {
    "loja": "Amazon Brasil",
@@ -160,6 +174,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Spawn pistoleiro vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 33.7,
+   "preco_lista": 44.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525931401"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Combo Spawn Pistoleiro Vol. 1 + Rei Vol. 1 + Rei Spawn Vol. 2 + Spawn Vol",
    "volumes": [
     1,
@@ -167,8 +193,8 @@
    ],
    "preco": 167.16,
    "preco_lista": 175.96,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HLZL1ZK5"
   },
   {
@@ -181,8 +207,8 @@
    ],
    "preco": 248.33,
    "preco_lista": 261.4,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HM9QF4QQ"
   },
   {
@@ -234,6 +260,18 @@
    "url": "https://www.livrariascuritiba.com.br/spawn-pistoleiro-2-lv541698/p"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Spawn Pistoleiro Vol. 2",
+   "volumes": [
+    2
+   ],
+   "preco": 31.92,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/spawn-pistoleiro-vol-2"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Spawn pistoleiro vol. 2",
    "volumes": [
@@ -258,18 +296,6 @@
    "url": "https://www.comix.com.br/spawn-pistoleiro-vol-2.html"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Spawn Pistoleiro Vol. 2",
-   "volumes": [
-    2
-   ],
-   "preco": 39.9,
-   "preco_lista": 39.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/spawn-pistoleiro-vol-2"
-  },
-  {
    "loja": "Ri Happy",
    "titulo": "Spawn Pistoleiro Vol. 2",
    "volumes": [
@@ -280,33 +306,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 99999 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/spawn-pistoleiro-vol--2-1003265356/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Combo Spawn Pistoleiro Vol. 2 + Spawn Apresenta Vol. 2 + Spawn Vol. 10",
-   "volumes": [
-    2,
-    10
-   ],
-   "preco": 108.5,
-   "preco_lista": 114.21,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9Q72G5"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Spawn Pistoleiro Vol. 2 + Rei Spawn Vol. 3 + Spawn Vol. 10",
-   "volumes": [
-    2,
-    3,
-    10
-   ],
-   "preco": 108.5,
-   "preco_lista": 114.21,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9Q7PLF"
   },
   {
    "loja": "Amazon Brasil",
@@ -321,20 +320,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HLZQHP1X"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kit Spawn pistoleiro vol. 2 + Rei Vol. 3 + Spawn Vol. 2 + Spawn Vol. 10",
-   "volumes": [
-    2,
-    3,
-    10
-   ],
-   "preco": 144.56,
-   "preco_lista": 152.17,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HJPKX33Y"
   },
   {
    "loja": "Amazon Brasil",
@@ -362,6 +347,33 @@
    "url": "https://tavernadorei.com.br/products/spawn-pistoleiro-vol-02"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Spawn Pistoleiro Vol. 2 + Rei Spawn Vol. 3 + Spawn Vol. 10",
+   "volumes": [
+    2,
+    3,
+    10
+   ],
+   "preco": 108.5,
+   "preco_lista": 114.21,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HM9Q7PLF"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Spawn Pistoleiro Vol. 2 + Spawn Apresenta Vol. 2 + Spawn Vol. 10",
+   "volumes": [
+    2,
+    10
+   ],
+   "preco": 108.5,
+   "preco_lista": 114.21,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HM9Q72G5"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Spawn pistoleiro vol. 2 - McFarlane, Todd - Panini - Capa Mole",
    "volumes": [
@@ -372,18 +384,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB70825767"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn pistoleiro vol. 3",
-   "volumes": [
-    3
-   ],
-   "preco": 41.2,
-   "preco_lista": 54.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525952433"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -398,6 +398,18 @@
    "url": "https://www.livrariascuritiba.com.br/spawn-pistoleiro-3-lv551298/p"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Spawn Pistoleiro Vol. 3",
+   "volumes": [
+    3
+   ],
+   "preco": 43.92,
+   "preco_lista": 54.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/spawn-pistoleiro-vol-3"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Spawn pistoleiro vol. 3",
    "volumes": [
@@ -410,29 +422,16 @@
    "url": "https://leitura.com.br/produto/spawn-pistoleiro-vol-3-todd-mcfarlane-9786525952437"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Spawn Pistoleiro Vol. 3",
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn pistoleiro vol. 3",
    "volumes": [
     3
    ],
-   "preco": 54.9,
+   "preco": 41.2,
    "preco_lista": 54.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/spawn-pistoleiro-vol-3"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Combo Spawn Vol. 22 + Spawn apresenta Vol. 3 + Spawn pistoleiro Vol. 3",
-   "volumes": [
-    3,
-    22
-   ],
-   "preco": null,
-   "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9F8GSY"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525952433"
   },
   {
    "loja": "Mercado Livre",
@@ -459,28 +458,40 @@
    "url": "https://www.livrariascuritiba.com.br/spawn-pistoleiro-4-lv555534/p"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn Pistoleiro Vol. 4",
-   "volumes": [
-    4
-   ],
-   "preco": 38.88,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525946565"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Spawn Pistoleiro Vol. 4",
    "volumes": [
     4
    ],
-   "preco": 39.9,
+   "preco": 31.92,
    "preco_lista": 39.9,
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
    "url": "https://panini.com.br/spawn-pistoleiro-vol-4"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn Pistoleiro Vol. 4",
+   "volumes": [
+    4
+   ],
+   "preco": 31.92,
+   "preco_lista": 39.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525946565"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Spawn Pistoleiro Vol. 4",
+   "volumes": [
+    4
+   ],
+   "preco": 37.31,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-pistoleiro-vol-4-mcfarlane-todd-9786525946566"
   },
   {
    "loja": "Comic Boom",
@@ -493,18 +504,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/spawn-pistoleiro-4"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Spawn Pistoleiro Vol. 4",
-   "volumes": [
-    4
-   ],
-   "preco": 39.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Campinas Shopping",
-   "url": "https://leitura.com.br/produto/spawn-pistoleiro-vol-4-mcfarlane-todd-9786525946566"
   },
   {
    "loja": "Mercado Livre",
