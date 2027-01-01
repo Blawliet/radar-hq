@@ -1,6 +1,6 @@
 {
  "serie": "Look Back",
- "quando": "2026-12-31 12:07",
+ "quando": "2027-01-01 12:28",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -48,6 +48,30 @@
    "url": "https://www.livrariascuritiba.com.br/look-back-1-lv505227/p"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Look Back 01",
+   "volumes": [
+    1
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/look-back-01-alook001r2"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Look back 01",
+   "volumes": [
+    1
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525906318"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Look back 01",
    "volumes": [
@@ -70,30 +94,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/look-back"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Look back 01",
-   "volumes": [
-    1
-   ],
-   "preco": 40.64,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525906318"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Look Back 01",
-   "volumes": [
-    1
-   ],
-   "preco": 43.9,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/look-back-01-alook001r2"
   },
   {
    "loja": "Taverna do Rei",
