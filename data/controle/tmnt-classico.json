@@ -1,6 +1,6 @@
 {
  "serie": "Tartarugas Ninja: Coleção Clássica",
- "quando": "2026-12-31 12:42",
+ "quando": "2027-01-01 13:01",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,6 +23,18 @@
   "Mundos Infinitos"
  ],
  "achados": [
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 1 (Reimpressão)",
+   "volumes": [
+    1
+   ],
+   "preco": 81.34,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/8593695639"
+  },
   {
    "loja": "Pipoca & Nanquim",
    "titulo": "Tartarugas Ninja: Coleção Clássica Vol. 1 (Reimpressão)",
@@ -58,6 +70,18 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/tartarugas-ninja-colecao-classica-vol-1"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Tartarugas Ninja: Coleçao Clássica Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 60.0,
+   "preco_lista": 119.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B08KBJBSR5"
   }
  ]
 }
