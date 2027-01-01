@@ -1,6 +1,6 @@
 {
  "serie": "Hunter x Hunter",
- "quando": "2026-12-31 12:10",
+ "quando": "2027-01-01 12:34",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -53,10 +53,10 @@
    "volumes": [
     1
    ],
-   "preco": 32.55,
+   "preco": 32.01,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de CE/Fortaleza - Riomar",
    "url": "https://leitura.com.br/produto/hunter-x-hunter-vol-1-yoshihiro-togashi-9788577870400"
   },
   {
@@ -72,18 +72,6 @@
    "url": "https://tavernadorei.com.br/products/hunter-x-hunter-vol-01"
   },
   {
-   "loja": "Comix Book Shop",
-   "titulo": "Hunter X Hunter nº 01 (Nova Edição)",
-   "volumes": [
-    1
-   ],
-   "preco": 44.91,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/hunter-x-hunter-n-01-relancamento.html"
-  },
-  {
    "loja": "Ri Happy",
    "titulo": "Livro Mangá - Hunter X Hunter - Vol. 1 - JBC",
    "volumes": [
@@ -94,18 +82,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://secure.rihappy.com.br/livro-manga---hunter-x-hunter---vol--1---jbc-1003309881/p"
-  },
-  {
-   "loja": "Comix Book Shop",
-   "titulo": "Hunter X Hunter nº 01",
-   "volumes": [
-    1
-   ],
-   "preco": 134.91,
-   "preco_lista": 149.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/hunter-x-hunter-n-01.html"
   },
   {
    "loja": "Amora Bookstore",
@@ -209,18 +185,6 @@
    "url": "https://leitura.com.br/produto/hunter-x-hunter-vol-38-togashi-yoshihiro-9786555948424"
   },
   {
-   "loja": "Comix Book Shop",
-   "titulo": "Hunter X Hunter nº 38 (Nova Edição)",
-   "volumes": [
-    38
-   ],
-   "preco": 39.51,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/hunter-x-hunter-n-38-nova-edic-o.html"
-  },
-  {
    "loja": "Comic Boom",
    "titulo": "Hunter X Hunter #38",
    "volumes": [
@@ -258,7 +222,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
    "volumes": [
     38
    ],
