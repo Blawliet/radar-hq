@@ -1,6 +1,6 @@
 {
  "serie": "Jagaaaaaan",
- "quando": "2026-12-31 12:18",
+ "quando": "2027-01-01 12:40",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -84,6 +84,22 @@
    "url": "https://www.amazon.com.br/dp/B07YQ2RHV5"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Kit Jagaaan Vols. 1-5",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "preco": 99.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/kit-jagaaan-vols-1-5-muneyuki-kaneshiro-9786555124019"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Jagaaan - Vol.1",
    "volumes": [
@@ -110,22 +126,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/box-jagaaan-vols-01-ao-05"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Kit Jagaaan Vols. 1-5",
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "preco": 99.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (1 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/kit-jagaaan-vols-1-5-muneyuki-kaneshiro-9786555124019"
   },
   {
    "loja": "Amazon Brasil",
@@ -185,8 +185,8 @@
    ],
    "preco": 19.0,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (3 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/jagaaan-vol-6-kaneshiro-muneyuki-9786555121957"
   },
   {
@@ -233,8 +233,8 @@
    ],
    "preco": 19.0,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (10 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/jagaaan-volume-7-muneyuki-kaneshiro-9786555123609"
   },
   {
@@ -310,6 +310,18 @@
    "url": "https://www.amazon.com.br/dp/6555125217"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Jagaaan vol. 9",
+   "volumes": [
+    9
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/jagaaan-vol-9-kaneshiro-muneyuki-9786555129038"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Jagaaan vol. 9",
    "volumes": [
@@ -344,18 +356,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/jagaaan-n-09.html"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Jagaaan vol. 9",
-   "volumes": [
-    9
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (2 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/jagaaan-vol-9-kaneshiro-muneyuki-9786555129038"
   },
   {
    "loja": "Taverna do Rei",
@@ -394,6 +394,18 @@
    "url": "https://www.rika.com.br/jagaaan--10-14008326/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Jagaaan vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/jagaaan-vol-10-kaneshiro-muneyuki-9786555127300"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Jagaaan vol. 10",
    "volumes": [
@@ -404,18 +416,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6555127309"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Jagaaan vol. 10",
-   "volumes": [
-    10
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (7 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/jagaaan-vol-10-kaneshiro-muneyuki-9786555127300"
   },
   {
    "loja": "Taverna do Rei",
@@ -466,6 +466,18 @@
    "url": "https://www.comix.com.br/jagaaan-n-11.html"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Jagaaan vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/jagaaan-vol-11-kaneshiro-muneyuki-9786559601929"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Jagaaan 11",
    "volumes": [
@@ -514,18 +526,6 @@
    "url": "https://www.rika.com.br/jagaaan--11-14008327/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Jagaaan vol. 11",
-   "volumes": [
-    11
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (7 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/jagaaan-vol-11-kaneshiro-muneyuki-9786559601929"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Jagaaan vol. 11 - Kaneshiro, Muneyuki - Panini - Capa Mole",
    "volumes": [
@@ -567,10 +567,10 @@
    "volumes": [
     12
    ],
-   "preco": 21.01,
+   "preco": 19.0,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Diamond BH",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/jagaaan-vol-12-kaneshiro-muneyuki-9786559609413"
   },
   {
@@ -627,10 +627,10 @@
    "volumes": [
     13
    ],
-   "preco": 21.01,
+   "preco": 19.0,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Diamond BH",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/jagaaan-13-kaneshiro-muneyuki-9786525903866"
   },
   {
@@ -642,7 +642,7 @@
    "preco": 26.1,
    "preco_lista": 26.1,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/jagaaan--13-14009438/p"
   },
   {
