@@ -1,6 +1,6 @@
 {
  "serie": "Terra Formars",
- "quando": "2026-12-31 12:21",
+ "quando": "2027-01-01 12:42",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -114,27 +114,6 @@
    "url": "https://www.amazon.com.br/dp/B07YNSYKP2"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Terra Formars - Volume de 1 à 10. Coleção",
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-   ],
-   "preco": 152.0,
-   "preco_lista": 30.4,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B079FGRY9V"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Box Terra Formars #01 Vol. 01 a 10",
    "volumes": [
@@ -154,6 +133,27 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/box-terra-formars-n-01.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra Formars - Volume de 1 à 10. Coleção",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "preco": 152.0,
+   "preco_lista": 30.4,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B079FGRY9V"
   },
   {
    "loja": "Taverna do Rei",
@@ -231,21 +231,20 @@
    "url": "https://leitura.com.br/produto/terra-formars-vol-1-sasuga-yu-9788545700425"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Coleção Terra Formars Vol. 18 + Terra Formars Vol. 21 + Terra Formars Vol",
+   "loja": "Leitura",
+   "titulo": "Terra formars - vol. 21",
    "volumes": [
-    18,
     21
    ],
-   "preco": null,
+   "preco": 19.0,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HM9FW3VP"
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/terra-formars-vol-21-sasuga-9788545711247"
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     21
    ],
@@ -268,18 +267,6 @@
    "url": "https://www.amazon.com.br/dp/8545711247"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Terra formars - vol. 21",
-   "volumes": [
-    21
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (18 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/terra-formars-vol-21-sasuga-9788545711247"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Terra formars - vol. 21 - Sasuga - Companhia das Letras - Capa Mole",
    "volumes": [
@@ -292,32 +279,20 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19234230"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Terra Formars - Vol. 22",
+   "loja": "Leitura",
+   "titulo": "Terra formars - vol. 22",
    "volumes": [
     22
    ],
    "preco": 15.9,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8545711255"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Terra formars - vol. 22",
-   "volumes": [
-    22
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/SBC - São Bernardo Plaza",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/terra-formars-vol-22-sasuga-9788545711254"
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "O cara que estou a fim não é um cara #04 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     22
    ],
@@ -326,6 +301,18 @@
    "disponivel": true,
    "motivo": "Nuvemshop variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://miranecomics.com.br/produtos/terra-formars-22-pre-venda/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Terra Formars - Vol. 22",
+   "volumes": [
+    22
+   ],
+   "preco": 15.9,
+   "preco_lista": 19.5,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8545711255"
   },
   {
    "loja": "Mercado Livre",
