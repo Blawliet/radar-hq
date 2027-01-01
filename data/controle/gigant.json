@@ -1,6 +1,6 @@
 {
  "serie": "Gigant",
- "quando": "2026-12-31 12:19",
+ "quando": "2027-01-01 12:40",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -118,8 +118,8 @@
    ],
    "preco": 19.0,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (14 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/gigant-vol-2-oku-hiroya-9788542629323"
   },
   {
@@ -251,7 +251,7 @@
    "preco": 31.92,
    "preco_lista": 39.9,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma alemao)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B08QD2BJ9G"
   },
   {
@@ -275,7 +275,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555123230"
   },
   {
@@ -291,6 +291,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB78358461"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Gigant Vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/gigant-vol-5-hiroya-oku-9786555123654"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Gigant # 05",
    "volumes": [
@@ -301,18 +313,6 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/gigant--05-14007661/p"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Gigant Vol. 5",
-   "volumes": [
-    5
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (3 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/gigant-vol-5-hiroya-oku-9786555123654"
   },
   {
    "loja": "Taverna do Rei",
@@ -335,7 +335,7 @@
    "preco": 44.9,
    "preco_lista": 641.0,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma alemao)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B093Y1V89S"
   },
   {
@@ -349,6 +349,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB77293046"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Gigant vol. 6",
+   "volumes": [
+    6
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/gigant-vol-6-oku-hiroya-9786555128260"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -399,18 +411,6 @@
    "url": "https://www.rika.com.br/gigant--06-14007662/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Gigant vol. 6",
-   "volumes": [
-    6
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (5 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/gigant-vol-6-oku-hiroya-9786555128260"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Gigant - Vol.06",
    "volumes": [
@@ -433,6 +433,18 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB19234156"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Gigant vol. 7",
+   "volumes": [
+    7
+   ],
+   "preco": 19.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/gigant-vol-7-oku-hiroya-9786559601974"
   },
   {
    "loja": "Amazon Brasil",
@@ -471,18 +483,6 @@
    "url": "https://tavernadorei.com.br/products/gigant-vol-07"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Gigant vol. 7",
-   "volumes": [
-    7
-   ],
-   "preco": 19.0,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (10 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/gigant-vol-7-oku-hiroya-9786559601974"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Gigant vol. 7 - Oku, Hiroya - Panini - Capa Mole",
    "volumes": [
@@ -519,30 +519,6 @@
    "url": "https://leitura.com.br/produto/gigant-vol-8-oku-hiroya-9786559607075"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Gigant vol. 8",
-   "volumes": [
-    8
-   ],
-   "preco": 32.71,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559607070"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Gigant - 08",
-   "volumes": [
-    8
-   ],
-   "preco": 33.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/655960232X"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "Gigant nº 08",
    "volumes": [
@@ -567,6 +543,30 @@
    "url": "https://www.rika.com.br/gigant--08-14008820/p"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Gigant vol. 8",
+   "volumes": [
+    8
+   ],
+   "preco": 32.71,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559607070"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gigant - 08",
+   "volumes": [
+    8
+   ],
+   "preco": 33.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/655960232X"
+  },
+  {
    "loja": "Mercado Livre",
    "titulo": "Livro - Gigant 08",
    "volumes": [
@@ -579,6 +579,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB71319571"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Gigant - 09",
+   "volumes": [
+    9
+   ],
+   "preco": 21.01,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/gigant-09-oku-hiroya-9786525902432"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Gigant 9",
    "volumes": [
@@ -589,18 +601,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/gigant-9-lv488858/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Gigant - 09",
-   "volumes": [
-    9
-   ],
-   "preco": 32.71,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525902436"
   },
   {
    "loja": "Comix Book Shop",
@@ -627,18 +627,6 @@
    "url": "https://www.rika.com.br/gigant--09-14008821/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Gigant - 09",
-   "volumes": [
-    9
-   ],
-   "preco": 21.01,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (9 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/gigant-09-oku-hiroya-9786525902432"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Gigant, Band 9 (German Edition)",
    "volumes": [
@@ -649,6 +637,18 @@
    "disponivel": false,
    "motivo": "edição estrangeira (idioma alemao)",
    "url": "https://www.amazon.com.br/dp/B0B834P3WB"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Gigant - 09",
+   "volumes": [
+    9
+   ],
+   "preco": 32.71,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525902436"
   },
   {
    "loja": "Mercado Livre",
@@ -683,7 +683,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6559829545"
   },
   {
