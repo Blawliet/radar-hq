@@ -1,6 +1,6 @@
 {
  "serie": "Thorgal",
- "quando": "2026-12-31 12:42",
+ "quando": "2027-01-01 13:03",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,18 +24,6 @@
  ],
  "achados": [
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Thorgal: Série Clássica (Vol. 1 de 4)",
-   "volumes": [
-    1
-   ],
-   "preco": 175.99,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/655448244X"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Thorgal: Série Clássica (Vol. 1 de 4)",
    "volumes": [
@@ -46,6 +34,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Americas",
    "url": "https://leitura.com.br/produto/thorgal-serie-classica-vol-1-de-4-jean-van-hamme-9786554482448"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Thorgal: Série Clássica (Vol. 1 de 4)",
+   "volumes": [
+    1
+   ],
+   "preco": 175.99,
+   "preco_lista": 219.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/655448244X"
   },
   {
    "loja": "Taverna do Rei",
@@ -114,7 +114,7 @@
    "volumes": [
     3
    ],
-   "preco": 172.64,
+   "preco": 181.1,
    "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
