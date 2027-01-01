@@ -1,6 +1,6 @@
 {
  "serie": "Shaman King (Big)",
- "quando": "2026-12-31 12:22",
+ "quando": "2027-01-01 12:44",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,6 +24,18 @@
  ],
  "achados": [
   {
+   "loja": "Leitura",
+   "titulo": "Shaman king big vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 32.02,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Shopping Cidade",
+   "url": "https://leitura.com.br/produto/shaman-king-big-vol-01-takei-hiroyuki-9786555941548"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Shaman King Big Nº 01",
    "volumes": [
@@ -34,18 +46,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/shaman-king-big-n-01.html"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Shaman king big vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 34.95,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
-   "url": "https://leitura.com.br/produto/shaman-king-big-vol-01-takei-hiroyuki-9786555941548"
   },
   {
    "loja": "Amora Bookstore",
@@ -123,6 +123,18 @@
    "disponivel": true,
    "motivo": "Woo API: em estoque",
    "url": "https://amorabookstore.com.br/produto/shaman-king-big-pacote-1-ao-5/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Shaman King BIG vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 32.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0CGRS6J6C"
   },
   {
    "loja": "Amazon Brasil",
@@ -238,10 +250,10 @@
    "volumes": [
     4
    ],
-   "preco": 39.01,
+   "preco": 32.02,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Diamond BH",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/shaman-king-big-vol-04-takei-hiroyuki-9786555943368"
   },
   {
@@ -322,10 +334,10 @@
    "volumes": [
     5
    ],
-   "preco": 39.01,
+   "preco": 35.52,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de MG/BH - Diamond BH",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/shaman-king-big-vol-05-takei-hiroyuki-9786555943658"
   },
   {
@@ -389,18 +401,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB23496129"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Shaman king big vol. 06",
-   "volumes": [
-    6
-   ],
-   "preco": 60.73,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/SBC - São Bernardo Plaza",
-   "url": "https://leitura.com.br/produto/shaman-king-big-vol-06-takei-hiroyuki-9786555944792"
-  },
-  {
    "loja": "Rika Comic Shop",
    "titulo": "Shaman King Big # 06",
    "volumes": [
@@ -419,7 +419,7 @@
     6
    ],
    "preco": 73.05,
-   "preco_lista": 76.9,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/655594479X"
@@ -682,11 +682,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     9
    ],
-   "preco": 46.5,
+   "preco": 37.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -705,6 +705,18 @@
    "url": "https://www.mercadolivre.com.br/p/MLB40001660"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Shaman king big vol. 10",
+   "volumes": [
+    10
+   ],
+   "preco": 39.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/shaman-king-big-vol-10-takei-hiroyuki-9786555948011"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Shaman King Big Vol. 10",
    "volumes": [
@@ -715,18 +727,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6555948019"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Shaman king big vol. 10",
-   "volumes": [
-    10
-   ],
-   "preco": 65.53,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Rio Sul",
-   "url": "https://leitura.com.br/produto/shaman-king-big-vol-10-takei-hiroyuki-9786555948011"
   },
   {
    "loja": "Rika Comic Shop",
@@ -754,23 +754,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Kit Shaman King BIG Vol. 10 a 15",
-   "volumes": [
-    10,
-    11,
-    12,
-    13,
-    14,
-    15
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
-   "url": "https://www.amazon.com.br/dp/B0HLWNHYSQ"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Shaman King Big Vol. 11",
    "volumes": [
     11
@@ -794,6 +777,18 @@
    "url": "https://leitura.com.br/produto/shaman-king-big-vol-11-takei-hiroyuki-9786555948462"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Shaman King BIG, Vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 69.92,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0F7BZ8VNW"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Shaman King Big # 11",
    "volumes": [
@@ -807,11 +802,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     11
    ],
-   "preco": 37.9,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -879,11 +874,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #02 (PRÉ-VENDA) DEZEMBRO 2026",
+   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     12
    ],
-   "preco": 44.6,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -931,10 +926,10 @@
    "volumes": [
     13
    ],
-   "preco": 68.22,
+   "preco": 65.53,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Sao Paulo - Jardim Sul",
    "url": "https://leitura.com.br/produto/shaman-king-big-vol-13-takei-hiroyuki-9788545715306"
   },
   {
@@ -976,11 +971,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     13
    ],
-   "preco": 45.5,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1028,10 +1023,10 @@
    "volumes": [
     14
    ],
-   "preco": 68.22,
+   "preco": 66.17,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
+   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de SP/Campinas - Parque D.Pedro",
    "url": "https://leitura.com.br/produto/shaman-king-big-vol-14-hiroyuki-takei-9788545715931"
   },
   {
@@ -1048,11 +1043,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     14
    ],
-   "preco": 37.9,
+   "preco": 42.7,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1100,19 +1095,19 @@
    "volumes": [
     15
    ],
-   "preco": 70.18,
+   "preco": 69.2,
    "preco_lista": null,
    "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Rio Sul",
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/shaman-king-big-vol-15-hiroyuki-takei-9788545716570"
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Gyarus Não Podem Ser Gentis Com Otakus?! #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     15
    ],
-   "preco": 78.8,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1162,8 +1157,8 @@
    ],
    "preco": 80.91,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (13 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/shaman-king-bigvol-16-hiroyuki-takei-9788545717928"
   },
   {
@@ -1179,12 +1174,24 @@
    "url": "https://www.mercadolivre.com.br/p/MLB75683087"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Shaman king big vol. 17",
+   "volumes": [
+    17
+   ],
+   "preco": 70.18,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/shaman-king-big-vol-17-hiroyuki-takei-9788545718789"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Shaman King BIG Vol. 17: Edição Brasileira",
    "volumes": [
     17
    ],
-   "preco": 71.92,
+   "preco": 73.06,
    "preco_lista": 89.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1204,7 +1211,7 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     17
    ],
@@ -1213,18 +1220,6 @@
    "disponivel": true,
    "motivo": "Nuvemshop variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://miranecomics.com.br/produtos/shaman-king-big-17/"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Shaman king big vol. 17",
-   "volumes": [
-    17
-   ],
-   "preco": 70.18,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (2 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/shaman-king-big-vol-17-hiroyuki-takei-9788545718789"
   },
   {
    "loja": "Mercado Livre",
