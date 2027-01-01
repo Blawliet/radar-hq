@@ -1,6 +1,6 @@
 {
  "serie": "Saint Seiya: The Lost Canvas (Especial)",
- "quando": "2026-12-30 12:23",
+ "quando": "2027-01-01 12:55",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -36,18 +36,6 @@
    "url": "https://leitura.com.br/produto/cavaleiros-do-zodiaco-lost-canvas-especial-vol-1-kurumada-masami-9788545707325"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 35.82,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8545707320"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "CDZ The Lost Canvas ESP. #01",
    "volumes": [
@@ -70,6 +58,18 @@
    "disponivel": true,
    "motivo": "VTEX qtd 10 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/cavaleiros-do-zodiaco---the-lost-canvas-especial--01-14006323/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 35.82,
+   "preco_lista": 49.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8545707320"
   },
   {
    "loja": "Mercado Livre",
@@ -288,18 +288,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19232658"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 08",
-   "volumes": [
-    8
-   ],
-   "preco": 39.77,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/854571114X"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "CDZ The Lost Canvas Especial nº 08 - Fúria Divina",
    "volumes": [
@@ -310,6 +298,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/cdz-the-lost-canvas-especial-n-08-furia-divina.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 08",
+   "volumes": [
+    8
+   ],
+   "preco": 39.77,
+   "preco_lista": 49.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/854571114X"
   },
   {
    "loja": "Mercado Livre",
@@ -336,18 +336,6 @@
    "url": "https://leitura.com.br/produto/cavaleiros-do-zodiaco-lost-canvas-especial-vol-9-masami-kurumada-shiori-teshirog-9788545711155"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 09",
-   "volumes": [
-    9
-   ],
-   "preco": 43.6,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8545711158"
-  },
-  {
    "loja": "Comix Book Shop",
    "titulo": "CDZ The Lost Canvas ESP. #09",
    "volumes": [
@@ -358,6 +346,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/cdz-the-lost-canvas-especial-n-09-mundo-dos-sonhos.html"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Cavaleiros do Zodíaco The Lost Canvas Especial - Vol. 09",
+   "volumes": [
+    9
+   ],
+   "preco": 39.77,
+   "preco_lista": 49.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/8545711158"
   },
   {
    "loja": "Mercado Livre",
@@ -404,7 +404,7 @@
    "preco": 43.4,
    "preco_lista": 43.4,
    "disponivel": true,
-   "motivo": "VTEX qtd 1 | API da loja confirma estoque e página sem avisos",
+   "motivo": "VTEX qtd 1 | botão de compra ativo + JSON-LD instock",
    "url": "https://www.rika.com.br/cavaleiros-do-zodiaco---the-lost-canvas-especial--10-14007584/p"
   },
   {
@@ -492,18 +492,6 @@
    "url": "https://leitura.com.br/produto/cavaleiros-do-zodiaco-lost-canvas-especial-vol-12-kurumada-masami-9788545712428"
   },
   {
-   "loja": "Ri Happy",
-   "titulo": "Os Cavaleiros do Zodíaco – Lost Canvas Especial - Vol.13",
-   "volumes": [
-    13
-   ],
-   "preco": 46.9,
-   "preco_lista": 46.9,
-   "disponivel": true,
-   "motivo": "VTEX qtd 10 | API da loja confirma estoque e página sem avisos",
-   "url": "https://secure.rihappy.com.br/os-cavaleiros-do-zodiaco-–-lost-canvas-especial---vol-13-1003271361/p"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Cavaleiros do zodíaco - lost canvas especial - vol. 13 - Kurumada, Masami - Companhia das Letras - Capa Mole",
    "volumes": [
@@ -581,10 +569,10 @@
    "volumes": [
     15
    ],
-   "preco": null,
+   "preco": 25.9,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8545713029"
   },
   {
@@ -632,7 +620,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8545714157"
   },
   {
@@ -680,7 +668,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8545714165"
   },
   {
@@ -740,7 +728,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8545715021"
   },
   {
@@ -812,7 +800,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555941189"
   },
   {
@@ -908,7 +896,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555941685"
   },
   {
@@ -944,7 +932,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555942290"
   },
   {
@@ -980,7 +968,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6555942304"
   },
   {
