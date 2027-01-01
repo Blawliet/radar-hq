@@ -1,6 +1,6 @@
 {
  "serie": "Hellboy Omnibus",
- "quando": "2026-12-31 12:31",
+ "quando": "2027-01-01 12:54",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -30,7 +30,7 @@
     1
    ],
    "preco": 109.9,
-   "preco_lista": 62.99,
+   "preco_lista": 36.64,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6559510549"
@@ -128,7 +128,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem preço",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/8578674359"
   },
   {
