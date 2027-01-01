@@ -1,6 +1,6 @@
 {
  "serie": "Diários de uma Apotecária",
- "quando": "2026-12-31 12:08",
+ "quando": "2027-01-01 12:27",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,6 +24,30 @@
  ],
  "achados": [
   {
+   "loja": "Loja Panini",
+   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária 01",
+   "volumes": [
+    1
+   ],
+   "preco": 35.92,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-01"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 01",
+   "volumes": [
+    1
+   ],
+   "preco": 35.92,
+   "preco_lista": 44.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525921570"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 01",
    "volumes": [
@@ -34,30 +58,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de RJ/Rio - Grande Rio",
    "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-01-itsuki-nanao-9786525921570"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 01",
-   "volumes": [
-    1
-   ],
-   "preco": 40.87,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525921570"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária 01",
-   "volumes": [
-    1
-   ],
-   "preco": 44.9,
-   "preco_lista": 44.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-01"
   },
   {
    "loja": "Taverna do Rei",
@@ -85,11 +85,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Boa Noite Punpun #01",
+   "titulo": "One Piece 3 em 1 #01",
    "volumes": [
     1
    ],
-   "preco": 69.9,
+   "preco": 99.9,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -120,18 +120,6 @@
    "url": "https://www.amazon.com.br/dp/6525920760"
   },
   {
-   "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
-   "volumes": [
-    2
-   ],
-   "preco": 37.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-02/"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária - Vol.02",
    "volumes": [
@@ -154,6 +142,18 @@
    "disponivel": false,
    "motivo": "só em loja física para retirada (1 loja(s)); nenhuma das mais baratas envia para São Paulo",
    "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-02-itsuki-nanao-9786525920764"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "Yotsuba&! #02 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    2
+   ],
+   "preco": 45.5,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-02/"
   },
   {
    "loja": "Mercado Livre",
@@ -265,11 +265,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Solo Leveling: Ragnarok #01 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Yotsuba&! #01 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     4
    ],
-   "preco": 78.8,
+   "preco": 45.5,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -300,6 +300,18 @@
    "url": "https://panini.com.br/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-05-akusu005r2"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 05",
+   "volumes": [
+    5
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-05-nanao-itsuki-9786525916019"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária - Vol.05",
    "volumes": [
@@ -310,18 +322,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-05"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 05",
-   "volumes": [
-    5
-   ],
-   "preco": 44.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (2 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-05-nanao-itsuki-9786525916019"
   },
   {
    "loja": "Amazon Brasil",
@@ -372,6 +372,18 @@
    "url": "https://www.amazon.com.br/dp/6525920922"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 06",
+   "volumes": [
+    6
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-06-nanao-itsuki-9786525920924"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária 6",
    "volumes": [
@@ -394,18 +406,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-06"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 06",
-   "volumes": [
-    6
-   ],
-   "preco": 44.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (2 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-06-nanao-itsuki-9786525920924"
   },
   {
    "loja": "Mirane Comics",
@@ -444,18 +444,6 @@
    "url": "https://panini.com.br/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-07"
   },
   {
-   "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
-   "volumes": [
-    7
-   ],
-   "preco": 44.6,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "Nuvemshop: variantes indisponíveis",
-   "url": "https://miranecomics.com.br/produtos/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-07/"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária - Vol.07",
    "volumes": [
@@ -466,6 +454,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-07"
+  },
+  {
+   "loja": "Mirane Comics",
+   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
+   "volumes": [
+    7
+   ],
+   "preco": 47.4,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Nuvemshop: variantes indisponíveis",
+   "url": "https://miranecomics.com.br/produtos/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-07/"
   },
   {
    "loja": "Loja Panini",
@@ -492,6 +492,18 @@
    "url": "https://www.amazon.com.br/dp/6525932858"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 08",
+   "volumes": [
+    8
+   ],
+   "preco": 44.9,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-08-nanao-itsuki-9786525932859"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária - Vol.08",
    "volumes": [
@@ -504,24 +516,12 @@
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-08"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 08",
-   "volumes": [
-    8
-   ],
-   "preco": 44.9,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (2 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-08-nanao-itsuki-9786525932859"
-  },
-  {
    "loja": "Mirane Comics",
-   "titulo": "Marriage Toxin 15 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária #17 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     8
    ],
-   "preco": 46.5,
+   "preco": 42.7,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -576,6 +576,18 @@
    "url": "https://www.amazon.com.br/dp/6525929849"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Kusuriya No Hitorigoto - Diários de uma Apotecária 09",
+   "volumes": [
+    9
+   ],
+   "preco": 41.48,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-09-itsuki-nanao-9786525929842"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária 09",
    "volumes": [
@@ -598,18 +610,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-09"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Kusuriya No Hitorigoto - Diários de uma Apotecária 09",
-   "volumes": [
-    9
-   ],
-   "preco": 41.48,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (47 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-09-itsuki-nanao-9786525929842"
   },
   {
    "loja": "Mercado Livre",
@@ -660,6 +660,18 @@
    "url": "https://www.comix.com.br/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-10.html"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Kusuriya No Hitorigoto - Diários de uma Apotecária 10",
+   "volumes": [
+    10
+   ],
+   "preco": 41.48,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-10-itsuki-nanao-9786525929033"
+  },
+  {
    "loja": "Loja Panini",
    "titulo": "Kusuriya No Hitorigoto - Diários De Uma Apotecária 10",
    "volumes": [
@@ -682,18 +694,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-10"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Kusuriya No Hitorigoto - Diários de uma Apotecária 10",
-   "volumes": [
-    10
-   ],
-   "preco": 41.48,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (38 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-10-itsuki-nanao-9786525929033"
   },
   {
    "loja": "Mirane Comics",
@@ -725,7 +725,7 @@
    "volumes": [
     11
    ],
-   "preco": 32.01,
+   "preco": 33.7,
    "preco_lista": 44.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -821,7 +821,7 @@
    "volumes": [
     12
    ],
-   "preco": 31.43,
+   "preco": 35.92,
    "preco_lista": 44.9,
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
@@ -847,8 +847,8 @@
    ],
    "preco": 41.48,
    "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (9 loja(s)); nenhuma das mais baratas envia para São Paulo",
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-12-nanao-itsuki-9786525926230"
   },
   {
@@ -936,6 +936,18 @@
    "url": "https://www.comix.com.br/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-13.html"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Kusuriya no hitorigoto - Diários de uma apotecária 13",
+   "volumes": [
+    13
+   ],
+   "preco": 41.48,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-13-hyuuga-natsu-9786525925578"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Kusuriya no hitorigoto - Diários de uma apotecária 13",
    "volumes": [
@@ -960,18 +972,6 @@
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-13"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Kusuriya no hitorigoto - Diários de uma apotecária 13",
-   "volumes": [
-    13
-   ],
-   "preco": 41.48,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (45 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-13-hyuuga-natsu-9786525925578"
-  },
-  {
    "loja": "Mercado Livre",
    "titulo": "Kusuriya no hitorigoto - Diários de uma apotecária 13 - Hyuuga, Natsu - Panini - Capa Mole",
    "volumes": [
@@ -989,7 +989,7 @@
    "volumes": [
     14
    ],
-   "preco": 32.01,
+   "preco": 33.7,
    "preco_lista": 44.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1018,6 +1018,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-14.html"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Kusuriya No Hitorigoto - Diários de uma Apotecária 14",
+   "volumes": [
+    14
+   ],
+   "preco": 41.48,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-14-nanao-itsuki-9786525935065"
   },
   {
    "loja": "Loja Panini",
@@ -1054,18 +1066,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-vol-14"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Kusuriya No Hitorigoto - Diários de uma Apotecária 14",
-   "volumes": [
-    14
-   ],
-   "preco": 41.48,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (38 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-14-nanao-itsuki-9786525935065"
   },
   {
    "loja": "Mirane Comics",
@@ -1169,7 +1169,7 @@
    "volumes": [
     16
    ],
-   "preco": 32.01,
+   "preco": 33.7,
    "preco_lista": 44.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1186,6 +1186,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/kusuriya-no-hitorigoto---diarios-de-uma-apotecaria-16-lv552543/p"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 16",
+   "volumes": [
+    16
+   ],
+   "preco": 41.33,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-16-natsu-hyuuga-9786525949307"
   },
   {
    "loja": "Loja Panini",
@@ -1210,18 +1222,6 @@
    "disponivel": true,
    "motivo": "Nuvemshop variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://miranecomics.com.br/produtos/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-16/"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Kusuriya no hitorigoto - diários de uma apotecária 16",
-   "volumes": [
-    16
-   ],
-   "preco": 41.33,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (11 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/kusuriya-no-hitorigoto-diarios-de-uma-apotecaria-16-natsu-hyuuga-9786525949307"
   },
   {
    "loja": "Taverna do Rei",
