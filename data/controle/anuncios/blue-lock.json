@@ -1,55 +1,7 @@
 {
  "serie": "Blue Lock",
- "quando": "2026-12-31 13:00",
+ "quando": "2027-01-01 13:20",
  "achados": [
-  {
-   "loja": "OLX",
-   "titulo": "Blue Lock ( Volume 1)",
-   "preco": 30.0,
-   "volumes": [
-    1
-   ],
-   "volumes_txt": "1",
-   "novo": false,
-   "uf": "PB",
-   "url": "https://pb.olx.com.br/paraiba/livros-e-revistas/blue-lock-volume-1-1561279480"
-  },
-  {
-   "loja": "OLX",
-   "titulo": "Blue Lock (Vol. 1 ao 13)",
-   "preco": 30.0,
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13
-   ],
-   "volumes_txt": "1 a 13",
-   "novo": false,
-   "uf": "BA",
-   "url": "https://ba.olx.com.br/regiao-de-feira-de-santana-e-alagoinhas/livros-e-revistas/blue-lock-vol-1-ao-13-1549724778"
-  },
-  {
-   "loja": "OLX",
-   "titulo": "Blue lock volume 1",
-   "preco": 30.0,
-   "volumes": [
-    1
-   ],
-   "volumes_txt": "1",
-   "novo": false,
-   "uf": "RJ",
-   "url": "https://rj.olx.com.br/rio-de-janeiro-e-regiao/livros-e-revistas/blue-lock-volume-1-1551481200"
-  },
   {
    "loja": "Enjoei",
    "titulo": "mangá blue lock volume 1",
@@ -88,130 +40,9 @@
    "url": "https://www.enjoei.com.br/p/manga-blue-lock-volume-1-muneyuki-kaneshiro-156320555"
   },
   {
-   "loja": "OLX",
-   "titulo": "Blue lock vol 1 ,5 , 11 e atack on titan vol 1",
-   "preco": 80.0,
-   "volumes": [
-    1,
-    5,
-    11
-   ],
-   "volumes_txt": "1, 5, 11",
-   "novo": false,
-   "uf": "RJ",
-   "url": "https://rj.olx.com.br/rio-de-janeiro-e-regiao/livros-e-revistas/blue-lock-vol-1-5-11-e-atack-on-titan-vol-1-1539541290"
-  },
-  {
-   "loja": "OLX",
-   "titulo": "Blue Lock - 5 Mangás | Volumes 1 ao 5 | Novos",
-   "preco": 230.0,
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "volumes_txt": "1 a 5",
-   "novo": true,
-   "uf": "MG",
-   "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/livros-e-revistas/blue-lock-5-mangas-volumes-1-ao-5-novos-1560006556"
-  },
-  {
-   "loja": "OLX",
-   "titulo": "Blue Lock Mangá Panini - Volumes 1 a 12",
-   "preco": 330.0,
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "volumes_txt": "1 a 12",
-   "novo": false,
-   "uf": "MG",
-   "url": "https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/livros-e-revistas/blue-lock-manga-panini-volumes-1-a-12-1563007064"
-  },
-  {
-   "loja": "OLX",
-   "titulo": "BLUE LOCK VOL. 1 ao 7 (Usado) - Em português",
-   "preco": 339.0,
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-   ],
-   "volumes_txt": "1 a 7",
-   "novo": false,
-   "uf": "SP",
-   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/blue-lock-vol-1-ao-7-usado-em-portugues-1431011270"
-  },
-  {
-   "loja": "OLX",
-   "titulo": "Blue Lock - Vol. 1 ao 14",
-   "preco": 420.0,
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14
-   ],
-   "volumes_txt": "1 a 14",
-   "novo": false,
-   "uf": "MS",
-   "url": "https://ms.olx.com.br/mato-grosso-do-sul/livros-e-revistas/blue-lock-vol-1-ao-14-1559863513"
-  },
-  {
-   "loja": "OLX",
-   "titulo": "Blue lock vol. 1-14, 18, 22, 26, 30, 33 semi novos",
-   "preco": 500.0,
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14
-   ],
-   "volumes_txt": "1 a 14",
-   "novo": true,
-   "uf": "DF",
-   "url": "https://df.olx.com.br/distrito-federal-e-regiao/livros-e-revistas/blue-lock-vol-1-14-18-22-26-30-33-semi-novos-1560131127"
-  },
-  {
    "loja": "Enjoei",
    "titulo": "coleção mangá blue lock 1 ao 34",
-   "preco": 970.0,
+   "preco": 940.0,
    "volumes": [
     1,
     2,
@@ -254,30 +85,6 @@
    "url": "https://www.enjoei.com.br/p/colecao-manga-blue-lock-1-ao-34-157335935"
   },
   {
-   "loja": "OLX",
-   "titulo": "BLUE LOCK VOL. 2 (Usado)- Em português",
-   "preco": 50.0,
-   "volumes": [
-    2
-   ],
-   "volumes_txt": "2",
-   "novo": false,
-   "uf": "SP",
-   "url": "https://sp.olx.com.br/sao-paulo-e-regiao/livros-e-revistas/blue-lock-vol-2-usado-em-portugues-1431014676"
-  },
-  {
-   "loja": "OLX",
-   "titulo": "Blue Lock Sleeping Onemutan Vol 2 Reo Mikage",
-   "preco": 75.0,
-   "volumes": [
-    2
-   ],
-   "volumes_txt": "2",
-   "novo": false,
-   "uf": "RJ",
-   "url": "https://rj.olx.com.br/rio-de-janeiro-e-regiao/hobbies-e-colecoes/blue-lock-sleeping-onemutan-vol-2-reo-mikage-1552629455"
-  },
-  {
    "loja": "Enjoei",
    "titulo": "mangá blue lock volumes 2 3 6 8 10",
    "preco": 281.0,
@@ -296,7 +103,7 @@
   {
    "loja": "Enjoei",
    "titulo": "mangá blue lock volume 3 muneyuki kaneshiro",
-   "preco": 27.0,
+   "preco": 26.0,
    "volumes": [
     3
    ],
@@ -368,6 +175,18 @@
   },
   {
    "loja": "Enjoei",
+   "titulo": "mangá blue lock: 7",
+   "preco": 21.0,
+   "volumes": [
+    7
+   ],
+   "volumes_txt": "7",
+   "novo": false,
+   "uf": "",
+   "url": "https://www.enjoei.com.br/p/manga-blue-lock-7-156363295"
+  },
+  {
+   "loja": "Enjoei",
    "titulo": "mangá blue lock volume 10",
    "preco": 28.0,
    "volumes": [
@@ -433,33 +252,6 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/manga-blue-lock-volume-17-157400510"
-  },
-  {
-   "loja": "Enjoei",
-   "titulo": "kit 2 mangás blue lock 18 e 22",
-   "preco": 60.0,
-   "volumes": [
-    18,
-    22
-   ],
-   "volumes_txt": "18, 22",
-   "novo": false,
-   "uf": "",
-   "url": "https://www.enjoei.com.br/p/kit-2-mangas-blue-lock-18-e-22-157581535"
-  },
-  {
-   "loja": "OLX",
-   "titulo": "Blue Lock vol. 18, 20 e 22",
-   "preco": 90.0,
-   "volumes": [
-    18,
-    20,
-    22
-   ],
-   "volumes_txt": "18, 20, 22",
-   "novo": false,
-   "uf": "SE",
-   "url": "https://se.olx.com.br/sergipe/livros-e-revistas/blue-lock-vol-18-20-e-22-1550268431"
   },
   {
    "loja": "Enjoei",
@@ -541,7 +333,7 @@
   {
    "loja": "Enjoei",
    "titulo": "mangá blue lock volume 35",
-   "preco": 56.0,
+   "preco": 54.0,
    "volumes": [
     35
    ],
@@ -574,18 +366,6 @@
    "novo": false,
    "uf": "",
    "url": "https://www.enjoei.com.br/p/manga-blue-lock-volumes-36-e-37-157401841"
-  },
-  {
-   "loja": "OLX",
-   "titulo": "MANGÁ DE BLUE LOCK VOLUME 37",
-   "preco": 60.0,
-   "volumes": [
-    37
-   ],
-   "volumes_txt": "37",
-   "novo": false,
-   "uf": "RJ",
-   "url": "https://rj.olx.com.br/rio-de-janeiro-e-regiao/hobbies-e-colecoes/manga-de-blue-lock-volume-37-1564628111"
   },
   {
    "loja": "Enjoei",
