@@ -1,6 +1,6 @@
 {
  "serie": "Lanterna Verde e Arqueiro Verde: Edição Absoluta",
- "quando": "2026-12-31 12:42",
+ "quando": "2027-01-01 13:02",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -29,10 +29,10 @@
    "volumes": [
     1
    ],
-   "preco": 248.33,
+   "preco": 248.3,
    "preco_lista": 339.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/6525911354"
   },
   {
