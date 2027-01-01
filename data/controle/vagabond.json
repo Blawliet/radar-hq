@@ -1,6 +1,6 @@
 {
  "serie": "Vagabond",
- "quando": "2026-12-31 12:36",
+ "quando": "2027-01-01 12:56",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -162,6 +162,29 @@
    "url": "https://tavernadorei.com.br/products/box-vagabond-vols-1-ao-10"
   },
   {
+   "loja": "Amora Bookstore",
+   "titulo": "Vagabond Pacote 1 ao 12",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "preco": 192.0,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Woo API: sem estoque",
+   "url": "https://amorabookstore.com.br/produto/vagabond-pacote-1-ao-12/"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Pack Vagabond - Vols.01 ao 05",
    "volumes": [
@@ -222,7 +245,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B089VJXGN6"
   },
   {
