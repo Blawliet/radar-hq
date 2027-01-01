@@ -1,6 +1,6 @@
 {
  "serie": "Dragon Ball",
- "quando": "2026-12-31 12:35",
+ "quando": "2027-01-01 12:56",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,6 +24,18 @@
  ],
  "achados": [
   {
+   "loja": "Amora Bookstore",
+   "titulo": "Dragon Ball Panini antigo 1",
+   "volumes": [
+    1
+   ],
+   "preco": 9.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "Woo API: em estoque",
+   "url": "https://amorabookstore.com.br/produto/dragon-ball-panini-antigo-1/"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Dragon Ball Gaiden 1",
    "volumes": [
@@ -34,38 +46,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/dragon-ball-gaiden-1-lv502766/p"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Box Dragon Ball Vols. 1 ao 21",
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21
-   ],
-   "preco": 534.37,
-   "preco_lista": 750.0,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525937558"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -98,6 +78,38 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/box-dragon-ball---1-ao-21-lv535049/p"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Box Dragon Ball Vols. 1 Ao 21",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "preco": 600.0,
+   "preco_lista": 750.0,
+   "disponivel": true,
+   "motivo": "Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/box-dragon-ball-vols-1-ao-21"
   },
   {
    "loja": "Leitura",
@@ -164,38 +176,6 @@
    "url": "https://www.comix.com.br/box-dragon-ball-vols-1-ao-21.html"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Box Dragon Ball Vols. 1 Ao 21",
-   "volumes": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21
-   ],
-   "preco": 750.0,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/box-dragon-ball-vols-1-ao-21"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Box Dragon Ball - (Vols.01 ao 21)",
    "volumes": [
@@ -250,6 +230,38 @@
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
    "url": "https://miranecomics.com.br/produtos/dragon-ball-edicao-definitiva-01/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Box Dragon Ball Vols. 1 ao 21",
+   "volumes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "preco": 562.5,
+   "preco_lista": 750.0,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525937558"
   },
   {
    "loja": "Mercado Livre",
