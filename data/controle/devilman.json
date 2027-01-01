@@ -1,6 +1,6 @@
 {
  "serie": "Devilman (Edição Histórica)",
- "quando": "2026-12-31 12:37",
+ "quando": "2027-01-01 13:04",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -86,6 +86,18 @@
   },
   {
    "loja": "Leitura",
+   "titulo": "Devilman (edição histórica) - volume 01",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/devilman-edicao-historica-volume-01-nagai-go-9788583622581"
+  },
+  {
+   "loja": "Leitura",
    "titulo": "Coleção Mangá Livros HQs Devilman - Vol 1 e 2 (02 livros)",
    "volumes": [
     1,
@@ -96,18 +108,6 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/colecao-manga-livros-hqs-devilman-vol-1-e-2-02-livros-9784742273618"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Devilman (edição histórica) - volume 01",
-   "volumes": [
-    1
-   ],
-   "preco": null,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/devilman-edicao-historica-volume-01-nagai-go-9788583622581"
   }
  ]
 }
