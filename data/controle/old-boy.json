@@ -1,6 +1,6 @@
 {
  "serie": "Old Boy",
- "quando": "2026-12-31 12:39",
+ "quando": "2027-01-01 13:00",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -119,7 +119,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B07WKKD7NY"
   },
   {
