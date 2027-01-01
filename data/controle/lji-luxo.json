@@ -1,6 +1,6 @@
 {
  "serie": "Liga da Justiça Internacional (DeMatteis e Giffen, Luxo)",
- "quando": "2026-12-31 12:33",
+ "quando": "2027-01-01 12:53",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -24,6 +24,30 @@
  ],
  "achados": [
   {
+   "loja": "Loja Panini",
+   "titulo": "Liga Da Justiça Internacional Por J.M. DeMatteis E Keith Giffen – Edição De Luxo Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 72.72,
+   "preco_lista": 90.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/liga-da-justica-internacional-por-jm-dematteis-e-keith-giffen-edicao-de-luxo-vol-1"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Liga Da Justiça Internacional Por J.M. DeMatteis E Keith Giffen – Edição De Luxo Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 72.72,
+   "preco_lista": 90.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525930197"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Liga Da Justiça Internacional Por J.M. Dematteis E Keith Giffen – Edição De Luxo Vol. 1",
    "volumes": [
@@ -34,30 +58,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/liga-da-justica-internacional-por-jm-dematteis-e-keith-giffen-edicao-de-luxo-vol-9786525930190"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Liga Da Justiça Internacional Por J.M. DeMatteis E Keith Giffen – Edição De Luxo Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 81.9,
-   "preco_lista": 90.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525930197"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Liga Da Justiça Internacional Por J.M. DeMatteis E Keith Giffen – Edição De Luxo Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 90.9,
-   "preco_lista": 90.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/liga-da-justica-internacional-por-jm-dematteis-e-keith-giffen-edicao-de-luxo-vol-1"
   },
   {
    "loja": "Ri Happy",
@@ -89,7 +89,7 @@
    "volumes": [
     4
    ],
-   "preco": 123.01,
+   "preco": 129.68,
    "preco_lista": 173.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -106,6 +106,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 10 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/liga-da-justica-internacional-por-jm-dematteis-e-keith-giffen-4---edicao-de-luxo-lv547255/p"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Liga Da Justiça Internacional Por J.M. DeMatteis E Keith Giffen – Edição De Luxo Vol. 4",
+   "volumes": [
+    4
+   ],
+   "preco": 139.12,
+   "preco_lista": 173.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/liga-da-justica-internacional-por-jm-dematteis-e-keith-giffen-edicao-de-luxo-vol-4"
   },
   {
    "loja": "Comix Book Shop",
@@ -130,18 +142,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/liga-da-justica-internacional-por-jm-dematteis-e-keith-giffen-edicao-de-luxo-vol-9786525953564"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Liga Da Justiça Internacional Por J.M. DeMatteis E Keith Giffen – Edição De Luxo Vol. 4",
-   "volumes": [
-    4
-   ],
-   "preco": 173.9,
-   "preco_lista": 173.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/liga-da-justica-internacional-por-jm-dematteis-e-keith-giffen-edicao-de-luxo-vol-4"
   },
   {
    "loja": "Ri Happy",
@@ -204,6 +204,18 @@
    "url": "https://www.amazon.com.br/dp/6525952581"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Liga Da Justiça Internacional Por J.M. DeMatteis E Keith Giffen – Edição De Luxo Vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": 147.12,
+   "preco_lista": 183.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/liga-da-justica-internacional-por-jm-dematteis-e-keith-giffen-edicao-de-luxo-vol-5"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Liga da Justiça Internacional por J.M. DeMatteis e Keith Giffen - Edição de Luxo Vol. 5",
    "volumes": [
@@ -214,18 +226,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://leitura.com.br/produto/liga-da-justica-internacional-por-jm-dematteis-e-keith-giffen-edicao-de-luxo-vol-9786525952581"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Liga Da Justiça Internacional Por J.M. DeMatteis E Keith Giffen – Edição De Luxo Vol. 5",
-   "volumes": [
-    5
-   ],
-   "preco": 183.9,
-   "preco_lista": 183.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/liga-da-justica-internacional-por-jm-dematteis-e-keith-giffen-edicao-de-luxo-vol-5"
   },
   {
    "loja": "Ri Happy",
