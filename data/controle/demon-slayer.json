@@ -1,6 +1,6 @@
 {
  "serie": "Demon Slayer: Kimetsu no Yaiba",
- "quando": "2026-12-31 12:36",
+ "quando": "2027-01-01 12:57",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -84,18 +84,6 @@
    "url": "https://miranecomics.com.br/produtos/kimetsu-no-yaiba-demon-slayer-01/"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Demon slayer - kimetsu no yaiba vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 49.78,
-   "preco_lista": 479.0,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0CQ5J4KMD"
-  },
-  {
    "loja": "Amora Bookstore",
    "titulo": "Demon Slayer Art Book 1",
    "volumes": [
@@ -163,16 +151,16 @@
    "url": "https://secure.rihappy.com.br/box-demon-slayer-vols--1-ao-23-1003202132/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Demon Slayer: Kimetsu No Yaiba, Vol. 1: Volume 1",
+   "loja": "Amazon Brasil",
+   "titulo": "Demon slayer - kimetsu no yaiba vol. 1",
    "volumes": [
     1
    ],
-   "preco": 109.9,
-   "preco_lista": null,
+   "preco": 49.78,
+   "preco_lista": 479.0,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma Inglês)",
-   "url": "https://leitura.com.br/produto/demon-slayer-kimetsu-no-yaiba-vol-1-volume-1-koyoharu-gotouge-9781974700523"
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0CQ5J4KMD"
   },
   {
    "loja": "Mercado Livre",
