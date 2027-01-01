@@ -1,6 +1,6 @@
 {
  "serie": "Rei Spawn",
- "quando": "2026-12-31 12:32",
+ "quando": "2027-01-01 12:51",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -48,6 +48,18 @@
    "url": "https://www.rika.com.br/rei-spawn---volume-0115010734/p"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Rei Spawn Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 39.92,
+   "preco_lista": 49.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/rei-spawn-vol-1"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Rei spawn vol. 1",
    "volumes": [
@@ -70,30 +82,6 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://www.comix.com.br/rei-spawn-vol-01.html"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Rei spawn vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 45.05,
-   "preco_lista": 47.42,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525932424"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Rei Spawn Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 49.9,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/rei-spawn-vol-1"
   },
   {
    "loja": "Ri Happy",
@@ -121,6 +109,44 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Combo Rei Spawn Vol. 1 + Spawn Pistoleiro Vol. 1 + Spawn Apresenta Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 131.1,
+   "preco_lista": 138.0,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9SNBLL"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Spawn Pistoleiro Vol. 2 + Rei Spawn Vol. 3 + Spawn Vol. 01 + 3",
+   "volumes": [
+    1,
+    2,
+    3
+   ],
+   "preco": 248.33,
+   "preco_lista": 261.4,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9QF4QQ"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Rei spawn vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 45.05,
+   "preco_lista": 47.42,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525932424"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Coleção Rei Spawn Vol. 1 A 4",
    "volumes": [
     1,
@@ -130,8 +156,8 @@
    ],
    "preco": 158.03,
    "preco_lista": 166.35,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HM9Q9MGJ"
   },
   {
@@ -176,7 +202,7 @@
    "volumes": [
     3
    ],
-   "preco": 28.4,
+   "preco": 29.9,
    "preco_lista": 39.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -195,24 +221,12 @@
    "url": "https://www.livrariascuritiba.com.br/rei-spawn-3-lv543020/p"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Rei Spawn Vol. 3",
-   "volumes": [
-    3
-   ],
-   "preco": 35.98,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/rei-spawn-vol-3-sean-fernandez-9786525944296"
-  },
-  {
    "loja": "Loja Panini",
    "titulo": "Rei Spawn Vol. 3",
    "volumes": [
     3
    ],
-   "preco": 39.9,
+   "preco": 31.92,
    "preco_lista": 39.9,
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
@@ -267,16 +281,16 @@
    "url": "https://www.mercadolivre.com.br/p/MLB65746187"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Rei spawn vol. 4",
+   "loja": "Leitura",
+   "titulo": "Rei Spawn Vol. 3",
    "volumes": [
-    4
+    3
    ],
-   "preco": 31.4,
-   "preco_lista": 41.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525952514"
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/rei-spawn-vol-3-sean-fernandez-9786525944296"
   },
   {
    "loja": "Livrarias Curitiba",
@@ -291,6 +305,18 @@
    "url": "https://www.livrariascuritiba.com.br/rei-spawn-4-lv551910/p"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Rei Spawn Vol. 4",
+   "volumes": [
+    4
+   ],
+   "preco": 33.52,
+   "preco_lista": 41.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/rei-spawn-vol-4"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Rei spawn vol. 4",
    "volumes": [
@@ -303,18 +329,6 @@
    "url": "https://leitura.com.br/produto/rei-spawn-vol-4-javi-fernandez-9786525952512"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Rei Spawn Vol. 4",
-   "volumes": [
-    4
-   ],
-   "preco": 41.9,
-   "preco_lista": 41.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/rei-spawn-vol-4"
-  },
-  {
    "loja": "Comic Boom",
    "titulo": "Rei Spawn #04",
    "volumes": [
@@ -325,6 +339,18 @@
    "disponivel": true,
    "motivo": "Magento IN_STOCK | Magento: stock available",
    "url": "https://comicboom.com.br/rei-spawn-4"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Rei spawn vol. 4",
+   "volumes": [
+    4
+   ],
+   "preco": 31.4,
+   "preco_lista": 41.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6525952514"
   },
   {
    "loja": "Mercado Livre",
@@ -351,18 +377,6 @@
    "url": "https://panini.com.br/rei-spawn-vol-5"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Rei spawn vol. 5",
-   "volumes": [
-    5
-   ],
-   "preco": 41.9,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6562527295"
-  },
-  {
    "loja": "Livrarias Curitiba",
    "titulo": "Rei Spawn 5",
    "volumes": [
@@ -373,6 +387,18 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/rei-spawn-5-lv559488/p"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Rei spawn vol. 5",
+   "volumes": [
+    5
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6562527295"
   },
   {
    "loja": "Mercado Livre",
