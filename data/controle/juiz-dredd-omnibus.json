@@ -1,6 +1,6 @@
 {
  "serie": "Juiz Dredd Omnibus",
- "quando": "2026-12-31 12:47",
+ "quando": "2027-01-01 13:07",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,18 +23,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Juiz Dredd Omnibus Vol. 1: Os casos completos",
-   "volumes": [
-    1
-   ],
-   "preco": 101.39,
-   "preco_lista": 139.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559513165"
-  },
   {
    "loja": "Comix Book Shop",
    "titulo": "Juiz Dredd Omnibus Vol. 1  Os Casos Completos",
@@ -99,18 +87,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB19260510"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Juiz Dredd Omnibus Vol. 2: Os casos completos",
-   "volumes": [
-    2
-   ],
-   "preco": 122.09,
-   "preco_lista": 149.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559514404"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Juiz dredd omnibus vol. 2",
    "volumes": [
@@ -148,6 +124,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Juiz Dredd Omnibus Vol. 2: Os casos completos",
+   "volumes": [
+    2
+   ],
+   "preco": 122.09,
+   "preco_lista": 149.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559514404"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Coleção Juiz Dredd Vol. 4 + Juiz Dredd Vol. 2 + Juiz Dredd Omnibus Vol. 3",
    "volumes": [
     2,
@@ -156,8 +144,8 @@
    ],
    "preco": 350.25,
    "preco_lista": 368.68,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
    "url": "https://www.amazon.com.br/dp/B0HM9DBY7Q"
   },
   {
@@ -171,18 +159,6 @@
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
    "url": "https://www.mercadolivre.com.br/p/MLB23840303"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Juiz Dredd Omnibus Vol. 3: Os casos completos",
-   "volumes": [
-    3
-   ],
-   "preco": 73.62,
-   "preco_lista": 99.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559515346"
   },
   {
    "loja": "Comix Book Shop",
@@ -219,6 +195,20 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://www.lojamythos.com.br/hq-s/juiz-dredd-omnibus-os-casos-completos-vol-03"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Coleção Juiz Dredd Vol. 4 + Juiz Dredd Vol. 5 + Juiz Dredd Omnibus Vol. 3",
+   "volumes": [
+    3,
+    4,
+    5
+   ],
+   "preco": 360.02,
+   "preco_lista": 378.97,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HM9S9H2V"
   },
   {
    "loja": "Mercado Livre",
@@ -347,7 +337,7 @@
     6
    ],
    "preco": 129.9,
-   "preco_lista": 32.49,
+   "preco_lista": null,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/655951711X"
@@ -377,18 +367,6 @@
    "url": "https://www.mercadolivre.com.br/p/MLB62100007"
   },
   {
-   "loja": "Amazon Brasil",
-   "titulo": "Juiz Dredd omnibus vol. 7: os casos completos (Volume 7)",
-   "volumes": [
-    7
-   ],
-   "preco": 102.46,
-   "preco_lista": 129.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6559517837"
-  },
-  {
    "loja": "Leitura",
    "titulo": "Juiz Dredd omnibus vol. 7",
    "volumes": [
@@ -411,6 +389,18 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock",
    "url": "https://www.lojamythos.com.br/hqs-livro/pre-venda-juiz-dredd-omnibus-os-casos-completos-vol-07-janeiro2026"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Juiz Dredd omnibus vol. 7: os casos completos (Volume 7)",
+   "volumes": [
+    7
+   ],
+   "preco": 102.46,
+   "preco_lista": 129.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6559517837"
   },
   {
    "loja": "Mercado Livre",
