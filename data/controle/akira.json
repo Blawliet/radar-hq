@@ -1,6 +1,6 @@
 {
  "serie": "Akira",
- "quando": "2026-12-31 12:37",
+ "quando": "2027-01-01 12:58",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,18 +23,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Akira - Vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 70.57,
-   "preco_lista": 109.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/8545702876"
-  },
   {
    "loja": "Leitura",
    "titulo": "Akira - vol. 1",
@@ -143,6 +131,18 @@
   },
   {
    "loja": "Amazon Brasil",
+   "titulo": "Akira - Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 70.57,
+   "preco_lista": 109.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/8545702876"
+  },
+  {
+   "loja": "Amazon Brasil",
    "titulo": "Akira Manga Complete Set, Vol. 1-6",
    "volumes": [
     1
@@ -150,7 +150,7 @@
    "preco": 973.57,
    "preco_lista": 97.42,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
    "url": "https://www.amazon.com.br/dp/B088KTXSVY"
   },
   {
