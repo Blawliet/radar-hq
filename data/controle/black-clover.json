@@ -1,6 +1,6 @@
 {
  "serie": "Black Clover",
- "quando": "2026-12-31 11:59",
+ "quando": "2027-01-01 12:20",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -82,6 +82,18 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/black-clover-vol-1-yuki-tabata-9788542611267"
+  },
+  {
+   "loja": "Taverna do Rei",
+   "titulo": "Black Clover - Vol.13",
+   "volumes": [
+    13
+   ],
+   "preco": 34.9,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Shopify: nenhuma variante disponível",
+   "url": "https://tavernadorei.com.br/products/black-clover-vol-13"
   },
   {
    "loja": "Amazon Brasil",
@@ -384,6 +396,18 @@
    "url": "https://leitura.com.br/produto/black-clover-vol-19-tabata-yuki-9786559822577"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Black clover vol. 20",
+   "volumes": [
+    20
+   ],
+   "preco": 35.49,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/black-clover-vol-20-tabata-yuki-9786559820344"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Black Clover - Vol.20",
    "volumes": [
@@ -394,18 +418,6 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/black-clover-vol-20"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Black clover vol. 20",
-   "volumes": [
-    20
-   ],
-   "preco": 35.49,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (1 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/black-clover-vol-20-tabata-yuki-9786559820344"
   },
   {
    "loja": "Amazon Brasil",
@@ -596,7 +608,7 @@
    "preco": null,
    "preco_lista": null,
    "disponivel": false,
-   "motivo": "Amazon: sem botão de compra ativo",
+   "motivo": "Amazon: sem preço",
    "url": "https://www.amazon.com.br/dp/6559602400"
   },
   {
@@ -754,6 +766,18 @@
    "disponivel": false,
    "motivo": "Shopify: nenhuma variante disponível",
    "url": "https://tavernadorei.com.br/products/black-clover-vol-27"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Black clover - volume 27",
+   "volumes": [
+    27
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/6559829618"
   },
   {
    "loja": "Leitura",
@@ -1033,11 +1057,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     35
    ],
-   "preco": 44.6,
+   "preco": 47.4,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1069,11 +1093,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "The Legend of Zelda: Twilight Princess #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     36
    ],
-   "preco": 37.9,
+   "preco": 47.4,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
@@ -1104,12 +1128,24 @@
    "url": "https://leitura.com.br/produto/black-clover-vol-36-yuki-tabata-9786525915043"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Black Clover Vol. 37",
+   "volumes": [
+    37
+   ],
+   "preco": 35.12,
+   "preco_lista": 43.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/black-clover-vol-37"
+  },
+  {
    "loja": "Amazon Brasil",
    "titulo": "Black Clover Vol. 37",
    "volumes": [
     37
    ],
-   "preco": 36.99,
+   "preco": 35.12,
    "preco_lista": 43.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -1140,18 +1176,6 @@
    "url": "https://www.comix.com.br/black-clover-n-37.html"
   },
   {
-   "loja": "Loja Panini",
-   "titulo": "Black Clover Vol. 37",
-   "volumes": [
-    37
-   ],
-   "preco": 43.9,
-   "preco_lista": 43.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/black-clover-vol-37"
-  },
-  {
    "loja": "Taverna do Rei",
    "titulo": "Black Clover - Vol.37",
    "volumes": [
@@ -1165,11 +1189,11 @@
   },
   {
    "loja": "Mirane Comics",
-   "titulo": "Record of Ragnarok 18 - Shuumatsu no Valkyrie (PRÉ-VENDA) JANEIRO 2027",
+   "titulo": "Sakura Saku #03 (PRÉ-VENDA) JANEIRO 2027",
    "volumes": [
     37
    ],
-   "preco": 37.9,
+   "preco": 44.6,
    "preco_lista": null,
    "disponivel": false,
    "motivo": "Nuvemshop: variantes indisponíveis",
