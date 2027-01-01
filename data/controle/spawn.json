@@ -1,6 +1,6 @@
 {
  "serie": "Spawn (mensal)",
- "quando": "2026-12-31 11:50",
+ "quando": "2027-01-01 12:12",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -36,6 +36,18 @@
    "url": "https://www.amazon.com.br/dp/6525918588"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Spawn vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 35.4,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-vol-01-mcfarlane-todd-9786525918587"
+  },
+  {
    "loja": "Rika Comic Shop",
    "titulo": "Spawn - Origem - Volume 1",
    "volumes": [
@@ -60,6 +72,30 @@
    "url": "https://www.livrariascuritiba.com.br/spawn-1-lv513978/p"
   },
   {
+   "loja": "Leitura",
+   "titulo": "Spawn especial vol. 1 - violador",
+   "volumes": [
+    1
+   ],
+   "preco": 40.0,
+   "preco_lista": null,
+   "disponivel": true,
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-especial-vol-1-violador-mcfarlane-toff-9786525917542"
+  },
+  {
+   "loja": "Loja Panini",
+   "titulo": "Spawn Vol. 01",
+   "volumes": [
+    1
+   ],
+   "preco": 41.52,
+   "preco_lista": 51.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/spawn-vol-1"
+  },
+  {
    "loja": "Taverna do Rei",
    "titulo": "Spawn - Vol.01 - Vida e Mortes de Al Simmons",
    "volumes": [
@@ -82,18 +118,6 @@
    "disponivel": true,
    "motivo": "VTEX API: 99999 em estoque (página: aviso na página: 'esgotado')",
    "url": "https://www.livrariascuritiba.com.br/spawn-especial---violador-1-lv514623/p"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Spawn Vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 51.9,
-   "preco_lista": 51.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/spawn-vol-1"
   },
   {
    "loja": "Comix Book Shop",
@@ -159,33 +183,8 @@
    "url": "https://www.comix.com.br/spawn-vol-8.html"
   },
   {
-   "loja": "Leitura",
-   "titulo": "Spawn vol. 01",
-   "volumes": [
-    1
-   ],
-   "preco": 35.4,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (48 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/spawn-vol-01-mcfarlane-todd-9786525918587"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Spawn #29 (Spawn, 1)",
-   "volumes": [
-    1,
-    29
-   ],
-   "preco": 545.68,
-   "preco_lista": 574.4,
-   "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B000KD30PE"
-  },
-  {
    "loja": "Mercado Livre",
-   "titulo": "Spawn 1 - Edição Comemorativa De 35 Anos",
+   "titulo": "Spawn vol. 01 - McFarlane, Todd - Panini - Capa Mole",
    "volumes": [
     1
    ],
@@ -193,7 +192,7 @@
    "preco_lista": null,
    "disponivel": false,
    "motivo": "ML: página do produto no catálogo (preço e vendedores no site)",
-   "url": "https://www.mercadolivre.com.br/p/MLB88706233"
+   "url": "https://www.mercadolivre.com.br/p/MLB37214215"
   },
   {
    "loja": "Amazon Brasil",
@@ -236,6 +235,18 @@
    "url": "https://www.livrariascuritiba.com.br/spawn-11-lv544833/p"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Spawn Vol. 11",
+   "volumes": [
+    11
+   ],
+   "preco": 27.92,
+   "preco_lista": 34.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/spawn-vol-11"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Spawn Vol. 11",
    "volumes": [
@@ -270,18 +281,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/6555167416"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Spawn Vol. 11",
-   "volumes": [
-    11
-   ],
-   "preco": 34.9,
-   "preco_lista": 34.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/spawn-vol-11"
   },
   {
    "loja": "Comic Boom",
@@ -344,6 +343,18 @@
    "url": "https://www.livrariascuritiba.com.br/spawn-12-lv547254/p"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Spawn Vol. 12",
+   "volumes": [
+    12
+   ],
+   "preco": 29.52,
+   "preco_lista": 36.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/spawn-vol-12"
+  },
+  {
    "loja": "Comix Book Shop",
    "titulo": "Spawn Vol. 12",
    "volumes": [
@@ -356,16 +367,16 @@
    "url": "https://www.comix.com.br/spawn-vol-12.html"
   },
   {
-   "loja": "Loja Panini",
+   "loja": "Leitura",
    "titulo": "Spawn Vol. 12",
    "volumes": [
     12
    ],
-   "preco": 36.9,
-   "preco_lista": 36.9,
+   "preco": 34.32,
+   "preco_lista": null,
    "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/spawn-vol-12"
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-vol-12-todd-mcfarlane-9786525953472"
   },
   {
    "loja": "Taverna do Rei",
@@ -378,18 +389,6 @@
    "disponivel": true,
    "motivo": "Shopify variant.available | botão de compra ativo + JSON-LD instock",
    "url": "https://tavernadorei.com.br/products/spawn-vol-12"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Spawn Vol. 12",
-   "volumes": [
-    12
-   ],
-   "preco": 34.32,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (27 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/spawn-vol-12-todd-mcfarlane-9786525953472"
   },
   {
    "loja": "Amazon Brasil",
@@ -417,6 +416,30 @@
    "url": "https://www.mercadolivre.com.br/p/MLB74365198"
   },
   {
+   "loja": "Loja Panini",
+   "titulo": "Spawn Vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 38.32,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
+   "url": "https://panini.com.br/spawn-vol-13"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Spawn vol. 13",
+   "volumes": [
+    13
+   ],
+   "preco": 38.32,
+   "preco_lista": 47.9,
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
+   "url": "https://www.amazon.com.br/dp/6525952476"
+  },
+  {
    "loja": "Livrarias Curitiba",
    "titulo": "Spawn 13",
    "volumes": [
@@ -429,28 +452,16 @@
    "url": "https://www.livrariascuritiba.com.br/spawn-13-lv556319/p"
   },
   {
-   "loja": "Amazon Brasil",
+   "loja": "Leitura",
    "titulo": "Spawn vol. 13",
    "volumes": [
     13
    ],
    "preco": 43.82,
-   "preco_lista": 47.9,
+   "preco_lista": null,
    "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6525952476"
-  },
-  {
-   "loja": "Loja Panini",
-   "titulo": "Spawn Vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": 47.9,
-   "preco_lista": 47.9,
-   "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available + JSON-LD instock",
-   "url": "https://panini.com.br/spawn-vol-13"
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/spawn-vol-13-todd-mcfarlane-9786525952475"
   },
   {
    "loja": "Comic Boom",
@@ -477,18 +488,6 @@
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HM9VR7CF"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Spawn vol. 13",
-   "volumes": [
-    13
-   ],
-   "preco": 43.82,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (9 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/spawn-vol-13-todd-mcfarlane-9786525952475"
   },
   {
    "loja": "Mercado Livre",
@@ -582,15 +581,15 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Spawn #18 : Reflections Part Three (Image Comics)",
+   "titulo": "Spawn Origins, Band 18 (German Edition)",
    "volumes": [
     18
    ],
-   "preco": 692.0,
-   "preco_lista": 64.58,
+   "preco": 189.9,
+   "preco_lista": 1182.0,
    "disponivel": false,
-   "motivo": "edição estrangeira (idioma ingles)",
-   "url": "https://www.amazon.com.br/dp/B000VI4K7K"
+   "motivo": "edição estrangeira (idioma alemao)",
+   "url": "https://www.amazon.com.br/dp/B09BJZNR9F"
   },
   {
    "loja": "Amazon Brasil",
