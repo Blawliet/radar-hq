@@ -1,6 +1,6 @@
 {
  "serie": "Fullmetal Alchemist (JBC)",
- "quando": "2026-12-31 12:37",
+ "quando": "2027-01-01 12:57",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -53,7 +53,7 @@
    "volumes": [
     1
    ],
-   "preco": 29.72,
+   "preco": 29.94,
    "preco_lista": 44.9,
    "disponivel": true,
    "motivo": "Amazon: botão novo ativo",
@@ -169,6 +169,19 @@
    "disponivel": false,
    "motivo": "JSON-LD diz outofstock",
    "url": "https://miranecomics.com.br/produtos/fullmetal-alchemist-01/"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit 2 Mangás Fullmetal Alchemist Especial Vol. 1 e 2 - Hiromu Arakawa (JBC)",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": 67.35,
+   "preco_lista": 70.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HS8ZHG3X"
   },
   {
    "loja": "Amora Bookstore",
