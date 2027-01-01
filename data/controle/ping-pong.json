@@ -1,6 +1,6 @@
 {
  "serie": "Ping Pong",
- "quando": "2026-12-31 12:39",
+ "quando": "2027-01-01 12:58",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -23,30 +23,6 @@
   "Mundos Infinitos"
  ],
  "achados": [
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Ping Pong & Drama - Volume 1",
-   "volumes": [
-    1
-   ],
-   "preco": 32.9,
-   "preco_lista": 49.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6584852016"
-  },
-  {
-   "loja": "Leitura",
-   "titulo": "Ping Pong Kids Star Edition 1 Sb",
-   "volumes": [
-    1
-   ],
-   "preco": 40.31,
-   "preco_lista": null,
-   "disponivel": true,
-   "motivo": "botão de compra ativo + JSON-LD instock",
-   "url": "https://leitura.com.br/produto/ping-pong-kids-star-edition-1-sb-ceres-lobeto-9788574188133"
-  },
   {
    "loja": "Rika Comic Shop",
    "titulo": "Ping Pong e Drama # 1",
@@ -82,18 +58,6 @@
    "disponivel": true,
    "motivo": "botão de compra ativo + JSON-LD instock | entrega a partir de CE/Fortaleza - Kennedy",
    "url": "https://leitura.com.br/produto/ping-pong-vol-1-matsumoto-tayo-9786555942149"
-  },
-  {
-   "loja": "Amazon Brasil",
-   "titulo": "Ping Pong Vol. 1",
-   "volumes": [
-    1
-   ],
-   "preco": 71.42,
-   "preco_lista": 109.9,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/6555942142"
   },
   {
    "loja": "Taverna do Rei",
@@ -132,6 +96,18 @@
    "url": "https://tavernadorei.com.br/products/ping-pong-e-drama-vol-01"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "Ping Pong Vol. 1",
+   "volumes": [
+    1
+   ],
+   "preco": 59.9,
+   "preco_lista": 109.9,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/6555942142"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Ping Pong Kids Star Edition Student's Pack-1",
    "volumes": [
@@ -144,6 +120,96 @@
    "url": "https://leitura.com.br/produto/ping-pong-kids-star-edition-students-pack-1-wilson-chequi-9786674189845"
   },
   {
+   "loja": "Amazon Brasil",
+   "titulo": "PING-PONG VOL.1, NO.2",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "edição estrangeira (idioma ingles)",
+   "url": "https://www.amazon.com.br/dp/B0019VUHGG"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Taiyo Matsumoto: Ping Pong Vol. 1 + Ping Pong Vol. 2",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HXDNMQF2"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Ping Pong Vol. 1 + Ping Pong Vol. 2 + Pack Sunny coleção completa",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM1H45HQ"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Ping Pong Vol. 1 + Ping Pong Vol. 2 + Pack Sunny coleção completa",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "url": "https://www.amazon.com.br/dp/B0HLYC84JD"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Ping Pong Vol. 2 + Ping Pong Vol. 1 + Gogo Monster",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9N66R3"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Combo Ping Pong Vol. 2 + Ping Pong Vol. 1 + Os Gatos Do Louvre Vol. 02",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HM9SGXFD"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Taiyo Matsumoto: Ping Pong Vol. 1 + Os Gatos + 2 livros",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "Amazon: sem botão de compra ativo",
+   "url": "https://www.amazon.com.br/dp/B0HXDJ5JVN"
+  },
+  {
    "loja": "Leitura",
    "titulo": "Promo-Ping Pong Kids Star Edition Student's Pack-1",
    "volumes": [
@@ -154,6 +220,18 @@
    "disponivel": false,
    "motivo": "não consegui ler o preço",
    "url": "https://leitura.com.br/produto/promo-ping-pong-kids-star-edition-students-pack-1-wilson-chequi-9786685726497"
+  },
+  {
+   "loja": "Leitura",
+   "titulo": "Tropical Ping Pong Kids 1 - Student''S Pack (+ Audio Cd)",
+   "volumes": [
+    1
+   ],
+   "preco": null,
+   "preco_lista": null,
+   "disponivel": false,
+   "motivo": "não consegui ler o preço",
+   "url": "https://leitura.com.br/produto/tropical-ping-pong-kids-1-students-pack-audio-cd-wilson-chequi-ceres-lobeto-9786685720273"
   }
  ]
 }
