@@ -1,6 +1,6 @@
 {
  "serie": "O Procurador",
- "quando": "2026-12-31 00:13",
+ "quando": "2027-01-01 13:07",
  "lojas": [
   "Loja Panini",
   "Pipoca & Nanquim",
@@ -48,16 +48,16 @@
    "url": "https://leitura.com.br/produto/o-procurador-pinto-luis-costa-9786556471464"
   },
   {
-   "loja": "Comix Book Shop",
-   "titulo": "O Procurador",
+   "loja": "Leitura",
+   "titulo": "O Procurador (Graphic Novel Volume Único)",
    "volumes": [
     1
    ],
-   "preco": 80.91,
-   "preco_lista": 89.9,
+   "preco": 72.23,
+   "preco_lista": null,
    "disponivel": true,
-   "motivo": "Magento IN_STOCK | Magento: stock available",
-   "url": "https://www.comix.com.br/o-procurador.html"
+   "motivo": "botão de compra ativo + JSON-LD instock",
+   "url": "https://leitura.com.br/produto/o-procurador-graphic-novel-volume-unico-gianfranco-manfredi-pedro-mauro-9786586672701"
   },
   {
    "loja": "Taverna do Rei",
@@ -73,19 +73,6 @@
   },
   {
    "loja": "Amazon Brasil",
-   "titulo": "Kit Luís Costa Pinto: O Procurador + Trapaça Vol. 2 + Trapaça Vol. 1",
-   "volumes": [
-    1,
-    2
-   ],
-   "preco": 195.97,
-   "preco_lista": 244.0,
-   "disponivel": true,
-   "motivo": "Amazon: botão novo ativo",
-   "url": "https://www.amazon.com.br/dp/B0HVKR5YB2"
-  },
-  {
-   "loja": "Amazon Brasil",
    "titulo": "Kit Luís Costa Pinto: O Procurador + Trapaça Vol. 3 + Trapaça Vol. 1",
    "volumes": [
     1,
@@ -98,18 +85,6 @@
    "url": "https://www.amazon.com.br/dp/B0HVKGM5V4"
   },
   {
-   "loja": "Leitura",
-   "titulo": "O Procurador (Graphic Novel Volume Único)",
-   "volumes": [
-    1
-   ],
-   "preco": 72.23,
-   "preco_lista": null,
-   "disponivel": false,
-   "motivo": "só em loja física para retirada (16 loja(s)); nenhuma das mais baratas envia para São Paulo",
-   "url": "https://leitura.com.br/produto/o-procurador-graphic-novel-volume-unico-gianfranco-manfredi-pedro-mauro-9786586672701"
-  },
-  {
    "loja": "Amazon Brasil",
    "titulo": "Kit Luís Costa Pinto: O Procurador + Trapaça + Trapaça Vol. 1 + 1 livro",
    "volumes": [
@@ -117,9 +92,22 @@
    ],
    "preco": 402.09,
    "preco_lista": 461.5,
-   "disponivel": false,
-   "motivo": "Amazon bloqueou ou falhou (HTTP 200)",
+   "disponivel": true,
+   "motivo": "Amazon: botão novo ativo",
    "url": "https://www.amazon.com.br/dp/B0HVKNV1DL"
+  },
+  {
+   "loja": "Amazon Brasil",
+   "titulo": "Kit Luís Costa Pinto: O Procurador + Trapaça Vol. 2 + Trapaça Vol. 1",
+   "volumes": [
+    1,
+    2
+   ],
+   "preco": 195.97,
+   "preco_lista": 244.0,
+   "disponivel": false,
+   "motivo": "Amazon bloqueou ou falhou (HTTP 503)",
+   "url": "https://www.amazon.com.br/dp/B0HVKR5YB2"
   },
   {
    "loja": "Mercado Livre",
@@ -183,7 +171,7 @@
   },
   {
    "loja": "Leitura",
-   "titulo": "Quem é e como atua o procurador institucional?",
+   "titulo": "Escritos sobre o papel do procurador do Estado",
    "volumes": [
     1
    ],
@@ -191,7 +179,7 @@
    "preco_lista": null,
    "disponivel": false,
    "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/quem-e-e-como-atua-o-procurador-institucional-gisele-souza-do-amaral-9786558203674"
+   "url": "https://leitura.com.br/produto/escritos-sobre-o-papel-do-procurador-do-estado-soares-savio-de-aguiar-9788584251865"
   },
   {
    "loja": "Leitura",
@@ -207,7 +195,7 @@
   },
   {
    "loja": "Leitura",
-   "titulo": "Escritos sobre o papel do procurador do Estado",
+   "titulo": "Quem é e como atua o procurador institucional?",
    "volumes": [
     1
    ],
@@ -215,7 +203,7 @@
    "preco_lista": null,
    "disponivel": false,
    "motivo": "não consegui ler o preço",
-   "url": "https://leitura.com.br/produto/escritos-sobre-o-papel-do-procurador-do-estado-soares-savio-de-aguiar-9788584251865"
+   "url": "https://leitura.com.br/produto/quem-e-e-como-atua-o-procurador-institucional-gisele-souza-do-amaral-9786558203674"
   }
  ]
 }
